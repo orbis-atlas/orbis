@@ -16,6 +16,9 @@
 - **Glosario** de 25 conceptos (Heartland, Rimland, zona gris, friend-shoring…).
 - **Comparar potencias**: cara a cara con seis indicadores y una clasificación que se puede ordenar.
 - **Ponte a prueba**: diez preguntas generadas al azar a partir de los datos.
+- **Capa «En las noticias»** en el mapa: brillan los países y lugares que salen en las noticias de las últimas 48 horas, con más intensidad cuantas más menciones. Los titulares también se pueden **escuchar**.
+- **Simulaciones para compartir**: cada simulación tiene su enlace (`#sim=a:china,b:taiwan.eeuu,l:taiwan_est,k:aeronaval,d:90,ca:80,cb:60`).
+- **Instalable como app** (PWA) en el teléfono o el ordenador, con accesos directos a noticias, simulador y asistente, y funciona sin conexión con los últimos datos descargados.
 - Buscador global (`/`), enlaces directos (`#a=china`, `#l=ormuz`, `#p=mackinder`, `#ver=comparar`) y diseño para teléfono.
 
 ## Cómo abrirlo
@@ -33,6 +36,7 @@ y abrir http://localhost:8792/
 | Archivo | Contenido |
 |---|---|
 | `index.html` | Estructura de la interfaz |
+| `manifest.webmanifest`, `sw.js` | App instalable y caché sin conexión |
 | `css/app.css` | Sistema visual |
 | `js/app.js` | Mapa, red, cronología, fichas, secciones, buscador y prueba |
 | `data/actores.json` | Estados y organizaciones, bloques e indicadores |

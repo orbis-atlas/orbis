@@ -318,3 +318,5 @@ table.rank{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
   .status #stInfo{display:none}
 }
 @media (max-width:520px){ .gsearch{min-width:0} .views button[data-v="crono"]{font-size:0} .views button[data-v="crono"]::after{content:"TIEMPO";font-size:11px} }
+.tip .tip-nt{color:var(--ice-hi);margin-top:4px}
+.nt-oir{margin:-4px 0 14px}

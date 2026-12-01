@@ -126,6 +126,7 @@ function dibujarMapa(t){
       ctx.strokeStyle = col; ctx.globalAlpha = (1 - pulso) * .7; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.arc(x, y, r + pulso * 14, 0, 7); ctx.stroke(); ctx.globalAlpha = 1;
     }
+    if (NTC["l" + l.id] && !S.offBloq.has("_nt") && !tenue) halo(x, y, r, NTC["l" + l.id], t);
     forma(l.cat, x, y, r, col, on);
     if (on || S.hov?.id === l.id || (c.s > 7 && !tenue)) etiqueta(l.n, x + r + 5, y + 3, col, 10);
     ctx.globalAlpha = 1;
@@ -140,6 +141,7 @@ function dibujarMapa(t){
     const tenue = foco && !foco.has("a:" + a.id) && !on;
     const r = radioA(a);
     ctx.globalAlpha = tenue ? .22 : 1;
+    if (NTC["a" + a.id] && !S.offBloq.has("_nt") && !tenue) halo(x, y, r, NTC["a" + a.id], t);
     ctx.fillStyle = col + "33"; ctx.strokeStyle = col; ctx.lineWidth = on ? 2 : 1.1;
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.stroke();
     ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, 1.6, 0, 7); ctx.fill();
@@ -161,6 +163,14 @@ function forma(cat, x, y, r, col, on){
   else if (cat === "hito"){ ctx.arc(x, y, r, 0, 7); ctx.fillStyle = "transparent"; }
   else ctx.arc(x, y, r * .85, 0, 7);
   ctx.fill(); ctx.stroke();
+}
+// halo de actualidad: más ancho cuantas más noticias recientes; respira suavemente
+function halo(x, y, r, n, t){
+  const k = Math.min(1, Math.log2(1 + n) / 4), fase = RM ? .5 : (Math.sin((t - S.t0) / 900) + 1) / 2;
+  const R = r + 5 + k * 10 + fase * 3;
+  const g = ctx.createRadialGradient(x, y, r, x, y, R);
+  g.addColorStop(0, "rgba(205,234,248,0)"); g.addColorStop(.7, `rgba(205,234,248,${.10 + k * .18})`); g.addColorStop(1, "rgba(205,234,248,0)");
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, R, 0, 7); ctx.fill();
 }
 function etiqueta(txt, x, y, col, size = 10, sp = 0){
   ctx.font = `500 ${size}px "IBM Plex Mono", monospace`;
@@ -329,7 +339,8 @@ function hover(x, y){
   if (!h){ tip.hidden = true; return; }
   const o = h.k === "a" ? A[h.id] : L[h.id];
   const sub = h.k === "a" ? (o.t === "o" ? "Organización" : AC.bloques[o.b].n) : LU.cats[o.cat].n;
-  tip.innerHTML = `<b>${esc(o.n)}</b><small>${esc(sub)}</small>`;
+  const nn = NTC[h.k + h.id];
+  tip.innerHTML = `<b>${esc(o.n)}</b><small>${esc(sub)}</small>${nn ? `<small class="tip-nt">${nn} ${nn === 1 ? "noticia" : "noticias"} en las últimas 48 h</small>` : ""}`;
   tip.hidden = false;
   tip.style.left = Math.min(x + 14, Wd - tip.offsetWidth - 8) + "px"; tip.style.top = (y + 14) + "px";
 }
@@ -355,6 +366,7 @@ function leyenda(){
     for (const [k, t] of Object.entries(VI.tipos)) h += `<button data-t="${k}" class="${S.offTipo.has(k) ? "off" : ""}" aria-pressed="${!S.offTipo.has(k)}"><i class="ln" style="background:${t.c}"></i>${t.n}</button>`;
   } else {
     h += `<button data-b="_act" class="${S.offBloq.has("_act") ? "off" : ""}"><i style="background:transparent;border:1px solid var(--bl)"></i>Potencias</button>`;
+    if (NT) h += `<button data-b="_nt" class="${S.offBloq.has("_nt") ? "off" : ""}" aria-pressed="${!S.offBloq.has("_nt")}" title="Brillan los actores y lugares que aparecen en las noticias de las últimas 48 horas"><i style="background:radial-gradient(#cdeaf8,transparent 70%)"></i>En las noticias</button>`;
     for (const [k, c] of Object.entries(LU.cats)) h += `<button data-c="${k}" class="${S.offCat.has(k) ? "off" : ""}" aria-pressed="${!S.offCat.has(k)}"><i style="background:${c.c}"></i>${c.n}</button>`;
   }
   lg.innerHTML = h;
@@ -407,7 +419,7 @@ function posEvento(e){ return e.l ? L[e.l] : e.a ? A[e.a].cap : e.t && P[e.t].ma
 
 /* ───────────── escuchar (voz del navegador) ───────────── */
 const VOZ = "speechSynthesis" in window ? speechSynthesis : null, oir = $("#dsOir");
-let hablando = false;
+let hablando = false, vozBtn = null;
 if (VOZ){ oir.hidden = false; oir.onclick = () => hablando ? callar() : leerFicha(); }
 function vozEs(){
   const vs = VOZ.getVoices().filter(v => /^es/i.test(v.lang));
@@ -436,12 +448,14 @@ function trozos(partes){
   }));
   return r;
 }
-function leerFicha(){
-  if (!VOZ || ds.hidden) return;
-  VOZ.cancel();
-  const t = trozos(textoFicha()); if (!t.length) return;
+function leerFicha(){ if (VOZ && !ds.hidden) hablar(textoFicha(), oir); }
+// lee una lista de textos y refleja el estado en el botón que la lanzó
+function hablar(partes, btn){
+  if (!VOZ) return;
+  VOZ.cancel(); if (hablando) estadoVoz(false);
+  const t = trozos(partes); if (!t.length) return;
   const v = vozEs();
-  estadoVoz(true);
+  vozBtn = btn; estadoVoz(true);
   t.forEach((s, i) => {
     const u = new SpeechSynthesisUtterance(s);
     u.lang = v?.lang || "es-ES"; if (v) u.voice = v; u.rate = 1;
@@ -453,10 +467,13 @@ function leerFicha(){
 function callar(){ if (VOZ){ VOZ.cancel(); estadoVoz(false); } }
 function estadoVoz(on){
   hablando = on;
-  oir.setAttribute("aria-pressed", on);
-  oir.setAttribute("aria-label", on ? "Detener lectura" : "Escuchar ficha");
-  oir.querySelector("span").textContent = on ? "DETENER" : "ESCUCHAR";
+  const b = vozBtn || oir;
+  b.setAttribute("aria-pressed", on);
+  b.setAttribute("aria-label", on ? "Detener lectura" : b.dataset.l || "Escuchar ficha");
+  b.querySelector("span").textContent = on ? "DETENER" : b.dataset.t || "ESCUCHAR";
+  if (!on) vozBtn = null;
 }
+const OIR_SVG = `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8h3l4-3.5v11L6 12H3zM13 7.5a3.5 3.5 0 0 1 0 5M15.5 5a7 7 0 0 1 0 10"/></svg>`;
 VOZ?.getVoices(); // Chrome carga las voces de forma diferida
 
 function cerrarFicha(){ callar(); ds.hidden = true; S.sel = null; history.replaceState(null, "", location.pathname + location.search); marcarCrono(); pedir(); }
@@ -658,7 +675,7 @@ function seccion(id){
   const B = $("#panelB"); B.scrollTop = 0;
   if (CATSEC[id]){ S.offCat.delete(CATSEC[id]); leyenda(); pedir(); }
   (RENDER[id] || (() => B.innerHTML = ""))(B);
-  if (!S.sel) history.replaceState(null, "", `#ver=${id}`);
+  if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim="))) history.replaceState(null, "", `#ver=${id}`);
 }
 function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
 $("#panelX").onclick = cerrarPanel;
@@ -806,7 +823,7 @@ async function cargarNoticias(){
   try{
     const r = await fetch("data/noticias.json", {cache: "no-cache"}); if (!r.ok) return;
     const j = await r.json(); if (NT && NT.act === j.act) return;
-    NT = j; marcaNoticias();
+    NT = j; marcaNoticias(); contarNoticias(); leyenda(); pedir();
     if (secAct === "noticias") RENDER.noticias($("#panelB"));
   }catch{}
 }
@@ -823,6 +840,13 @@ function noticiasDe(k, id, n = 4){
   const arr = NT.n.filter(x => (k === "a" ? x.a : x.l).includes(id)).slice(0, n);
   return arr.length ? `<h4>EN LAS NOTICIAS</h4>${arr.map(noticiaHTML).join("")}` : "";
 }
+// cuántas noticias de las últimas 48 horas menciona a cada actor o lugar (capa «En las noticias»)
+let NTC = {};
+function contarNoticias(){
+  NTC = {};
+  const lim = Date.now() - 48 * 36e5;
+  NT.n.forEach(x => { if (new Date(x.f) < lim) return; x.a.forEach(i => NTC["a" + i] = (NTC["a" + i] || 0) + 1); x.l.forEach(i => NTC["l" + i] = (NTC["l" + i] || 0) + 1); });
+}
 let ntFiltro = null;
 RENDER.noticias = B => {
   localStorage.setItem("orbis.noticias", Date.now()); marcaNoticias();
@@ -831,9 +855,17 @@ RENDER.noticias = B => {
   NT.n.forEach(x => [...x.a.map(i => "a:" + i), ...x.l.map(i => "l:" + i)].forEach(k => cuenta[k] = (cuenta[k] || 0) + 1));
   const top = Object.entries(cuenta).filter(([k]) => { const [t, i] = k.split(":"); return t === "a" ? A[i] : L[i]; }).sort((a, b) => b[1] - a[1]).slice(0, 12);
   B.innerHTML = `<p class="sub">${NT.n.length} noticias de ${NT.fuentes.join(", ")} · actualizado ${haceT(NT.act)} · se renuevan solas cada dos horas.</p>
+  ${VOZ ? `<button class="oir nt-oir" data-t="ESCUCHAR TITULARES" data-l="Escuchar los titulares" aria-pressed="false">${OIR_SVG}<span>ESCUCHAR TITULARES</span></button>` : ""}
   <div class="chips">${top.map(([k, n]) => { const [t, i] = k.split(":"), o = t === "a" ? A[i] : L[i]; return `<button class="chip ${ntFiltro === k ? "on" : ""}" data-f="${k}">${esc(o.n.replace(/\s*\(.*\)/, ""))} <span style="color:var(--txt-faint)">${n}</span></button>`; }).join("")}</div><div id="lsN"></div>`;
+  const filtradas = () => NT.n.filter(x => { if (!ntFiltro) return true; const [t, i] = ntFiltro.split(":"); return (t === "a" ? x.a : x.l).includes(i); });
+  const bo = B.querySelector(".nt-oir");
+  if (bo) bo.onclick = () => {
+    if (hablando && vozBtn === bo) return callar();
+    const arr = filtradas().slice(0, 12);
+    hablar([`Titulares de ORBIS, ${haceT(NT.act).replace("hace", "actualizados hace")}.`, ...arr.map((x, i) => `${i ? "Siguiente. " : ""}${x.t}. Fuente: ${x.m}.`)], bo);
+  };
   const pinta = () => {
-    const arr = NT.n.filter(x => { if (!ntFiltro) return true; const [t, i] = ntFiltro.split(":"); return (t === "a" ? x.a : x.l).includes(i); });
+    const arr = filtradas();
     B.querySelector("#lsN").innerHTML = arr.map(x => `<div class="nt-w">${noticiaHTML(x)}<div class="nt-tags">${x.a.filter(i => A[i]).map(i => `<button class="chip" data-go="a:${i}">${esc(A[i].n)}</button>`).join("")}${x.l.filter(i => L[i]).map(i => `<button class="chip" data-go="l:${i}">${esc(L[i].n.replace(/\s*\(.*\)/, ""))}</button>`).join("")}</div></div>`).join("");
   };
   B.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { ntFiltro = ntFiltro === b.dataset.f ? null : b.dataset.f; B.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("on", x.dataset.f === ntFiltro)); pinta(); });
@@ -1108,6 +1140,17 @@ function simular(){
   S.sim = {T, a: FA.det.map(x => x.o.p), b: FB.det.map(x => x.o.p)};
   return SIM.ult;
 }
+// #sim=a:china,b:taiwan.eeuu,l:taiwan_est,k:aeronaval,d:90,ca:80,cb:60
+const simHash = () => `sim=a:${SIM.a.join(".")},b:${SIM.b.join(".")},l:${SIM.lugar},k:${SIM.tipo},d:${SIM.dias},ca:${SIM.ca},cb:${SIM.cb}`;
+function leerSim(v){
+  const o = Object.fromEntries(v.split(",").map(x => x.split(":")));
+  const ok = arr => (arr || "").split(".").filter(i => A[i]?.mil);
+  const a = ok(o.a), b = ok(o.b).filter(i => !a.includes(i));
+  if (!a.length || !b.length) return false;
+  Object.assign(SIM, {a, b, lugar: o.l === "capB" || L[o.l] ? o.l : "capB", tipo: TIPOS[o.k] ? o.k : "limitado",
+    dias: [30, 90, 180, 365].includes(+o.d) ? +o.d : 90, ca: Math.min(100, Math.max(10, +o.ca || 70)), cb: Math.min(100, Math.max(10, +o.cb || 70)), ult: true});
+  return true;
+}
 function promptSim(R){
   const fila = id => { const a = A[id]; return `- ${a.n}: ${milTexto(a)}. ${a.mil.txt} Vulnerabilidades: ${a.vu.slice(0, 2).join("; ")}.`; };
   const cerca = LU.l.filter(l => (l.cat === "paso" || l.cat === "recurso") && km(l, R.T) < 2500).map(l => `${l.n} (${l.dato})`);
@@ -1189,7 +1232,15 @@ RENDER.simular = B => {
       <h4>FACTORES CLAVE</h4><ul class="lst">${R.fx.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
       ${R.nuc ? `<div class="dato" style="border-color:var(--am);background:rgba(217,164,65,.08)">${esc(R.nuc)}</div>` : ""}
       <h4>DESPLIEGUE</h4>${[...R.FA.det.map(x => [x, "#6fa8dc"]), ...R.FB.det.map(x => [x, "#e0503f"])].map(([x, c]) => `<button class="vin" data-go="a:${x.id}"><i style="background:${c}"></i><div><b>${esc(A[x.id].n)}</b><small>Desde ${esc(x.o.n)} · ${fmt(Math.round(x.o.d / 10) * 10)} km · llega el ${Math.round(x.r * 100)} %</small></div></button>`).join("")}
+      <div class="links" style="border:0;padding:0;margin-top:14px"><button class="btn" id="sLink">COPIAR ENLACE A ESTA SIMULACIÓN</button></div>
       <h4>ANÁLISIS CON IA</h4><div id="sIA"><button class="btn pri" id="sIAgo">ANALIZAR EL ESCENARIO CON IA ABIERTA</button><p class="nota">Usa ${esc(iaNombre())}${iaListo() ? "" : IA.motor === "web" ? ", que se descarga la primera vez y funciona en tu navegador" : ""}. <a href="#ver=asistente" data-cfg>Cambiar modelo</a></p></div>`;
+    history.replaceState(null, "", "#" + simHash());
+    res.querySelector("#sLink").onclick = async e => {
+      const u = location.origin + location.pathname + "#" + simHash();
+      try{ await navigator.clipboard.writeText(u); e.target.textContent = "ENLACE COPIADO"; }
+      catch{ prompt("Copia este enlace:", u); }
+      setTimeout(() => e.target.textContent = "COPIAR ENLACE A ESTA SIMULACIÓN", 2200);
+    };
     res.querySelector("[data-cfg]").onclick = e => { e.preventDefault(); seccion("asistente"); };
     res.querySelector("#sIAgo").onclick = () => chatIA(res.querySelector("#sIA"), {inicial: {etiqueta: "Analiza este escenario", texto: promptSim(R)}, placeholder: "Pregunta sobre el escenario: ¿y si Japón no interviene?…"});
     res.scrollIntoView({behavior: RM ? "auto" : "smooth", block: "start"});
@@ -1249,9 +1300,10 @@ function contar(el, n){
   const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
 }
 function hash(){
-  const m = location.hash.match(/^#(a|l|p|e|ver)=([^&]+)/); if (!m) return false;
+  const m = location.hash.match(/^#(a|l|p|e|ver|sim)=([^&]+)/); if (!m) return false;
   const [, k, v] = m, id = decodeURIComponent(v);
-  if (k === "ver") seccion(id); else abrir(k, k === "e" ? +id : id, true);
+  if (k === "sim"){ if (leerSim(id)) seccion("simular"); else return false; }
+  else if (k === "ver") seccion(id); else abrir(k, k === "e" ? +id : id, true);
   return true;
 }
 (async function(){
@@ -1263,6 +1315,8 @@ function hash(){
   addEventListener("resize", () => { tam(); if (!S.toco) encuadre(); });
   addEventListener("hashchange", hash);
   cargarNoticias(); setInterval(cargarNoticias, 15 * 60 * 1000);
+  // instalable y sin conexión (solo en https; en local se evita para no servir archivos viejos al desarrollar)
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
   if (!hash() && !MOVIL()) seccion("indice");
   setTimeout(() => $("#boot").classList.add("out"), 250);
   setTimeout(() => $("#boot").remove(), 900);

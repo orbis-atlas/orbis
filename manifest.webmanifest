@@ -1,0 +1,25 @@
+{
+  "id": "orbis-atlas-geopolitica",
+  "name": "ORBIS · Atlas de geopolítica",
+  "short_name": "ORBIS",
+  "description": "Atlas interactivo de geopolítica: potencias, conflictos, pasos estratégicos, capacidad militar, simulador de conflictos, noticias y asistente IA.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a0e",
+  "theme_color": "#060a0e",
+  "categories": ["education", "news", "reference"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ],
+  "shortcuts": [
+    {"name": "Últimas noticias", "url": "./#ver=noticias"},
+    {"name": "Simulador de conflictos", "url": "./#ver=simular"},
+    {"name": "Asistente IA", "url": "./#ver=asistente"}
+  ]
+}
