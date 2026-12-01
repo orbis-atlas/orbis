@@ -383,6 +383,7 @@ const ds = $("#dossier"), dsB = $("#dsB");
 function abrir(k, id, fly){
   if (k === "a" && !A[id] || k === "l" && !L[id] || k === "p" && !P[id] || k === "e" && !EV.e[id]) return;
   S.sel = {k, id};
+  if (hablando) callar();
   ({a: fichaActor, l: fichaLugar, p: fichaPensador, e: fichaEvento})[k](id);
   ds.hidden = false; dsB.scrollTop = 0;
   if (MOVIL()) $("#panel").hidden = true;
@@ -395,7 +396,62 @@ function abrir(k, id, fly){
   marcarCrono(); pedir();
 }
 function posEvento(e){ return e.l ? L[e.l] : e.a ? A[e.a].cap : e.t && P[e.t].mapa ? P[e.t].mapa : null; }
-function cerrarFicha(){ ds.hidden = true; S.sel = null; history.replaceState(null, "", location.pathname + location.search); marcarCrono(); pedir(); }
+
+/* ───────────── escuchar (voz del navegador) ───────────── */
+const VOZ = "speechSynthesis" in window ? speechSynthesis : null, oir = $("#dsOir");
+let hablando = false;
+if (VOZ){ oir.hidden = false; oir.onclick = () => hablando ? callar() : leerFicha(); }
+function vozEs(){
+  const vs = VOZ.getVoices().filter(v => /^es/i.test(v.lang));
+  return vs.find(v => /419|MX|US|CL|AR|CO/i.test(v.lang) && /natural|online|google/i.test(v.name))
+      || vs.find(v => /natural|online|google/i.test(v.name))
+      || vs.find(v => /419|MX|US|CL|AR|CO/i.test(v.lang)) || vs[0];
+}
+const frase = t => { t = t.trim().replace(/\s+/g, " "); return t && !/[.!?…:]$/.test(t) ? t + "." : t; };
+const titulo = t => t.charAt(0) + t.slice(1).toLowerCase();
+function textoFicha(){
+  const out = [];
+  dsB.querySelectorAll(".ds-k,.ds-n,.ds-s,.dato,.prose,blockquote,.wiki:not(.cargando)>div,h4,.lst li").forEach(el => {
+    if (el.matches(".ds-k")){ out.push(frase(titulo(el.textContent))); return; }
+    if (el.matches("h4")){ const n = el.nextElementSibling; if (n?.matches(".lst,.prose")) out.push(frase(titulo(el.textContent))); return; }
+    if (el.closest(".wiki")){ const c = el.cloneNode(true); c.querySelectorAll(".w-k,a").forEach(x => x.remove()); out.push(frase("Según Wikipedia: " + c.textContent)); return; }
+    out.push(frase(el.textContent.replace(/·/g, ",").replace(/(\d)°/g, "$1 grados").replace(/\ba\. C\./g, "antes de Cristo")));
+  });
+  return out.filter(Boolean);
+}
+function trozos(partes){
+  // Chrome corta los enunciados largos: se leen en trozos de una o dos oraciones
+  const r = [];
+  partes.forEach(p => (p.match(/[^.!?…]+[.!?…]+["»”)]?\s*|[^.!?…]+$/g) || [p]).forEach(o => {
+    o = o.trim(); if (!o) return;
+    if (r.length && r[r.length - 1].length + o.length < 180 && !r[r.length - 1].endsWith(":")) r[r.length - 1] += " " + o; else r.push(o);
+  }));
+  return r;
+}
+function leerFicha(){
+  if (!VOZ || ds.hidden) return;
+  VOZ.cancel();
+  const t = trozos(textoFicha()); if (!t.length) return;
+  const v = vozEs();
+  estadoVoz(true);
+  t.forEach((s, i) => {
+    const u = new SpeechSynthesisUtterance(s);
+    u.lang = v?.lang || "es-ES"; if (v) u.voice = v; u.rate = 1;
+    if (i === t.length - 1) u.onend = () => estadoVoz(false);
+    u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") estadoVoz(false); };
+    VOZ.speak(u);
+  });
+}
+function callar(){ if (VOZ){ VOZ.cancel(); estadoVoz(false); } }
+function estadoVoz(on){
+  hablando = on;
+  oir.setAttribute("aria-pressed", on);
+  oir.setAttribute("aria-label", on ? "Detener lectura" : "Escuchar ficha");
+  oir.querySelector("span").textContent = on ? "DETENER" : "ESCUCHAR";
+}
+VOZ?.getVoices(); // Chrome carga las voces de forma diferida
+
+function cerrarFicha(){ callar(); ds.hidden = true; S.sel = null; history.replaceState(null, "", location.pathname + location.search); marcarCrono(); pedir(); }
 $("#dsX").onclick = cerrarFicha;
 
 const enlace = (k, id, txt) => `<a href="#${k}=${id}" data-go="${k}:${id}">${esc(txt)}</a>`;
@@ -743,6 +799,7 @@ function ir(x){
 }
 document.addEventListener("keydown", e => {
   if (e.key === "/" && document.activeElement !== gq && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){ e.preventDefault(); gq.focus(); }
+  if ((e.key === "l" || e.key === "L") && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName) && !ds.hidden && VOZ){ hablando ? callar() : leerFicha(); }
   if (e.key === "Escape" && document.activeElement !== gq){ if (!ds.hidden) cerrarFicha(); else if (!$("#panel").hidden) cerrarPanel(); }
 });
 $("#brand").onclick = e => { e.preventDefault(); cerrarFicha(); cerrarPanel(); vista("mapa"); encuadre(); pedir(); };

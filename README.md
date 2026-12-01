@@ -7,7 +7,7 @@
 - **Mapa** (proyección de Miller) con 26 Estados, cuyo círculo crece con el PIB y cuyo color indica el bloque, y 50 lugares en cinco capas: puntos calientes (laten), pasos marítimos, recursos críticos, bases y puertos, y tratados históricos. Al tocar una potencia aparecen sus alianzas, asociaciones, dependencias y rivalidades.
 - **Red de relaciones**: los 36 actores (Estados y organizaciones como OTAN, BRICS, OCS, ASEAN o AUKUS) en un grafo de fuerzas con unos 100 vínculos de cinco tipos, que se activan y desactivan desde la leyenda.
 - **Cronología**: 44 hitos de Tordesillas (1494) a 2025, en cinco eras, con el mapa sincronizado.
-- **Fichas** con intereses, fortalezas, vulnerabilidades, indicadores (población, PIB, gasto militar, ojivas), vínculos, lugares y cronología, más el resumen **en vivo** de Wikipedia y un enlace a las noticias del día.
+- **Fichas** con intereses, fortalezas, vulnerabilidades, indicadores (población, PIB, gasto militar, ojivas), vínculos, lugares y cronología, más el resumen **en vivo** de Wikipedia y un enlace a las noticias del día. Cada ficha se puede **escuchar** en voz alta (botón ESCUCHAR o tecla `L`), con la voz en español del propio navegador.
 - **Pensadores**: 18, de Tucídides y Mackinder a Mearsheimer y Dugin, con su idea central y por qué importa hoy.
 - **Glosario** de 25 conceptos (Heartland, Rimland, zona gris, friend-shoring…).
 - **Comparar potencias**: cara a cara con seis indicadores y una clasificación que se puede ordenar.
