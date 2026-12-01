@@ -1004,6 +1004,8 @@ const ESCEN = [
   ["Irán contra Israel y EEUU", {a: ["iran"], b: ["israel", "eeuu"], lugar: "natanz", tipo: "total", ca: 80, cb: 50}],
   ["India contra Pakistán en Cachemira", {a: ["india"], b: ["pakistan"], lugar: "cachemira", tipo: "limitado", ca: 60, cb: 90}],
   ["Corea del Norte contra Corea del Sur y EEUU", {a: ["corea_n"], b: ["corea_s", "eeuu"], lugar: "corea_dmz", tipo: "limitado", ca: 90, cb: 80}],
+  ["Argentina contra el Reino Unido en las Malvinas", {a: ["argentina"], b: ["reino_unido"], lugar: "malvinas", tipo: "aeronaval", ca: 90, cb: 40}],
+  ["Venezuela contra Colombia", {a: ["venezuela"], b: ["colombia"], lugar: "capB", tipo: "limitado", ca: 70, cb: 80}],
   ["Irán cierra Ormuz frente a EEUU y Arabia", {a: ["iran"], b: ["eeuu", "arabia"], lugar: "ormuz", tipo: "aeronaval", ca: 80, cb: 40}]
 ];
 const SIM = {a: ["china"], b: ["taiwan", "eeuu", "japon"], lugar: "taiwan_est", tipo: "aeronaval", dias: 90, ca: 80, cb: 60, ult: null};
@@ -1073,7 +1075,7 @@ function simular(){
     const ea = FA[d] ** .6, eb = FB[d] ** .6;
     sA += W[d] * ea / (ea + eb); wT += W[d];
   }
-  sA = wT ? sA / wT : .5;
+  sA = Math.max(.03, Math.min(.97, wT ? sA / wT : .5)); // un bando sin fuerzas no puede tener cero absoluto
   const sosA = FA.sos / (FA.sos + FB.sos), k = .005 * inten;
   const ga = .0025 * sosA * Math.min(1, SIM.dias / 120), gb = .0025 * (1 - sosA) * Math.min(1, SIM.dias / 120);
   const base = combate(sA, 1 - sA, k, ga, gb, SIM.dias, false);

@@ -1,5 +1,5 @@
 {
-"act": "2026-12-01T20:13:29Z",
+"act": "2026-12-01T20:26:20Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -22,6 +22,17 @@
 ]
 },
 {
+"t": "Informe desde Guayaquil: Noboa celebra resultados de elecciones locales",
+"u": "https://www.france24.com/es/video/20261201-informe-desde-guayaquil-noboa-celebra-resultados-de-elecciones-locales-1",
+"m": "France 24",
+"f": "2026-12-01T19:43:27Z",
+"r": "El presidente de Ecuador, Daniel Noboa, celebró los resultados de las elecciones locales de este 30 de noviembre. El mandatario felicitó a los candidatos de su partido, Acción Democrática Nacional (ADN), que se impusieron en siete de las 23 provincias del…",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
 "t": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
 "u": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
 "m": "El País",
@@ -30,6 +41,28 @@
 "a": [
 "eeuu",
 "israel"
+],
+"l": []
+},
+{
+"t": "Huelga de transportistas en Bolivia: ¿puede el Gobierno alcanzar un acuerdo con manifestantes?",
+"u": "https://www.france24.com/es/video/20261201-huelga-de-transportistas-en-bolivia-puede-el-gobierno-alcanzar-un-acuerdo-con-manifestantes",
+"m": "France 24",
+"f": "2026-12-01T19:36:18Z",
+"r": "En Bolivia, los sindicatos de transportistas convocaron nuevamente a una huelga indefinida, pese a las restricciones a las manifestaciones impuestas por el Gobierno de Rodrigo Paz. Los manifestantes denuncian fluctuaciones en el precio del diésel y han…",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Bolivia vuelve a las calles por la crisis de combustible en el país",
+"u": "https://www.france24.com/es/video/20261201-bolivia-vuelve-a-las-calles-por-la-crisis-de-combustible-en-el-pa%C3%ADs-1",
+"m": "France 24",
+"f": "2026-12-01T19:33:59Z",
+"r": "Los bolivianos vuelven a las calles este 30 de noviembre en una huelga de transportistas contra el Gobierno de Rodrigo Paz por los altos precios del diésel y la crisis de combustible que golpea al país. En septiembre, el presidente presentó un decreto que…",
+"a": [
+"bolivia"
 ],
 "l": []
 },
@@ -217,6 +250,19 @@
 "l": []
 },
 {
+"t": "Argentina quiere consolidarse como el sexto exportador de gas en el mundo",
+"u": "https://www.france24.com/es/programas/econom%C3%ADa/20261201-economia-argentina-gas-vaca-muerta",
+"m": "France 24",
+"f": "2026-12-01T15:36:20Z",
+"r": "El presidente Javier Milei informó respecto a una inversión cercana a los USD 51.000 millones para Argentina LNG, un proyecto que pretende desarrollar aún más el yacimiento gasífero y petrolero de Vaca Muerta, al sur de la nación. De acuerdo con el mandatario…",
+"a": [
+"argentina"
+],
+"l": [
+"vaca_muerta"
+]
+},
+{
 "t": "Colonos israelíes queman y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
 "u": "https://www.france24.com/es/medio-oriente/20261201-colonos-israel%C3%ADes-queman-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania",
 "m": "France 24",
@@ -318,6 +364,7 @@
 "f": "2026-12-01T13:39:25Z",
 "r": "La exmandataria sostiene en una entrevista que el veto gubernamental al ingreso al país de una relatora de la ONU es parte de una actitud “de intolerancia y de un tratamiento soez hacia las personas”.",
 "a": [
+"costa_rica",
 "onu"
 ],
 "l": []
@@ -418,6 +465,40 @@
 "l": []
 },
 {
+"t": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+"m": "France 24",
+"f": "2026-12-01T02:24:33Z",
+"r": "A pesar de que el Gobierno de Rodrigo Paz ha dictado restricciones a las manifestaciones, los conductores de transporte público llevaron a cabo cortes de carreteras y suspendieron el servicio. De esta forma, presionan para que el Ejecutivo revoque un decreto…",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Noboa celebra triunfo de la \"democracia plena\" en Ecuador, mientras el correísmo cuestiona los resultados",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-noboa-celebra-triunfo-de-la-democracia-plena-en-ecuador-mientras-el-corre%C3%ADsmo-cuestiona-los-resultados",
+"m": "France 24",
+"f": "2026-12-01T01:52:22Z",
+"r": "El presidente ecuatoriano destacó como \"un claro ejemplo de que vivimos en una democracia plena\" la supuesta pluralidad de los resultados en los comicios regionales del 29 de noviembre, en los que su formación, ADN, conquistó las prefecturas de siete de las…",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
+"t": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-bukele-defiende-su-misi%C3%B3n-en-hait%C3%AD-es-voluntaria-y-no-habr%C3%A1-consecuencias-para-quienes-la-abandonan",
+"m": "France 24",
+"f": "2026-12-01T00:20:28Z",
+"r": "El presidente salvadoreño salió al paso de los cuestionamientos en torno al envío de un contingente de 2.500 hombres de su país para reforzar la Fuerza de Supresión de Pandillas (GSF) en Haití. En una extensa publicación en redes sociales, aclaró que ninguno…",
+"a": [
+"el_salvador",
+"haiti"
+],
+"l": []
+},
+{
 "t": "Venezuela: Machado promete un “entorno más atractivo” para la inversión en su programa de gobierno",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261130-venezuela-machado-promete-un-entorno-m%C3%A1s-atractivo-para-la-inversi%C3%B3n-en-su-programa-de-gobierno",
 "m": "France 24",
@@ -436,6 +517,7 @@
 "r": "EE UU abre la puerta a que no se logre un candidato de consenso antes de que el 1 de enero venza el mandato de Guterres",
 "a": [
 "eeuu",
+"costa_rica",
 "onu"
 ],
 "l": []
@@ -505,12 +587,26 @@
 "l": []
 },
 {
+"t": "“No es la última palabra”: Argentina promete mantener su reclamo contra la exploración petrolera en las Malvinas",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-no-es-la-%C3%BAltima-palabra-argentina-promete-mantener-su-reclamo-contra-la-exploraci%C3%B3n-petrolera-en-las-malvinas",
+"m": "France 24",
+"f": "2026-11-28T18:39:53Z",
+"r": "El presidente Javier Milei reaccionó tras la decisión del Tribunal Internacional del Derecho del Mar (TIDM), que rechazó su petición de detener la perforación petrolera en las Islas Malvinas. El mandatario aseguró que su país “continuará defendiendo sus…",
+"a": [
+"argentina"
+],
+"l": [
+"malvinas"
+]
+},
+{
 "t": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
 "m": "France 24",
 "f": "2026-11-28T12:54:36Z",
 "r": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\".…",
 "a": [
+"costa_rica",
 "onu"
 ],
 "l": []
@@ -545,7 +641,8 @@
 "f": "2026-11-27T15:13:04Z",
 "r": "Tras el fin del Estatus de Protección Temporal (TPS) en Estados Unidos, más de 55.000 hondureños quedaron sin amparo migratorio y cerca de 39.000 ya han sido deportados este año. Mientras las familias pierden su principal sustento, analistas advierten que la…",
 "a": [
-"eeuu"
+"eeuu",
+"honduras"
 ],
 "l": []
 },
@@ -556,7 +653,8 @@
 "f": "2026-11-27T09:30:00Z",
 "r": "El embajador retirado reflexiona sobre la relación de poder entre Cuba y Estados Unidos y anticipa una reforma política cuando fallezca el menor de los Castro",
 "a": [
-"eeuu"
+"eeuu",
+"cuba"
 ],
 "l": []
 },
@@ -569,6 +667,17 @@
 "a": [
 "iran",
 "onu"
+],
+"l": []
+},
+{
+"t": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261126-ecuador-vota-en-unas-elecciones-locales-que-medir%C3%A1n-la-fuerza-de-noboa-frente-a-un-corre%C3%ADsmo-sin-partido",
+"m": "France 24",
+"f": "2026-11-26T22:10:50Z",
+"r": "Más de 13,8 millones de ecuatorianos están llamados a las urnas el domingo 29 de noviembre para elegir alcaldes, prefectos y concejales. Las elecciones, adelantadas por el Consejo Nacional Electoral, serán un termómetro para el presidente Daniel Noboa, cuyo…",
+"a": [
+"ecuador"
 ],
 "l": []
 }
