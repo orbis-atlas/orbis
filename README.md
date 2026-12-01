@@ -2,6 +2,8 @@
 
 **Atlas de geopolítica.** Un visor a pantalla completa para entender el tablero mundial: quién tiene poder, dónde choca, por dónde pasa lo que mueve la economía y quién lo pensó primero.
 
+En línea: **https://orbis-atlas.github.io/orbis/** (se puede instalar como app).
+
 ## Qué incluye
 
 - **Mapa** (proyección de Miller) con 42 Estados (entre ellos todos los de América Latina), cuyo círculo crece con el PIB y cuyo color indica el bloque, y 50 lugares en cinco capas: puntos calientes (laten), pasos marítimos, recursos críticos, bases y puertos, y tratados históricos. Al tocar una potencia aparecen sus alianzas, asociaciones, dependencias y rivalidades.

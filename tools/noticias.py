@@ -141,7 +141,7 @@ def etiquetador():
 
 
 def leer(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ORBIS-atlas/1.0; +https://github.com/simonrovi-web/orbis)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ORBIS-atlas/1.0; +https://github.com/orbis-atlas/orbis)"})
     return urllib.request.urlopen(req, timeout=25).read()
 
 
