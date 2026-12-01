@@ -218,6 +218,85 @@ table.rank{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
 .ix b{font-weight:500;font-size:13px}
 .ix small{color:var(--txt-faint);font-size:11px;line-height:1.4}
 
+/* capacidad militar */
+.mil{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.mil div{padding:9px 10px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mil b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ice-hi);font-variant-numeric:tabular-nums}
+.mil span{font-size:11px;color:var(--txt-faint);line-height:1.3;display:block;margin-top:2px}
+.mil-q{display:grid;grid-template-columns:150px 1fr;gap:8px 10px;align-items:center;margin-top:12px;font-size:11px;color:var(--txt-faint)}
+
+/* noticias */
+.rail .badge{position:absolute;top:-5px;right:-6px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--rd);color:#fff;font:600 11px/17px var(--mono);font-style:normal;text-align:center}
+.nt-w{border-bottom:1px solid var(--line);padding-bottom:8px}
+.nt{display:block;padding:10px 4px 4px;text-decoration:none;color:var(--txt)}
+.nt:hover b{color:var(--ice-hi)}
+.nt-m{display:block;font-size:11px;letter-spacing:.14em;color:var(--txt-faint)}
+.nt b{display:block;font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.35;margin-top:4px}
+.nt small{display:block;font-size:12px;line-height:1.45;color:var(--txt-dim);margin-top:4px}
+.dossier .nt{border-bottom:1px solid var(--line);padding-bottom:9px}
+.dossier .nt b{font-size:15px}
+.nt-tags{display:flex;flex-wrap:wrap;gap:5px;padding:4px 4px 0}
+.nt-tags .chip{padding:2px 7px}
+
+/* simulador */
+.sim-lados{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.sim-lado{border:1px solid var(--line-2);border-top:2px solid #6fa8dc;padding:4px 12px 12px}
+.sim-lado.b{border-top-color:#e0503f}
+.sim-lado h4{margin-top:10px}
+.sim-lado .chips{min-height:28px}
+.sim-lado select,.sim-op select,.ia-sub select,.ia-sub input{width:100%;background:rgba(0,0,0,.45);border:1px solid var(--line-2);padding:7px 8px;font-size:12px;outline:none}
+.sim-r{display:block;margin-top:10px;font-size:11px;color:var(--txt-faint);letter-spacing:.04em}
+.sim-r b{float:right;color:var(--txt);font-weight:500}
+.sim-r input{width:100%;margin-top:6px;accent-color:var(--ice)}
+.sim-op{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.sim-op label{font-size:11px;letter-spacing:.2em;color:var(--txt-faint);display:grid;gap:6px}
+.sim-go{width:100%;justify-content:center;padding:11px;font-size:12px;letter-spacing:.2em}
+#sRes h3{margin-top:24px}
+.sim-p{display:grid;grid-template-columns:170px 1fr 48px;gap:10px;align-items:center;font-size:12px;margin:8px 0}
+.sim-p span{color:var(--txt-dim)}
+.sim-p b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.sim-p .bar{height:10px}
+.sim-cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.sim-cifras div{border:1px solid var(--line);padding:10px}
+.sim-cifras b{display:block;font-family:var(--serif);font-weight:500;font-size:26px;color:var(--ice-hi)}
+.sim-cifras span{font-size:11px;letter-spacing:.12em;color:var(--txt-faint)}
+.sim-g{width:100%;height:auto;display:block}
+.sim-g text{font:11px var(--mono);fill:var(--txt-faint)}
+.sim-g .g-l{stroke:rgba(140,200,230,.12)}
+.sim-g .g-u{stroke-dasharray:3 4;stroke-opacity:.6}
+
+/* asistente IA */
+.ia-conf{display:grid;gap:8px;margin-bottom:6px}
+.ia-op{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line-2);padding:10px;cursor:pointer}
+.ia-op:has(input:checked){border-color:var(--ice-soft);background:rgba(140,200,230,.06)}
+.ia-op input{margin-top:3px;accent-color:var(--ice)}
+.ia-op b{display:block;font-weight:500}
+.ia-op small{display:block;color:var(--txt-faint);font-size:11px;line-height:1.5;margin-top:3px}
+.ia-op em{color:var(--am);font-style:normal}
+.ia-sub{display:grid;gap:6px;padding:0 0 4px 28px}
+.ia-sub code{font-size:11px;color:var(--ice-hi);background:rgba(0,0,0,.4);padding:1px 4px;word-break:break-all}
+.ia{border:1px solid var(--line-2);background:rgba(0,0,0,.2)}
+.ia-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.12em;color:var(--txt-faint)}
+.ia-cfg{font-size:11px;letter-spacing:.12em;color:var(--ice);flex:none}
+.ia-log{max-height:52vh;overflow:auto;padding:4px 10px}
+.ia-log:empty{display:none}
+.ia-b{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.55}
+.ia-b:last-child{border-bottom:0}
+.ia-b.yo{color:var(--ice-hi)}
+.ia-b.yo::before{content:"TÚ · ";font-size:11px;letter-spacing:.14em;color:var(--txt-faint)}
+.ia-b.ia{font-family:var(--serif);font-size:15px;color:var(--txt);border:0;background:none}
+.ia-b.ia p+p,.ia-b.ia ul{margin-top:8px}
+.ia-b.ia ul{padding-left:18px}
+.ia-b.ia h5{font:600 11px var(--mono);letter-spacing:.2em;color:var(--ice);margin:12px 0 4px}
+.ia-b.err{color:var(--rd)}
+.ia-esp{color:var(--txt-faint);font-size:13px}
+.ia-sug{padding:8px 10px 0;margin:0}
+.ia-f{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.ia-f textarea{flex:1;resize:vertical;min-height:40px;background:rgba(0,0,0,.45);border:1px solid var(--line-2);padding:8px;font:13px var(--mono);color:var(--txt);outline:none}
+.ia-f textarea:focus{border-color:var(--ice)}
+.ia-prog{padding:0 10px 10px}
+.ia-prog small{display:block;font-size:11px;color:var(--txt-faint);margin-top:5px;word-break:break-word}
+
 @media (prefers-reduced-motion:reduce){.boot svg{animation:none}}
 
 /* ─── teléfono ─── */
@@ -231,7 +310,9 @@ table.rank{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
   .rail button{flex:none}
   .rail button span,.rail .sep{display:none}
   .panel,.dossier,.panel.ancho{left:0;right:0;width:auto;top:auto;bottom:var(--st);height:72vh;border-left:0;border-right:0;z-index:35}
-  .cols{grid-template-columns:1fr}
+  .cols,.sim-lados,.sim-op{grid-template-columns:1fr}
+  .sim-p{grid-template-columns:120px 1fr 44px}
+  .rail .badge{top:-4px;right:-4px}
   .crono{height:180px;left:0;bottom:calc(var(--st) + 56px)}
   .v-crono .panel,.v-crono .dossier{bottom:var(--st);height:60vh}
   .status #stInfo{display:none}

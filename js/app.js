@@ -4,7 +4,7 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const fmt = (n, d = 0) => n == null ? "—" : Number(n).toLocaleString("es-ES", {maximumFractionDigits: d, minimumFractionDigits: d});
+const fmt = (n, d = 0) => n == null ? "—" : Number(n).toLocaleString("es-ES", {maximumFractionDigits: d, minimumFractionDigits: d, useGrouping: "always"});
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
@@ -104,6 +104,14 @@ function dibujarMapa(t){
     for (const id of L[sel.id].act) if (A[id] && A[id].t === "e") arco(L[sel.id], A[id].cap, LU.cats[L[sel.id].cat].c, true, .55);
   }
 
+  if (S.sim){
+    S.sim.a.forEach(p => arco(p, S.sim.T, "#6fa8dc", false, .8));
+    S.sim.b.forEach(p => arco(p, S.sim.T, "#e0503f", true, .8));
+    const [x, y] = aPantalla(mx(S.sim.T.lon), my(S.sim.T.lat));
+    ctx.strokeStyle = "#cdeaf8"; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.moveTo(x - 17, y); ctx.lineTo(x - 6, y); ctx.moveTo(x + 6, y); ctx.lineTo(x + 17, y); ctx.moveTo(x, y - 17); ctx.lineTo(x, y - 6); ctx.moveTo(x, y + 6); ctx.lineTo(x, y + 17); ctx.stroke();
+    etiqueta("TEATRO · " + S.sim.T.n.toUpperCase(), x + 20, y - 8, "#cdeaf8", 10, .12);
+  }
   const pulso = ((t - S.t0) / 1800) % 1;
   // lugares
   for (const l of LU.l){
@@ -495,6 +503,13 @@ function barras(a){
   }).join("")}</div><p class="nota">Barras en escala de raíz cuadrada respecto al máximo. ${esc(AC.nota)}</p>`;
 }
 
+function militar(a){
+  const m = a.mil, F = [["act", "Efectivos activos", " mil"], ["res", "Reservistas", " mil"], ["tan", "Carros de combate", ""], ["cmb", "Aviones de combate", ""], ["hel", "Helicópteros de ataque", ""], ["sub", "Submarinos", ""], ["sup", "Buques principales", ""], ["pa", "Portaaviones", ""]];
+  return `<h4>CAPACIDAD MILITAR</h4><div class="mil">${F.map(([k, n, u]) => `<div><b>${fmt(m[k])}${u}</b><span>${n}</span></div>`).join("")}<div><b>${fmt(a.ind.nuc || 0)}</b><span>Ojivas nucleares</span></div></div>
+  <div class="mil-q"><span>Calidad tecnológica</span><div class="bar"><i style="width:${m.cal * 100}%"></i></div><span>Proyección lejos de casa</span><div class="bar"><i style="width:${m.proy * 100}%"></i></div></div>
+  <p class="prose" style="font-size:15px;margin-top:10px">${esc(m.txt)}</p>
+  <div class="links" style="border:0;padding:0;margin-top:10px"><button class="btn pri" data-sim="${a.id}">SIMULAR UN CONFLICTO</button></div>`;
+}
 function fichaActor(id){
   const a = A[id], bl = AC.bloques[a.b];
   $("#dsT").textContent = a.t === "o" ? "ORGANIZACIÓN" : "ACTOR";
@@ -511,6 +526,7 @@ function fichaActor(id){
   ${wikiCaja(a.w)}`;
   if (a.t === "e" || a.id === "ue") h += `<h4>INDICADORES</h4>${barras(a)}`;
   if (a.t === "e" && a.ind.pib && a.ind.gm) h += `<p class="nota">Gasto militar: ${fmt(a.ind.gm / a.ind.pib * 100, 1)} % del PIB · PIB por habitante: ${fmt(a.ind.pib / a.ind.pob * 1000)} $</p>`;
+  if (a.mil) h += militar(a);
   h += `<h4>INTERESES</h4>${lista(a.int)}`;
   h += `<div class="cols"><div><h4>FORTALEZAS</h4>${lista(a.fz, "fz")}</div><div><h4>VULNERABILIDADES</h4>${lista(a.vu, "vu")}</div></div>`;
   if (miembros.length) h += `<h4>MIEMBROS EN EL ATLAS</h4><div class="chips">${miembros.map(m => `<button class="chip" data-go="a:${m}"><i style="background:${AC.bloques[A[m].b].c}"></i>${esc(A[m].n)}</button>`).join("")}</div>`;
@@ -521,9 +537,17 @@ function fichaActor(id){
   }
   if (lug.length) h += `<h4>EN EL MAPA</h4>` + lug.map(l => `<button class="vin" data-go="l:${l.id}"><i style="background:${LU.cats[l.cat].c}"></i><div><b>${esc(l.n)}</b><small>${esc(LU.cats[l.cat].n)}</small></div></button>`).join("");
   if (evs.length) h += `<h4>EN LA CRONOLOGÍA</h4>` + evs.map(([e, i]) => `<button class="vin" data-go="e:${i}"><i style="background:var(--ice)"></i><div><b>${e.y} · ${esc(e.n)}</b></div></button>`).join("");
+  h += noticiasDe("a", id);
   h += `<div class="links"><a class="btn pri" href="${noticias(a.n + " geopolítica")}" target="_blank" rel="noopener">NOTICIAS DE HOY ↗</a><a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(a.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a>${a.t === "e" ? `<button class="btn" data-cmp="${id}">COMPARAR</button>` : ""}</div>`;
   dsB.innerHTML = h;
   dsB.querySelector("[data-cmp]")?.addEventListener("click", () => { CMP[0] = id; seccion("comparar"); });
+  dsB.querySelector("[data-sim]")?.addEventListener("click", () => {
+    if (!SIM.a.includes(id) && !SIM.b.includes(id)){
+      const r = V.find(v => v.t === "rival" && (v.a === id || v.b === id) && A[v.a === id ? v.b : v.a].mil);
+      SIM.a = [id]; SIM.b = [r ? (r.a === id ? r.b : r.a) : id === "eeuu" ? "china" : "eeuu"]; SIM.lugar = "capB"; SIM.ult = null;
+    }
+    seccion("simular");
+  });
 }
 
 function fichaLugar(id){
@@ -540,6 +564,7 @@ function fichaLugar(id){
   const cerca = LU.l.filter(o => o.id !== id && Math.hypot(o.lat - l.lat, o.lon - l.lon) < 14).slice(0, 5);
   if (cerca.length) h += `<h4>CERCA</h4>` + cerca.map(o => `<button class="vin" data-go="l:${o.id}"><i style="background:${LU.cats[o.cat].c}"></i><div><b>${esc(o.n)}</b><small>${esc(LU.cats[o.cat].n)}</small></div></button>`).join("");
   if (evs.length) h += `<h4>EN LA CRONOLOGÍA</h4>` + evs.map(([e, i]) => `<button class="vin" data-go="e:${i}"><i style="background:var(--ice)"></i><div><b>${e.y} · ${esc(e.n)}</b></div></button>`).join("");
+  h += noticiasDe("l", id);
   h += `<div class="links">${l.cat !== "hito" ? `<a class="btn pri" href="${noticias(l.n.replace(/\(.*\)/, ""))}" target="_blank" rel="noopener">NOTICIAS DE HOY ↗</a>` : ""}<a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(l.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a></div>`;
   dsB.innerHTML = h;
 }
@@ -589,10 +614,14 @@ const IC = {
   glosario: "M3 4h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H3zM17 4h-6M17 4v11h-6",
   comparar: "M4 17V9M8 17V4M12 17v-6M16 17V7",
   prueba: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M7.5 7.5a2.5 2.5 0 1 1 3 2.4c-.5.2-.5.6-.5 1.1M10 14v.1",
+  noticias: "M3 4h11v12H5a2 2 0 0 1-2-2zM14 7h3v7a2 2 0 0 1-2 2M6 7h5M6 10h5M6 13h3",
+  simular: "M3 3l9 9M3 3h3.5M3 3v3.5M17 3l-9 9M17 3h-3.5M17 3v3.5M5.5 12.5l2 2M14.5 12.5l-2 2M4 16l2-2M16 16l-2-2",
+  asistente: "M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8zM16 14l.7 1.8 1.8.7-1.8.7L16 19l-.7-1.8-1.8-.7 1.8-.7z",
   acerca: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M10 9v5M10 6v.1"
 };
 const SECC = [
   ["indice", "ÍNDICE", "Todas las secciones del atlas"],
+  ["noticias", "ÚLTIMAS NOTICIAS", "Lo que pasa hoy en el tablero, actualizado cada dos horas"],
   ["actores", "POTENCIAS Y BLOQUES", "Estados y organizaciones: intereses, fortalezas y vulnerabilidades"],
   ["conflictos", "PUNTOS CALIENTES", "Guerras, disputas y tensiones activas"],
   ["pasos", "PASOS ESTRATÉGICOS", "Estrechos y canales por los que pasa el comercio mundial"],
@@ -602,20 +631,24 @@ const SECC = [
   ["pensadores", "PENSADORES", "De Tucídides a Mearsheimer: las teorías que explican el tablero"],
   ["glosario", "GLOSARIO", "Conceptos clave de la geopolítica"],
   ["comparar", "COMPARAR POTENCIAS", "Cara a cara y clasificación por indicadores"],
+  ["simular", "SIMULADOR DE CONFLICTOS", "Enfrenta bandos con su capacidad militar y lánzalo 500 veces"],
+  ["asistente", "ASISTENTE IA", "Inteligencia artificial de código abierto que conoce el atlas"],
   ["prueba", "PONTE A PRUEBA", "Diez preguntas generadas con los datos del atlas"],
   ["acerca", "ACERCA DE ORBIS", "Qué es, de dónde salen los datos y cómo usarlo"]
 ];
 const CATSEC = {conflictos: "conflicto", pasos: "paso", recursos: "recurso", bases: "base", hitos: "hito"};
-const ANCHO = new Set(["comparar", "indice"]);
+const ANCHO = new Set(["comparar", "indice", "simular"]);
 let secAct = null;
 
 function rail(){
   const r = $("#rail");
-  r.innerHTML = SECC.map(([id, t], i) => `${i === 1 || i === 7 || i === 9 ? '<div class="sep"></div>' : ""}<button data-s="${id}" aria-label="${t}"><svg viewBox="0 0 20 20"><path d="${IC[id]}"/></svg><span>${t}</span></button>`).join("");
+  r.innerHTML = SECC.map(([id, t], i) => `${[1, 2, 8, 10].includes(i) ? '<div class="sep"></div>' : ""}<button data-s="${id}" aria-label="${t}"><svg viewBox="0 0 20 20"><path d="${IC[id]}"/></svg><span>${t}</span></button>`).join("");
   r.querySelectorAll("button").forEach(b => b.onclick = () => secAct === b.dataset.s && !$("#panel").hidden ? cerrarPanel() : seccion(b.dataset.s));
+  marcaNoticias();
 }
 function seccion(id){
   const s = SECC.find(x => x[0] === id); if (!s) return;
+  if (id !== "simular" && S.sim){ S.sim = null; pedir(); }
   secAct = id;
   $("#panelT").textContent = s[1];
   $("#panel").classList.toggle("ancho", ANCHO.has(id));
@@ -627,7 +660,7 @@ function seccion(id){
   (RENDER[id] || (() => B.innerHTML = ""))(B);
   if (!S.sel) history.replaceState(null, "", `#ver=${id}`);
 }
-function cerrarPanel(){ $("#panel").hidden = true; secAct = null; document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
+function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
 $("#panelX").onclick = cerrarPanel;
 
 const RENDER = {};
@@ -689,9 +722,11 @@ RENDER.comparar = B => {
   <h3>Clasificación</h3><p class="sub">Toca una columna para ordenar; toca una fila para abrir la ficha. ${esc(AC.nota)}</p><div id="rank"></div>`;
   const ex = a => ({...a.ind, ppc: a.ind.pib && a.ind.pob ? a.ind.pib / a.ind.pob * 1000 : null, pgm: a.ind.gm && a.ind.pib ? a.ind.gm / a.ind.pib * 100 : null});
   const COLS = [["pob", "POBLACIÓN (M)", 0], ["pib", "PIB (MM $)", 0], ["ppc", "PIB/HAB ($)", 0], ["gm", "GASTO MIL. (MM $)", 0], ["pgm", "% PIB MIL.", 1], ["nuc", "OJIVAS", 0]];
+  const MCOLS = [["mact", "EFECTIVOS (MIL)", 0], ["mtan", "CARROS", 0], ["mcmb", "AVIONES COMBATE", 0], ["mnav", "BUQUES Y SUBM.", 0]];
   const duel = () => {
-    const [a, b] = CMP.map(id => A[id]), xa = ex(a), xb = ex(b);
-    B.querySelector("#duel").innerHTML = COLS.map(([k, n, d]) => {
+    const [a, b] = CMP.map(id => A[id]), mm = o => o.mil ? {mact: o.mil.act, mtan: o.mil.tan, mcmb: o.mil.cmb, mnav: o.mil.sup + o.mil.sub + o.mil.pa} : {};
+    const xa = {...ex(a), ...mm(a)}, xb = {...ex(b), ...mm(b)};
+    B.querySelector("#duel").innerHTML = [...COLS, ...MCOLS].map(([k, n, d]) => {
       const va = xa[k], vb = xb[k], m = Math.max(va || 0, vb || 0) || 1;
       const w = v => v ? Math.max(2, v / m * 100) : 0;
       return `<div class="duel-r"><div class="l"><b>${va == null ? "s/d" : fmt(va, d)}</b><div class="bar"><i style="width:${w(va)}%;background:${AC.bloques[a.b].c}"></i></div></div><div class="c">${n}</div><div class="r"><div class="bar"><i style="width:${w(vb)}%;background:${AC.bloques[b.b].c}"></i></div><b>${vb == null ? "s/d" : fmt(vb, d)}</b></div></div>`;
@@ -751,14 +786,416 @@ RENDER.prueba = B => {
 };
 RENDER.acerca = B => {
   B.innerHTML = `<p class="lead">ORBIS es un atlas para entender la geopolítica: cómo la geografía, los recursos, las alianzas y las ideas condicionan el poder de los Estados.</p>
-  <p class="prose">Es proyecto hermano de ARCANUM y NEREO: el mismo visor a pantalla completa, con mapa, red de relaciones y cronología, aplicado al tablero internacional.</p>
+  <p class="prose">Un visor a pantalla completa con mapa, red de relaciones y cronología, un simulador de conflictos, noticias que se actualizan solas y un asistente de inteligencia artificial de código abierto.</p>
   <h3>Cómo se usa</h3>
-  <ul class="lst"><li>En el <b>mapa</b>, el tamaño de cada potencia es proporcional a su PIB y su color indica el bloque. Al tocarla aparecen sus alianzas (líneas continuas) y rivalidades (discontinuas).</li><li>La <b>red</b> dibuja todas las relaciones como un grafo de fuerzas: los aliados se atraen y los rivales se repelen.</li><li>La <b>cronología</b> recorre cinco siglos; cada hito lleva el mapa a su lugar.</li><li>La leyenda inferior activa y desactiva capas. Atajos: <b>/</b> busca, <b>Esc</b> cierra.</li></ul>
+  <ul class="lst"><li>En el <b>mapa</b>, el tamaño de cada potencia es proporcional a su PIB y su color indica el bloque. Al tocarla aparecen sus alianzas (líneas continuas) y rivalidades (discontinuas).</li><li>La <b>red</b> dibuja todas las relaciones como un grafo de fuerzas: los aliados se atraen y los rivales se repelen.</li><li>La <b>cronología</b> recorre cinco siglos; cada hito lleva el mapa a su lugar.</li><li>El <b>simulador</b> enfrenta dos bandos con su capacidad militar y libra la guerra 500 veces; el <b>asistente IA</b> analiza el resultado.</li><li>La leyenda inferior activa y desactiva capas. Atajos: <b>/</b> busca, <b>L</b> lee la ficha en voz alta, <b>Esc</b> cierra.</li></ul>
   <h3>Datos y actualidad</h3>
-  <p class="prose">Los indicadores son aproximados y proceden del FMI (PIB), la ONU (población) y el SIPRI (gasto militar y ojivas nucleares). Los textos están revisados a mediados de 2026. La geopolítica cambia rápido: cada ficha carga en vivo el resumen de Wikipedia y enlaza a las noticias del día para comprobar la situación actual.</p>
+  <p class="prose">Los indicadores son aproximados y proceden del FMI (PIB), la ONU (población) y el SIPRI (gasto militar y ojivas nucleares) y The Military Balance del IISS (fuerzas armadas). Las noticias llegan cada dos horas de los canales internacionales de El País, Europa Press, BBC Mundo, DW y France 24. Los textos están revisados a mediados de 2026. La geopolítica cambia rápido: cada ficha carga en vivo el resumen de Wikipedia y enlaza a las noticias del día para comprobar la situación actual.</p>
   <p class="prose">La clasificación en bloques es una simplificación: muchos países, como India, Turquía o Arabia Saudí, practican un alineamiento múltiple que no encaja en ningún campo.</p>
   <h3>En cifras</h3>
   <p class="sub">${AC.a.length} actores · ${LU.l.length} lugares · ${V.length} vínculos · ${EV.e.length} hitos · ${TE.p.length} pensadores · ${TE.g.length} conceptos</p>`;
+};
+
+/* ───────────── noticias ───────────── */
+let NT = null;
+const haceT = f => {
+  const m = (Date.now() - new Date(f)) / 6e4;
+  return m < 60 ? `hace ${Math.max(1, m | 0)} min` : m < 1440 ? `hace ${m / 60 | 0} h` : `hace ${m / 1440 | 0} d`;
+};
+async function cargarNoticias(){
+  try{
+    const r = await fetch("data/noticias.json", {cache: "no-cache"}); if (!r.ok) return;
+    const j = await r.json(); if (NT && NT.act === j.act) return;
+    NT = j; marcaNoticias();
+    if (secAct === "noticias") RENDER.noticias($("#panelB"));
+  }catch{}
+}
+function marcaNoticias(){
+  const b = document.querySelector('#rail [data-s="noticias"]'); if (!b || !NT) return;
+  const visto = +(localStorage.getItem("orbis.noticias") || 0);
+  const n = NT.n.filter(x => new Date(x.f) > visto).length;
+  let i = b.querySelector(".badge"); if (!i){ i = document.createElement("i"); i.className = "badge"; b.append(i); }
+  i.textContent = n > 99 ? "99+" : n; i.hidden = !n || secAct === "noticias";
+}
+const noticiaHTML = x => `<a class="nt" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="nt-m">${esc(x.m.toUpperCase())} · ${haceT(x.f)}</span><b>${esc(x.t)}</b>${x.r ? `<small>${esc(x.r)}</small>` : ""}</a>`;
+function noticiasDe(k, id, n = 4){
+  if (!NT) return "";
+  const arr = NT.n.filter(x => (k === "a" ? x.a : x.l).includes(id)).slice(0, n);
+  return arr.length ? `<h4>EN LAS NOTICIAS</h4>${arr.map(noticiaHTML).join("")}` : "";
+}
+let ntFiltro = null;
+RENDER.noticias = B => {
+  localStorage.setItem("orbis.noticias", Date.now()); marcaNoticias();
+  if (!NT){ B.innerHTML = `<p class="sub">Todavía no hay noticias descargadas. Se actualizan cada dos horas.</p>`; return; }
+  const cuenta = {};
+  NT.n.forEach(x => [...x.a.map(i => "a:" + i), ...x.l.map(i => "l:" + i)].forEach(k => cuenta[k] = (cuenta[k] || 0) + 1));
+  const top = Object.entries(cuenta).filter(([k]) => { const [t, i] = k.split(":"); return t === "a" ? A[i] : L[i]; }).sort((a, b) => b[1] - a[1]).slice(0, 12);
+  B.innerHTML = `<p class="sub">${NT.n.length} noticias de ${NT.fuentes.join(", ")} · actualizado ${haceT(NT.act)} · se renuevan solas cada dos horas.</p>
+  <div class="chips">${top.map(([k, n]) => { const [t, i] = k.split(":"), o = t === "a" ? A[i] : L[i]; return `<button class="chip ${ntFiltro === k ? "on" : ""}" data-f="${k}">${esc(o.n.replace(/\s*\(.*\)/, ""))} <span style="color:var(--txt-faint)">${n}</span></button>`; }).join("")}</div><div id="lsN"></div>`;
+  const pinta = () => {
+    const arr = NT.n.filter(x => { if (!ntFiltro) return true; const [t, i] = ntFiltro.split(":"); return (t === "a" ? x.a : x.l).includes(i); });
+    B.querySelector("#lsN").innerHTML = arr.map(x => `<div class="nt-w">${noticiaHTML(x)}<div class="nt-tags">${x.a.filter(i => A[i]).map(i => `<button class="chip" data-go="a:${i}">${esc(A[i].n)}</button>`).join("")}${x.l.filter(i => L[i]).map(i => `<button class="chip" data-go="l:${i}">${esc(L[i].n.replace(/\s*\(.*\)/, ""))}</button>`).join("")}</div></div>`).join("");
+  };
+  B.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { ntFiltro = ntFiltro === b.dataset.f ? null : b.dataset.f; B.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("on", x.dataset.f === ntFiltro)); pinta(); });
+  pinta();
+};
+
+/* ───────────── IA de código abierto ───────────── */
+// En el navegador con WebLLM (modelos abiertos Qwen y Llama sobre WebGPU) o en un servidor local
+// compatible con la API de OpenAI (Ollama, LM Studio, llama.cpp). Nada sale del equipo del usuario.
+const IA_MODELOS = [
+  ["Qwen2.5-1.5B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 1,5 B", "descarga ≈1 GB · rápido"],
+  ["Qwen2.5-3B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 3 B", "descarga ≈2 GB · razona mejor"],
+  ["Llama-3.2-3B-Instruct-q4f16_1-MLC", "Llama 3.2 · 3 B", "descarga ≈2 GB"],
+  ["Qwen2.5-7B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 7 B", "descarga ≈5 GB · el mejor, pide una GPU potente"]
+];
+const WEBLLM = "https://esm.run/@mlc-ai/web-llm@0.2.89";
+const IA = Object.assign({motor: "web", modelo: IA_MODELOS[0][0], url: "http://localhost:11434/v1", local: "qwen2.5:7b"}, JSON.parse(localStorage.getItem("orbis.ia") || "{}"));
+const guardaIA = () => localStorage.setItem("orbis.ia", JSON.stringify(IA));
+const WEBGPU = "gpu" in navigator;
+let iaEng = null, iaEngId = null, iaCarga = null, iaProg = null;
+const iaListo = () => IA.motor === "local" || (iaEng && iaEngId === IA.modelo);
+const iaNombre = () => IA.motor === "local" ? `${IA.local} · servidor local` : IA_MODELOS.find(m => m[0] === IA.modelo)?.[1] || IA.modelo;
+
+async function iaPreparar(){
+  if (iaListo()) return;
+  if (!WEBGPU) throw new Error("Este navegador no tiene WebGPU. Usa Chrome o Edge recientes (en escritorio o Android), o elige «Servidor local» en el Asistente IA.");
+  if (!iaCarga) iaCarga = (async () => {
+    const web = await import(WEBLLM);
+    const cb = r => iaProg?.(r.progress, r.text);
+    if (iaEng){ iaEng.setInitProgressCallback(cb); await iaEng.reload(IA.modelo); }
+    else iaEng = await web.CreateMLCEngine(IA.modelo, {initProgressCallback: cb});
+    iaEngId = IA.modelo;
+  })().finally(() => iaCarga = null);
+  return iaCarga;
+}
+async function iaHablar(msgs, onTok, corte){
+  let out = "";
+  if (IA.motor === "local"){
+    const r = await fetch(IA.url.replace(/\/+$/, "") + "/chat/completions", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({model: IA.local, messages: msgs, stream: true, temperature: .6}), signal: corte.signal});
+    if (!r.ok) throw new Error(`El servidor local respondió ${r.status}. Comprueba que el modelo «${IA.local}» está instalado.`);
+    const rd = r.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for (;;){
+      const {done, value} = await rd.read(); if (done) break;
+      buf += dec.decode(value, {stream: true});
+      let i;
+      while ((i = buf.indexOf("\n")) >= 0){
+        const ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+        if (!ln.startsWith("data:") || ln.includes("[DONE]")) continue;
+        try{ const t = JSON.parse(ln.slice(5)).choices?.[0]?.delta?.content; if (t){ out += t; onTok(out); } }catch{}
+      }
+    }
+    return out;
+  }
+  const it = await iaEng.chat.completions.create({messages: msgs, stream: true, temperature: .6, max_tokens: 1000});
+  for await (const c of it){
+    if (corte.signal.aborted){ iaEng.interruptGenerate(); break; }
+    const t = c.choices[0]?.delta?.content; if (t){ out += t; onTok(out); }
+  }
+  return out;
+}
+// Markdown mínimo: párrafos, listas, títulos y negritas
+function md(s){
+  const linea = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|\W)\*(\S.*?)\*(?=\W|$)/g, "$1<i>$2</i>");
+  let h = "", lista = null;
+  for (const raw of s.split("\n")){
+    const l = raw.trim(), li = l.match(/^(?:[-*•]|\d+[.)])\s+(.*)/), hd = l.match(/^#{1,4}\s+(.*)/);
+    if (li){ if (!lista){ h += "<ul>"; lista = true; } h += `<li>${linea(li[1])}</li>`; continue; }
+    if (lista){ h += "</ul>"; lista = null; }
+    if (hd) h += `<h5>${linea(hd[1])}</h5>`; else if (l) h += `<p>${linea(l)}</p>`;
+  }
+  return h + (lista ? "</ul>" : "");
+}
+const IA_SISTEMA = () => `Eres el asistente de ORBIS, un atlas de geopolítica. Respondes siempre en español, con claridad y en no más de 300 palabras salvo que te pidan más. Te apoyas en los datos del atlas que se te dan y adviertes cuando algo es incierto o puede estar desactualizado: no inventes cifras ni hechos. Tus análisis de conflictos son académicos y de prospectiva; no das instrucciones operativas ni tácticas para causar daño real. Hoy es ${new Date().toLocaleDateString("es-ES", {day: "numeric", month: "long", year: "numeric"})}.`;
+
+/* Caja de conversación reutilizable. ops: {contexto: () => texto, inicial: {etiqueta, texto}, sugerencias: [] } */
+function chatIA(cont, ops = {}){
+  const hist = [];
+  let corte = null;
+  cont.innerHTML = `<div class="ia">
+    <div class="ia-top"><span class="ia-m"></span><button class="ia-cfg" type="button">CAMBIAR MODELO</button></div>
+    <div class="ia-log" aria-live="polite"></div>
+    ${ops.sugerencias ? `<div class="chips ia-sug">${ops.sugerencias.map(s => `<button class="chip" type="button">${esc(s)}</button>`).join("")}</div>` : ""}
+    <form class="ia-f"><textarea rows="2" placeholder="${esc(ops.placeholder || "Pregunta lo que quieras…")}" aria-label="Mensaje para la IA"></textarea><button class="btn pri" type="submit">ENVIAR</button></form>
+    <div class="ia-prog" hidden><div class="bar"><i></i></div><small></small></div>
+  </div>`;
+  const log = cont.querySelector(".ia-log"), f = cont.querySelector(".ia-f"), ta = f.querySelector("textarea"), go = f.querySelector("button");
+  const prog = cont.querySelector(".ia-prog");
+  const pintaM = () => cont.querySelector(".ia-m").textContent = `IA ABIERTA · ${iaNombre().toUpperCase()}${iaListo() ? "" : IA.motor === "web" ? " · SE DESCARGA AL PRIMER USO" : ""}`;
+  pintaM();
+  cont.querySelector(".ia-cfg").onclick = () => seccion("asistente");
+  const burbuja = (cls, html) => { const d = document.createElement("div"); d.className = "ia-b " + cls; d.innerHTML = html; log.append(d); log.scrollTop = log.scrollHeight; d.scrollIntoView({block: "nearest"}); return d; };
+  async function enviar(texto, etiqueta){
+    if (corte){ corte.abort(); return; }
+    texto = texto.trim(); if (!texto) return;
+    burbuja("yo", esc(etiqueta || texto));
+    hist.push({role: "user", content: texto});
+    const r = burbuja("ia", `<p class="ia-esp">Pensando…</p>`);
+    corte = new AbortController(); go.textContent = "DETENER"; ta.value = "";
+    try{
+      if (!iaListo()){
+        prog.hidden = false; r.innerHTML = `<p class="ia-esp">Preparando el modelo ${esc(iaNombre())}. La primera vez se descarga y queda guardado en el navegador.</p>`;
+        iaProg = (p, t) => { prog.querySelector("i").style.width = (p * 100).toFixed(1) + "%"; prog.querySelector("small").textContent = t; };
+        await iaPreparar(); prog.hidden = true; pintaM();
+      }
+      const sis = IA_SISTEMA() + (ops.contexto ? "\n\n" + ops.contexto() : "");
+      const out = await iaHablar([{role: "system", content: sis}, ...hist.slice(-8)], t => { r.innerHTML = md(t); log.scrollTop = log.scrollHeight; }, corte);
+      hist.push({role: "assistant", content: out || "(sin respuesta)"});
+      if (!out) r.innerHTML = `<p class="ia-esp">Sin respuesta.</p>`;
+    }catch(e){
+      prog.hidden = true; hist.pop();
+      r.classList.add("err");
+      r.innerHTML = `<p>${esc(e.name === "AbortError" ? "Detenido." : e.message || "No se pudo conectar con la IA.")}</p>${IA.motor === "local" && e.name !== "AbortError" ? `<p class="ia-esp">Comprueba que el servidor está en marcha y permite peticiones desde esta página (en Ollama: variable OLLAMA_ORIGINS). Instrucciones en el Asistente IA.</p>` : ""}`;
+    }finally{ corte = null; go.textContent = "ENVIAR"; }
+  }
+  f.onsubmit = e => { e.preventDefault(); enviar(ta.value); };
+  ta.onkeydown = e => { if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); enviar(ta.value); } };
+  cont.querySelectorAll(".ia-sug .chip").forEach(b => b.onclick = () => enviar(b.textContent));
+  if (ops.inicial) enviar(ops.inicial.texto, ops.inicial.etiqueta);
+  return {enviar};
+}
+
+function contextoAtlas(){
+  let t = "";
+  const s = S.sel;
+  if (s?.k === "a"){ const a = A[s.id]; t += `Ficha abierta en el atlas: ${a.n}. ${a.res} Intereses: ${a.int.join("; ")}. Fortalezas: ${a.fz.join("; ")}. Vulnerabilidades: ${a.vu.join("; ")}.` + (a.mil ? ` Fuerzas armadas: ${milTexto(a)}.` : "") + "\n"; }
+  if (s?.k === "l"){ const l = L[s.id]; t += `Ficha abierta en el atlas: ${l.n} (${LU.cats[l.cat].n}). ${l.dato}. ${l.res} Actores: ${l.act.map(i => A[i]?.n).filter(Boolean).join(", ")}.\n`; }
+  if (s?.k === "p"){ const p = P[s.id]; t += `Ficha abierta en el atlas: ${p.n}, ${p.obra}. Idea central: ${p.idea} Por qué importa hoy: ${p.hoy}\n`; }
+  if (NT) t += `Titulares recientes (${haceT(NT.act)}):\n` + NT.n.slice(0, 12).map(x => `- ${x.t} (${x.m})`).join("\n");
+  return t;
+}
+const milTexto = a => { const m = a.mil; return `${fmt(m.act)} mil efectivos activos y ${fmt(m.res)} mil reservistas, ${fmt(m.tan)} carros de combate, ${fmt(m.cmb)} aviones de combate, ${fmt(m.hel)} helicópteros de ataque, ${m.sub} submarinos, ${m.sup} buques de superficie principales, ${m.pa} portaaviones, ${fmt(a.ind.nuc || 0)} ojivas nucleares, gasto militar ${a.ind.gm ? fmt(a.ind.gm) + " mil millones de dólares" : "desconocido"}`; };
+
+RENDER.asistente = B => {
+  const opt = IA_MODELOS.map(([id, n, d]) => `<option value="${id}" ${IA.modelo === id ? "selected" : ""}>${n} — ${d}</option>`).join("");
+  B.innerHTML = `<p class="lead" style="font-size:16px">Un asistente con <b>inteligencia artificial de código abierto</b> que conoce los datos del atlas, la ficha que tengas abierta y los últimos titulares. También analiza los escenarios del simulador.</p>
+  <div class="ia-conf">
+    <label class="ia-op"><input type="radio" name="motor" value="web" ${IA.motor === "web" ? "checked" : ""}><span><b>En el navegador</b><small>WebLLM ejecuta modelos abiertos (Qwen, Llama) en tu tarjeta gráfica. Gratis, privado y sin servidor; necesita WebGPU (Chrome o Edge) y descargar el modelo una vez.${WEBGPU ? "" : " <em>Este navegador no tiene WebGPU.</em>"}</small></span></label>
+    <div class="ia-sub" data-m="web"><select id="iaMod" aria-label="Modelo">${opt}</select></div>
+    <label class="ia-op"><input type="radio" name="motor" value="local" ${IA.motor === "local" ? "checked" : ""}><span><b>Servidor local</b><small>Usa Ollama, LM Studio o llama.cpp en tu ordenador, con modelos más grandes (Llama, Qwen, Mistral, Gemma…).</small></span></label>
+    <div class="ia-sub" data-m="local"><input id="iaUrl" value="${esc(IA.url)}" aria-label="Dirección del servidor"><input id="iaLoc" value="${esc(IA.local)}" aria-label="Nombre del modelo">
+      <p class="nota">Con Ollama: <code>ollama pull ${esc(IA.local)}</code> y arráncalo permitiendo esta página: <code>$env:OLLAMA_ORIGINS="${esc(location.origin)}"; ollama serve</code> (PowerShell) o <code>OLLAMA_ORIGINS=${esc(location.origin)} ollama serve</code> (macOS y Linux).</p></div>
+  </div>
+  <h4>CONVERSACIÓN</h4><div id="iaChat"></div>`;
+  const sub = () => B.querySelectorAll(".ia-sub").forEach(d => d.hidden = d.dataset.m !== IA.motor);
+  const nuevo = () => chatIA(B.querySelector("#iaChat"), {contexto: contextoAtlas, sugerencias: ["¿Qué está pasando hoy en el mundo?", "Explícame la ficha que tengo abierta", "¿Qué pasaría si se cerrara el estrecho de Ormuz?", "¿Por qué importa tanto Taiwán?"]});
+  B.querySelectorAll("[name=motor]").forEach(r => r.onchange = () => { IA.motor = r.value; guardaIA(); sub(); nuevo(); });
+  B.querySelector("#iaMod").onchange = e => { IA.modelo = e.target.value; guardaIA(); nuevo(); };
+  B.querySelector("#iaUrl").onchange = e => { IA.url = e.target.value.trim(); guardaIA(); nuevo(); };
+  B.querySelector("#iaLoc").onchange = e => { IA.local = e.target.value.trim(); guardaIA(); nuevo(); };
+  sub(); nuevo();
+};
+
+/* ───────────── simulador de conflictos ───────────── */
+// Modelo didáctico: reparte el poder de cada bando por dominios (tierra, aire, mar), lo corrige por
+// distancia, calidad y defensa, y lo enfrenta con ecuaciones de desgaste de Lanchester 500 veces con ruido.
+const BASES = {diego_garcia: ["eeuu", "reino_unido"], yibuti: ["eeuu", "china", "francia", "japon"], okinawa: ["eeuu", "japon"], guam: ["eeuu"], tartus: ["rusia"], sebastopol: ["rusia"], ramstein: ["eeuu", "alemania"], gwadar: ["china", "pakistan"], hambantota: ["china"], al_udeid: ["eeuu"]};
+const TIPOS = {
+  limitado: ["Guerra limitada", "frontera terrestre", {t: .5, a: .35, m: .15}, .8],
+  aeronaval: ["Aeronaval y anfibia", "islas, estrechos y mares", {t: .15, a: .45, m: .4}, 1.1],
+  total: ["Guerra total", "todos los dominios", {t: .4, a: .3, m: .3}, 1]
+};
+const ESCEN = [
+  ["Rusia contra la OTAN en Suwałki", {a: ["rusia"], b: ["polonia", "alemania", "eeuu", "reino_unido", "francia"], lugar: "suwalki", tipo: "limitado", ca: 70, cb: 40}],
+  ["China contra Taiwán, EEUU y Japón", {a: ["china"], b: ["taiwan", "eeuu", "japon"], lugar: "taiwan_est", tipo: "aeronaval", ca: 80, cb: 60}],
+  ["China contra Taiwán, sola", {a: ["china"], b: ["taiwan"], lugar: "taiwan_est", tipo: "aeronaval", ca: 70, cb: 100}],
+  ["Rusia contra Ucrania en el Donbás", {a: ["rusia"], b: ["ucrania"], lugar: "donbas", tipo: "limitado", ca: 70, cb: 90}],
+  ["Irán contra Israel y EEUU", {a: ["iran"], b: ["israel", "eeuu"], lugar: "natanz", tipo: "total", ca: 80, cb: 50}],
+  ["India contra Pakistán en Cachemira", {a: ["india"], b: ["pakistan"], lugar: "cachemira", tipo: "limitado", ca: 60, cb: 90}],
+  ["Corea del Norte contra Corea del Sur y EEUU", {a: ["corea_n"], b: ["corea_s", "eeuu"], lugar: "corea_dmz", tipo: "limitado", ca: 90, cb: 80}],
+  ["Irán cierra Ormuz frente a EEUU y Arabia", {a: ["iran"], b: ["eeuu", "arabia"], lugar: "ormuz", tipo: "aeronaval", ca: 80, cb: 40}]
+];
+const SIM = {a: ["china"], b: ["taiwan", "eeuu", "japon"], lugar: "taiwan_est", tipo: "aeronaval", dias: 90, ca: 80, cb: 60, ult: null};
+const COALS = ["otan", "ue", "aukus", "quad", "ocs", "brics"];
+const miembros = o => V.filter(v => v.t === "miembro" && v.b === o && A[v.a]?.mil).map(v => v.a);
+function km(p, q){
+  const r = Math.PI / 180, dLa = (q.lat - p.lat) * r, dLo = (q.lon - p.lon) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(p.lat * r) * Math.cos(q.lat * r) * Math.sin(dLo / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+function aliados(id){
+  const s = new Set();
+  V.forEach(v => { if (v.t === "alianza"){ if (v.a === id) s.add(v.b); if (v.b === id) s.add(v.a); } });
+  ["otan", "aukus"].forEach(o => { const m = miembros(o); if (m.includes(id)) m.forEach(x => s.add(x)); });
+  s.delete(id); return [...s].filter(x => A[x].t === "e");
+}
+// punto de apoyo más cercano al teatro: capital, base propia o territorio de un aliado que no esté en el bando contrario
+function apoyo(id, T, contra){
+  const c = A[id]; let b = {p: c.cap, d: km(c.cap, T), n: c.cap.n};
+  for (const [lid, d] of Object.entries(BASES)) if (d.includes(id) && L[lid]){ const x = km(L[lid], T); if (x < b.d) b = {p: L[lid], d: x, n: "base de " + L[lid].n}; }
+  for (const o of aliados(id)) if (!contra.includes(o)){ const x = km(A[o].cap, T); if (x < b.d) b = {p: A[o].cap, d: x, n: "territorio aliado (" + A[o].n + ")"}; }
+  return b;
+}
+const alcance = (d, proy) => Math.max(.05, Math.min(1, 1 - Math.max(0, d - 1000) / (1500 + 12000 * proy)));
+function teatro(){ return SIM.lugar === "capB" ? {...A[SIM.b[0]].cap, n: "capital de " + A[SIM.b[0]].n} : {...L[SIM.lugar], n: L[SIM.lugar].n}; }
+function fuerzas(ids, compromiso, T, contra, dias){
+  const F = {t: 0, a: 0, m: 0, sos: 0, nuc: 0, det: []};
+  for (const id of ids){
+    const a = A[id], m = a.mil; if (!m) continue;
+    const o = apoyo(id, T, contra), r = alcance(o.d, m.proy), k = compromiso / 100 * r * m.cal ** 1.5;
+    F.t += (m.act + m.tan * .25 + m.hel * .8 + m.res * .25 * Math.min(1, dias / 180)) * k * r;
+    F.a += (m.cmb + m.hel * .2) * k;
+    F.m += (m.sup * 12 + m.sub * 10 + m.pa * 80) * k;
+    F.sos += (a.ind.gm || 2) * compromiso / 100 + .01 * (a.ind.pib || 50);
+    F.nuc += a.ind.nuc || 0;
+    F.det.push({id, o, r});
+  }
+  return F;
+}
+const gauss = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+function combate(a0, b0, k, ga, gb, dias, ruido, ua = .6, ub = .45){
+  let A_ = a0, B_ = b0; const serie = [[0, 1, 1]];
+  for (let d = 1; d <= dias; d++){
+    // ley mixta: las pérdidas crecen con la raíz de la relación de fuerzas (frentes saturados, terreno, dispersión)
+    const fr = Math.sqrt(A_ * B_);
+    const da = k * fr * (ruido ? Math.exp(gauss() * .15) : 1), db = k * fr * (ruido ? Math.exp(gauss() * .15) : 1);
+    A_ = Math.min(a0, Math.max(0, A_ - da + ga * a0)); B_ = Math.min(b0, Math.max(0, B_ - db + gb * b0));
+    serie.push([d, A_ / a0, B_ / b0]);
+    if (A_ / a0 < ua) return {fin: "b", dia: d, serie, pa: 1 - A_ / a0, pb: 1 - B_ / b0};
+    if (B_ / b0 < ub) return {fin: "a", dia: d, serie, pa: 1 - A_ / a0, pb: 1 - B_ / b0};
+  }
+  return {fin: "x", dia: dias, serie, pa: 1 - A_ / a0, pb: 1 - B_ / b0};
+}
+function simular(){
+  const T = teatro(), [nTipo, , W, inten] = TIPOS[SIM.tipo];
+  const FA = fuerzas(SIM.a, SIM.ca, T, SIM.b, SIM.dias), FB = fuerzas(SIM.b, SIM.cb, T, SIM.a, SIM.dias);
+  const fx = [];
+  // ventaja del defensor: terreno preparado, defensa aérea propia y líneas de suministro cortas
+  FB.t *= 1.35; FB.a *= 1.15; FB.m *= 1.1;
+  let anfibio = 1;
+  if (SIM.tipo === "aeronaval"){ anfibio = Math.max(.15, Math.min(1, (FA.a + FA.m) / (FB.a + FB.m || 1))); FA.t *= anfibio; }
+  const dom = {}; let sA = 0, wT = 0;
+  for (const d of ["t", "a", "m"]){
+    const tot = FA[d] + FB[d]; if (!tot) continue;
+    dom[d] = FA[d] / tot;
+    // rendimientos decrecientes: en un teatro concreto no cabe toda la fuerza
+    const ea = FA[d] ** .6, eb = FB[d] ** .6;
+    sA += W[d] * ea / (ea + eb); wT += W[d];
+  }
+  sA = wT ? sA / wT : .5;
+  const sosA = FA.sos / (FA.sos + FB.sos), k = .005 * inten;
+  const ga = .0025 * sosA * Math.min(1, SIM.dias / 120), gb = .0025 * (1 - sosA) * Math.min(1, SIM.dias / 120);
+  const base = combate(sA, 1 - sA, k, ga, gb, SIM.dias, false);
+  const N = 500, cnt = {a: 0, b: 0, x: 0}, diasF = [], pa = [], pb = [];
+  for (let i = 0; i < N; i++){
+    // niebla de la guerra: mando, moral, sorpresa e inteligencia varían en cada partida
+    const a0 = sA * Math.exp(gauss() * .35), b0 = (1 - sA) * Math.exp(gauss() * .35);
+    // voluntad política: cada bando aguanta un desgaste distinto antes de ceder (el defensor suele aguantar más)
+    const ua = .5 + Math.random() * .25, ub = .3 + Math.random() * .3;
+    const r = combate(a0, b0, k * Math.exp(gauss() * .2), ga, gb, SIM.dias, true, ua, ub);
+    cnt[r.fin]++; if (r.fin !== "x") diasF.push(r.dia); pa.push(r.pa); pb.push(r.pb);
+  }
+  const med = arr => { const s = [...arr].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : null; };
+  // factores explicativos
+  const nomL = ids => ids.map(i => A[i].n).join(", ");
+  const DN = {t: "terrestre", a: "aéreo", m: "naval"};
+  for (const d of ["a", "m", "t"]) if (dom[d] != null && W[d] >= .3){
+    if (dom[d] > .62) fx.push(`El bando A domina el poder ${DN[d]} en el teatro (${Math.round(dom[d] * 100)} %).`);
+    else if (dom[d] < .38) fx.push(`El bando B domina el poder ${DN[d]} en el teatro (${Math.round((1 - dom[d]) * 100)} %).`);
+    else fx.push(`El poder ${DN[d]} está equilibrado (${Math.round(dom[d] * 100)} % frente a ${Math.round((1 - dom[d]) * 100)} %).`);
+  }
+  [...FA.det, ...FB.det].filter(x => x.r < .75).forEach(x => fx.push(`${A[x.id].n} combate a ${fmt(Math.round(x.o.d / 100) * 100)} km de su punto de apoyo más cercano (${x.o.n}): solo llega el ${Math.round(x.r * 100)} % de la fuerza comprometida.`));
+  if (anfibio < .9) fx.push(`Sin dominio del aire y del mar, un desembarco se vuelve muy costoso: el poder terrestre del atacante cuenta solo al ${Math.round(anfibio * 100)} %.`);
+  fx.push("El bando B defiende: terreno preparado, defensa aérea propia y líneas de suministro cortas multiplican su fuerza.");
+  if (SIM.dias >= 180) fx.push(`En una guerra de ${SIM.dias} días pesa la economía: el bando ${sosA > .5 ? "A" : "B"} reúne el ${Math.round(Math.max(sosA, 1 - sosA) * 100)} % de los recursos para reponer pérdidas.`);
+  let nuc = "";
+  if (FA.nuc && FB.nuc) nuc = `Ambos bandos tienen armas nucleares (${fmt(FA.nuc)} frente a ${fmt(FB.nuc)} ojivas): la disuasión mutua limita la escalada, pero una derrota convencional de cualquiera de los dos crearía un riesgo nuclear real. El modelo no simula el uso de armas nucleares.`;
+  else if (FA.nuc || FB.nuc) nuc = `Solo el bando ${FA.nuc ? "A" : "B"} tiene armas nucleares (${fmt(FA.nuc || FB.nuc)} ojivas). Esa asimetría pesa sobre cualquier escalada y no está en el cálculo.`;
+  SIM.ult = {T, nTipo, FA, FB, dom, sA, base, p: {a: cnt.a / N, b: cnt.b / N, x: cnt.x / N}, dia: med(diasF), pa: med(pa), pb: med(pb), fx, nuc, nA: nomL(SIM.a), nB: nomL(SIM.b)};
+  S.sim = {T, a: FA.det.map(x => x.o.p), b: FB.det.map(x => x.o.p)};
+  return SIM.ult;
+}
+function promptSim(R){
+  const fila = id => { const a = A[id]; return `- ${a.n}: ${milTexto(a)}. ${a.mil.txt} Vulnerabilidades: ${a.vu.slice(0, 2).join("; ")}.`; };
+  const cerca = LU.l.filter(l => (l.cat === "paso" || l.cat === "recurso") && km(l, R.T) < 2500).map(l => `${l.n} (${l.dato})`);
+  return `Analiza este escenario hipotético del simulador de ORBIS.
+
+Bando A (atacante, compromete el ${SIM.ca} % de sus fuerzas): ${R.nA}.
+Bando B (defensor, compromete el ${SIM.cb} %): ${R.nB}.
+Teatro: ${R.T.n}. Tipo: ${R.nTipo}. Horizonte: ${SIM.dias} días.
+
+Fuerzas:
+${[...SIM.a, ...SIM.b].map(fila).join("\n")}
+
+Resultado del modelo (500 simulaciones de desgaste de Lanchester con ruido):
+- El atacante impone sus objetivos: ${Math.round(R.p.a * 100)} %.
+- Estancamiento: ${Math.round(R.p.x * 100)} %.
+- La defensa resiste y el ataque se agota: ${Math.round(R.p.b * 100)} %.
+${R.dia ? `- Día mediano en que un bando se rompe: ${R.dia}.\n` : ""}- Desgaste mediano: A pierde el ${Math.round(R.pa * 100)} % y B el ${Math.round(R.pb * 100)} % de la fuerza comprometida.
+Factores: ${R.fx.join(" ")} ${R.nuc}
+${cerca.length ? `Pasos y recursos cercanos: ${cerca.join("; ")}.` : ""}
+
+Escribe un análisis breve con estos apartados: 1) Lectura del equilibrio. 2) Cómo podría desarrollarse. 3) Lo que el modelo no capta (alianzas, moral, drones, ciberataques, sanciones, opinión pública). 4) Riesgo de escalada. 5) Impacto mundial (comercio, energía, mercados). Máximo 350 palabras. Recuerda que es un ejercicio de prospectiva, no una predicción.`;
+}
+function graficaSim(serie, dias){
+  const W = 560, H = 150, x = d => 34 + d / dias * (W - 44), y = v => 12 + (1 - v) * (H - 34);
+  const linea = i => serie.map(p => `${x(p[0]).toFixed(1)},${y(p[i]).toFixed(1)}`).join(" ");
+  const ticks = [0, .25, .5, .75, 1].map(f => Math.round(dias * f));
+  return `<svg class="sim-g" viewBox="0 0 ${W} ${H}" role="img" aria-label="Fuerza restante de cada bando a lo largo de la guerra">
+    ${[1, .75, .5].map(v => `<line x1="34" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" class="g-l"/><text x="28" y="${y(v) + 4}" text-anchor="end">${v * 100}%</text>`).join("")}
+    <line x1="34" x2="${W - 10}" y1="${y(.6)}" y2="${y(.6)}" class="g-u" stroke="#6fa8dc"/><line x1="34" x2="${W - 10}" y1="${y(.45)}" y2="${y(.45)}" class="g-u" stroke="#e0503f"/>
+    ${ticks.map(d => `<text x="${x(d)}" y="${H - 4}" text-anchor="middle">${d === 0 ? "día 0" : d}</text>`).join("")}
+    <polyline points="${linea(1)}" fill="none" stroke="#6fa8dc" stroke-width="2"/><polyline points="${linea(2)}" fill="none" stroke="#e0503f" stroke-width="2"/>
+  </svg><p class="nota">Fuerza restante en la trayectoria central. Las líneas finas marcan el punto de ruptura medio: el atacante se agota hacia el 60 % y el defensor colapsa hacia el 45 %; en cada partida la voluntad política lo mueve.</p>`;
+}
+RENDER.simular = B => {
+  const est = AC.a.filter(a => a.mil).sort((x, y) => x.n.localeCompare(y.n, "es"));
+  const grupos = Object.entries(LU.cats).filter(([k]) => k !== "hito").map(([k, c]) => `<optgroup label="${esc(c.n)}">${LU.l.filter(l => l.cat === k).map(l => `<option value="${l.id}" ${SIM.lugar === l.id ? "selected" : ""}>${esc(l.n)}</option>`).join("")}</optgroup>`).join("");
+  B.innerHTML = `<p class="lead" style="font-size:16px">Elige dos bandos, un teatro y un tipo de guerra. El simulador compara su capacidad militar en ese lugar y libra la guerra 500 veces para ver qué resultados son más probables.</p>
+  <h4>ESCENARIOS</h4><div class="chips">${ESCEN.map(([n], i) => `<button class="chip" data-e="${i}">${esc(n)}</button>`).join("")}</div>
+  <div class="sim-lados">${["a", "b"].map(l => `<div class="sim-lado ${l}"><h4>${l === "a" ? "BANDO A · ATACA" : "BANDO B · DEFIENDE"}</h4><div class="chips" id="sl-${l}"></div>
+    <select data-add="${l}" aria-label="Añadir al bando ${l.toUpperCase()}"><option value="">+ Añadir país o coalición…</option><optgroup label="Coaliciones">${COALS.map(o => `<option value="c:${o}">${esc(A[o].n)}</option>`).join("")}</optgroup><optgroup label="Países">${est.map(a => `<option value="${a.id}">${esc(a.n)}</option>`).join("")}</optgroup></select>
+    <label class="sim-r">Compromiso de fuerzas <b id="sc-${l}">${SIM["c" + l]} %</b><input type="range" min="10" max="100" step="5" value="${SIM["c" + l]}" data-c="${l}"></label></div>`).join("")}</div>
+  <div class="sim-op">
+    <label>TEATRO<select id="sT"><option value="capB" ${SIM.lugar === "capB" ? "selected" : ""}>Capital del bando B</option>${grupos}</select></label>
+    <label>TIPO DE GUERRA<select id="sK">${Object.entries(TIPOS).map(([k, t]) => `<option value="${k}" ${SIM.tipo === k ? "selected" : ""}>${t[0]} (${t[1]})</option>`).join("")}</select></label>
+    <label>DURACIÓN<select id="sD">${[30, 90, 180, 365].map(d => `<option value="${d}" ${SIM.dias === d ? "selected" : ""}>${d} días</option>`).join("")}</select></label>
+  </div>
+  <button class="btn pri sim-go" id="sGo">SIMULAR 500 GUERRAS</button>
+  <div id="sRes"></div>
+  <p class="nota" style="margin-top:18px">Modelo didáctico y muy simplificado. No predice guerras reales: ignora la moral, el mando, la logística detallada, los drones, el ciberespacio, las sanciones y la política. ${esc(AC.nota_mil)}</p>`;
+  const lados = () => ["a", "b"].forEach(l => {
+    B.querySelector("#sl-" + l).innerHTML = SIM[l].map(id => `<button class="chip on" data-q="${l}:${id}" aria-label="Quitar ${esc(A[id].n)}"><i style="background:${AC.bloques[A[id].b].c}"></i>${esc(A[id].n)} ✕</button>`).join("") || `<span class="sub" style="margin:0">Añade al menos un país.</span>`;
+    B.querySelectorAll(`[data-q^="${l}:"]`).forEach(b => b.onclick = () => { SIM[l] = SIM[l].filter(x => x !== b.dataset.q.slice(2)); cambio(); });
+  });
+  const cambio = () => { lados(); SIM.ult = null; S.sim = null; pedir(); B.querySelector("#sRes").innerHTML = ""; };
+  B.querySelectorAll("[data-add]").forEach(s => s.onchange = () => {
+    const l = s.dataset.add, o = l === "a" ? "b" : "a", v = s.value; s.value = ""; if (!v) return;
+    const nuevos = v.startsWith("c:") ? miembros(v.slice(2)) : [v];
+    nuevos.forEach(id => { if (!SIM[l].includes(id) && !SIM[o].includes(id)) SIM[l].push(id); });
+    cambio();
+  });
+  B.querySelectorAll("[data-c]").forEach(r => r.oninput = () => { SIM["c" + r.dataset.c] = +r.value; B.querySelector("#sc-" + r.dataset.c).textContent = r.value + " %"; });
+  B.querySelector("#sT").onchange = e => { SIM.lugar = e.target.value; const c = L[SIM.lugar]?.cat; if (c === "paso") { SIM.tipo = "aeronaval"; B.querySelector("#sK").value = "aeronaval"; } cambio(); };
+  B.querySelector("#sK").onchange = e => { SIM.tipo = e.target.value; cambio(); };
+  B.querySelector("#sD").onchange = e => { SIM.dias = +e.target.value; cambio(); };
+  B.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { Object.assign(SIM, structuredClone(ESCEN[+b.dataset.e][1])); RENDER.simular(B); B.querySelector("#sGo").click(); });
+  B.querySelector("#sGo").onclick = () => {
+    if (!SIM.a.length || !SIM.b.length){ B.querySelector("#sRes").innerHTML = `<p class="sub" style="margin-top:14px">Cada bando necesita al menos un país.</p>`; return; }
+    const R = simular(), res = B.querySelector("#sRes");
+    const gana = R.p.a >= R.p.b && R.p.a >= R.p.x ? "a" : R.p.b >= R.p.x ? "b" : "x";
+    const tit = {a: "Lo más probable: el atacante impone sus objetivos", b: "Lo más probable: la defensa resiste y el ataque se agota", x: "Lo más probable: estancamiento y guerra de desgaste"}[gana];
+    const barra = (n, v, c) => `<div class="sim-p"><span>${n}</span><div class="bar"><i style="width:${v * 100}%;background:${c}"></i></div><b>${Math.round(v * 100)} %</b></div>`;
+    const DN = [["t", "TIERRA"], ["a", "AIRE"], ["m", "MAR"]];
+    res.innerHTML = `<h3>${tit}</h3>
+      <p class="sub">${esc(R.nA)} contra ${esc(R.nB)} · ${esc(R.T.n)} · ${R.nTipo.toLowerCase()} · ${SIM.dias} días</p>
+      ${barra("Gana el atacante (A)", R.p.a, "#6fa8dc")}${barra("Estancamiento", R.p.x, "#7f909b")}${barra("Resiste el defensor (B)", R.p.b, "#e0503f")}
+      <div class="sim-cifras"><div><b>${R.dia ? R.dia : "—"}</b><span>DÍA MEDIANO DE RUPTURA</span></div><div><b>${Math.round(R.pa * 100)} %</b><span>DESGASTE DE A</span></div><div><b>${Math.round(R.pb * 100)} %</b><span>DESGASTE DE B</span></div></div>
+      <h4>PODER EN EL TEATRO</h4><div class="duel">${DN.map(([d, n]) => { const v = R.dom[d]; if (v == null) return ""; return `<div class="duel-r"><div class="l"><b>${Math.round(v * 100)} %</b><div class="bar"><i style="width:${v * 100}%;background:#6fa8dc"></i></div></div><div class="c">${n}</div><div class="r"><div class="bar"><i style="width:${(1 - v) * 100}%;background:#e0503f"></i></div><b>${Math.round((1 - v) * 100)} %</b></div></div>`; }).join("")}</div>
+      <h4>EVOLUCIÓN</h4>${graficaSim(R.base.serie, SIM.dias)}
+      <h4>FACTORES CLAVE</h4><ul class="lst">${R.fx.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+      ${R.nuc ? `<div class="dato" style="border-color:var(--am);background:rgba(217,164,65,.08)">${esc(R.nuc)}</div>` : ""}
+      <h4>DESPLIEGUE</h4>${[...R.FA.det.map(x => [x, "#6fa8dc"]), ...R.FB.det.map(x => [x, "#e0503f"])].map(([x, c]) => `<button class="vin" data-go="a:${x.id}"><i style="background:${c}"></i><div><b>${esc(A[x.id].n)}</b><small>Desde ${esc(x.o.n)} · ${fmt(Math.round(x.o.d / 10) * 10)} km · llega el ${Math.round(x.r * 100)} %</small></div></button>`).join("")}
+      <h4>ANÁLISIS CON IA</h4><div id="sIA"><button class="btn pri" id="sIAgo">ANALIZAR EL ESCENARIO CON IA ABIERTA</button><p class="nota">Usa ${esc(iaNombre())}${iaListo() ? "" : IA.motor === "web" ? ", que se descarga la primera vez y funciona en tu navegador" : ""}. <a href="#ver=asistente" data-cfg>Cambiar modelo</a></p></div>`;
+    res.querySelector("[data-cfg]").onclick = e => { e.preventDefault(); seccion("asistente"); };
+    res.querySelector("#sIAgo").onclick = () => chatIA(res.querySelector("#sIA"), {inicial: {etiqueta: "Analiza este escenario", texto: promptSim(R)}, placeholder: "Pregunta sobre el escenario: ¿y si Japón no interviene?…"});
+    res.scrollIntoView({behavior: RM ? "auto" : "smooth", block: "start"});
+    if (S.view !== "mapa") vista("mapa");
+    volar(R.T.lon, R.T.lat, 3.2);
+  };
+  lados();
+  if (SIM.ult){ B.querySelector("#sGo").click(); }
 };
 
 /* ───────────── búsqueda ───────────── */
@@ -823,6 +1260,7 @@ function hash(){
   contar($("#mPas"), LU.l.filter(l => l.cat === "paso").length); contar($("#mVin"), V.length); contar($("#mTeo"), TE.p.length);
   addEventListener("resize", () => { tam(); if (!S.toco) encuadre(); });
   addEventListener("hashchange", hash);
+  cargarNoticias(); setInterval(cargarNoticias, 15 * 60 * 1000);
   if (!hash() && !MOVIL()) seccion("indice");
   setTimeout(() => $("#boot").classList.add("out"), 250);
   setTimeout(() => $("#boot").remove(), 900);

@@ -1,6 +1,6 @@
 # ORBIS
 
-**Atlas de geopolítica.** Un visor a pantalla completa para entender el tablero mundial: quién tiene poder, dónde choca, por dónde pasa lo que mueve la economía y quién lo pensó primero. Proyecto hermano de ARCANUM y NEREO.
+**Atlas de geopolítica.** Un visor a pantalla completa para entender el tablero mundial: quién tiene poder, dónde choca, por dónde pasa lo que mueve la economía y quién lo pensó primero.
 
 ## Qué incluye
 
@@ -8,6 +8,10 @@
 - **Red de relaciones**: los 36 actores (Estados y organizaciones como OTAN, BRICS, OCS, ASEAN o AUKUS) en un grafo de fuerzas con unos 100 vínculos de cinco tipos, que se activan y desactivan desde la leyenda.
 - **Cronología**: 44 hitos de Tordesillas (1494) a 2025, en cinco eras, con el mapa sincronizado.
 - **Fichas** con intereses, fortalezas, vulnerabilidades, indicadores (población, PIB, gasto militar, ojivas), vínculos, lugares y cronología, más el resumen **en vivo** de Wikipedia y un enlace a las noticias del día. Cada ficha se puede **escuchar** en voz alta (botón ESCUCHAR o tecla `L`), con la voz en español del propio navegador.
+- **Capacidad militar** de los 26 Estados: efectivos, reservistas, carros, aviones de combate, helicópteros de ataque, submarinos, buques principales, portaaviones y ojivas, con una valoración de calidad tecnológica y de proyección.
+- **Simulador de conflictos**: elige dos bandos (países o coaliciones como OTAN o AUKUS), un teatro del mapa, el tipo de guerra, la duración y cuánta fuerza compromete cada uno. El modelo reparte el poder por dominios (tierra, aire, mar), lo corrige por distancia al punto de apoyo más cercano (capital, bases o aliados), calidad y ventaja del defensor, y libra la guerra 500 veces con ecuaciones de desgaste de Lanchester y ruido. Muestra probabilidades, desgaste, evolución y factores clave, y dibuja el despliegue en el mapa. Es didáctico, no predictivo.
+- **Asistente IA de código abierto**: conversa sobre el atlas, la ficha abierta y los titulares, y analiza los escenarios del simulador. Funciona en el navegador con [WebLLM](https://github.com/mlc-ai/web-llm) (Qwen 2.5 o Llama 3.2 sobre WebGPU, sin servidor y sin enviar datos fuera) o con un servidor local compatible con la API de OpenAI (Ollama, LM Studio, llama.cpp).
+- **Últimas noticias** de geopolítica de El País, Europa Press, BBC Mundo, DW y France 24, etiquetadas con los actores y lugares del atlas. Una acción de GitHub (`.github/workflows/noticias.yml`) las renueva cada dos horas en `data/noticias.json`; la página las vuelve a leer cada 15 minutos, marca cuántas son nuevas y muestra las relacionadas en cada ficha.
 - **Pensadores**: 18, de Tucídides y Mackinder a Mearsheimer y Dugin, con su idea central y por qué importa hoy.
 - **Glosario** de 25 conceptos (Heartland, Rimland, zona gris, friend-shoring…).
 - **Comparar potencias**: cara a cara con seis indicadores y una clasificación que se puede ordenar.
@@ -36,10 +40,12 @@ y abrir http://localhost:8792/
 | `data/vinculos.json` | Relaciones entre actores |
 | `data/eventos.json` | Cronología y eras |
 | `data/teorias.json` | Pensadores, escuelas y glosario |
-| `data/world.json` | Costas, lagos y fronteras (el mismo de ARCANUM) |
+| `data/noticias.json` | Últimas noticias (lo genera `tools/noticias.py`) |
+| `data/world.json` | Costas, lagos y fronteras |
+| `tools/noticias.py` | Reúne y etiqueta las noticias (solo biblioteca estándar de Python) |
 
 Para añadir un país, un lugar o un vínculo basta con editar el JSON correspondiente: los identificadores cortos (`china`, `ormuz`, `mackinder`) enlazan unas entradas con otras.
 
 ## Datos
 
-Indicadores aproximados de 2024: FMI (PIB), ONU (población) y SIPRI (gasto militar y ojivas, 2025). Textos revisados a mediados de 2026. La situación cambia rápido; por eso cada ficha consulta Wikipedia en vivo y enlaza a las noticias.
+Indicadores aproximados de 2024: FMI (PIB), ONU (población) y SIPRI (gasto militar y ojivas, 2025). Fuerzas armadas aproximadas a 2025 según The Military Balance (IISS) y fuentes abiertas; las cifras de países en guerra son muy inciertas y la calidad y la proyección son estimaciones de ORBIS. Textos revisados a mediados de 2026. La situación cambia rápido; por eso cada ficha consulta Wikipedia en vivo y enlaza a las noticias.

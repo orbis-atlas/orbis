@@ -1,0 +1,576 @@
+{
+"act": "2026-12-01T20:04:42Z",
+"fuentes": [
+"BBC Mundo",
+"DW",
+"El País",
+"Europa Press",
+"France 24"
+],
+"n": [
+{
+"t": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+"u": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+"m": "El País",
+"f": "2026-12-01T19:38:38Z",
+"r": "El pacto, con el partido de Bennett, permitirá conformar un Ejecutivo en minoría, con el apoyo de una formación ultraortodoxa y al menos una árabe. El previsible próximo primer ministro habla por vez primera con Trump",
+"a": [
+"eeuu",
+"israel"
+],
+"l": []
+},
+{
+"t": "Ana Peyró Llopis, primera jueza española del Tribunal Penal Internacional: “El TPI es la única oportunidad para las víctimas de que haya rendición de cuentas”",
+"u": "https://elpais.com/internacional/2026-12-01/ana-peyro-llopis-primera-jueza-espanola-del-tribunal-penal-internacional-el-tpi-es-la-unica-oportunidad-para-las-victimas-de-que-haya-rendicion-de-cuentas.html",
+"m": "El País",
+"f": "2026-12-01T19:17:32Z",
+"r": "La jurista quiere contribuir a que el organismo tenga una sola voz para fortalecerse en medio de las sanciones que le han sido impuestas por EE UU, junto a sus jueces y fiscales",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El jefe negociador iraní avisa que si Irán no exporta petróleo en el golfo Pérsico, \"nadie más\" lo hará",
+"u": "https://www.europapress.es/internacional/noticia-jefe-negociador-irani-avisa-si-iran-no-exporta-petroleo-golfo-persico-nadie-mas-hara-20261201201548.html",
+"m": "Europa Press",
+"f": "2026-12-01T19:15:48Z",
+"r": "El presidente del Parlamento de Irán y jefe negociador de la República Islámica, Mohamed Baqer Qalibaf, ha avisado de que su país no tiene intención de aliviar en lo más mínimo el bloqueo que mantiene en el estrecho de Ormuz y ha prometido, como ya lo hiciera…",
+"a": [
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Fuera de nuestra tierra",
+"u": "https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html",
+"m": "El País",
+"f": "2026-12-01T18:39:20Z",
+"r": "Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total",
+"a": [],
+"l": []
+},
+{
+"t": "Muere una turista rusa en Sudáfrica tras ser atacada por un hipopótamo",
+"u": "https://elpais.com/internacional/2026-12-01/muere-una-turista-rusa-en-sudafrica-tras-ser-atacada-por-un-hipopotamo.html",
+"m": "El País",
+"f": "2026-12-01T17:48:29Z",
+"r": "La mujer regresaba junto a su marido por la noche al establecimiento en el que se hospedaban",
+"a": [
+"rusia",
+"sudafrica"
+],
+"l": []
+},
+{
+"t": "Gadi Eisenkot y Naftali Bennett anuncian un pacto de coalición para formar un nuevo Gobierno en Israel",
+"u": "https://www.dw.com/es/gadi-eisenkot-y-naftali-bennett-anuncian-un-pacto-de-coalición-para-formar-un-nuevo-gobierno-en-israel/a-80110693?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T17:38:00Z",
+"r": "El candidato ve más cerca la formación de gobierno, algo que quiere hacer \"rápidamente\" tras el acuerdo. Donald Trump dice estar \"en la misma sintonía\" que Eisenkot sobre Irán.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "El nuevo telón de acero en Europa: concertinas, dientes de dragón y bloques de hormigón blindan la frontera de Estonia con Rusia",
+"u": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
+"m": "El País",
+"f": "2026-12-01T17:37:49Z",
+"r": "El país báltico cierra por primera vez en 35 años los cinco cruces fronterizos para el paso de peatones y vehículos con la Federación Rusa",
+"a": [
+"rusia"
+],
+"l": []
+},
+{
+"t": "Los demócratas reeligen a Chuck Schumer como líder del Senado y jefe 'de facto' del partido",
+"u": "https://www.europapress.es/internacional/noticia-democratas-reeligen-chuck-schumer-lider-senado-jefe-facto-partido-20261201183433.html",
+"m": "Europa Press",
+"f": "2026-12-01T17:34:33Z",
+"r": "El Partido Demócrata ha reelegido este martes a Chuck Schumer como su líder en el Senado de Estados Unidos y, por extensión, jefe 'de facto' de una formación ahora mismo en proceso de transformación después de su gran victoria en las legislativas del pasado 3…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+"u": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-01T17:10:56Z",
+"r": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Trump recalca que busca un resolución \"a largo plazo\" de la guerra con Irán",
+"u": "https://www.europapress.es/internacional/noticia-trump-recalca-busca-resolucion-largo-plazo-guerra-iran-20261201180410.html",
+"m": "Europa Press",
+"f": "2026-12-01T17:04:10Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha recalcado este martes que busca una resolución \"a largo plazo\" de la guerra con Irán, insistiendo en que tiene en la mano poner fin a la crisis pero espera un final duradero.",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Un informe de la ONU concluye que Israel cometió crímenes de guerra en Líbano",
+"u": "https://elpais.com/internacional/2026-12-01/un-informe-de-la-onu-concluye-que-israel-cometio-crimenes-de-guerra-en-libano.html",
+"m": "El País",
+"f": "2026-12-01T16:55:47Z",
+"r": "La investigación denuncia el asesinato de civiles, la expulsión de residentes y la destrucción de municipios libaneses, que el ejército israelí continua incluso después de la tregua",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Más de un centenar de migrantes muertos al naufragar en la costa de Mauritania cuando se dirigían a Canarias",
+"u": "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html",
+"m": "Europa Press",
+"f": "2026-12-01T16:47:48Z",
+"r": "Más de un centenar de migrantes han muerto ahogados al naufragar frente a la costa de Mauritania la barcaza en la que navegaban con destino a Canarias, en una de las peores tragedias migratorias en lo que va de año.",
+"a": [],
+"l": []
+},
+{
+"t": "Presidentes de Alemania y Chequia piden incluir la ayuda a Kiev en el presupuesto de la Unión Europea",
+"u": "https://www.dw.com/es/presidentes-de-alemania-y-chequia-piden-incluir-la-ayuda-a-kiev-en-el-presupuesto-de-la-unión-europea/a-80110048?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T16:40:00Z",
+"r": "La guerra en Ucrania es un tema central durante la visita a Praga de Frank-Walter Steinmeier, que pidió apoyar al país con municiones. Los países bálticos mientras tanto se comprometieron a impulsar el proceso de adhesió",
+"a": [
+"ue",
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+"u": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-01T16:35:23Z",
+"r": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Eisenkot alcanza un acuerdo con la coalición de Bennett y Lapid en las negociaciones para formar Ejecutivo en Israel",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-alcanza-acuerdo-coalicion-bennett-lapid-negociaciones-formar-ejecutivo-israel-20261201170902.html",
+"m": "Europa Press",
+"f": "2026-12-01T16:09:02Z",
+"r": "El partido centrista Yashar, Gadi Eisenkot, ha anunciado este martes que ha alcanzado un acuerdo con los dirigentes de la coalición B'Yachad, Naftali Bennett y Yair Lapid, en el marco de las negociaciones para la formación \"cuanto antes\" del próximo Ejecutivo…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "La ONU acusa a Israel de crímenes de guerra en Líbano; colonos atacan iglesias cristianas palestinas",
+"u": "https://www.france24.com/es/video/20261201-la-onu-acusa-a-israel-de-cr%C3%ADmenes-de-guerra-en-l%C3%ADbano-colonos-atacan-iglesias-cristianas-palestinas",
+"m": "France 24",
+"f": "2026-12-01T16:02:20Z",
+"r": "La Oficina de Derechos Humanos de las Naciones Unidas acusó este martes 1 de diciembre a Israel de haber cometido presuntos crímenes de guerra y de lesa humanidad en Líbano, y exigió investigaciones y medidas internacionales para poner fin a la \"impunidad\".…",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Informe desde Beijing: Kim Jong-Un es recibido en China para su primera visita de Estado",
+"u": "https://www.france24.com/es/video/20261201-informe-desde-beijing-kim-jong-un-es-recibido-en-china-para-su-primera-visita-de-estado",
+"m": "France 24",
+"f": "2026-12-01T15:59:40Z",
+"r": "Kim Jong-un llegó este martes en su tren blindado a Beijing, a primera hora de la tarde, para su segundo encuentro con el presidente chino en lo que va de 2026. Fue recibido por China con todo el protocolo para una visita de Estado, la primera de un…",
+"a": [
+"china",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Colonos israelíes queman y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
+"u": "https://www.france24.com/es/medio-oriente/20261201-colonos-israel%C3%ADes-queman-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania",
+"m": "France 24",
+"f": "2026-12-01T15:17:13Z",
+"r": "El último episodio de violencia por parte de colonos israelíes en territorio palestino dejó este martes dos iglesias vandalizadas en Taybeh y Aboud, mientras que el Monasterio de Faran fue pintado con grafitis, según reportes de las autoridades eclesiásticas…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "India e Israel: la alianza militar que une a Modi y Netanyahu",
+"u": "https://www.france24.com/es/programas/historia/20261201-india-e-israel-la-alianza-militar-que-une-a-modi-y-netanyahu",
+"m": "France 24",
+"f": "2026-12-01T14:40:50Z",
+"r": "Narendra Modi ha sido de los pocos líderes globales en visitar Israel en los últimos años (fue el primer jefe de Gobierno indio en hacerlo, en 2017) y ha basado una parte importante de su política exterior en una fuerte alianza militar con Israel, hasta…",
+"a": [
+"india",
+"israel"
+],
+"l": []
+},
+{
+"t": "El Supremo se pregunta si es legal prohibir el AR-15, fusil empleado en las mayores matanzas de Estados Unidos",
+"u": "https://elpais.com/us/2026-12-01/el-supremo-se-pregunta-si-es-legal-prohibir-el-ar-15-fusil-empleado-en-las-mayores-matanzas-de-estados-unidos.html",
+"m": "El País",
+"f": "2026-12-01T14:15:00Z",
+"r": "El alto tribunal se dispone a escuchar los argumentos en un caso que pretende tumbar la restricción vigente en 11 Estados de ese arma extraordinariamente mortífera",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "ONU pide a Israel investigar a su Ejército por posibles crímenes de guerra en Líbano",
+"u": "https://www.dw.com/es/onu-pide-a-israel-investigar-a-su-ejército-por-posibles-crímenes-de-guerra-en-líbano/a-80107335?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T14:05:00Z",
+"r": "El Gobierno de Israel debe investigar a sus fuerzas armadas por los crímenes de guerra y posiblemente de lesa humanidad cometidos este año en Líbano, señaló el jefe de derechos humanos de Naciones Unidas, Volker Türk.",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Xi Jinping recibe por vez primera en Pekín en visita de Estado al líder norcoreano Kim Jong Un",
+"u": "https://www.europapress.es/internacional/noticia-xi-jinping-recibe-vez-primera-pekin-visita-estado-lider-norcoreano-kim-jong-20261201150417.html",
+"m": "Europa Press",
+"f": "2026-12-01T14:04:17Z",
+"r": "Los dos líderes conmemoran un nuevo episodio de una \"relación inquebrantable\", 65 años después de su \"tratado de amistad\" bilateral",
+"a": [
+"china",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Los opositores Eisenkot y Bennett alcanzan un acuerdo de coalición para desplazar a Netanyahu",
+"u": "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
+"m": "France 24",
+"f": "2026-12-01T14:00:42Z",
+"r": "",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Los opositores Eisenkot, Bennett y Lapid alcanzan un acuerdo de coalición para desplazar a Netanyahu",
+"u": "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
+"m": "France 24",
+"f": "2026-12-01T13:53:01Z",
+"r": "El exjefe del Estado Mayor Gadi Eisenkot alcanzó un acuerdo con el partido del ex primer ministro Naftali Bennett, que se suma a otros pactos con fuerzas de derecha e izquierda. El bloque reúne 48 de los 120 escaños del Parlamento y busca apoyos para formar…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Xi Jinping recibe a Kim Jong-un en Pekín, en la primera visita de Estado de un líder de Corea del Norte en 44 años",
+"u": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
+"m": "El País",
+"f": "2026-12-01T13:43:35Z",
+"r": "La visita oficial del mandatario norcoreano llega en pleno acercamiento entre Pekín y Pyongyang, tras varios años de estrecha sintonía con Moscú",
+"a": [
+"china",
+"rusia",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
+"u": "https://www.bbc.com/mundo/articles/cke8967ddjdeo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-01T13:39:25Z",
+"r": "La exmandataria sostiene en una entrevista que el veto gubernamental al ingreso al país de una relatora de la ONU es parte de una actitud “de intolerancia y de un tratamiento soez hacia las personas”.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Israel confirma operaciones durante los últimos días en cuatro \"asentamientos ilegales\" en Cisjordania",
+"u": "https://www.europapress.es/internacional/noticia-israel-confirma-operaciones-ultimos-dias-cuatro-asentamientos-ilegales-cisjordania-20261201141920.html",
+"m": "Europa Press",
+"f": "2026-12-01T13:19:20Z",
+"r": "El Ejército de Israel ha anunciado este martes operaciones durante los últimos días contra \"asentamientos ilegales\" en Cisjordania, incluida la \"evacuación\" y la confiscación de vehículos y materiales de construcción en cuatro de ellos, en el marco del…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Macron pide a Trump que no interfiera en las presidenciales de Francia",
+"u": "https://www.france24.com/es/francia/20261201-macron-pide-a-trump-que-no-interfiera-en-las-presidenciales-de-francia",
+"m": "France 24",
+"f": "2026-12-01T12:32:11Z",
+"r": "El presidente francés, Emmanuel Macron, pidió este lunes a su homólogo estadounidense, Donald Trump, que no intervenga en las elecciones presidenciales de Francia, en las que la dirigente de extrema derecha Marine Le Pen figura como favorita.",
+"a": [
+"eeuu",
+"francia"
+],
+"l": []
+},
+{
+"t": "Un informe de la ONU apunta a crímenes de guerra y contra la humanidad de Israel en la guerra en Líbano",
+"u": "https://www.europapress.es/internacional/noticia-informe-onu-apunta-crimenes-guerra-contra-humanidad-israel-guerra-libano-20261201131849.html",
+"m": "Europa Press",
+"f": "2026-12-01T12:18:49Z",
+"r": "Un informe de Derechos Humanos de Naciones Unidas ha señalado este martes que hay \"motivos razonables\" para señalar que Israel cometió crímenes de guerra y que su conducta podría haber constituido determinados crímenes contra la humanidad durante el conflicto…",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Xi Jinping recibe a Kim Jong-un en la primera visita de Estado de un líder norcoreano a China desde 1982",
+"u": "https://www.dw.com/es/xi-jinping-recibe-a-kim-jong-un-en-la-primera-visita-de-estado-de-un-líder-norcoreano-a-china-desde-1982/a-80105762?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T11:23:00Z",
+"r": "El presidente chino, Xi Jinping, recibió en Pekín al líder norcoreano Kim Jong-un, en su primera visita de Estado a China, tras la cumbre trilateral Xi-Trump-Putin.",
+"a": [
+"eeuu",
+"china",
+"rusia",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Un grupo de colonos israelíes incendia una iglesia en un pueblo palestino cristiano de Cisjordania",
+"u": "https://elpais.com/internacional/2026-12-01/un-grupo-de-colonos-israelies-incendia-una-iglesia-en-un-pueblo-palestino-cristiano-de-cisjordania.html",
+"m": "El País",
+"f": "2026-12-01T10:33:12Z",
+"r": "Los radicales intentan quemar otro templo en una localidad distinta y dejan pintadas en hebreo con frases como “Guerra religiosa” y “Cristianos, fuera de nuestro país”",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Informe de la ONU señala posibles crímenes de lesa humanidad de Israel en el Líbano y pide rendición de cuentas",
+"u": "https://www.france24.com/es/medio-oriente/20261201-informe-de-la-onu-se%C3%B1ala-posibles-cr%C3%ADmenes-de-lesa-humanidad-de-israel-en-el-l%C3%ADbano-y-pide-rendici%C3%B3n-de-cuentas",
+"m": "France 24",
+"f": "2026-12-01T10:28:01Z",
+"r": "",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Colonos israelíes incendian y vandalizan dos iglesias y un monasterio en nuevos ataques en Cisjordania",
+"u": "https://www.europapress.es/internacional/noticia-colonos-israelies-incendian-vandalizan-dos-iglesias-nuevos-ataques-cisjordania-20261201110647.html",
+"m": "Europa Press",
+"f": "2026-12-01T10:06:47Z",
+"r": "Dos iglesias y un monasterio ubicados en Cisjordania han sido incendiados y vandalizados por colonos israelíes, en una nueva madrugada de ataques en el marco del repunte de las incursiones y las agresiones contra palestinos, unos incidentes ya condenados por…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "El alma de Lisboa agoniza por la especulación inmobiliaria y la crisis de la vivienda en Portugal",
+"u": "https://elpais.com/internacional/2026-12-01/el-alma-de-lisboa-agoniza-por-la-especulacion-inmobiliaria-y-la-crisis-de-la-vivienda-en-portugal.html",
+"m": "El País",
+"f": "2026-12-01T10:00:34Z",
+"r": "Barrios de la capital como el de Alfama se vacían de su población para dejar paso al turismo, mientras las casas se convierten en un lujo a menudo inaccesible",
+"a": [],
+"l": []
+},
+{
+"t": "Al menos cinco muertos y 62 heridos en ataques masivos rusos contra Kiev que obligan a cerrar puentes",
+"u": "https://www.europapress.es/internacional/noticia-kiev-cierra-trafico-puentes-otras-vias-ataques-masivos-rusos-infraestructuras-20261201105030.html",
+"m": "Europa Press",
+"f": "2026-12-01T09:50:30Z",
+"r": "Al menos cinco personas han muerto y 62 más han resultado heridas en nuevos ataques del Ejército ruso contra la capital de Ucrania, Kiev, que han obligado al cierre del tráfico en puentes y otras vías, bombardeos que se han producido también en otras regiones…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Venezuela: Machado promete un “entorno más atractivo” para la inversión en su programa de gobierno",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261130-venezuela-machado-promete-un-entorno-m%C3%A1s-atractivo-para-la-inversi%C3%B3n-en-su-programa-de-gobierno",
+"m": "France 24",
+"f": "2026-11-30T23:54:50Z",
+"r": "Ante la perspectiva de nuevas elecciones presidenciales en 2027, la líder de la oposición presentó su plan denominado ‘Venezuela Tierra de Gracia’, con el que prevé un estímulo a la inversión de “manera transparente”. La agenda incluye un refuerzo de la…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "La costarricense Grynspan lidera la décima votación para dirigir la ONU, pero se enfrenta al ascenso de la emiratí Nusseibeh",
+"u": "https://elpais.com/internacional/2026-11-30/la-costarricense-grynspan-lidera-la-decima-votacion-para-dirigir-la-onu-pero-se-enfrenta-al-ascenso-de-la-emirati-nusseibeh.html",
+"m": "El País",
+"f": "2026-11-30T22:01:00Z",
+"r": "EE UU abre la puerta a que no se logre un candidato de consenso antes de que el 1 de enero venza el mandato de Guterres",
+"a": [
+"eeuu",
+"onu"
+],
+"l": []
+},
+{
+"t": "María Corina Machado: “Nuestra obligación es recuperar el tiempo perdido”",
+"u": "https://elpais.com/america/2026-11-30/maria-corina-machado-nuestra-obligacion-es-recuperar-el-tiempo-perdido.html",
+"m": "El País",
+"f": "2026-11-30T16:37:30Z",
+"r": "La líder opositora presenta un plan de Gobierno que promete una “transformación integral” y asegura que Venezuela cambió “para siempre” y “para bien”",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Un juez suspende la ejecución por fusilamiento del autor de la matanza de Fort Hood",
+"u": "https://elpais.com/us/2026-11-30/un-juez-pausa-la-ejecucion-por-fusilamiento-del-autor-de-la-matanza-de-fort-hood.html",
+"m": "El País",
+"f": "2026-11-30T16:29:05Z",
+"r": "El expsiquiatra militar Nidal Malik Hasan defendió ante un magistrado en Kansas que la sentencia, prevista para este jueves, violaba sus derechos constitucionales",
+"a": [],
+"l": []
+},
+{
+"t": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi",
+"u": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+"m": "El País",
+"f": "2026-11-30T14:14:14Z",
+"r": "El expresidente francés ya había sido sentenciado en septiembre de 2025. El juez deja en suspenso la entrada en prisión hasta que se resuelva el último recurso presentado por el exmandatario",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "El antiguo carcelero de Lula publica sus confidencias en prisión y desata una polémica",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261129-el-antiguo-carcelero-de-lula-publica-sus-confidencias-en-prisi%C3%B3n-y-desata-una-pol%C3%A9mica",
+"m": "France 24",
+"f": "2026-11-29T15:36:06Z",
+"r": "Un agente de la Policía Federal que estuvo a cargo de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones privadas, críticas a jueces y episodios de la vida íntima de Lula. La publicación…",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
+"u": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-29T11:03:53Z",
+"r": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El peligro para la democracia no es una exageración",
+"u": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html",
+"m": "El País",
+"f": "2026-11-29T04:40:00Z",
+"r": "La toxicidad de Trump tras las elecciones en EE UU se mantiene intacta. Ahora estará bajo control parlamentario, pero podrá recurrir al veto presidencial, que promete utilizar a discreción",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
+"m": "France 24",
+"f": "2026-11-28T12:54:36Z",
+"r": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\".…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "La escritora Ximena Santaolalla acusa a su padrastro de abusar de ella durante nueve años",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-la-escritora-ximena-santaolalla-acusa-a-su-padrastro-de-abusar-de-ella-durante-nueve-a%C3%B1os",
+"m": "France 24",
+"f": "2026-11-28T01:52:42Z",
+"r": "La autora mexicana Ximena Santaolalla afirma que su padrastro, Francisco Aguirre Gómez, la agredió sexualmente a diario entre los 5 y los 14 años. El empresario, que dejó la presidencia del conglomerado mediático Grupo Radio Centro la semana pasada, no se ha…",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "Códice Azcatitlán vuelve a México tras 186 años en París",
+"u": "https://www.france24.com/es/programas/escala-en-par%C3%ADs/20261127-c%C3%B3dice-azcatitl%C3%A1n-vuelve-a-m%C3%A9xico-tras-186-a%C3%B1os-en-par%C3%ADs",
+"m": "France 24",
+"f": "2026-11-27T15:20:26Z",
+"r": "Tras 186 años en París, el Códice Azcatitlán vuelve temporalmente a México. Francia y México celebran el bicentenario de sus relaciones diplomáticas con el préstamo de este manuscrito, uno de los grandes testimonios de la historia mexica. El gesto abre una…",
+"a": [
+"francia",
+"mexico"
+],
+"l": []
+},
+{
+"t": "Crisis migratoria en Honduras: el doble impacto de las deportaciones desde EE. UU.",
+"u": "https://www.france24.com/es/programas/enlace/20261127-crisis-migratoria-en-honduras-el-doble-impacto-de-las-deportaciones-desde-ee-uu",
+"m": "France 24",
+"f": "2026-11-27T15:13:04Z",
+"r": "Tras el fin del Estatus de Protección Temporal (TPS) en Estados Unidos, más de 55.000 hondureños quedaron sin amparo migratorio y cerca de 39.000 ya han sido deportados este año. Mientras las familias pierden su principal sustento, analistas advierten que la…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Carlos Alzugaray, exdiplomático cubano: “Después de que se muera Raúl, Díaz-Canel no aguantará más”",
+"u": "https://elpais.com/us/2026-11-27/carlos-alzugaray-exdiplomatico-cubano-despues-de-que-se-muera-raul-diaz-canel-no-aguantara-mas.html",
+"m": "El País",
+"f": "2026-11-27T09:30:00Z",
+"r": "El embajador retirado reflexiona sobre la relación de poder entre Cuba y Estados Unidos y anticipa una reforma política cuando fallezca el menor de los Castro",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Los desesperados mensajes de mujeres que están en el corredor de la muerte en Irán por participar en protestas contra el gobierno",
+"u": "https://www.bbc.com/mundo/articles/cj62p7wv9qnxo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-26T22:58:00Z",
+"r": "Según organizaciones de derechos humanos y la propia ONU, las mujeres disidentes están siendo condenadas a muerte en unos números sin precedentes en las últimas décadas.",
+"a": [
+"iran",
+"onu"
+],
+"l": []
+}
+]
+}
