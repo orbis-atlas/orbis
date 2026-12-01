@@ -1,5 +1,5 @@
 {
-"act": "2026-12-01T21:14:48Z",
+"act": "2026-12-01T23:25:24Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,85 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Estonia cierra su frontera con Rusia por seis meses y profundiza el aislamiento de Moscú",
+"u": "https://www.france24.com/es/video/20261201-estonia-cierra-su-frontera-con-rusia-por-seis-meses-y-profundiza-el-aislamiento-de-mosc%C3%BA",
+"m": "France 24",
+"f": "2026-12-01T22:39:34Z",
+"r": "Estonia cerró este martes durante seis meses sus pasos fronterizos terrestres con Rusia, una medida que reduce aún más las vías de comunicación entre Moscú y la Unión Europea. El último día de funcionamiento, el lunes, poco más de mil personas cruzaron los…",
+"a": [
+"rusia",
+"ue"
+],
+"l": []
+},
+{
+"t": "Directo Latam y el desplazamiento de zapatistas para reunirse con familiares de desaparecidos",
+"u": "https://www.france24.com/es/video/20261201-directo-latam-y-el-desplazamiento-de-zapatistas-para-reunirse-con-familiares-de-desaparecidos",
+"m": "France 24",
+"f": "2026-12-01T22:32:49Z",
+"r": "Cientos de militantes del Ejército Zapatista de Liberación Nacional (EZLN) se dirigen a Ciudad de México para reunirse con algunos de los familiares de los más de 130.000 desaparecidos, una crisis que tiene azotado a todo el país. Los zapatistas fueron…",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "¿Qué hay detrás del caso David Corrêa, el futbolista del Vasco da Gama investigado por una ejecución del narco?",
+"u": "https://www.france24.com/es/deportes/20261201-qu%C3%A9-hay-detr%C3%A1s-del-caso-david-corr%C3%AAa-el-futbolista-del-vasco-da-gama-investigado-por-una-ejecuci%C3%B3n-del-narco",
+"m": "France 24",
+"f": "2026-12-01T22:32:47Z",
+"r": "El futbolista David Corrêa, conocido como DVD, fue detenido la semana pasada en Río de Janeiro. Su nombre aparece en audios divulgados por la Policía que lo vinculan con un asesinato ocurrido en plena disputa entre el PCC y el Comando Vermelho, las dos…",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "Directo París y el acercamiento del partido de los Ecologistas a Mélenchon",
+"u": "https://www.france24.com/es/video/20261201-directo-par%C3%ADs-y-el-acercamiento-del-partido-de-los-ecologistas-a-m%C3%A9lenchon",
+"m": "France 24",
+"f": "2026-12-01T22:28:32Z",
+"r": "La lideresa de los Ecologistas, Marine Tondelier, anunció que retira su candidatura presidencial y se acerca a la Francia Insumisa de Jean-Luc Mélenchon, el candidato más fuerte de la izquierda francesa. Tondelier llegó a un acuerdo con el partido tras días…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "¿Por qué Jensen Huang debe comparecer ante el Congreso de EE. UU. por su relación extramarital?",
+"u": "https://www.france24.com/es/video/20261201-por-qu%C3%A9-jensen-huang-debe-comparecer-ante-el-congreso-de-ee-uu-por-su-relaci%C3%B3n-extramarital",
+"m": "France 24",
+"f": "2026-12-01T22:20:48Z",
+"r": "El director ejecutivo de Nvidia, Jensen Huang, acude este 1 de diciembre al Capitolio para responder ante legisladores estadounidenses por el escándalo de relaciones sexuales y presunto espionaje vinculado con China, que ha sacudido los mercados mundiales y…",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "El posible gobierno PP-Vox en España y la relación con América Latina",
+"u": "https://www.dw.com/es/el-posible-gobierno-pp-vox-en-españa-y-la-relación-con-américa-latina/a-80111593?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T21:09:00Z",
+"r": "La posible llegada de un gobierno de PP y Vox en España abre interrogantes sobre el futuro de la cooperación, la diplomacia y las relaciones con América Latina.",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Vox pisa fuerte: qué puede cambiar para los inmigrantes latinoamericanos en España",
+"u": "https://www.dw.com/es/vox-pisa-fuerte-qué-puede-cambiar-para-los-inmigrantes-latinoamericanos-en-españa/a-80101180?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-01T21:06:00Z",
+"r": "Tras el avance de Vox en las elecciones del 29N, la política hacia los inmigrantes latinoamericanos podría endurecerse. Expertos analizan la situación.",
+"a": [
+"espana"
+],
+"l": []
+},
 {
 "t": "Cuarta presidencia de Lula da Silva: ¿qué hará con la seguridad de Brasil?",
 "u": "https://www.france24.com/es/programas/en-contexto/20261201-cuarta-presidencia-de-lula-da-silva-qu%C3%A9-har%C3%A1-con-la-seguridad-de-brasil",
@@ -96,7 +175,8 @@
 "f": "2026-12-01T19:17:32Z",
 "r": "La jurista quiere contribuir a que el organismo tenga una sola voz para fortalecerse en medio de las sanciones que le han sido impuestas por EE UU, junto a sus jueces y fiscales",
 "a": [
-"eeuu"
+"eeuu",
+"espana"
 ],
 "l": []
 },
@@ -286,31 +366,6 @@
 ]
 },
 {
-"t": "Colonos israelíes queman y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
-"u": "https://www.france24.com/es/medio-oriente/20261201-colonos-israel%C3%ADes-queman-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania",
-"m": "France 24",
-"f": "2026-12-01T15:17:13Z",
-"r": "El último episodio de violencia por parte de colonos israelíes en territorio palestino dejó este martes dos iglesias vandalizadas en Taybeh y Aboud, mientras que el Monasterio de Faran fue pintado con grafitis, según reportes de las autoridades eclesiásticas…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "India e Israel: la alianza militar que une a Modi y Netanyahu",
-"u": "https://www.france24.com/es/programas/historia/20261201-india-e-israel-la-alianza-militar-que-une-a-modi-y-netanyahu",
-"m": "France 24",
-"f": "2026-12-01T14:40:50Z",
-"r": "Narendra Modi ha sido de los pocos líderes globales en visitar Israel en los últimos años (fue el primer jefe de Gobierno indio en hacerlo, en 2017) y ha basado una parte importante de su política exterior en una fuerte alianza militar con Israel, hasta…",
-"a": [
-"india",
-"israel"
-],
-"l": []
-},
-{
 "t": "El Supremo se pregunta si es legal prohibir el AR-15, fusil empleado en las mayores matanzas de Estados Unidos",
 "u": "https://elpais.com/us/2026-12-01/el-supremo-se-pregunta-si-es-legal-prohibir-el-ar-15-fusil-empleado-en-las-mayores-matanzas-de-estados-unidos.html",
 "m": "El País",
@@ -346,28 +401,6 @@
 "l": []
 },
 {
-"t": "Los opositores Eisenkot y Bennett alcanzan un acuerdo de coalición para desplazar a Netanyahu",
-"u": "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
-"m": "France 24",
-"f": "2026-12-01T14:00:42Z",
-"r": "",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Los opositores Eisenkot, Bennett y Lapid alcanzan un acuerdo de coalición para desplazar a Netanyahu",
-"u": "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
-"m": "France 24",
-"f": "2026-12-01T13:53:01Z",
-"r": "El exjefe del Estado Mayor Gadi Eisenkot alcanzó un acuerdo con el partido del ex primer ministro Naftali Bennett, que se suma a otros pactos con fuerzas de derecha e izquierda. El bloque reúne 48 de los 120 escaños del Parlamento y busca apoyos para formar…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Xi Jinping recibe a Kim Jong-un en Pekín, en la primera visita de Estado de un líder de Corea del Norte en 44 años",
 "u": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
 "m": "El País",
@@ -389,6 +422,17 @@
 "a": [
 "costa_rica",
 "onu"
+],
+"l": []
+},
+{
+"t": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
+"u": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-01T12:52:35Z",
+"r": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
+"a": [
+"espana"
 ],
 "l": []
 },
@@ -495,6 +539,17 @@
 "l": []
 },
 {
+"t": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
+"u": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T22:27:06Z",
+"r": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura.",
+"a": [
+"espana"
+],
+"l": []
+},
+{
 "t": "La costarricense Grynspan lidera la décima votación para dirigir la ONU, pero se enfrenta al ascenso de la emiratí Nusseibeh",
 "u": "https://elpais.com/internacional/2026-11-30/la-costarricense-grynspan-lidera-la-decima-votacion-para-dirigir-la-onu-pero-se-enfrenta-al-ascenso-de-la-emirati-nusseibeh.html",
 "m": "El País",
@@ -503,6 +558,7 @@
 "a": [
 "eeuu",
 "costa_rica",
+"emiratos",
 "onu"
 ],
 "l": []
@@ -515,6 +571,17 @@
 "r": "La líder opositora presenta un plan de Gobierno que promete una “transformación integral” y asegura que Venezuela cambió “para siempre” y “para bien”",
 "a": [
 "venezuela"
+],
+"l": []
+},
+{
+"t": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
+"u": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T16:35:04Z",
+"r": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios.",
+"a": [
+"espana"
 ],
 "l": []
 },
@@ -534,7 +601,52 @@
 "f": "2026-11-30T14:14:14Z",
 "r": "El expresidente francés ya había sido sentenciado en septiembre de 2025. El juez deja en suspenso la entrada en prisión hasta que se resuelva el último recurso presentado por el exmandatario",
 "a": [
-"francia"
+"francia",
+"libia"
+],
+"l": []
+},
+{
+"t": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+"u": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T13:23:41Z",
+"r": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos.",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+"u": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T10:39:12Z",
+"r": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
+"u": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T01:22:40Z",
+"r": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+"u": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-11-30T00:13:52Z",
+"r": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
+"a": [
+"espana"
 ],
 "l": []
 },
@@ -627,7 +739,8 @@
 "r": "Tras el fin del Estatus de Protección Temporal (TPS) en Estados Unidos, más de 55.000 hondureños quedaron sin amparo migratorio y cerca de 39.000 ya han sido deportados este año. Mientras las familias pierden su principal sustento, analistas advierten que la…",
 "a": [
 "eeuu",
-"honduras"
+"honduras",
+"kenia"
 ],
 "l": []
 },
@@ -640,29 +753,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Los desesperados mensajes de mujeres que están en el corredor de la muerte en Irán por participar en protestas contra el gobierno",
-"u": "https://www.bbc.com/mundo/articles/cj62p7wv9qnxo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-11-26T22:58:00Z",
-"r": "Según organizaciones de derechos humanos y la propia ONU, las mujeres disidentes están siendo condenadas a muerte en unos números sin precedentes en las últimas décadas.",
-"a": [
-"iran",
-"onu"
-],
-"l": []
-},
-{
-"t": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261126-ecuador-vota-en-unas-elecciones-locales-que-medir%C3%A1n-la-fuerza-de-noboa-frente-a-un-corre%C3%ADsmo-sin-partido",
-"m": "France 24",
-"f": "2026-11-26T22:10:50Z",
-"r": "Más de 13,8 millones de ecuatorianos están llamados a las urnas el domingo 29 de noviembre para elegir alcaldes, prefectos y concejales. Las elecciones, adelantadas por el Consejo Nacional Electoral, serán un termómetro para el presidente Daniel Noboa, cuyo…",
-"a": [
-"ecuador"
 ],
 "l": []
 }

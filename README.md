@@ -7,6 +7,7 @@ En línea: **https://orbis-atlas.github.io/orbis/** (se puede instalar como app)
 ## Qué incluye
 
 - **Mapa** (proyección de Miller) con 78 Estados (entre ellos todos los de América Latina), cuyo círculo crece con el PIB y cuyo color indica el bloque, y 50 lugares en cinco capas: puntos calientes (laten), pasos marítimos, recursos críticos, bases y puertos, y tratados históricos. Al tocar una potencia aparecen sus alianzas, asociaciones, dependencias y rivalidades.
+- **Países coloreados**: cada Estado del atlas se pinta con su silueta real según el bloque, el PIB, la población, el gasto militar (total o en % del PIB), el poder militar, las ojivas nucleares o cuánto sale en las noticias (selector «Colorear» en la barra inferior). Se puede tocar el país entero para abrir su ficha.
 - **Red de relaciones**: los 36 actores (Estados y organizaciones como OTAN, BRICS, OCS, ASEAN o AUKUS) en un grafo de fuerzas con unos 100 vínculos de cinco tipos, que se activan y desactivan desde la leyenda.
 - **Cronología**: 44 hitos de Tordesillas (1494) a 2025, en cinco eras, con el mapa sincronizado.
 - **Fichas** con intereses, fortalezas, vulnerabilidades, indicadores (población, PIB, gasto militar, ojivas), vínculos, lugares y cronología, más el resumen **en vivo** de Wikipedia y un enlace a las noticias del día. Cada ficha se puede **escuchar** en voz alta (botón ESCUCHAR o tecla `L`), con la voz en español del propio navegador.
@@ -47,6 +48,7 @@ y abrir http://localhost:8792/
 | `data/eventos.json` | Cronología y eras |
 | `data/teorias.json` | Pensadores, escuelas y glosario |
 | `data/noticias.json` | Últimas noticias (lo genera `tools/noticias.py`) |
+| `data/paises.json` | Siluetas de 177 países (Natural Earth 1:110m, dominio público) |
 | `data/world.json` | Costas, lagos y fronteras |
 | `tools/noticias.py` | Reúne y etiqueta las noticias (solo biblioteca estándar de Python) |
 

@@ -9,14 +9,15 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
 /* ───────────── datos ───────────── */
-let W0, AC, LU, VI, EV, TE;
+let W0, AC, LU, VI, EV, TE, PA;
+const ISOA = {};
 const A = {}, L = {}, P = {};
 let V = [];
 
 async function cargar(){
   const f = n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  [W0, AC, LU, VI, EV, TE] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias"].map(f));
-  AC.a.forEach(a => A[a.id] = a);
+  [W0, AC, LU, VI, EV, TE, PA] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises"].map(f));
+  AC.a.forEach(a => { A[a.id] = a; if (a.iso) ISOA[a.iso] = a.id; });
   LU.l.forEach(l => L[l.id] = l);
   TE.p.forEach(p => P[p.id] = p);
   V = VI.v.map(([a, b, t, d]) => ({a, b, t, d})).filter(v => A[v.a] && A[v.b]);
@@ -31,11 +32,19 @@ const cv = $("#stage"), ctx = cv.getContext("2d");
 let Wd = 0, Ht = 0, DPR = 1;
 const cam = {x: 20, y: my(22), s: 3};
 const camRed = {x: 0, y: 0, s: 1};
-let landP, lakeP, bordP, gratP;
+let landP, lakeP, bordP, gratP, PAISES = [];
 
 function construirMapa(){
   const pth = (polys, close) => { const p = new Path2D(); for (const poly of polys){ poly.forEach(([lo, la], i) => i ? p.lineTo(mx(lo), my(la)) : p.moveTo(mx(lo), my(la))); if (close) p.closePath(); } return p; };
   landP = pth(W0.land, true); lakeP = pth(W0.lakes, true); bordP = pth(W0.borders, false);
+  PAISES = PA.c.map(c => {
+    const path = new Path2D(); let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    for (const r of c.p){
+      r.forEach(([lo, la], i) => { const x = mx(lo), y = my(la); i ? path.lineTo(x, y) : path.moveTo(x, y); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
+      path.closePath();
+    }
+    return {iso: c.iso, n: c.n, path, bb: [x0, y0, x1, y1], a: ISOA[c.iso] || null};
+  });
   gratP = new Path2D();
   for (let lo = -180; lo <= 180; lo += 30){ gratP.moveTo(lo, my(84)); gratP.lineTo(lo, my(-84)); }
   for (let la = -60; la <= 80; la += 20){ gratP.moveTo(-180, my(la)); gratP.lineTo(180, my(la)); }
@@ -64,6 +73,46 @@ const S = {
   hits: [], t0: performance.now(), ev: null
 };
 
+/* ───────────── países coloreados ───────────── */
+const poderMil = a => { const m = a.mil; if (!m) return null; const v = (m.act + m.tan * .25 + m.cmb + m.hel * .5 + m.sup * 12 + m.sub * 10 + m.pa * 80) * m.cal ** 1.5; return v > 0 ? v : null; };
+const CORO = {
+  bloque: {n: "Bloque"},
+  pib: {n: "PIB", v: a => a.ind.pib, log: true, u: " mm $"},
+  gm: {n: "Gasto militar", v: a => a.ind.gm, log: true, u: " mm $"},
+  pgm: {n: "Gasto militar / PIB", v: a => a.ind.gm && a.ind.pib ? a.ind.gm / a.ind.pib * 100 : null, log: true, u: " % del PIB", d: 1},
+  pob: {n: "Población", v: a => a.ind.pob, log: true, u: " M"},
+  mil: {n: "Poder militar", v: poderMil, log: true, u: " (índice)"},
+  nuc: {n: "Ojivas nucleares", v: a => a.ind.nuc || null, log: true, u: ""},
+  noticias: {n: "En las noticias", v: a => NTC["a" + a.id] || null, log: true, u: " noticias (48 h)"},
+  no: {n: "Sin color"}
+};
+S.coro = CORO[localStorage.getItem("orbis.coro")] ? localStorage.getItem("orbis.coro") : "bloque";
+let coroRango = null;
+function rangoCoro(){
+  const m = CORO[S.coro]; coroRango = null; if (!m.v) return;
+  const vs = AC.a.filter(a => a.t === "e").map(a => m.v(a)).filter(v => v > 0);
+  if (!vs.length) return;
+  const f = m.log ? Math.log : x => x;
+  coroRango = [f(Math.min(...vs)), f(Math.max(...vs))];
+}
+function colorPais(id){
+  const a = A[id], m = CORO[S.coro]; if (!a || S.coro === "no") return null;
+  if (S.coro === "bloque") return AC.bloques[a.b].c + "2e";
+  const v = m.v(a); if (!(v > 0) || !coroRango) return null;
+  const [lo, hi] = coroRango, t = hi > lo ? ((m.log ? Math.log(v) : v) - lo) / (hi - lo) : 1;
+  return `rgba(140,200,230,${(.07 + Math.max(0, Math.min(1, t)) * .55).toFixed(3)})`;
+}
+function paisEn(wx, wy){
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  let r = null;
+  for (const p of PAISES){ const [x0, y0, x1, y1] = p.bb; if (wx < x0 || wx > x1 || wy < y0 || wy > y1) continue; if (ctx.isPointInPath(p.path, wx, wy)){ r = p; break; } }
+  ctx.restore(); return r;
+}
+function valorCoro(a){
+  const m = CORO[S.coro]; if (!m.v) return "";
+  const v = m.v(a); return v > 0 ? `${m.n}: ${fmt(v, m.d || 0)}${m.u}` : `${m.n}: sin datos`;
+}
+
 /* ───────────── dibujo ───────────── */
 let pendiente = false;
 function pedir(){ if (!pendiente){ pendiente = true; requestAnimationFrame(dibujar); } }
@@ -85,9 +134,14 @@ function dibujarMapa(t){
   ctx.lineWidth = 1 / c.s;
   ctx.strokeStyle = "rgba(140,200,230,.05)"; ctx.stroke(gratP);
   ctx.fillStyle = "#0c141b"; ctx.fill(landP, "evenodd");
+  for (const p of PAISES){ if (!p.a) continue; const col = colorPais(p.a); if (col){ ctx.fillStyle = col; ctx.fill(p.path); } }
   ctx.strokeStyle = "rgba(140,200,230,.26)"; ctx.stroke(landP);
   ctx.fillStyle = "#060a0e"; ctx.fill(lakeP);
   ctx.strokeStyle = "rgba(140,200,230,.11)"; ctx.setLineDash([3 / c.s, 3 / c.s]); ctx.stroke(bordP); ctx.setLineDash([]);
+  // contorno del país seleccionado o bajo el cursor
+  const contorno = (iso, col, w) => { const p = PAISES.find(x => x.iso === iso); if (p){ ctx.strokeStyle = col; ctx.lineWidth = w / c.s; ctx.stroke(p.path); } };
+  if (S.hov?.pais) contorno(S.hov.pais, "rgba(205,234,248,.55)", 1.2);
+  if (S.sel?.k === "a" && A[S.sel.id]?.iso) contorno(A[S.sel.id].iso, "#cdeaf8", 1.6);
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
 
   const sel = S.sel, foco = focoSel();
@@ -310,7 +364,7 @@ const soltar = e => {
     cv.classList.remove("drag");
     if (arr && movido < 6 && e.type === "pointerup"){
       const h = golpe(e.clientX, e.clientY);
-      if (h) abrir(h.k, h.id, S.view !== "red"); else if (S.sel){ cerrarFicha(); }
+      if (h && h.k !== "x") abrir(h.k, h.id, S.view !== "red" && !h.pais); else if (S.sel){ cerrarFicha(); }
     }
     arr = null;
   }
@@ -329,18 +383,23 @@ function zoomEn(sx, sy, f){
 function golpe(x, y){
   let m = null, md = 1e9;
   for (const h of S.hits){ const d = Math.hypot(h.x - x, h.y - y); if (d < h.r && d < md){ md = d; m = h; } }
-  return m;
+  if (m || S.view === "red") return m;
+  const p = paisEn(...aMundo(x, y));
+  if (!p) return null;
+  return p.a ? {k: "a", id: p.a, pais: p.iso} : {k: "x", id: p.iso, n: p.n, pais: p.iso};
 }
 function hover(x, y){
   const h = golpe(x, y), tip = $("#tip");
   const id = h ? h.k + h.id : null;
   if (id !== (S.hov ? S.hov.k + S.hov.id : null)){ S.hov = h; pedir(); }
-  cv.classList.toggle("hov", !!h);
+  cv.classList.toggle("hov", !!h && h.k !== "x");
   if (!h){ tip.hidden = true; return; }
+  if (h.k === "x"){ tip.innerHTML = `<b>${esc(h.n)}</b><small>Fuera del atlas</small>`; tip.hidden = false; tip.style.left = Math.min(x + 14, Wd - tip.offsetWidth - 8) + "px"; tip.style.top = (y + 14) + "px"; return; }
   const o = h.k === "a" ? A[h.id] : L[h.id];
   const sub = h.k === "a" ? (o.t === "o" ? "Organización" : AC.bloques[o.b].n) : LU.cats[o.cat].n;
   const nn = NTC[h.k + h.id];
-  tip.innerHTML = `<b>${esc(o.n)}</b><small>${esc(sub)}</small>${nn ? `<small class="tip-nt">${nn} ${nn === 1 ? "noticia" : "noticias"} en las últimas 48 h</small>` : ""}`;
+  const vc = h.k === "a" && o.t === "e" && S.coro !== "bloque" ? valorCoro(o) : "";
+  tip.innerHTML = `<b>${esc(o.n)}</b><small>${esc(sub)}</small>${vc ? `<small class="tip-nt">${esc(vc)}</small>` : ""}${nn ? `<small class="tip-nt">${nn} ${nn === 1 ? "noticia" : "noticias"} en las últimas 48 h</small>` : ""}`;
   tip.hidden = false;
   tip.style.left = Math.min(x + 14, Wd - tip.offsetWidth - 8) + "px"; tip.style.top = (y + 14) + "px";
 }
@@ -360,7 +419,14 @@ function vista(v){
 }
 document.querySelectorAll("#views button").forEach(b => b.onclick = () => vista(b.dataset.v));
 
+function selectorCoro(){
+  const box = $("#coro"); if (!box) return;
+  box.hidden = S.view === "red";
+  box.innerHTML = `<span>COLOREAR</span><select id="coroSel" aria-label="Colorear los países por">${Object.entries(CORO).map(([k, m]) => `<option value="${k}" ${S.coro === k ? "selected" : ""}>${m.n}</option>`).join("")}</select>${CORO[S.coro].v ? `<i class="coro-esc" title="De menos a más"></i>` : ""}`;
+  box.querySelector("select").onchange = e => { S.coro = e.target.value; localStorage.setItem("orbis.coro", S.coro); rangoCoro(); selectorCoro(); pedir(); };
+}
 function leyenda(){
+  selectorCoro();
   const lg = $("#legend"); let h = "";
   if (S.view === "red"){
     for (const [k, t] of Object.entries(VI.tipos)) h += `<button data-t="${k}" class="${S.offTipo.has(k) ? "off" : ""}" aria-pressed="${!S.offTipo.has(k)}"><i class="ln" style="background:${t.c}"></i>${t.n}</button>`;
@@ -823,7 +889,7 @@ async function cargarNoticias(){
   try{
     const r = await fetch("data/noticias.json", {cache: "no-cache"}); if (!r.ok) return;
     const j = await r.json(); if (NT && NT.act === j.act) return;
-    NT = j; marcaNoticias(); contarNoticias(); leyenda(); pedir();
+    NT = j; marcaNoticias(); contarNoticias(); rangoCoro(); leyenda(); pedir();
     if (secAct === "noticias") RENDER.noticias($("#panelB"));
   }catch{}
 }
@@ -1322,7 +1388,7 @@ function hash(){
 (async function(){
   try{ await cargar(); }
   catch(err){ $("#bootLog").textContent = "NO SE PUDIERON CARGAR LOS DATOS. ABRE ORBIS DESDE UN SERVIDOR (python -m http.server)."; return; }
-  construirMapa(); tam(); encuadre(); indexar(); rail(); leyenda(); vista("mapa");
+  rangoCoro(); construirMapa(); tam(); encuadre(); indexar(); rail(); leyenda(); vista("mapa");
   contar($("#mAct"), AC.a.length); contar($("#mCon"), LU.l.filter(l => l.cat === "conflicto").length);
   contar($("#mPas"), LU.l.filter(l => l.cat === "paso").length); contar($("#mVin"), V.length); contar($("#mTeo"), TE.p.length);
   addEventListener("resize", () => { tam(); if (!S.toco) encuadre(); });
