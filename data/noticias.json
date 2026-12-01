@@ -1,5 +1,5 @@
 {
-"act": "2026-12-01T20:04:42Z",
+"act": "2026-12-01T20:13:29Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,19 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Israel anuncia que ha matado en Gaza al 'número dos' de la división de operaciones con drones de Hamás",
+"u": "https://www.europapress.es/internacional/noticia-israel-anuncia-matado-gaza-numero-dos-division-operaciones-drones-hamas-20261201210735.html",
+"m": "Europa Press",
+"f": "2026-12-01T20:07:35Z",
+"r": "El Ejército de Israel ha anunciado que ha matado en un ataque en Gaza al considerado como segundo al mando de la división de operaciones con drones de Hamás, Mohamed Sulaiman Musa Satr, tras un bombardeo en Jan Yunis, en el sur del enclave.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
 {
 "t": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
 "u": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
@@ -136,7 +149,7 @@
 "l": []
 },
 {
-"t": "Más de un centenar de migrantes muertos al naufragar en la costa de Mauritania cuando se dirigían a Canarias",
+"t": "Más de cien migrantes muertos al naufragar en la costa de Mauritania cuando se dirigían a Canarias",
 "u": "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html",
 "m": "Europa Press",
 "f": "2026-12-01T16:47:48Z",
@@ -308,19 +321,6 @@
 "onu"
 ],
 "l": []
-},
-{
-"t": "Israel confirma operaciones durante los últimos días en cuatro \"asentamientos ilegales\" en Cisjordania",
-"u": "https://www.europapress.es/internacional/noticia-israel-confirma-operaciones-ultimos-dias-cuatro-asentamientos-ilegales-cisjordania-20261201141920.html",
-"m": "Europa Press",
-"f": "2026-12-01T13:19:20Z",
-"r": "El Ejército de Israel ha anunciado este martes operaciones durante los últimos días contra \"asentamientos ilegales\" en Cisjordania, incluida la \"evacuación\" y la confiscación de vehículos y materiales de construcción en cuatro de ellos, en el marco del…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Macron pide a Trump que no interfiera en las presidenciales de Francia",
