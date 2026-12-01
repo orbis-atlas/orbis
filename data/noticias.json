@@ -1,5 +1,5 @@
 {
-"act": "2026-12-01T20:26:20Z",
+"act": "2026-12-01T21:14:48Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,18 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Cuarta presidencia de Lula da Silva: ¿qué hará con la seguridad de Brasil?",
+"u": "https://www.france24.com/es/programas/en-contexto/20261201-cuarta-presidencia-de-lula-da-silva-qu%C3%A9-har%C3%A1-con-la-seguridad-de-brasil",
+"m": "France 24",
+"f": "2026-12-01T20:27:00Z",
+"r": "En nuestra sección En Contexto analizamos el nombramiento del vicepresidente de Brasil, Geraldo Alckmin, como titular del nuevo Ministerio de Seguridad Pública del próximo Gobierno de Luiz Inácio Lula da Silva. Cuál es la experiencia de Alckmin y los…",
+"a": [
+"eeuu",
+"brasil"
+],
+"l": []
+},
 {
 "t": "Israel anuncia que ha matado en Gaza al 'número dos' de la división de operaciones con drones de Hamás",
 "u": "https://www.europapress.es/internacional/noticia-israel-anuncia-matado-gaza-numero-dos-division-operaciones-drones-hamas-20261201210735.html",
@@ -20,6 +32,17 @@
 "l": [
 "gaza"
 ]
+},
+{
+"t": "Informe desde París: defensa de Sarkozy apelará condena de cinco años de cárcel",
+"u": "https://www.france24.com/es/video/20261201-informe-desde-par%C3%ADs-defensa-de-sarkozy-apelar%C3%A1-condena-de-cinco-a%C3%B1os-de-c%C3%A1rcel",
+"m": "France 24",
+"f": "2026-12-01T20:02:29Z",
+"r": "El Tribunal de Apelación de París confirmó este 30 de noviembre, en primera instancia, la condena a cinco años de prisión contra el expresidente francés Nicolas Sarkozy. El exmandatario fue hallado culpable de asociación ilícita para la financiación de su…",
+"a": [
+"francia"
+],
+"l": []
 },
 {
 "t": "Informe desde Guayaquil: Noboa celebra resultados de elecciones locales",
@@ -370,18 +393,6 @@
 "l": []
 },
 {
-"t": "Macron pide a Trump que no interfiera en las presidenciales de Francia",
-"u": "https://www.france24.com/es/francia/20261201-macron-pide-a-trump-que-no-interfiera-en-las-presidenciales-de-francia",
-"m": "France 24",
-"f": "2026-12-01T12:32:11Z",
-"r": "El presidente francés, Emmanuel Macron, pidió este lunes a su homólogo estadounidense, Donald Trump, que no intervenga en las elecciones presidenciales de Francia, en las que la dirigente de extrema derecha Marine Le Pen figura como favorita.",
-"a": [
-"eeuu",
-"francia"
-],
-"l": []
-},
-{
 "t": "Un informe de la ONU apunta a crímenes de guerra y contra la humanidad de Israel en la guerra en Líbano",
 "u": "https://www.europapress.es/internacional/noticia-informe-onu-apunta-crimenes-guerra-contra-humanidad-israel-guerra-libano-20261201131849.html",
 "m": "Europa Press",
@@ -390,20 +401,6 @@
 "a": [
 "israel",
 "onu"
-],
-"l": []
-},
-{
-"t": "Xi Jinping recibe a Kim Jong-un en la primera visita de Estado de un líder norcoreano a China desde 1982",
-"u": "https://www.dw.com/es/xi-jinping-recibe-a-kim-jong-un-en-la-primera-visita-de-estado-de-un-líder-norcoreano-a-china-desde-1982/a-80105762?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-01T11:23:00Z",
-"r": "El presidente chino, Xi Jinping, recibió en Pekín al líder norcoreano Kim Jong-un, en su primera visita de Estado a China, tras la cumbre trilateral Xi-Trump-Putin.",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"corea_n"
 ],
 "l": []
 },
@@ -417,18 +414,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "Informe de la ONU señala posibles crímenes de lesa humanidad de Israel en el Líbano y pide rendición de cuentas",
-"u": "https://www.france24.com/es/medio-oriente/20261201-informe-de-la-onu-se%C3%B1ala-posibles-cr%C3%ADmenes-de-lesa-humanidad-de-israel-en-el-l%C3%ADbano-y-pide-rendici%C3%B3n-de-cuentas",
-"m": "France 24",
-"f": "2026-12-01T10:28:01Z",
-"r": "",
-"a": [
-"israel",
-"onu"
-],
-"l": []
 },
 {
 "t": "Colonos israelíes incendian y vandalizan dos iglesias y un monasterio en nuevos ataques en Cisjordania",
