@@ -1294,6 +1294,19 @@ document.addEventListener("keydown", e => {
 });
 $("#brand").onclick = e => { e.preventDefault(); cerrarFicha(); cerrarPanel(); vista("mapa"); encuadre(); pedir(); };
 
+/* ───────────── mudanza ───────────── */
+// ORBIS se mudó a su propia organización. La dirección vieja (compartida con otros proyectos) reenvía a la
+// nueva en cuanto esta responde, y retira su service worker y su caché sin tocar las de otros proyectos.
+const NUEVA = "https://orbis-atlas.github.io/orbis/";
+if (location.hostname === "simonrovi-web.github.io") fetch(NUEVA + "manifest.webmanifest", {cache: "no-store"}).then(async r => {
+  if (!r.ok) return;
+  try{
+    for (const g of await navigator.serviceWorker.getRegistrations()) if (new URL(g.scope).pathname.startsWith("/orbis/")) await g.unregister();
+    for (const k of await caches.keys()) if (k.startsWith("orbis-")) await caches.delete(k);
+  }catch{}
+  location.replace(NUEVA + location.hash);
+}).catch(() => {});
+
 /* ───────────── arranque ───────────── */
 function contar(el, n){
   if (RM) return el.textContent = n;
