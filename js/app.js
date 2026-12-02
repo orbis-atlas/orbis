@@ -9,14 +9,14 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
 /* ───────────── datos ───────────── */
-let W0, AC, LU, VI, EV, TE, PA, BQ, AR;
+let W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA;
 const ISOA = {};
 const A = {}, L = {}, P = {};
 let V = [];
 
 async function cargar(){
   const f = n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  [W0, AC, LU, VI, EV, TE, PA, BQ, AR] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos","armas"].map(f));
+  [W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos","armas","campanas"].map(f));
   AC.a.forEach(a => { A[a.id] = a; if (a.iso) ISOA[a.iso] = a.id; });
   LU.l.forEach(l => L[l.id] = l);
   TE.p.forEach(p => P[p.id] = p);
@@ -97,6 +97,7 @@ function rangoCoro(){
   coroRango = [f(Math.min(...vs)), f(Math.max(...vs))];
 }
 function colorPais(id){
+  if (S.camp) return null; // en las campañas históricas, el mapa sin colores para que se lean los movimientos
   if (S.bloq){ const g = S.bloq.imp[id]; if (g) return `rgba(224,80,63,${(.1 + Math.min(1, g / 70) * .5).toFixed(3)})`; return S.bloq.gana.has(id) ? "rgba(127,191,143,.3)" : null; }
   if (S.sel?.k === "w"){ const s = ARM[S.sel.id]; return OPER[s.id]?.includes(id) ? AR.cats[s.c].c + "70" : null; }
   if (S.xmap) return S.xmap[id] || null;
@@ -128,6 +129,7 @@ function dibujar(t){
   ctx.fillStyle = "#060a0e"; ctx.fillRect(0, 0, Wd, Ht);
   S.hits = [];
   if (S.view === "red") dibujarRed(t); else dibujarMapa(t);
+  if (S.camp && S.view !== "red"){ ctx.setTransform(DPR, 0, 0, DPR, 0, 0); dibujarCamp(t); }
   if (animando()) pedir();
 }
 const animando = () => !RM && (S.view !== "red" || simAlpha > 0.01) || vuelo;
@@ -183,6 +185,7 @@ function dibujarMapa(t){
   const pulso = ((t - S.t0) / 1800) % 1;
   // lugares
   for (const l of LU.l){
+    if (S.camp) break;
     if (S.offCat.has(l.cat) && !(sel && (sel.id === l.id || sel.k === "e" && EV.e[sel.id].l === l.id))) continue;
     const [x, y] = aPantalla(mx(l.lon), my(l.lat));
     if (x < -20 || y < -20 || x > Wd + 20 || y > Ht + 20) continue;
@@ -201,7 +204,7 @@ function dibujarMapa(t){
     S.hits.push({k: "l", id: l.id, x, y, r: r + 5});
   }
   // actores (Estados)
-  if (!S.offBloq.has("_act")) for (const a of AC.a){
+  if (!S.offBloq.has("_act") && !S.camp) for (const a of AC.a){
     if (a.t !== "e" || S.offBloq.has(a.b)) continue;
     const [x, y] = aPantalla(mx(a.cap.lon), my(a.cap.lat));
     if (x < -40 || y < -20 || x > Wd + 40 || y > Ht + 20) continue;
@@ -711,6 +714,7 @@ const IC = {
   recursos: "M4 4h12v12H4zM4 9h12M9 4v12",
   bases: "M10 2l8 15H2z",
   hitos: "M5 2v16M5 3h10l-2 4 2 4H5",
+  campanas: "M2 16c4-2 5-8 9-8 2 0 3 1 5 0M13 5l3 3-3 3M3 5l3 3M6 5L3 8",
   pensadores: "M4 3h9l3 3v11H4zM7 8h6M7 11h6M7 14h4",
   glosario: "M3 4h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H3zM17 4h-6M17 4v11h-6",
   comparar: "M4 17V9M8 17V4M12 17v-6M16 17V7",
@@ -732,6 +736,7 @@ const SECC = [
   ["recursos", "RECURSOS CRÍTICOS", "Petróleo, gas, chips, litio, cobre y tierras raras"],
   ["bases", "BASES Y PUERTOS", "La proyección militar sobre el mapa"],
   ["hitos", "TRATADOS Y CUMBRES", "Los acuerdos que dibujaron el orden mundial"],
+  ["campanas", "CAMPAÑAS HISTÓRICAS", "De Alejandro Magno a Ucrania: los movimientos de doce campañas, animados en el mapa y narrados"],
   ["pensadores", "PENSADORES", "De Tucídides a Mearsheimer: las teorías que explican el tablero"],
   ["glosario", "GLOSARIO", "Conceptos clave de la geopolítica"],
   ["comparar", "COMPARAR POTENCIAS", "Cara a cara y clasificación por indicadores"],
@@ -749,7 +754,7 @@ let secAct = null;
 
 function rail(){
   const r = $("#rail");
-  r.innerHTML = SECC.map(([id, t], i) => `${[1, 2, 8, 10].includes(i) ? '<div class="sep"></div>' : ""}<button data-s="${id}" aria-label="${t}"><svg viewBox="0 0 20 20"><path d="${IC[id]}"/></svg><span>${t}</span></button>`).join("");
+  r.innerHTML = SECC.map(([id, t], i) => `${[1, 2, 8, 11].includes(i) ? '<div class="sep"></div>' : ""}<button data-s="${id}" aria-label="${t}"><svg viewBox="0 0 20 20"><path d="${IC[id]}"/></svg><span>${t}</span></button>`).join("");
   r.querySelectorAll("button").forEach(b => b.onclick = () => secAct === b.dataset.s && !$("#panel").hidden ? cerrarPanel() : seccion(b.dataset.s));
   marcaNoticias();
 }
@@ -758,6 +763,7 @@ function seccion(id){
   if (id !== "simular" && S.sim){ S.sim = null; pedir(); }
   if (id !== "bloqueos" && S.bloq){ S.bloq = null; rangoCoro(); pedir(); }
   if (id !== "armlab" && S.xmap){ S.xmap = null; pedir(); }
+  if (id !== "campanas") salirCamp();
   secAct = id;
   $("#panelT").textContent = s[1];
   $("#panel").classList.toggle("ancho", ANCHO.has(id));
@@ -767,9 +773,9 @@ function seccion(id){
   const B = $("#panelB"); B.scrollTop = 0;
   if (CATSEC[id]){ S.offCat.delete(CATSEC[id]); leyenda(); pedir(); }
   (RENDER[id] || (() => B.innerHTML = ""))(B);
-  if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim=")) && !(id === "bloqueos" && location.hash.startsWith("#bloq="))) history.replaceState(null, "", `#ver=${id}`);
+  if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim=")) && !(id === "bloqueos" && location.hash.startsWith("#bloq=")) && !(id === "campanas" && location.hash.startsWith("#camp="))) history.replaceState(null, "", `#ver=${id}`);
 }
-function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } if (S.bloq){ S.bloq = null; rangoCoro(); pedir(); } if (S.xmap){ S.xmap = null; pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
+function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } if (S.bloq){ S.bloq = null; rangoCoro(); pedir(); } if (S.xmap){ S.xmap = null; pedir(); } salirCamp(); marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
 $("#panelX").onclick = cerrarPanel;
 
 const RENDER = {};
@@ -1652,6 +1658,236 @@ function desfile(lista, voz){
 // el arsenal de cada país puede desfilar desde su ficha
 document.addEventListener("click", e => { const b = e.target.closest("[data-dsf]"); if (b) desfile(b.dataset.dsf.split(","), false); });
 
+/* ───────────── campañas históricas: movimientos en el mapa, narrados ───────────── */
+const CPN = {id: null, f: 0, play: false, voz: !!VOZ, tick: null};
+const campDe = id => CA.c.find(c => c.id === id);
+// Catmull-Rom: convierte los puntos de paso en una curva suave en pantalla
+function curvaCamp(p){
+  const s = p.map(([lo, la]) => aPantalla(mx(lo), my(la)));
+  if (s.length < 3) return s;
+  const out = [];
+  for (let i = 0; i < s.length - 1; i++){
+    const p0 = s[i - 1] || s[i], p1 = s[i], p2 = s[i + 1], p3 = s[i + 2] || p2;
+    for (let k = 0; k < 10; k++){
+      const t = k / 10, t2 = t * t, t3 = t2 * t;
+      const f = j => .5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t2 + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t3);
+      out.push([f(0), f(1)]);
+    }
+  }
+  out.push(s[s.length - 1]);
+  return out;
+}
+const ESTILO = {a: [3.2, []], r: [2.2, [7, 5]], n: [2, [2, 5]], v: [1.6, [9, 6]]};
+// dibuja una flecha hasta la fracción k de su recorrido y devuelve dónde está la punta
+function trazo(pts, k, col, tipo, alpha){
+  const ls = [0];
+  for (let i = 1; i < pts.length; i++) ls.push(ls[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const lim = ls[ls.length - 1] * k;
+  const camino = [pts[0]];
+  for (let i = 1; i < pts.length; i++){
+    if (ls[i] <= lim){ camino.push(pts[i]); continue; }
+    const f = (lim - ls[i - 1]) / (ls[i] - ls[i - 1] || 1);
+    camino.push([pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f]);
+    break;
+  }
+  if (camino.length < 2) return null;
+  const [lw, dash] = ESTILO[tipo];
+  const linea = () => { ctx.beginPath(); camino.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke(); };
+  ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = col;
+  if (tipo === "a"){ ctx.globalAlpha = alpha * .18; ctx.lineWidth = lw * 3; ctx.setLineDash([]); linea(); }
+  ctx.globalAlpha = alpha; ctx.lineWidth = lw; ctx.setLineDash(dash); linea(); ctx.setLineDash([]);
+  // punta de flecha orientada según el último tramo
+  const [x, y] = camino[camino.length - 1], [px, py] = camino[Math.max(0, camino.length - 3)];
+  const ang = Math.atan2(y - py, x - px), r = tipo === "a" ? 10 : 8;
+  ctx.fillStyle = col; ctx.beginPath();
+  ctx.moveTo(x + Math.cos(ang) * r * .6, y + Math.sin(ang) * r * .6);
+  ctx.lineTo(x + Math.cos(ang + 2.5) * r, y + Math.sin(ang + 2.5) * r);
+  ctx.lineTo(x + Math.cos(ang - 2.5) * r, y + Math.sin(ang - 2.5) * r);
+  ctx.closePath(); ctx.fill();
+  ctx.lineCap = "butt"; ctx.globalAlpha = 1;
+  return [x, y];
+}
+function marcaCamp(pt, alpha, rotulo, t){
+  const [x, y] = aPantalla(mx(pt.p[0]), my(pt.p[1]));
+  ctx.globalAlpha = alpha;
+  if (pt.k === "b"){
+    // dos espadas cruzadas
+    ctx.strokeStyle = "#f0d080"; ctx.lineWidth = 1.8;
+    ctx.beginPath(); ctx.moveTo(x - 6, y - 6); ctx.lineTo(x + 6, y + 6); ctx.moveTo(x + 6, y - 6); ctx.lineTo(x - 6, y + 6);
+    ctx.moveTo(x - 7, y + 3); ctx.lineTo(x - 3, y + 7); ctx.moveTo(x + 7, y + 3); ctx.lineTo(x + 3, y + 7); ctx.stroke();
+    if (!RM && rotulo){ const pu = ((t / 1400) % 1); ctx.globalAlpha = alpha * (1 - pu) * .6; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(x, y, 9 + pu * 14, 0, 7); ctx.stroke(); ctx.globalAlpha = alpha; }
+  } else if (pt.k === "x"){
+    ctx.strokeStyle = "#f08a7c"; ctx.lineWidth = 1.5; ctx.beginPath();
+    for (let i = 0; i < 8; i++){ const a = i * Math.PI / 4; ctx.moveTo(x + Math.cos(a) * 3, y + Math.sin(a) * 3); ctx.lineTo(x + Math.cos(a) * 8, y + Math.sin(a) * 8); }
+    ctx.stroke(); ctx.fillStyle = "#f08a7c"; ctx.beginPath(); ctx.arc(x, y, 2.2, 0, 7); ctx.fill();
+  } else {
+    ctx.fillStyle = "#e8e0c8"; ctx.strokeStyle = "#060a0e"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(x, y - 5); ctx.lineTo(x + 5, y); ctx.lineTo(x, y + 5); ctx.lineTo(x - 5, y); ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  if (rotulo) etiqueta(pt.n, x + 11, y + 4, pt.k === "x" ? "#f6b0a6" : pt.k === "b" ? "#f3dfa6" : "#e8e0c8", 10.5);
+  ctx.globalAlpha = 1;
+}
+function dibujarCamp(t){
+  const c = campDe(S.camp.id), cur = S.camp.f, dt = t - S.camp.t0;
+  const cajas = [];
+  const fase = (f, actual) => {
+    const pend = [];
+    if (f.fr){
+      const pts = curvaCamp(f.fr);
+      ctx.globalAlpha = actual ? Math.min(1, Math.max(0, dt / 900)) * .9 : .25; ctx.strokeStyle = "#f0d080"; ctx.lineWidth = 2; ctx.setLineDash([10, 4, 2, 4]);
+      ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+      if (actual) etiqueta("LÍNEA DEL FRENTE", pts[0][0] + 8, pts[0][1] - 6, "#f0d080", 9, .14);
+    }
+    f.m.forEach((m, i) => {
+      const k = !actual ? 1 : RM ? 1 : Math.min(1, Math.max(0, (dt - i * 450) / 2400));
+      if (k <= 0) return;
+      const e = k < 1 ? 1 - Math.pow(1 - k, 2.2) : 1;
+      const pts = curvaCamp(m.p), tip = trazo(pts, e, c.b[m.b].c, m.k, actual ? 1 : .2);
+      // el nombre de la unidad va a mitad de recorrido, para no pisar las batallas de la punta
+      if (actual && k >= 1 && tip && !(f.pt || []).some(p => p.n === m.n)){ const [x, y] = pts[Math.floor(pts.length * .5)]; pend.push([m.n, x + 8, y - 8, c.b[m.b].c]); }
+    });
+    (f.pt || []).forEach((p, i) => {
+      const a = !actual ? .35 : RM ? 1 : Math.min(1, Math.max(0, (dt - 1300 - i * 250) / 500));
+      if (a > 0){ marcaCamp(p, a, actual, t); if (actual){ const [x, y] = aPantalla(mx(p.p[0]), my(p.p[1])); cajas.push([x + 11, y - 7, p.n.length * 6.4, 13]); } }
+    });
+    // los nombres de las unidades solo se escriben donde no tapan a otro rótulo
+    for (const [n, x, y, col] of pend){
+      const b = [x, y - 10, n.length * 6.2, 13];
+      if (cajas.some(o => b[0] < o[0] + o[2] && o[0] < b[0] + b[2] && b[1] < o[1] + o[3] && o[1] < b[1] + b[3])) continue;
+      cajas.push(b); etiqueta(n, x, y, col, 10, .06);
+    }
+  };
+  c.f.slice(0, cur).forEach(f => fase(f, false));
+  fase(c.f[cur], true);
+}
+const vozTexto = s => s.replace(/\ba\. C\./g, "antes de Cristo").replace(/\s*–\s*/g, " a ");
+function hudCamp(){
+  let h = $("#campHud");
+  if (!S.camp){ h?.remove(); return; }
+  const c = campDe(S.camp.id), f = c.f[S.camp.f];
+  if (!h){ h = document.createElement("div"); h.id = "campHud"; h.className = "chud"; h.setAttribute("aria-hidden", "true"); document.body.append(h); }
+  h.innerHTML = `<b>${esc(c.n.toUpperCase())}</b><span>${S.camp.f + 1} / ${c.f.length} · ${esc(f.t)}</span><small>${esc(f.d)}</small>`;
+}
+function irFase(i, hablarYa = CPN.play){
+  const c = campDe(CPN.id); if (!c) return;
+  CPN.f = Math.max(0, Math.min(c.f.length - 1, i));
+  const f = c.f[CPN.f];
+  callar();
+  if (S.view !== "mapa") vista("mapa");
+  // el zoom de los datos va de 2 (un océano) a 11 (una ciudad); la cámara usa píxeles por grado
+  volar(f.cam[0], f.cam[1], Math.min(160, 3.3 * Math.pow(1.72, f.cam[2] - 1.5)));
+  S.camp = {id: c.id, f: CPN.f, t0: performance.now() + (RM ? 0 : 950)};
+  hudCamp(); pedir();
+  const B = $("#panelB");
+  const caja = B.querySelector("#cpF");
+  if (caja){
+    caja.innerHTML = `<p class="cp-d">FASE ${CPN.f + 1} DE ${c.f.length} · ${esc(f.d.toUpperCase())}</p><p class="cp-t">${esc(f.t)}</p><p class="cp-x">${esc(f.txt)}</p>`;
+    B.querySelectorAll(".cp-seg button").forEach((b, j) => { b.classList.toggle("on", j === CPN.f); b.classList.toggle("vis", j < CPN.f); });
+    B.querySelectorAll(".cp-fs button").forEach((b, j) => b.classList.toggle("on", j === CPN.f));
+  }
+  CPN.t0 = performance.now();
+  if (hablarYa && CPN.voz && VOZ){
+    const intro = CPN.f === 0 ? [`${c.n}. ${vozTexto(c.y)}.`, c.res] : [];
+    const fin = CPN.f === c.f.length - 1 ? ["Por qué importa.", c.lec] : [];
+    hablar([...intro, `${vozTexto(f.d)}. ${f.t}.`, vozTexto(f.txt), ...fin], B.querySelector("#cpV") || undefined);
+  }
+}
+function botonPlay(){ const b = $("#panelB").querySelector("#cpP"); if (b) b.innerHTML = CPN.play ? "❚❚ PAUSA" : "▶ REPRODUCIR"; }
+// avance automático: al acabar la narración o, sin voz, tras el tiempo de lectura
+function relojCamp(){
+  clearInterval(CPN.tick);
+  CPN.tick = setInterval(() => {
+    if (!S.camp || !CPN.play) return;
+    const c = campDe(CPN.id), f = c.f[CPN.f], dt = performance.now() - CPN.t0;
+    const listo = CPN.voz && VOZ ? !hablando && dt > 6000 : dt > Math.max(9000, f.txt.split(" ").length * 330);
+    if (!listo) return;
+    if (CPN.f + 1 < c.f.length) irFase(CPN.f + 1);
+    else { CPN.play = false; botonPlay(); }
+  }, 400);
+}
+// en el móvil, el mapa a pantalla completa con una barra de control flotante
+function mapaCamp(on){
+  document.body.classList.toggle("cp-mapa", on);
+  $("#cpBar")?.remove();
+  $("#panel").hidden = on;
+  if (on){
+    const b = document.createElement("div"); b.id = "cpBar"; b.className = "cp-bar";
+    b.innerHTML = `<button class="btn" data-a="-1" aria-label="Fase anterior">←</button><button class="btn pri" data-a="p">${CPN.play ? "❚❚" : "▶"}</button><button class="btn" data-a="1" aria-label="Fase siguiente">→</button><button class="btn" data-a="x">RELATO</button>`;
+    b.onclick = e => {
+      const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
+      if (a === "x") return mapaCamp(false);
+      if (a === "p"){ $("#cpP")?.click(); e.target.textContent = CPN.play ? "❚❚" : "▶"; return; }
+      irFase(CPN.f + +a);
+    };
+    document.body.append(b);
+  }
+  if (S.camp){ const f = campDe(CPN.id).f[CPN.f]; volar(f.cam[0], f.cam[1], Math.min(160, 3.3 * Math.pow(1.72, f.cam[2] - 1.5))); }
+}
+function salirCamp(){
+  if (document.body.classList.contains("cp-mapa")){ document.body.classList.remove("cp-mapa"); $("#cpBar")?.remove(); }
+  clearInterval(CPN.tick); CPN.play = false;
+  if (S.camp){ callar(); S.camp = null; hudCamp(); pedir(); }
+}
+RENDER.campanas = B => {
+  const play = CPN.play; salirCamp(); CPN.play = play;
+  if (!CPN.id || !campDe(CPN.id)){
+    CPN.id = null;
+    B.innerHTML = `<p class="lead">Doce campañas que cambiaron la historia, de Alejandro Magno a Ucrania. Cada una se reproduce fase a fase: el mapa dibuja los avances, las retiradas, los desembarcos y los bombardeos, y una voz te cuenta lo que pasó.</p>
+    <div class="cp-grid">${CA.c.map(c => `<button class="cp-card" data-c="${c.id}"><small>${esc(c.era.toUpperCase())} · ${esc(c.y)}</small><b>${esc(c.n)}</b><span>${esc(c.res)}</span><i>${c.f.length} fases · ${c.b.map(b => `<em style="background:${b.c}"></em>`).join("")}</i></button>`).join("")}</div>
+    <p class="nota">${esc(CA.fuente)}</p>`;
+    B.querySelectorAll("[data-c]").forEach(b => b.onclick = () => abrirCamp(b.dataset.c, true));
+    return;
+  }
+  const c = campDe(CPN.id);
+  const linea = k => { const [w, d] = ESTILO[k]; return `<svg viewBox="0 0 30 10" aria-hidden="true"><line x1="2" y1="5" x2="22" y2="5" stroke="currentColor" stroke-width="${w}" stroke-dasharray="${d.join(" ")}" stroke-linecap="round"/><path d="M22 1l6 4-6 4z" fill="currentColor"/></svg>`; };
+  B.innerHTML = `<button class="btn" id="cpVolver">← TODAS LAS CAMPAÑAS</button>
+  <p class="q-n" style="margin-top:16px">${esc(c.era.toUpperCase())} · ${esc(c.y)}</p>
+  <h3 class="xp-h" style="margin-top:4px">${esc(c.n.toUpperCase())}</h3>
+  <p class="prose">${esc(c.res)}</p>
+  <div class="xp-ley">${c.b.map(b => `<span><i style="background:${b.c}"></i>${esc(b.n)}</span>`).join("")}</div>
+  <div class="xp-ley cp-tipos">${Object.entries(CA.tipos).map(([k, n]) => `<span>${linea(k)}${esc(n)}</span>`).join("")}<span><b style="color:#f3dfa6">✕</b> Batalla</span><span><b style="color:#f08a7c">✺</b> Desastre o hito trágico</span></div>
+  <div class="cp-ctl"><button class="btn" id="cpA" aria-label="Fase anterior">←</button><button class="btn pri" id="cpP"></button><button class="btn" id="cpS" aria-label="Fase siguiente">→</button>${VOZ ? `<button class="btn oir ${CPN.voz ? "on" : ""}" id="cpV" data-t="NARRACIÓN" data-l="Narración en voz alta" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}${MOVIL() ? `<button class="btn" id="cpM">VER EL MAPA</button>` : ""}</div>
+  <div class="cp-seg">${c.f.map((f, i) => `<button data-f="${i}" aria-label="Fase ${i + 1}: ${esc(f.t)}" title="${esc(f.t)}"></button>`).join("")}</div>
+  <div id="cpF" class="cp-f" aria-live="polite"></div>
+  <h4>LAS FASES</h4>
+  <ol class="cp-fs">${c.f.map((f, i) => `<li><button data-f="${i}"><span>${i + 1}</span><div><b>${esc(f.t)}</b><small>${esc(f.d)}</small></div></button></li>`).join("")}</ol>
+  <h4>POR QUÉ IMPORTA</h4><p class="prose">${esc(c.lec)}</p>
+  <h4>HOY EN EL MAPA</h4><div class="chips">${c.a.filter(i => A[i]).map(i => `<button class="chip" data-go="a:${i}"><i style="background:${AC.bloques[A[i].b].c}"></i>${esc(A[i].n)}</button>`).join("")}</div>
+  <h4>PREGUNTA A LA IA</h4><div id="cpIA"><button class="btn pri" id="cpIAgo">CONVERSAR SOBRE ESTA CAMPAÑA</button></div>
+  <div class="links"><a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(c.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a><button class="btn" id="cpL">COPIAR ENLACE</button></div>
+  <p class="nota">${esc(CA.fuente)}</p>`;
+  B.querySelector("#cpVolver").onclick = () => { salirCamp(); CPN.id = null; history.replaceState(null, "", "#ver=campanas"); RENDER.campanas(B); B.scrollTop = 0; encuadre(); };
+  B.querySelector("#cpA").onclick = () => irFase(CPN.f - 1);
+  B.querySelector("#cpS").onclick = () => irFase(CPN.f + 1);
+  B.querySelector("#cpP").onclick = () => {
+    CPN.play = !CPN.play; botonPlay();
+    if (CPN.play){ if (CPN.f === c.f.length - 1 && !hablando && performance.now() - CPN.t0 > 3000) irFase(0); else irFase(CPN.f); }
+    else callar();
+  };
+  const vb = B.querySelector("#cpV");
+  if (vb) vb.onclick = () => { CPN.voz = !CPN.voz; vb.classList.toggle("on", CPN.voz); if (!CPN.voz) callar(); else if (CPN.play) irFase(CPN.f); else { CPN.play = true; botonPlay(); irFase(CPN.f); } };
+  B.querySelectorAll("[data-f]").forEach(b => b.onclick = () => irFase(+b.dataset.f));
+  B.querySelector("#cpM")?.addEventListener("click", () => mapaCamp(true));
+  B.querySelector("#cpL").onclick = async e => {
+    const u = location.origin + location.pathname + "#camp=" + c.id;
+    try{ await navigator.clipboard.writeText(u); e.target.textContent = "ENLACE COPIADO"; } catch{ prompt("Copia este enlace:", u); }
+  };
+  B.querySelector("#cpIAgo").onclick = () => chatIA(B.querySelector("#cpIA"), {
+    contexto: () => `Campaña histórica abierta en el atlas: ${c.n} (${c.y}). ${c.res} Bandos: ${c.b.map(b => b.n).join(" contra ")}. Fases: ${c.f.map((f, i) => `${i + 1}) ${f.t} (${f.d})`).join("; ")}. Fase que el usuario está viendo: ${c.f[CPN.f].t}: ${c.f[CPN.f].txt} Por qué importa: ${c.lec}`,
+    sugerencias: ["¿Por qué ganó el vencedor?", "¿Qué habría pasado si el perdedor hubiera ganado?", "¿Qué lecciones se aplican hoy?", "Cuéntame una anécdota de esta campaña"],
+    placeholder: `Pregunta sobre ${c.n}…`});
+  botonPlay(); relojCamp();
+  irFase(CPN.f, CPN.play);
+};
+function abrirCamp(id, play){
+  if (!campDe(id)) return false;
+  CPN.id = id; CPN.f = 0; CPN.play = !!play;
+  history.replaceState(null, "", "#camp=" + id);
+  if (secAct === "campanas" && !$("#panel").hidden) RENDER.campanas($("#panelB")); else seccion("campanas");
+  $("#panelB").scrollTop = 0;
+  return true;
+}
+
 /* ───────────── simulador de conflictos ───────────── */
 // Modelo didáctico: reparte el poder de cada bando por dominios (tierra, aire, mar), lo corrige por
 // distancia, calidad y defensa, y lo enfrenta con ecuaciones de desgaste de Lanchester 500 veces con ruido.
@@ -2084,10 +2320,11 @@ function contar(el, n){
   const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
 }
 function hash(){
-  const m = location.hash.match(/^#(a|l|p|e|w|ver|sim|bloq)=([^&]+)/); if (!m) return false;
+  const m = location.hash.match(/^#(a|l|p|e|w|ver|sim|bloq|camp)=([^&]+)/); if (!m) return false;
   const [, k, v] = m, id = decodeURIComponent(v);
   if (k === "sim"){ if (leerSim(id)) seccion("simular"); else return false; }
   else if (k === "bloq"){ if (leerBloq(id)) seccion("bloqueos"); else return false; }
+  else if (k === "camp"){ if (!abrirCamp(id, false)) return false; }
   else if (k === "ver") seccion(id); else abrir(k, k === "e" ? +id : id, true);
   return true;
 }
