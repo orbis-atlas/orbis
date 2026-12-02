@@ -479,3 +479,10 @@ table.du{width:100%;border-collapse:collapse;font-size:12px}
 @media (max-width:820px){.chud{top:56px;padding:5px 10px}.chud span{font-size:14px}.chud small{display:none}.cp-t{font-size:20px}.cp-x{font-size:15px}}
 .cp-bar{position:fixed;left:50%;bottom:132px;transform:translateX(-50%);z-index:40;display:flex;gap:6px;background:rgba(6,10,14,.9);border:1px solid var(--line-2);padding:6px}
 @media (max-width:820px){.chud{display:none}body.cp-mapa .chud{display:flex}}
+/* banda sonora */
+.btn.mu svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.4}
+.btn.mu.on{color:var(--ice-hi);border-color:var(--ice-soft);background:rgba(140,200,230,.08)}
+.cp-mu{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:-2px 0 12px}
+.cp-mu a{color:var(--txt-dim)}
+.cp-mu label{display:inline-flex;gap:6px;align-items:center}
+.cp-mu select{background:rgba(0,0,0,.5);border:1px solid var(--line-2);color:var(--txt);font-size:11px;padding:2px 4px;max-width:220px}

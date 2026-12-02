@@ -2,7 +2,7 @@
 "fuente": "Recorridos simplificados a partir de atlas históricos y de las obras de referencia de cada campaña. Las fronteras del mapa son las actuales.",
 "tipos": {"a": "Ataque o avance", "r": "Retirada", "n": "Movimiento naval", "v": "Ataque aéreo o aerotransportado"},
 "c": [
-{"id": "alejandro", "n": "Alejandro Magno", "y": "334–323 a. C.", "era": "Antigüedad", "w": "Conquistas de Alejandro Magno",
+{"id": "alejandro", "mus": "marte", "n": "Alejandro Magno", "y": "334–323 a. C.", "era": "Antigüedad", "w": "Conquistas de Alejandro Magno",
  "res": "En once años, un rey macedonio de veintidós años derrota al mayor imperio de su tiempo y llega hasta la India sin perder una sola gran batalla.",
  "lec": "La velocidad, la caballería de choque y el liderazgo desde la primera fila valieron más que la superioridad numérica. Pero un imperio construido alrededor de un solo hombre se rompió en cuanto él murió.",
  "a": ["turquia", "siria", "egipto", "irak", "iran", "afganistan", "pakistan"],
@@ -42,7 +42,7 @@
          {"b": 0, "k": "n", "n": "Flota de Nearco", "p": [[68.4, 25.0], [64.0, 25.1], [59.0, 25.3], [56.4, 26.4], [52.0, 27.5], [49.5, 29.6]]}],
    "pt": [{"n": "Muerte de Alejandro", "k": "x", "p": [44.42, 32.54]}]}
  ]},
-{"id": "anibal", "n": "Aníbal contra Roma", "y": "218–202 a. C.", "era": "Antigüedad", "w": "Segunda guerra púnica",
+{"id": "anibal", "mus": "quinta", "n": "Aníbal contra Roma", "y": "218–202 a. C.", "era": "Antigüedad", "w": "Segunda guerra púnica",
  "res": "El general cartaginés cruza los Alpes con elefantes, aniquila a los ejércitos romanos durante quince años en su propio suelo y, aun así, pierde la guerra.",
  "lec": "Ganar batallas no es ganar guerras. Roma perdió casi todos los combates, pero tenía hombres, aliados y voluntad para resistir, y acabó llevando la guerra a casa del enemigo.",
  "a": ["espana", "francia", "italia"],
@@ -82,7 +82,7 @@
          {"b": 0, "k": "a", "n": "Aníbal", "p": [[10.6, 35.8], [10.0, 36.0], [9.5, 36.25]]}],
    "pt": [{"n": "Batalla de Zama", "k": "b", "p": [9.45, 36.3]}, {"n": "Cartago", "k": "c", "p": [10.32, 36.85]}]}
  ]},
-{"id": "napoleon", "n": "Napoleón en Rusia", "y": "1812", "era": "Edad Contemporánea", "w": "Invasión napoleónica de Rusia",
+{"id": "napoleon", "mus": "o1812", "n": "Napoleón en Rusia", "y": "1812", "era": "Edad Contemporánea", "w": "Invasión napoleónica de Rusia",
  "res": "El mayor ejército que había visto Europa entra en Rusia en junio. En diciembre regresa una fracción, derrotada por la distancia, el hambre y el invierno.",
  "lec": "La profundidad estratégica de Rusia, la tierra quemada y la logística derrotaron a un genio militar. Hitler repetiría el error ciento veintinueve años después, casi el mismo día.",
  "a": ["francia", "rusia", "bielorrusia", "polonia"],
@@ -122,7 +122,7 @@
          {"b": 1, "k": "a", "n": "Wittgenstein", "p": [[28.5, 55.4], [28.6, 54.8], [28.55, 54.4]]}],
    "pt": [{"n": "Cruce del Berézina", "k": "x", "p": [28.6, 54.3]}]}
  ]},
-{"id": "francia40", "n": "La caída de Francia", "y": "1940", "era": "Segunda Guerra Mundial", "w": "Batalla de Francia",
+{"id": "francia40", "mus": "siegfried", "n": "La caída de Francia", "y": "1940", "era": "Segunda Guerra Mundial", "w": "Batalla de Francia",
  "res": "En seis semanas, Alemania derrota al ejército considerado el mejor de Europa con un golpe de tanques a través de un bosque que nadie creía transitable.",
  "lec": "No ganó quien tenía más tanques, sino quien sabía usarlos juntos, rápido y con apoyo aéreo. Los aliados prepararon la guerra anterior; Alemania, la siguiente.",
  "a": ["alemania", "francia", "reino_unido", "paises_bajos"],
@@ -160,7 +160,7 @@
          {"b": 0, "k": "a", "n": "Rodeo de la línea Maginot", "p": [[4.94, 49.7], [4.5, 48.9], [5.33, 47.86], [6.9, 47.4]]}],
    "pt": [{"n": "París cae", "k": "x", "p": [2.35, 48.86]}, {"n": "Armisticio de Compiègne", "k": "c", "p": [2.83, 49.42]}]}
  ]},
-{"id": "barbarroja", "n": "Operación Barbarroja", "y": "1941", "era": "Segunda Guerra Mundial", "w": "Operación Barbarroja",
+{"id": "barbarroja", "mus": "montepelado", "n": "Operación Barbarroja", "y": "1941", "era": "Segunda Guerra Mundial", "w": "Operación Barbarroja",
  "res": "La mayor invasión de la historia: tres millones de soldados del Eje contra la Unión Soviética. Llegaron a ver las torres del Kremlin y se quedaron a las puertas.",
  "lec": "Las victorias iniciales más espectaculares no bastan contra un país que puede cambiar espacio por tiempo y reponer ejércitos enteros. La logística y el invierno pesaron tanto como los tanques.",
  "a": ["alemania", "rusia", "ucrania", "bielorrusia"],
@@ -198,7 +198,7 @@
          {"b": 0, "k": "r", "n": "Retirada alemana", "p": [[36.8, 55.7], [35.5, 55.4], [34.5, 55.2]]}],
    "pt": [{"n": "Kalinin liberada", "k": "c", "p": [35.9, 56.86]}]}
  ]},
-{"id": "stalingrado", "n": "Stalingrado", "y": "1942–1943", "era": "Segunda Guerra Mundial", "w": "Batalla de Stalingrado",
+{"id": "stalingrado", "mus": "diesirae", "n": "Stalingrado", "y": "1942–1943", "era": "Segunda Guerra Mundial", "w": "Batalla de Stalingrado",
  "res": "Una ciudad junto al Volga se convierte en la batalla más sangrienta de la historia y en el punto de inflexión de la guerra en Europa.",
  "lec": "Una ofensiva demasiado extendida deja flancos débiles. La Unión Soviética ató a los alemanes en la ciudad mientras preparaba en secreto el golpe contra esos flancos.",
  "a": ["rusia", "alemania", "ucrania"],
@@ -234,7 +234,7 @@
          {"b": 1, "k": "a", "n": "Operación Anillo", "p": [[44.0, 49.0], [44.3, 48.85], [44.48, 48.76]]}],
    "pt": [{"n": "Rendición de Paulus", "k": "x", "p": [44.51, 48.71]}]}
  ]},
-{"id": "normandia", "n": "Normandía", "y": "1944", "era": "Segunda Guerra Mundial", "w": "Batalla de Normandía",
+{"id": "normandia", "mus": "valquirias", "n": "Normandía", "y": "1944", "era": "Segunda Guerra Mundial", "w": "Batalla de Normandía",
  "res": "La mayor operación anfibia de la historia abre el segundo frente en Europa occidental y, tras once semanas de combates, libera París.",
  "lec": "El engaño, el dominio del aire y una logística gigantesca, con puertos artificiales y un oleoducto bajo el mar, hicieron posible lo que parecía imposible: desembarcar contra una costa fortificada.",
  "a": ["eeuu", "reino_unido", "canada", "francia", "alemania"],
@@ -280,7 +280,7 @@
    "m": [{"b": 0, "k": "a", "n": "Leclerc", "p": [[0.1, 48.8], [0.9, 48.65], [1.6, 48.7], [2.35, 48.86]]}],
    "pt": [{"n": "Liberación de París", "k": "c", "p": [2.35, 48.86]}]}
  ]},
-{"id": "pacifico", "n": "De Guadalcanal a Okinawa", "y": "1941–1945", "era": "Segunda Guerra Mundial", "w": "Guerra del Pacífico (1937-1945)",
+{"id": "pacifico", "mus": "semperfi", "n": "De Guadalcanal a Okinawa", "y": "1941–1945", "era": "Segunda Guerra Mundial", "w": "Guerra del Pacífico (1937-1945)",
  "res": "Tras la gran expansión japonesa, Estados Unidos y sus aliados avanzan de isla en isla por el océano más grande del planeta hasta las puertas de Japón.",
  "lec": "En el Pacífico, el portaaviones sustituyó al acorazado, y la capacidad industrial decidió la guerra: Estados Unidos fabricaba barcos más deprisa de lo que Japón podía hundirlos.",
  "a": ["japon", "eeuu", "australia", "filipinas"],
@@ -324,7 +324,7 @@
          {"b": 2, "k": "a", "n": "Ejército soviético", "p": [[116.5, 48.5], [120.0, 45.0], [123.4, 41.8]]}],
    "pt": [{"n": "Hiroshima", "k": "x", "p": [132.45, 34.39]}, {"n": "Nagasaki", "k": "x", "p": [129.87, 32.75]}, {"n": "Rendición en la bahía de Tokio", "k": "c", "p": [139.75, 35.4]}]}
  ]},
-{"id": "seisdias", "n": "La guerra de los Seis Días", "y": "1967", "era": "Guerra Fría", "w": "Guerra de los Seis Días",
+{"id": "seisdias", "mus": "reymontana", "n": "La guerra de los Seis Días", "y": "1967", "era": "Guerra Fría", "w": "Guerra de los Seis Días",
  "res": "En seis días, Israel derrota a Egipto, Jordania y Siria, y ocupa el Sinaí, Gaza, Cisjordania, Jerusalén Este y los Altos del Golán.",
  "lec": "Un ataque preventivo que destruye la aviación enemiga en tierra puede decidir una guerra en horas. Pero los territorios ocupados en 1967 siguen en el centro del conflicto casi sesenta años después.",
  "a": ["israel", "egipto", "jordania", "siria"],
@@ -359,7 +359,7 @@
          {"b": 1, "k": "r", "n": "Retirada siria", "p": [[35.82, 33.13], [36.0, 33.25], [36.2, 33.4]]}],
    "pt": [{"n": "Tel Fajer", "k": "b", "p": [35.7, 33.24]}, {"n": "Quneitra", "k": "c", "p": [35.82, 33.13]}]}
  ]},
-{"id": "malvinas", "n": "La guerra de las Malvinas", "y": "1982", "era": "Guerra Fría", "w": "Guerra de las Malvinas",
+{"id": "malvinas", "mus": "tierramar", "n": "La guerra de las Malvinas", "y": "1982", "era": "Guerra Fría", "w": "Guerra de las Malvinas",
  "res": "Argentina ocupa las islas que reclama desde 1833. El Reino Unido envía una flota a trece mil kilómetros y las recupera en setenta y cuatro días.",
  "lec": "La distancia y el aire lo condicionaron todo: un puñado de aviones, misiles y submarinos decidió una guerra entera. Y en Argentina, la derrota precipitó el fin de la dictadura.",
  "a": ["argentina", "reino_unido"],
@@ -402,7 +402,7 @@
          {"b": 1, "k": "r", "n": "Repliegue argentino", "p": [[-57.95, -51.67], [-57.88, -51.69]]}],
    "pt": [{"n": "Monte Longdon", "k": "b", "p": [-57.98, -51.66]}, {"n": "Tumbledown", "k": "b", "p": [-57.93, -51.7]}, {"n": "Rendición", "k": "c", "p": [-57.85, -51.69]}]}
  ]},
-{"id": "golfo", "n": "Tormenta del Desierto", "y": "1990–1991", "era": "Posguerra Fría", "w": "Guerra del Golfo",
+{"id": "golfo", "mus": "usaac", "n": "Tormenta del Desierto", "y": "1990–1991", "era": "Posguerra Fría", "w": "Guerra del Golfo",
  "res": "Irak invade Kuwait. Una coalición de treinta y cinco países lo expulsa con cinco semanas de bombardeos y una ofensiva terrestre de cien horas.",
  "lec": "Fue la primera guerra de la era de la precisión y de la televisión en directo: bombas guiadas, aviones furtivos y GPS. Y una lección de engaño: el gran desembarco que Irak esperaba nunca llegó.",
  "a": ["irak", "eeuu", "arabia", "reino_unido", "francia", "israel"],
@@ -439,7 +439,7 @@
    "m": [{"b": 1, "k": "r", "n": "Retirada iraquí", "p": [[47.98, 29.37], [47.66, 29.55], [47.7, 30.0], [47.8, 30.5]]}],
    "pt": [{"n": "Carretera de la muerte", "k": "x", "p": [47.67, 29.6]}, {"n": "Pozos en llamas", "k": "x", "p": [47.8, 28.95]}]}
  ]},
-{"id": "ucrania", "n": "La invasión de Ucrania", "y": "2022–hoy", "era": "Siglo XXI", "w": "Invasión rusa de Ucrania",
+{"id": "ucrania", "mus": "eroica", "n": "La invasión de Ucrania", "y": "2022–hoy", "era": "Siglo XXI", "w": "Invasión rusa de Ucrania",
  "res": "Rusia lanza la mayor invasión en Europa desde 1945 esperando tomar Kiev en días. Ucrania resiste, recupera territorio y la guerra se convierte en un desgaste de trincheras y drones.",
  "lec": "Los drones baratos, la información en tiempo real y la artillería han cambiado la guerra terrestre. La defensa resultó mucho más fuerte que el ataque, como en la Primera Guerra Mundial.",
  "a": ["ucrania", "rusia", "bielorrusia", "otan"],

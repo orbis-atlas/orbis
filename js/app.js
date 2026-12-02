@@ -9,14 +9,14 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
 /* ───────────── datos ───────────── */
-let W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA;
+let W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA, MU;
 const ISOA = {};
 const A = {}, L = {}, P = {};
 let V = [];
 
 async function cargar(){
   const f = n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  [W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos","armas","campanas"].map(f));
+  [W0, AC, LU, VI, EV, TE, PA, BQ, AR, CA, MU] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos","armas","campanas","musica"].map(f));
   AC.a.forEach(a => { A[a.id] = a; if (a.iso) ISOA[a.iso] = a.id; });
   LU.l.forEach(l => L[l.id] = l);
   TE.p.forEach(p => P[p.id] = p);
@@ -1319,6 +1319,38 @@ RENDER.armas = B => {
   pinta();
 };
 
+/* ───────────── banda sonora: música libre de derechos ───────────── */
+// suena de fondo en las campañas y el desfile, y baja de volumen mientras habla el narrador
+const MUS = {a: null, id: null, k: 0, on: localStorage.getItem("orbis.musica") !== "0", sonando: false, vol: 0, t: null};
+const pista = id => MU.p.find(p => p.id === id);
+const NOTA_SVG = `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 15V4l9-2v11M8 15a2.5 2 0 1 1-5 0a2.5 2 0 1 1 5 0M17 13a2.5 2 0 1 1-5 0a2.5 2 0 1 1 5 0"/></svg>`;
+function mezcla(){
+  if (MUS.t) return;
+  MUS.t = setInterval(() => {
+    const a = MUS.a; if (!a){ clearInterval(MUS.t); MUS.t = null; return; }
+    const meta = !MUS.on || !MUS.sonando ? 0 : hablando ? .1 : .38;
+    MUS.vol += (meta - MUS.vol) * (meta < MUS.vol ? .22 : .12);
+    if (Math.abs(meta - MUS.vol) < .004) MUS.vol = meta;
+    a.volume = Math.max(0, Math.min(1, MUS.vol));
+    if (!MUS.sonando && MUS.vol === 0){ a.pause(); clearInterval(MUS.t); MUS.t = null; }
+  }, 80);
+}
+function musicaPlay(id){
+  const p = pista(id); if (!MUS.on || !p) return;
+  if (!MUS.a){
+    MUS.a = new Audio(); MUS.a.loop = true; MUS.a.preload = "none"; MUS.a.volume = 0;
+    // si el MP3 no carga, se prueba con el archivo original
+    MUS.a.addEventListener("error", () => { const q = pista(MUS.id); if (q && MUS.k + 1 < q.src.length){ MUS.k++; MUS.a.src = q.src[MUS.k]; if (MUS.sonando) MUS.a.play().catch(() => {}); } });
+  }
+  if (MUS.id !== id){ MUS.id = id; MUS.k = 0; MUS.a.src = p.src[0]; MUS.vol = 0; MUS.a.volume = 0; }
+  MUS.sonando = true;
+  MUS.a.play().catch(() => {});
+  mezcla();
+}
+function musicaPausa(){ MUS.sonando = false; if (MUS.a) mezcla(); }
+function musicaOnOff(on){ MUS.on = on; localStorage.setItem("orbis.musica", on ? "1" : "0"); }
+const creditoMusica = id => { const p = pista(id); return p ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.n)}</a> · ${esc(p.comp)} · ${esc(p.int)} · ${esc(p.lic)}` : ""; };
+
 /* ───────────── laboratorio de armas: diez experiencias ───────────── */
 let xp = null, xpDuelo = null, xpEmb = "rusia", xpCap = "furtivo", xpAno = 1991;
 const XP = [
@@ -1601,7 +1633,7 @@ function desfile(lista, voz){
   el.innerHTML = `<div class="dsf-img"><img alt="" referrerpolicy="no-referrer"></div>
     <div class="dsf-t"><div class="dsf-k"></div><div class="dsf-n"></div><div class="dsf-s"></div><p class="dsf-d"></p></div>
     <div class="dsf-c"><button class="btn" data-a="ant" aria-label="Anterior">←</button><button class="btn pri" data-a="pp">❚❚ PAUSA</button><button class="btn" data-a="sig" aria-label="Siguiente">→</button>
-    ${VOZ ? `<button class="btn oir" data-a="voz" data-t="NARRACIÓN" data-l="Narración" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}<button class="btn" data-a="ficha">FICHA</button><span class="dsf-i"></span><button class="btn" data-a="x" aria-label="Cerrar el desfile">✕ CERRAR</button></div>
+    ${VOZ ? `<button class="btn oir" data-a="voz" data-t="NARRACIÓN" data-l="Narración" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}<button class="btn mu ${MUS.on ? "on" : ""}" data-a="mus" aria-pressed="${MUS.on}">${NOTA_SVG}<span>MÚSICA</span></button><button class="btn" data-a="ficha">FICHA</button><span class="dsf-i"></span><button class="btn" data-a="x" aria-label="Cerrar el desfile">✕ CERRAR</button></div>
     <div class="dsf-p"><i></i></div>`;
   document.body.append(el);
   let i = 0, play = true, t0 = 0, raf = 0;
@@ -1634,12 +1666,14 @@ function desfile(lista, voz){
     pr.style.width = voz ? (hablando ? "100%" : "0") : Math.min(100, dt / DUR * 100) + "%";
     if (voz ? !hablando && dt > 1500 : dt > DUR){ if (i + 1 >= lista.length){ play = false; el.querySelector("[data-a=pp]").textContent = "▶ OTRA VEZ"; return; } i++; muestra(); }
   };
-  const cerrar = () => { cancelAnimationFrame(raf); callar(); el.remove(); removeEventListener("keydown", tecla, true); };
+  // una marcha militar de fondo, distinta en cada desfile
+  const marcha = baraja(["tierramar", "usaac", "semperfi", "valquirias"])[0];
+  const cerrar = () => { cancelAnimationFrame(raf); callar(); musicaPausa(); el.remove(); removeEventListener("keydown", tecla, true); };
   const ir = d => { i = (i + d + lista.length) % lista.length; callar(); muestra(); };
   const pp = () => {
     if (!play && i + 1 >= lista.length && !hablando){ i = 0; play = true; muestra(); el.querySelector("[data-a=pp]").textContent = "❚❚ PAUSA"; return; }
     play = !play; el.querySelector("[data-a=pp]").textContent = play ? "❚❚ PAUSA" : "▶ SEGUIR";
-    if (play) muestra(); else callar();
+    if (play){ muestra(); musicaPlay(marcha); } else { callar(); musicaPausa(); }
   };
   const tecla = e => {
     if (e.key === "Escape") cerrar(); else if (e.key === "ArrowRight") ir(1); else if (e.key === "ArrowLeft") ir(-1); else if (e.key === " ") pp(); else return;
@@ -1650,9 +1684,10 @@ function desfile(lista, voz){
     const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
     if (a === "ant") ir(-1); else if (a === "sig") ir(1); else if (a === "pp") pp(); else if (a === "x") cerrar();
     else if (a === "ficha"){ const id = lista[i]; cerrar(); abrir("w", id, true); }
+    else if (a === "mus"){ const b = e.target.closest("[data-a]"); musicaOnOff(!MUS.on); b.classList.toggle("on", MUS.on); b.setAttribute("aria-pressed", MUS.on); if (MUS.on && play) musicaPlay(marcha); else musicaPausa(); }
     else if (a === "voz"){ voz = !voz; marcaVoz(); callar(); t0 = performance.now(); if (voz && play) muestra(); }
   };
-  marcaVoz(); muestra(); raf = requestAnimationFrame(tic);
+  marcaVoz(); muestra(); musicaPlay(marcha); raf = requestAnimationFrame(tic);
   el.querySelector("[data-a=pp]").focus();
 }
 // el arsenal de cada país puede desfilar desde su ficha
@@ -1792,7 +1827,9 @@ function irFase(i, hablarYa = CPN.play){
     hablar([...intro, `${vozTexto(f.d)}. ${f.t}.`, vozTexto(f.txt), ...fin], B.querySelector("#cpV") || undefined);
   }
 }
-function botonPlay(){ const b = $("#panelB").querySelector("#cpP"); if (b) b.innerHTML = CPN.play ? "❚❚ PAUSA" : "▶ REPRODUCIR"; }
+const pistaCamp = () => CPN.mus || campDe(CPN.id)?.mus;
+// el botón de reproducir también arranca y para la música
+function botonPlay(){ const b = $("#panelB").querySelector("#cpP"); if (b) b.innerHTML = CPN.play ? "❚❚ PAUSA" : "▶ REPRODUCIR"; if (CPN.play) musicaPlay(pistaCamp()); else musicaPausa(); }
 // avance automático: al acabar la narración o, sin voz, tras el tiempo de lectura
 function relojCamp(){
   clearInterval(CPN.tick);
@@ -1825,7 +1862,7 @@ function mapaCamp(on){
 }
 function salirCamp(){
   if (document.body.classList.contains("cp-mapa")){ document.body.classList.remove("cp-mapa"); $("#cpBar")?.remove(); }
-  clearInterval(CPN.tick); CPN.play = false;
+  clearInterval(CPN.tick); CPN.play = false; musicaPausa();
   if (S.camp){ callar(); S.camp = null; hudCamp(); pedir(); }
 }
 RENDER.campanas = B => {
@@ -1846,7 +1883,8 @@ RENDER.campanas = B => {
   <p class="prose">${esc(c.res)}</p>
   <div class="xp-ley">${c.b.map(b => `<span><i style="background:${b.c}"></i>${esc(b.n)}</span>`).join("")}</div>
   <div class="xp-ley cp-tipos">${Object.entries(CA.tipos).map(([k, n]) => `<span>${linea(k)}${esc(n)}</span>`).join("")}<span><b style="color:#f3dfa6">✕</b> Batalla</span><span><b style="color:#f08a7c">✺</b> Desastre o hito trágico</span></div>
-  <div class="cp-ctl"><button class="btn" id="cpA" aria-label="Fase anterior">←</button><button class="btn pri" id="cpP"></button><button class="btn" id="cpS" aria-label="Fase siguiente">→</button>${VOZ ? `<button class="btn oir ${CPN.voz ? "on" : ""}" id="cpV" data-t="NARRACIÓN" data-l="Narración en voz alta" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}${MOVIL() ? `<button class="btn" id="cpM">VER EL MAPA</button>` : ""}</div>
+  <div class="cp-ctl"><button class="btn" id="cpA" aria-label="Fase anterior">←</button><button class="btn pri" id="cpP"></button><button class="btn" id="cpS" aria-label="Fase siguiente">→</button>${VOZ ? `<button class="btn oir ${CPN.voz ? "on" : ""}" id="cpV" data-t="NARRACIÓN" data-l="Narración en voz alta" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}<button class="btn mu ${MUS.on ? "on" : ""}" id="cpMu" aria-pressed="${MUS.on}">${NOTA_SVG}<span>MÚSICA</span></button>${MOVIL() ? `<button class="btn" id="cpM">VER EL MAPA</button>` : ""}</div>
+  <p class="nota cp-mu"><span id="cpMuC">${creditoMusica(pistaCamp())}</span><label>Cambiar <select id="cpMuS" aria-label="Cambiar la música">${MU.p.map(p => `<option value="${p.id}" ${p.id === pistaCamp() ? "selected" : ""}>${esc(p.n)} (${esc(p.comp)})</option>`).join("")}</select></label></p>
   <div class="cp-seg">${c.f.map((f, i) => `<button data-f="${i}" aria-label="Fase ${i + 1}: ${esc(f.t)}" title="${esc(f.t)}"></button>`).join("")}</div>
   <div id="cpF" class="cp-f" aria-live="polite"></div>
   <h4>LAS FASES</h4>
@@ -1868,6 +1906,9 @@ RENDER.campanas = B => {
   if (vb) vb.onclick = () => { CPN.voz = !CPN.voz; vb.classList.toggle("on", CPN.voz); if (!CPN.voz) callar(); else if (CPN.play) irFase(CPN.f); else { CPN.play = true; botonPlay(); irFase(CPN.f); } };
   B.querySelectorAll("[data-f]").forEach(b => b.onclick = () => irFase(+b.dataset.f));
   B.querySelector("#cpM")?.addEventListener("click", () => mapaCamp(true));
+  const mb = B.querySelector("#cpMu");
+  mb.onclick = () => { musicaOnOff(!MUS.on); mb.classList.toggle("on", MUS.on); mb.setAttribute("aria-pressed", MUS.on); if (MUS.on && CPN.play) musicaPlay(pistaCamp()); else musicaPausa(); };
+  B.querySelector("#cpMuS").onchange = e => { CPN.mus = e.target.value; B.querySelector("#cpMuC").innerHTML = creditoMusica(CPN.mus); if (CPN.play){ if (!MUS.on){ musicaOnOff(true); mb.classList.add("on"); } musicaPlay(CPN.mus); } };
   B.querySelector("#cpL").onclick = async e => {
     const u = location.origin + location.pathname + "#camp=" + c.id;
     try{ await navigator.clipboard.writeText(u); e.target.textContent = "ENLACE COPIADO"; } catch{ prompt("Copia este enlace:", u); }
@@ -1881,7 +1922,7 @@ RENDER.campanas = B => {
 };
 function abrirCamp(id, play){
   if (!campDe(id)) return false;
-  CPN.id = id; CPN.f = 0; CPN.play = !!play;
+  CPN.id = id; CPN.f = 0; CPN.play = !!play; CPN.mus = null;
   history.replaceState(null, "", "#camp=" + id);
   if (secAct === "campanas" && !$("#panel").hidden) RENDER.campanas($("#panelB")); else seccion("campanas");
   $("#panelB").scrollTop = 0;
