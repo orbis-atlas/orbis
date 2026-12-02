@@ -9,18 +9,19 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
 /* ───────────── datos ───────────── */
-let W0, AC, LU, VI, EV, TE, PA, BQ;
+let W0, AC, LU, VI, EV, TE, PA, BQ, AR;
 const ISOA = {};
 const A = {}, L = {}, P = {};
 let V = [];
 
 async function cargar(){
   const f = n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  [W0, AC, LU, VI, EV, TE, PA, BQ] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos"].map(f));
+  [W0, AC, LU, VI, EV, TE, PA, BQ, AR] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos","armas"].map(f));
   AC.a.forEach(a => { A[a.id] = a; if (a.iso) ISOA[a.iso] = a.id; });
   LU.l.forEach(l => L[l.id] = l);
   TE.p.forEach(p => P[p.id] = p);
   V = VI.v.map(([a, b, t, d]) => ({a, b, t, d})).filter(v => A[v.a] && A[v.b]);
+  prepararArmas();
 }
 
 /* ───────────── proyección (Miller) ───────────── */
@@ -97,6 +98,7 @@ function rangoCoro(){
 }
 function colorPais(id){
   if (S.bloq){ const g = S.bloq.imp[id]; if (g) return `rgba(224,80,63,${(.1 + Math.min(1, g / 70) * .5).toFixed(3)})`; return S.bloq.gana.has(id) ? "rgba(127,191,143,.3)" : null; }
+  if (S.sel?.k === "w"){ const s = ARM[S.sel.id]; return OPER[s.id]?.includes(id) ? AR.cats[s.c].c + "70" : null; }
   const a = A[id], m = CORO[S.coro]; if (!a || S.coro === "no") return null;
   if (S.coro === "bloque") return AC.bloques[a.b].c + "2e";
   const v = m.v(a); if (!(v > 0) || !coroRango) return null;
@@ -258,6 +260,7 @@ function focoSel(){
   const f = new Set();
   if (s.k === "a"){ f.add("a:" + s.id); V.forEach(v => { if (v.a === s.id) f.add("a:" + v.b); if (v.b === s.id) f.add("a:" + v.a); }); LU.l.forEach(l => l.act.includes(s.id) && f.add("l:" + l.id)); return f; }
   if (s.k === "l"){ f.add("l:" + s.id); L[s.id].act.forEach(a => f.add("a:" + a)); return f; }
+  if (s.k === "w"){ (OPER[s.id] || []).forEach(a => f.add("a:" + a)); return f; }
   return null;
 }
 
@@ -478,14 +481,15 @@ function marcarCrono(){
 /* ───────────── fichas ───────────── */
 const ds = $("#dossier"), dsB = $("#dsB");
 function abrir(k, id, fly){
-  if (k === "a" && !A[id] || k === "l" && !L[id] || k === "p" && !P[id] || k === "e" && !EV.e[id]) return;
+  if (k === "a" && !A[id] || k === "l" && !L[id] || k === "p" && !P[id] || k === "e" && !EV.e[id] || k === "w" && !ARM[id]) return;
   S.sel = {k, id};
   if (hablando) callar();
-  ({a: fichaActor, l: fichaLugar, p: fichaPensador, e: fichaEvento})[k](id);
+  ({a: fichaActor, l: fichaLugar, p: fichaPensador, e: fichaEvento, w: fichaArma})[k](id);
   ds.hidden = false; dsB.scrollTop = 0;
   if (MOVIL()) $("#panel").hidden = true;
   history.replaceState(null, "", `#${k}=${k === "e" ? id : id}`);
-  if (fly && S.view !== "red"){
+  if (fly && k === "w" && S.view === "mapa") encuadre(); // el mundo entero, para ver todos los países que usan el arma
+  if (fly && S.view !== "red" && k !== "w"){
     const p = k === "a" ? A[id].cap : k === "l" ? L[id] : k === "e" ? posEvento(EV.e[id]) : P[id].mapa;
     if (p) volar(p.lon, p.lat, k === "l" ? 6.5 : k === "a" && A[id].t === "o" ? 4 : 4.5);
   }
@@ -563,13 +567,13 @@ function irA(e){
   e.preventDefault(); const [k, id] = g.dataset.go.split(":");
   abrir(k, k === "e" ? +id : id, true);
 }
-function wikiCaja(titulo){
+function wikiCaja(titulo, sinImg){
   const id = "w" + Math.random().toString(36).slice(2, 8);
   setTimeout(() => wiki(titulo).then(w => {
     const el = document.getElementById(id); if (!el) return;
     if (!w){ el.innerHTML = `<div><span class="w-k">WIKIPEDIA</span>Sin conexión con Wikipedia en este momento.</div>`; return; }
     el.classList.remove("cargando");
-    el.innerHTML = (w.img ? `<img src="${esc(w.img)}" alt="" loading="lazy">` : "") + `<div><span class="w-k">WIKIPEDIA · EN VIVO</span>${esc(w.txt)} <a href="${esc(w.url)}" target="_blank" rel="noopener">Leer más</a></div>`;
+    el.innerHTML = (w.img && !sinImg ? `<img src="${esc(w.img)}" alt="" loading="lazy">` : "") + `<div><span class="w-k">WIKIPEDIA · EN VIVO</span>${esc(w.txt)} <a href="${esc(w.url)}" target="_blank" rel="noopener">Leer más</a></div>`;
   }));
   return `<div class="wiki cargando" id="${id}"><div><span class="w-k">WIKIPEDIA</span>Consultando…</div></div>`;
 }
@@ -621,6 +625,7 @@ function fichaActor(id){
   if (a.t === "e" || a.id === "ue") h += `<h4>INDICADORES</h4>${barras(a)}`;
   if (a.t === "e" && a.ind.pib && a.ind.gm) h += `<p class="nota">Gasto militar: ${fmt(a.ind.gm / a.ind.pib * 100, 1)} % del PIB · PIB por habitante: ${fmt(a.ind.pib / a.ind.pob * 1000)} $</p>`;
   if (a.mil) h += militar(a);
+  if (a.t === "e") h += arsenal(id);
   h += `<h4>INTERESES</h4>${lista(a.int)}`;
   h += `<div class="cols"><div><h4>FORTALEZAS</h4>${lista(a.fz, "fz")}</div><div><h4>VULNERABILIDADES</h4>${lista(a.vu, "vu")}</div></div>`;
   if (miembros.length) h += `<h4>MIEMBROS EN EL ATLAS</h4><div class="chips">${miembros.map(m => `<button class="chip" data-go="a:${m}"><i style="background:${AC.bloques[A[m].b].c}"></i>${esc(A[m].n)}</button>`).join("")}</div>`;
@@ -711,6 +716,7 @@ const IC = {
   prueba: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M7.5 7.5a2.5 2.5 0 1 1 3 2.4c-.5.2-.5.6-.5 1.1M10 14v.1",
   noticias: "M3 4h11v12H5a2 2 0 0 1-2-2zM14 7h3v7a2 2 0 0 1-2 2M6 7h5M6 10h5M6 13h3",
   bloqueos: "M10 2l7 8-7 8-7-8zM7 7l6 6M13 7l-6 6",
+  armas: "M2 13h16l-2 3H4zM5 13v-3h9v3M9 10V8h8",
   simular: "M3 3l9 9M3 3h3.5M3 3v3.5M17 3l-9 9M17 3h-3.5M17 3v3.5M5.5 12.5l2 2M14.5 12.5l-2 2M4 16l2-2M16 16l-2-2",
   asistente: "M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8zM16 14l.7 1.8 1.8.7-1.8.7L16 19l-.7-1.8-1.8-.7 1.8-.7z",
   acerca: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M10 9v5M10 6v.1"
@@ -727,6 +733,7 @@ const SECC = [
   ["pensadores", "PENSADORES", "De Tucídides a Mearsheimer: las teorías que explican el tablero"],
   ["glosario", "GLOSARIO", "Conceptos clave de la geopolítica"],
   ["comparar", "COMPARAR POTENCIAS", "Cara a cara y clasificación por indicadores"],
+  ["armas", "ARMAMENTO", "Carros, aviones, buques, misiles y drones: quién fabrica qué y quién lo usa"],
   ["simular", "SIMULADOR DE CONFLICTOS", "Enfrenta bandos con su capacidad militar y lánzalo 500 veces"],
   ["bloqueos", "BLOQUEOS MARÍTIMOS", "Cierra Ormuz, Malaca o Suez y mira quién se queda sin petróleo, gas o comercio"],
   ["asistente", "ASISTENTE IA", "Inteligencia artificial de código abierto que conoce el atlas"],
@@ -734,7 +741,7 @@ const SECC = [
   ["acerca", "ACERCA DE ORBIS", "Qué es, de dónde salen los datos y cómo usarlo"]
 ];
 const CATSEC = {conflictos: "conflicto", pasos: "paso", recursos: "recurso", bases: "base", hitos: "hito"};
-const ANCHO = new Set(["comparar", "indice", "simular", "bloqueos"]);
+const ANCHO = new Set(["comparar", "indice", "simular", "bloqueos", "armas"]);
 let secAct = null;
 
 function rail(){
@@ -1133,6 +1140,8 @@ function contextoAtlas(){
   const s = S.sel;
   if (s?.k === "a"){ const a = A[s.id]; t += `Ficha abierta en el atlas: ${a.n}. ${a.res} Intereses: ${a.int.join("; ")}. Fortalezas: ${a.fz.join("; ")}. Vulnerabilidades: ${a.vu.join("; ")}.` + (a.mil ? ` Fuerzas armadas: ${milTexto(a)}.` : "") + "\n"; }
   if (s?.k === "l"){ const l = L[s.id]; t += `Ficha abierta en el atlas: ${l.n} (${LU.cats[l.cat].n}). ${l.dato}. ${l.res} Actores: ${l.act.map(i => A[i]?.n).filter(Boolean).join(", ")}.\n`; }
+  if (s?.k === "w"){ const w = ARM[s.id]; t += `Ficha abierta en el atlas: el arma ${w.n} (${AR.cats[w.c].n}, de ${origen(w)}, en servicio desde ${w.y}). ${w.d}. La usan: ${(OPER[w.id] || []).map(i => A[i].n).join(", ")}.\n`; }
+  if (s?.k === "a" && AR.p[s.id]) t += `Armas principales de ${A[s.id].n}: ${AR.p[s.id].map(i => ARM[i].n).join(", ")}.\n`;
   if (s?.k === "p"){ const p = P[s.id]; t += `Ficha abierta en el atlas: ${p.n}, ${p.obra}. Idea central: ${p.idea} Por qué importa hoy: ${p.hoy}\n`; }
   if (NT) t += `Titulares recientes (${haceT(NT.act)}):\n` + NT.n.slice(0, 12).map(x => `- ${x.t} (${x.m})`).join("\n");
   return t;
@@ -1157,6 +1166,93 @@ RENDER.asistente = B => {
   B.querySelector("#iaUrl").onchange = e => { IA.url = e.target.value.trim(); guardaIA(); nuevo(); };
   B.querySelector("#iaLoc").onchange = e => { IA.local = e.target.value.trim(); guardaIA(); nuevo(); };
   sub(); nuevo();
+};
+
+/* ───────────── armamento: qué armas usa cada país ───────────── */
+const ARM = {}, OPER = {};
+const ICA = {
+  tanque: "M2 13h16l-2 3H4zM5 13v-3h9v3M9 10V8h8",
+  blindado: "M2 14h16v-3l-3-3H5l-3 3zM5 14a1.5 1.5 0 1 0 0 .1M15 14a1.5 1.5 0 1 0 0 .1",
+  artilleria: "M3 15h8l1-3H4zM8 12l9-7",
+  avion: "M10 2v16M3 10l7-2 7 2M7 17l3-1 3 1",
+  helicoptero: "M3 5h14M10 5v3M5 11a5 3 0 0 0 10 0a5 3 0 0 0-10 0M15 11h3",
+  buque: "M2 13h16l-2 4H4zM6 13V9h7v4M9 9V6",
+  submarino: "M2 11a8 3 0 0 0 16 0a8 3 0 0 0-16 0M9 8V5h3v3",
+  misil: "M10 2l2 4v9l2 3H6l2-3V6z",
+  antiaerea: "M3 16h10l-1-3H4zM8 13l8-9M6 13l8-9",
+  dron: "M10 9v2M4 10h12M4 7v6M16 7v6M2 7h4M14 7h4"
+};
+const icoArma = c => `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${ICA[c]}"/></svg>`;
+// colores de los grandes proveedores, para la barra de origen de cada arsenal
+const COL_ORG = {eeuu: "#6fa8dc", rusia: "#e0503f", china: "#e0a23f", francia: "#9fc5e8", alemania: "#c9b47a", reino_unido: "#a98be0", israel: "#7fbf8f", corea_s: "#5ec4d6", turquia: "#d98bb5", suecia: "#e8d36f"};
+const colOrg = o => COL_ORG[o] || "#7f909b";
+const nomOrg = o => A[o]?.n || "Otros";
+const origen = s => s.on || A[s.o]?.n || "—";
+function prepararArmas(){
+  AR.s.forEach(s => ARM[s.id] = s);
+  for (const [p, l] of Object.entries(AR.p)) if (A[p]) l.forEach(i => (OPER[i] ||= []).push(p));
+}
+const tarjetaArma = i => { const s = ARM[i]; return `<button class="arm" data-go="w:${i}" title="${esc(s.d)}">${s.img ? `<img loading="lazy" src="${esc(s.img)}" alt="" referrerpolicy="no-referrer">` : `<span class="arm-x" style="color:${AR.cats[s.c].c}">${icoArma(s.c)}</span>`}<b>${esc(s.n)}</b><small>${esc(origen(s))}</small></button>`; };
+function arsenal(id){
+  const l = (AR.p[id] || []).filter(i => ARM[i]), nota = AR.notas[id];
+  if (!l.length && !nota) return "";
+  let h = `<h4>ARSENAL · QUÉ ARMAS USA</h4>${nota ? `<p class="nota" style="margin:0 0 8px">${esc(nota)}</p>` : ""}`;
+  if (!l.length) return h;
+  const org = {}; l.forEach(i => { const o = ARM[i].o || "_"; org[o] = (org[o] || 0) + 1; });
+  const prov = Object.entries(org).sort((a, b) => b[1] - a[1]);
+  h += `<div class="prov" role="img" aria-label="Origen de sus armas">${prov.map(([o, n]) => `<span style="flex:${n};background:${colOrg(o)}" title="${esc(nomOrg(o))}: ${n}"></span>`).join("")}</div>
+    <p class="nota" style="margin-top:6px">Origen de sus ${l.length} sistemas principales: ${prov.slice(0, 4).map(([o, n]) => `<span style="color:${colOrg(o)}">■</span> ${esc(nomOrg(o))} ${Math.round(n / l.length * 100)} %`).join(" · ")}${prov.length > 4 ? " · otros" : ""}</p>`;
+  for (const [c, cat] of Object.entries(AR.cats)){
+    const xs = l.filter(i => ARM[i].c === c); if (!xs.length) continue;
+    h += `<div class="ars-c"><span style="color:${cat.c}">${esc(cat.n.toUpperCase())}</span><div class="ars">${xs.map(tarjetaArma).join("")}</div></div>`;
+  }
+  return h + `<p class="nota">Toca un arma para ver su ficha. ${esc(AR.fuente)}</p>`;
+}
+function fichaArma(id){
+  const s = ARM[id], cat = AR.cats[s.c], ops = (OPER[id] || []).sort((a, b) => A[a].n.localeCompare(A[b].n, "es"));
+  $("#dsT").textContent = "ARMAMENTO";
+  // sistemas del mismo tipo fabricados por otros: sus rivales en el mercado y en el campo de batalla
+  const rivales = AR.s.filter(x => x.c === s.c && x.id !== id && x.o !== s.o).sort((a, b) => (OPER[b.id]?.length || 0) - (OPER[a.id]?.length || 0)).slice(0, 6);
+  const mismos = AR.s.filter(x => x.c === s.c && x.id !== id && x.o === s.o).slice(0, 6);
+  let h = `${s.img ? `<figure class="arm-f"><img src="${esc(s.img)}" alt="${esc(s.n)}" referrerpolicy="no-referrer"><figcaption><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(s.imgf || "")}" target="_blank" rel="noopener">Imagen: Wikimedia Commons ↗</a></figcaption></figure>` : ""}
+  <div class="ds-k"><i style="background:${cat.c}"></i>${esc(cat.n.toUpperCase())}</div>
+  <div class="ds-n">${esc(s.n)}</div>
+  <div class="ds-s">${esc(origen(s))} · en servicio desde ${s.y}</div>
+  <div class="dato" style="border-color:${cat.c};background:${cat.c}12">${esc(s.d)}</div>
+  ${s.w ? wikiCaja(s.w, true) : ""}
+  <h4>LO USAN ${ops.length} ${ops.length === 1 ? "PAÍS" : "PAÍSES"} DEL ATLAS</h4>
+  <div class="chips">${ops.map(p => `<button class="chip" data-go="a:${p}"><i style="background:${AC.bloques[A[p].b].c}"></i>${esc(A[p].n)}</button>`).join("") || `<span class="sub" style="margin:0">Ninguno de los países del atlas.</span>`}</div>
+  <p class="nota" style="margin-top:0">En el mapa se tiñen los países que lo usan.</p>
+  ${mismos.length ? `<h4>MÁS ${esc(cat.n.toUpperCase())} DE ${esc(nomOrg(s.o).toUpperCase())}</h4><div class="ars">${mismos.map(x => tarjetaArma(x.id)).join("")}</div>` : ""}
+  ${rivales.length ? `<h4>SUS RIVALES</h4><div class="ars">${rivales.map(x => tarjetaArma(x.id)).join("")}</div>` : ""}
+  <div class="links">${s.w ? `<a class="btn pri" href="https://es.wikipedia.org/wiki/${encodeURIComponent(s.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a>` : ""}<a class="btn" href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.we)}" target="_blank" rel="noopener">WIKIPEDIA EN INGLÉS ↗</a><button class="btn" data-cat="1">CATÁLOGO DE ARMAS</button></div>`;
+  dsB.innerHTML = h;
+  dsB.querySelector("[data-cat]").onclick = () => { armCat = s.c; seccion("armas"); };
+}
+let armCat = null, armOrg = null, armQ = "";
+RENDER.armas = B => {
+  // quién arma al mundo: cuántos países del atlas usan armas diseñadas en cada país (sin contarse a sí mismo)
+  const cli = {};
+  for (const [p, l] of Object.entries(AR.p)) l.forEach(i => { const o = ARM[i]?.o; if (o && o !== p) (cli[o] ||= new Set()).add(p); });
+  const rank = Object.entries(cli).map(([o, s]) => [o, s.size]).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  B.innerHTML = `<p class="lead" style="font-size:16px">Los ${AR.s.length} sistemas de armas principales de los ejércitos del atlas: carros, aviones, buques, submarinos, misiles, defensas antiaéreas y drones. Toca uno para ver su foto, su historia y qué países lo usan.</p>
+  <input class="filt" id="aQ" placeholder="Buscar: Leopard, F-16, Patriot, Shahed…" aria-label="Buscar un arma" value="${esc(armQ)}">
+  <div class="chips" id="aC"><button class="chip ${armCat ? "" : "on"}" data-c="">Todas <span style="color:var(--txt-faint)">${AR.s.length}</span></button>${Object.entries(AR.cats).map(([k, c]) => `<button class="chip ${armCat === k ? "on" : ""}" data-c="${k}"><i style="background:${c.c}"></i>${esc(c.n)} <span style="color:var(--txt-faint)">${AR.s.filter(s => s.c === k).length}</span></button>`).join("")}</div>
+  <h4>QUIÉN ARMA AL MUNDO</h4><p class="nota" style="margin:-4px 0 8px">Países del atlas que usan armas diseñadas en cada país. Toca uno para filtrar.</p>
+  <div id="aO">${rank.map(([o, n]) => `<button class="sim-p org ${armOrg === o ? "on" : ""}" data-o="${o}"><span>${esc(nomOrg(o))}</span><div class="bar"><i style="width:${n / rank[0][1] * 100}%;background:${colOrg(o)}"></i></div><b>${n}</b></button>`).join("")}</div>
+  <div id="aL"></div>`;
+  const pinta = () => {
+    const q = norm(armQ.trim());
+    const xs = AR.s.filter(s => (!armCat || s.c === armCat) && (!armOrg || s.o === armOrg) && (!q || norm(s.n + " " + s.d + " " + origen(s) + " " + (s.we || "")).includes(q)))
+      .sort((a, b) => (OPER[b.id]?.length || 0) - (OPER[a.id]?.length || 0));
+    const L_ = B.querySelector("#aL");
+    if (!xs.length){ L_.innerHTML = `<p class="sub">Ningún arma coincide.</p>`; return; }
+    L_.innerHTML = Object.entries(AR.cats).map(([k, c]) => { const g = xs.filter(s => s.c === k); return g.length ? `<h4 style="color:${c.c}">${esc(c.n.toUpperCase())} · ${g.length}</h4><div class="ars big">${g.map(s => tarjetaArma(s.id).replace("</small>", ` · ${OPER[s.id]?.length || 0} países</small>`)).join("")}</div>` : ""; }).join("");
+  };
+  B.querySelector("#aQ").oninput = e => { armQ = e.target.value; pinta(); };
+  B.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { armCat = b.dataset.c || null; B.querySelectorAll("[data-c]").forEach(x => x.classList.toggle("on", x === b)); pinta(); });
+  B.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { armOrg = armOrg === b.dataset.o ? null : b.dataset.o; B.querySelectorAll("[data-o]").forEach(x => x.classList.toggle("on", x.dataset.o === armOrg)); pinta(); });
+  pinta();
 };
 
 /* ───────────── simulador de conflictos ───────────── */
@@ -1292,7 +1388,7 @@ function leerSim(v){
   return true;
 }
 function promptSim(R){
-  const fila = id => { const a = A[id]; return `- ${a.n}: ${milTexto(a)}. ${a.mil.txt} Vulnerabilidades: ${a.vu.slice(0, 2).join("; ")}.`; };
+  const fila = id => { const a = A[id]; return `- ${a.n}: ${milTexto(a)}. ${a.mil.txt}${AR.p[id] ? ` Sistemas principales: ${AR.p[id].slice(0, 12).map(i => ARM[i].n).join(", ")}.` : ""} Vulnerabilidades: ${a.vu.slice(0, 2).join("; ")}.`; };
   const cerca = LU.l.filter(l => (l.cat === "paso" || l.cat === "recurso") && km(l, R.T) < 2500).map(l => `${l.n} (${l.dato})`);
   return `Analiza este escenario hipotético del simulador de ORBIS.
 
@@ -1537,6 +1633,7 @@ function indexar(){
     ...TE.p.map(p => ({k: "p", id: p.id, n: p.n, t: "PENSADOR", s: p.y0 > 0 ? p.y0 : "", q: norm(p.n + " " + p.obra)})),
     ...EV.e.map((e, i) => ({k: "e", id: i, n: e.n, t: "HITO", s: e.y, q: norm(e.n + " " + e.y)})),
     ...TE.g.map(g => ({k: "g", id: g.n, n: g.n, t: "CONCEPTO", s: "", q: norm(g.n)})),
+    ...AR.s.map(w => ({k: "w", id: w.id, n: w.n, t: "ARMA", s: origen(w), q: norm(w.n + " " + (w.we || ""))})),
     ...SECC.map(([id, t]) => ({k: "s", id, n: t.charAt(0) + t.slice(1).toLowerCase(), t: "SECCIÓN", s: "", q: norm(t)}))
   ];
 }
@@ -1590,7 +1687,7 @@ function contar(el, n){
   const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
 }
 function hash(){
-  const m = location.hash.match(/^#(a|l|p|e|ver|sim|bloq)=([^&]+)/); if (!m) return false;
+  const m = location.hash.match(/^#(a|l|p|e|w|ver|sim|bloq)=([^&]+)/); if (!m) return false;
   const [, k, v] = m, id = decodeURIComponent(v);
   if (k === "sim"){ if (leerSim(id)) seccion("simular"); else return false; }
   else if (k === "bloq"){ if (leerBloq(id)) seccion("bloqueos"); else return false; }
