@@ -122,8 +122,13 @@ function valorCoro(a){
 let pendiente = false;
 function pedir(){ if (!pendiente){ pendiente = true; requestAnimationFrame(dibujar); } }
 
+// en pantallas táctiles, cuando solo se animan pulsos y halos, basta con 30 fotogramas por segundo
+const TACTIL = matchMedia("(pointer: coarse)").matches;
+let ultimoT = 0;
 function dibujar(t){
   pendiente = false;
+  if (TACTIL && !vuelo && !moviendo() && t - ultimoT < 30){ pedir(); return; }
+  ultimoT = t;
   if (vuelo) vuelo(t);
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   ctx.fillStyle = "#060a0e"; ctx.fillRect(0, 0, Wd, Ht);
@@ -134,16 +139,50 @@ function dibujar(t){
 }
 const animando = () => !RM && (S.view !== "red" || simAlpha > 0.01) || vuelo;
 
+/* El mapa base (tierra, países teñidos, costas, lagos y fronteras: unos 34.000 puntos) se pinta en un lienzo aparte
+   y solo se repinta cuando cambian la cámara, el tamaño o los colores. Así las animaciones (pulsos, halos) no obligan
+   a redibujar el mundo entero en cada fotograma, que en el móvil era lo que lo hacía ir lento. Mientras se arrastra,
+   se pellizca o se vuela, se reutiliza la imagen anterior desplazada y escalada, y se repinta nítida al parar. */
+const BASE = {cv: document.createElement("canvas"), k: "", c: null, m: 0};
+let movT = 0, baseT = 0;
+const moviendo = () => !!vuelo || ptrs.size > 0 || performance.now() - movT < 160;
+function claveBase(){ let k = `${Wd}x${Ht}@${DPR}|`; for (const p of PAISES) if (p.a) k += (colorPais(p.a) || "") + ","; return k; }
+function pintarBase(c, k){
+  const b = BASE.cv, mg = BASE.m = Math.round(Math.max(Wd, Ht) * .3), w = Math.round((Wd + 2 * mg) * DPR), h = Math.round((Ht + 2 * mg) * DPR);
+  if (b.width !== w || b.height !== h){ b.width = w; b.height = h; }
+  const g = b.getContext("2d");
+  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = "#060a0e"; g.fillRect(0, 0, w, h);
+  g.setTransform(DPR * c.s, 0, 0, DPR * c.s, DPR * (Wd / 2 + mg - c.x * c.s), DPR * (Ht / 2 + mg - c.y * c.s));
+  g.lineWidth = 1 / c.s;
+  g.strokeStyle = "rgba(140,200,230,.05)"; g.stroke(gratP);
+  g.fillStyle = "#0c141b"; g.fill(landP, "evenodd");
+  for (const p of PAISES){ if (!p.a) continue; const col = colorPais(p.a); if (col){ g.fillStyle = col; g.fill(p.path); } }
+  g.strokeStyle = "rgba(140,200,230,.26)"; g.stroke(landP);
+  g.fillStyle = "#060a0e"; g.fill(lakeP);
+  g.strokeStyle = "rgba(140,200,230,.11)"; g.setLineDash([3 / c.s, 3 / c.s]); g.stroke(bordP); g.setLineDash([]);
+  BASE.k = k; BASE.c = {x: c.x, y: c.y, s: c.s};
+}
+function base(c){
+  const k = claveBase(), b = BASE.c;
+  if (k === BASE.k && b && b.x === c.x && b.y === c.y && b.s === c.s){ ctx.drawImage(BASE.cv, -BASE.m, -BASE.m, Wd + 2 * BASE.m, Ht + 2 * BASE.m); return; }
+  if (k === BASE.k && b && moviendo()){
+    // la imagen anterior, llevada a la cámara actual, si todavía cubre la pantalla y no está demasiado estirada
+    const r = c.s / b.s, mg = BASE.m, ox = Wd / 2 - (Wd / 2 + mg) * r + (b.x - c.x) * c.s, oy = Ht / 2 - (Ht / 2 + mg) * r + (b.y - c.y) * c.s;
+    const ww = (Wd + 2 * mg) * r, hh = (Ht + 2 * mg) * r;
+    if (r > .6 && r < 1.7 && ox <= 0 && oy <= 0 && ox + ww >= Wd && oy + hh >= Ht && performance.now() - baseT < 400){
+      ctx.drawImage(BASE.cv, ox, oy, ww, hh);
+      clearTimeout(base.t); base.t = setTimeout(pedir, 180);
+      return;
+    }
+  }
+  pintarBase(c, k); baseT = performance.now();
+  ctx.drawImage(BASE.cv, -BASE.m, -BASE.m, Wd + 2 * BASE.m, Ht + 2 * BASE.m);
+}
 function dibujarMapa(t){
   const c = cam;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  base(c);
   ctx.setTransform(DPR * c.s, 0, 0, DPR * c.s, DPR * (Wd / 2 - c.x * c.s), DPR * (Ht / 2 - c.y * c.s));
-  ctx.lineWidth = 1 / c.s;
-  ctx.strokeStyle = "rgba(140,200,230,.05)"; ctx.stroke(gratP);
-  ctx.fillStyle = "#0c141b"; ctx.fill(landP, "evenodd");
-  for (const p of PAISES){ if (!p.a) continue; const col = colorPais(p.a); if (col){ ctx.fillStyle = col; ctx.fill(p.path); } }
-  ctx.strokeStyle = "rgba(140,200,230,.26)"; ctx.stroke(landP);
-  ctx.fillStyle = "#060a0e"; ctx.fill(lakeP);
-  ctx.strokeStyle = "rgba(140,200,230,.11)"; ctx.setLineDash([3 / c.s, 3 / c.s]); ctx.stroke(bordP); ctx.setLineDash([]);
   // contorno del país seleccionado o bajo el cursor
   const contorno = (iso, col, w) => { const p = PAISES.find(x => x.iso === iso); if (p){ ctx.strokeStyle = col; ctx.lineWidth = w / c.s; ctx.stroke(p.path); } };
   if (S.hov?.pais) contorno(S.hov.pais, "rgba(205,234,248,.55)", 1.2);
@@ -369,7 +408,7 @@ cv.addEventListener("pointermove", e => {
   }
   if (arr && ptrs.size === 1){
     const dx = e.clientX - arr.x, dy = e.clientY - arr.y; movido += Math.abs(dx) + Math.abs(dy);
-    const c = C(); c.x -= dx / c.s; c.y -= dy / c.s; arr = {x: e.clientX, y: e.clientY};
+    const c = C(); c.x -= dx / c.s; c.y -= dy / c.s; arr = {x: e.clientX, y: e.clientY}; movT = performance.now();
     if (movido > 4) cv.classList.add("drag");
     pedir(); return;
   }
@@ -396,7 +435,7 @@ function zoomEn(sx, sy, f){
   const min = S.view === "red" ? .3 : 1.1, max = S.view === "red" ? 6 : 60;
   c.s = Math.max(min, Math.min(max, c.s * f));
   c.x = wx - (sx - Wd / 2) / c.s; c.y = wy - (sy - Ht / 2) / c.s;
-  pedir();
+  movT = performance.now(); pedir();
 }
 function golpe(x, y){
   let m = null, md = 1e9;
@@ -2407,6 +2446,7 @@ function hash(){
   contar($("#mAct"), AC.a.length); contar($("#mCon"), LU.l.filter(l => l.cat === "conflicto").length);
   contar($("#mPas"), LU.l.filter(l => l.cat === "paso").length); contar($("#mVin"), V.length); contar($("#mTeo"), TE.p.length);
   addEventListener("resize", () => { tam(); if (!S.toco) encuadre(); });
+  document.fonts?.ready.then(pedir);
   addEventListener("hashchange", hash);
   cargarNoticias(); setInterval(cargarNoticias, 15 * 60 * 1000);
   // instalable y sin conexión (solo en https; en local se evita para no servir archivos viejos al desarrollar)

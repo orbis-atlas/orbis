@@ -73,7 +73,7 @@ a{color:var(--ice-hi)}
 .rail button:hover span,.rail button:focus-visible span{opacity:1}
 
 /* ─── paneles ─── */
-.panel,.dossier{position:absolute;top:calc(var(--hud) + 10px);bottom:calc(var(--st) + 10px);background:var(--panel);border:1px solid var(--line-2);display:flex;flex-direction:column;z-index:20;backdrop-filter:blur(6px)}
+.panel,.dossier{position:absolute;top:calc(var(--hud) + 10px);bottom:calc(var(--st) + 10px);background:var(--panel);border:1px solid var(--line-2);display:flex;flex-direction:column;z-index:20}
 .panel{left:calc(var(--rail) + 22px);width:var(--pw)}
 .panel.ancho{width:min(720px,calc(100vw - var(--rail) - 60px))}
 .dossier{right:10px;width:var(--dw)}
@@ -486,3 +486,6 @@ table.du{width:100%;border-collapse:collapse;font-size:12px}
 .cp-mu a{color:var(--txt-dim)}
 .cp-mu label{display:inline-flex;gap:6px;align-items:center}
 .cp-mu select{background:rgba(0,0,0,.5);border:1px solid var(--line-2);color:var(--txt);font-size:11px;padding:2px 4px;max-width:220px}
+
+/* el desenfoque de fondo se recalcula en cada fotograma del mapa: en pantallas táctiles, fondo opaco */
+@media (pointer:coarse){.hud{backdrop-filter:none;background:linear-gradient(180deg,rgba(6,10,14,.98),rgba(6,10,14,.9))}}

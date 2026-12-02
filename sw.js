@@ -2,7 +2,7 @@
    - Archivos de la app y datos: se sirven de la caché al instante y se renuevan en segundo plano.
    - Noticias: primero la red (para tener lo último) y, sin conexión, la última copia guardada.
    - Wikipedia, la IA y otros orígenes pasan directos, salvo las fuentes tipográficas, que se guardan. */
-const CACHE = "orbis-v8";
+const CACHE = "orbis-v9";
 const BASE = ["./", "index.html", "css/app.css", "js/app.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png",
   "data/world.json", "data/actores.json", "data/lugares.json", "data/vinculos.json", "data/eventos.json", "data/teorias.json", "data/paises.json", "data/bloqueos.json", "data/armas.json", "data/campanas.json", "data/musica.json", "data/noticias.json"];
 
