@@ -9,14 +9,14 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const MOVIL = () => innerWidth <= 820;
 
 /* ───────────── datos ───────────── */
-let W0, AC, LU, VI, EV, TE, PA;
+let W0, AC, LU, VI, EV, TE, PA, BQ;
 const ISOA = {};
 const A = {}, L = {}, P = {};
 let V = [];
 
 async function cargar(){
   const f = n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
-  [W0, AC, LU, VI, EV, TE, PA] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises"].map(f));
+  [W0, AC, LU, VI, EV, TE, PA, BQ] = await Promise.all(["world","actores","lugares","vinculos","eventos","teorias","paises","bloqueos"].map(f));
   AC.a.forEach(a => { A[a.id] = a; if (a.iso) ISOA[a.iso] = a.id; });
   LU.l.forEach(l => L[l.id] = l);
   TE.p.forEach(p => P[p.id] = p);
@@ -96,6 +96,7 @@ function rangoCoro(){
   coroRango = [f(Math.min(...vs)), f(Math.max(...vs))];
 }
 function colorPais(id){
+  if (S.bloq){ const g = S.bloq.imp[id]; if (g) return `rgba(224,80,63,${(.1 + Math.min(1, g / 70) * .5).toFixed(3)})`; return S.bloq.gana.has(id) ? "rgba(127,191,143,.3)" : null; }
   const a = A[id], m = CORO[S.coro]; if (!a || S.coro === "no") return null;
   if (S.coro === "bloque") return AC.bloques[a.b].c + "2e";
   const v = m.v(a); if (!(v > 0) || !coroRango) return null;
@@ -165,6 +166,16 @@ function dibujarMapa(t){
     ctx.strokeStyle = "#cdeaf8"; ctx.lineWidth = 1.2;
     ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.moveTo(x - 17, y); ctx.lineTo(x - 6, y); ctx.moveTo(x + 6, y); ctx.lineTo(x + 17, y); ctx.moveTo(x, y - 17); ctx.lineTo(x, y - 6); ctx.moveTo(x, y + 6); ctx.lineTo(x, y + 17); ctx.stroke();
     etiqueta("TEATRO · " + S.sim.T.n.toUpperCase(), x + 20, y - 8, "#cdeaf8", 10, .12);
+  }
+  if (S.bloq){
+    ctx.strokeStyle = "#5ec4d6"; ctx.lineWidth = 1.6; ctx.globalAlpha = .9; ctx.setLineDash([6, 5]);
+    for (const r of S.bloq.rutas){ ctx.beginPath(); r.forEach(([la, lo], i) => { const [x, y] = aPantalla(mx(lo), my(la)); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); }
+    ctx.setLineDash([]); ctx.globalAlpha = 1;
+    const [x, y] = aPantalla(mx(S.bloq.l.lon), my(S.bloq.l.lat));
+    ctx.strokeStyle = "#e0503f"; ctx.lineWidth = 2.4;
+    ctx.beginPath(); ctx.moveTo(x - 7, y - 7); ctx.lineTo(x + 7, y + 7); ctx.moveTo(x + 7, y - 7); ctx.lineTo(x - 7, y + 7); ctx.stroke();
+    ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 14, 0, 7); ctx.stroke();
+    etiqueta("BLOQUEO · " + S.bloq.l.n.toUpperCase(), x + 20, y - 8, "#f08a7c", 10, .12);
   }
   const pulso = ((t - S.t0) / 1800) % 1;
   // lugares
@@ -648,8 +659,9 @@ function fichaLugar(id){
   if (cerca.length) h += `<h4>CERCA</h4>` + cerca.map(o => `<button class="vin" data-go="l:${o.id}"><i style="background:${LU.cats[o.cat].c}"></i><div><b>${esc(o.n)}</b><small>${esc(LU.cats[o.cat].n)}</small></div></button>`).join("");
   if (evs.length) h += `<h4>EN LA CRONOLOGÍA</h4>` + evs.map(([e, i]) => `<button class="vin" data-go="e:${i}"><i style="background:var(--ice)"></i><div><b>${e.y} · ${esc(e.n)}</b></div></button>`).join("");
   h += noticiasDe("l", id);
-  h += `<div class="links">${l.cat !== "hito" ? `<a class="btn pri" href="${noticias(l.n.replace(/\(.*\)/, ""))}" target="_blank" rel="noopener">NOTICIAS DE HOY ↗</a>` : ""}<a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(l.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a></div>`;
+  h += `<div class="links">${l.cat !== "hito" ? `<a class="btn pri" href="${noticias(l.n.replace(/\(.*\)/, ""))}" target="_blank" rel="noopener">NOTICIAS DE HOY ↗</a>` : ""}<a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(l.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a>${BQ.p[id] ? `<button class="btn" data-bq="${id}">SIMULAR UN BLOQUEO</button>` : ""}</div>`;
   dsB.innerHTML = h;
+  dsB.querySelector("[data-bq]")?.addEventListener("click", () => { BLQ.p = id; BLQ.ult = true; seccion("bloqueos"); });
 }
 
 function fichaPensador(id){
@@ -698,6 +710,7 @@ const IC = {
   comparar: "M4 17V9M8 17V4M12 17v-6M16 17V7",
   prueba: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M7.5 7.5a2.5 2.5 0 1 1 3 2.4c-.5.2-.5.6-.5 1.1M10 14v.1",
   noticias: "M3 4h11v12H5a2 2 0 0 1-2-2zM14 7h3v7a2 2 0 0 1-2 2M6 7h5M6 10h5M6 13h3",
+  bloqueos: "M10 2l7 8-7 8-7-8zM7 7l6 6M13 7l-6 6",
   simular: "M3 3l9 9M3 3h3.5M3 3v3.5M17 3l-9 9M17 3h-3.5M17 3v3.5M5.5 12.5l2 2M14.5 12.5l-2 2M4 16l2-2M16 16l-2-2",
   asistente: "M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8zM16 14l.7 1.8 1.8.7-1.8.7L16 19l-.7-1.8-1.8-.7 1.8-.7z",
   acerca: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M10 9v5M10 6v.1"
@@ -715,12 +728,13 @@ const SECC = [
   ["glosario", "GLOSARIO", "Conceptos clave de la geopolítica"],
   ["comparar", "COMPARAR POTENCIAS", "Cara a cara y clasificación por indicadores"],
   ["simular", "SIMULADOR DE CONFLICTOS", "Enfrenta bandos con su capacidad militar y lánzalo 500 veces"],
+  ["bloqueos", "BLOQUEOS MARÍTIMOS", "Cierra Ormuz, Malaca o Suez y mira quién se queda sin petróleo, gas o comercio"],
   ["asistente", "ASISTENTE IA", "Inteligencia artificial de código abierto que conoce el atlas"],
   ["prueba", "PONTE A PRUEBA", "Diez preguntas generadas con los datos del atlas"],
   ["acerca", "ACERCA DE ORBIS", "Qué es, de dónde salen los datos y cómo usarlo"]
 ];
 const CATSEC = {conflictos: "conflicto", pasos: "paso", recursos: "recurso", bases: "base", hitos: "hito"};
-const ANCHO = new Set(["comparar", "indice", "simular"]);
+const ANCHO = new Set(["comparar", "indice", "simular", "bloqueos"]);
 let secAct = null;
 
 function rail(){
@@ -732,6 +746,7 @@ function rail(){
 function seccion(id){
   const s = SECC.find(x => x[0] === id); if (!s) return;
   if (id !== "simular" && S.sim){ S.sim = null; pedir(); }
+  if (id !== "bloqueos" && S.bloq){ S.bloq = null; rangoCoro(); pedir(); }
   secAct = id;
   $("#panelT").textContent = s[1];
   $("#panel").classList.toggle("ancho", ANCHO.has(id));
@@ -741,9 +756,9 @@ function seccion(id){
   const B = $("#panelB"); B.scrollTop = 0;
   if (CATSEC[id]){ S.offCat.delete(CATSEC[id]); leyenda(); pedir(); }
   (RENDER[id] || (() => B.innerHTML = ""))(B);
-  if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim="))) history.replaceState(null, "", `#ver=${id}`);
+  if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim=")) && !(id === "bloqueos" && location.hash.startsWith("#bloq="))) history.replaceState(null, "", `#ver=${id}`);
 }
-function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
+function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } if (S.bloq){ S.bloq = null; rangoCoro(); pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
 $("#panelX").onclick = cerrarPanel;
 
 const RENDER = {};
@@ -921,6 +936,7 @@ RENDER.noticias = B => {
   NT.n.forEach(x => [...x.a.map(i => "a:" + i), ...x.l.map(i => "l:" + i)].forEach(k => cuenta[k] = (cuenta[k] || 0) + 1));
   const top = Object.entries(cuenta).filter(([k]) => { const [t, i] = k.split(":"); return t === "a" ? A[i] : L[i]; }).sort((a, b) => b[1] - a[1]).slice(0, 12);
   B.innerHTML = `<p class="sub">${NT.n.length} noticias de ${NT.fuentes.join(", ")} · actualizado ${haceT(NT.act)} · se renuevan solas cada dos horas.</p>
+  <div class="brf" id="brf"></div>
   ${VOZ ? `<button class="oir nt-oir" data-t="ESCUCHAR TITULARES" data-l="Escuchar los titulares" aria-pressed="false">${OIR_SVG}<span>ESCUCHAR TITULARES</span></button>` : ""}
   <div class="chips">${top.map(([k, n]) => { const [t, i] = k.split(":"), o = t === "a" ? A[i] : L[i]; return `<button class="chip ${ntFiltro === k ? "on" : ""}" data-f="${k}">${esc(o.n.replace(/\s*\(.*\)/, ""))} <span style="color:var(--txt-faint)">${n}</span></button>`; }).join("")}</div><div id="lsN"></div>`;
   const filtradas = () => NT.n.filter(x => { if (!ntFiltro) return true; const [t, i] = ntFiltro.split(":"); return (t === "a" ? x.a : x.l).includes(i); });
@@ -934,9 +950,62 @@ RENDER.noticias = B => {
     const arr = filtradas();
     B.querySelector("#lsN").innerHTML = arr.map(x => `<div class="nt-w">${noticiaHTML(x)}<div class="nt-tags">${x.a.filter(i => A[i]).map(i => `<button class="chip" data-go="a:${i}">${esc(A[i].n)}</button>`).join("")}${x.l.filter(i => L[i]).map(i => `<button class="chip" data-go="l:${i}">${esc(L[i].n.replace(/\s*\(.*\)/, ""))}</button>`).join("")}</div></div>`).join("");
   };
+  briefing(B.querySelector("#brf"));
   B.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { ntFiltro = ntFiltro === b.dataset.f ? null : b.dataset.f; B.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("on", x.dataset.f === ntFiltro)); pinta(); });
   pinta();
 };
+
+/* ───────────── briefing del día con IA ───────────── */
+// La IA abierta lee los titulares y escribe cinco puntos con contexto del atlas. Se guarda hasta que llegan noticias nuevas.
+const BRF = "orbis.briefing";
+const textoIA = s => s.split("\n").map(l => l.replace(/\*\*|__/g, "").replace(/^\s*(?:#+|[-*•]|\d+[.)])\s*/, "").trim()).filter(Boolean).map(frase);
+function promptBriefing(){
+  const lim = Date.now() - 24 * 36e5;
+  let arr = NT.n.filter(x => new Date(x.f) > lim); if (arr.length < 10) arr = NT.n;
+  arr = arr.slice(0, 20);
+  const cuenta = {}; arr.forEach(x => x.a.forEach(i => cuenta[i] = (cuenta[i] || 0) + 1));
+  const ctxA = Object.entries(cuenta).filter(([i]) => A[i]).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([i]) => `- ${A[i].n}: ${A[i].res.slice(0, 220)}`).join("\n");
+  return `Escribe el briefing geopolítico de hoy para los lectores de ORBIS a partir de estos titulares (actualizados ${haceT(NT.act)}):
+${arr.map(x => `- ${x.t} (${x.m})${x.r ? ": " + x.r.slice(0, 90) : ""}`).join("\n")}
+
+Contexto del atlas sobre los actores que más aparecen:
+${ctxA}
+
+Formato: una primera línea con un título corto; después exactamente 5 puntos, cada uno con una frase en negrita que resuma el hecho y una o dos frases que expliquen por qué importa; termina con una línea que empiece por «Qué vigilar:» con una sola cosa. Agrupa los titulares que traten del mismo asunto y elige los más importantes para el tablero mundial. No inventes hechos que no estén en los titulares. Máximo 280 palabras.`;
+}
+function briefing(box){
+  if (!box || !NT) return;
+  const g = JSON.parse(localStorage.getItem(BRF) || "null"), listo = g && g.act === NT.act;
+  box.innerHTML = `<div class="brf-h"><b>BRIEFING DEL DÍA</b><span>${listo ? `escrito ${haceT(g.f)} por ${esc(g.m)}, a partir de los titulares` : "Cinco puntos escritos por la IA abierta a partir de los titulares, para leer o escuchar en dos minutos"}</span></div>
+    <div class="brf-b">${listo ? md(g.t) : ""}</div>
+    <div class="brf-a">${listo ? `${VOZ ? `<button class="oir" data-t="ESCUCHAR BRIEFING" data-l="Escuchar el briefing" aria-pressed="false">${OIR_SVG}<span>ESCUCHAR BRIEFING</span></button>` : ""}<button class="btn" data-g>REESCRIBIR</button>` : `<button class="btn pri" data-g>ESCRIBIR EL BRIEFING DE HOY</button><span class="nota" style="margin:0">Con ${esc(iaNombre())}${iaListo() || IA.motor !== "web" ? "" : ", que se descarga la primera vez"} · <a href="#ver=asistente" data-cfg>cambiar</a></span>`}</div>`;
+  const bo = box.querySelector(".oir");
+  if (bo) bo.onclick = () => hablando && vozBtn === bo ? callar() : hablar(["Briefing de ORBIS.", ...textoIA(g.t)], bo);
+  box.querySelector("[data-cfg]")?.addEventListener("click", e => { e.preventDefault(); seccion("asistente"); });
+  box.querySelector("[data-g]").onclick = () => escribirBriefing(box);
+}
+async function escribirBriefing(box){
+  const out = box.querySelector(".brf-b"), acc = box.querySelector(".brf-a"), corte = new AbortController();
+  if (hablando) callar();
+  acc.innerHTML = `<button class="btn" data-stop>DETENER</button>`;
+  acc.querySelector("[data-stop]").onclick = () => corte.abort();
+  try{
+    if (!iaListo()){
+      out.innerHTML = `<p class="ia-esp">Preparando ${esc(iaNombre())}. La primera vez se descarga y queda guardado en el navegador.</p><div class="bar"><i style="width:0"></i></div><small class="ia-esp"></small>`;
+      iaProg = (p, t) => { const i = out.querySelector(".bar i"), s = out.querySelector("small"); if (i) i.style.width = (p * 100).toFixed(1) + "%"; if (s) s.textContent = t; };
+      await iaPreparar();
+    }
+    out.innerHTML = `<p class="ia-esp">Leyendo los titulares…</p>`;
+    const t = await iaHablar([{role: "system", content: IA_SISTEMA()}, {role: "user", content: promptBriefing()}], s => out.innerHTML = md(s), corte);
+    if (corte.signal.aborted || !t.trim()) throw Object.assign(new Error("Detenido."), {name: "AbortError"});
+    localStorage.setItem(BRF, JSON.stringify({act: NT.act, f: new Date().toISOString(), m: iaNombre(), t}));
+    briefing(box);
+  }catch(e){
+    out.innerHTML += `<p class="ia-b err">${esc(e.name === "AbortError" ? "Detenido." : e.message || "No se pudo conectar con la IA.")}</p>`;
+    acc.innerHTML = `<button class="btn pri" data-g>VOLVER A INTENTARLO</button>`;
+    acc.querySelector("[data-g]").onclick = () => escribirBriefing(box);
+  }
+}
 
 /* ───────────── IA de código abierto ───────────── */
 // En el navegador con WebLLM (modelos abiertos Qwen y Llama sobre WebGPU) o en un servidor local
@@ -1041,6 +1110,11 @@ function chatIA(cont, ops = {}){
       const out = await iaHablar([{role: "system", content: sis}, ...hist.slice(-8)], t => { r.innerHTML = md(t); log.scrollTop = log.scrollHeight; }, corte);
       hist.push({role: "assistant", content: out || "(sin respuesta)"});
       if (!out) r.innerHTML = `<p class="ia-esp">Sin respuesta.</p>`;
+      else if (VOZ){
+        const b = document.createElement("button"); b.className = "oir ia-oir"; b.type = "button";
+        Object.assign(b.dataset, {t: "ESCUCHAR", l: "Escuchar la respuesta"}); b.setAttribute("aria-pressed", "false"); b.innerHTML = OIR_SVG + "<span>ESCUCHAR</span>";
+        b.onclick = () => hablando && vozBtn === b ? callar() : hablar(textoIA(out), b); r.append(b);
+      }
     }catch(e){
       prog.hidden = true; hist.pop();
       r.classList.add("err");
@@ -1077,7 +1151,7 @@ RENDER.asistente = B => {
   </div>
   <h4>CONVERSACIÓN</h4><div id="iaChat"></div>`;
   const sub = () => B.querySelectorAll(".ia-sub").forEach(d => d.hidden = d.dataset.m !== IA.motor);
-  const nuevo = () => chatIA(B.querySelector("#iaChat"), {contexto: contextoAtlas, sugerencias: ["¿Qué está pasando hoy en el mundo?", "Explícame la ficha que tengo abierta", "¿Qué pasaría si se cerrara el estrecho de Ormuz?", "¿Por qué importa tanto Taiwán?"]});
+  const nuevo = () => chatIA(B.querySelector("#iaChat"), {contexto: contextoAtlas, sugerencias: ["Hazme el briefing de hoy", "¿Qué está pasando hoy en el mundo?", "Explícame la ficha que tengo abierta", "¿Qué pasaría si se cerrara el estrecho de Ormuz?", "¿Por qué importa tanto Taiwán?"]});
   B.querySelectorAll("[name=motor]").forEach(r => r.onchange = () => { IA.motor = r.value; guardaIA(); sub(); nuevo(); });
   B.querySelector("#iaMod").onchange = e => { IA.modelo = e.target.value; guardaIA(); nuevo(); };
   B.querySelector("#iaUrl").onchange = e => { IA.url = e.target.value.trim(); guardaIA(); nuevo(); };
@@ -1317,6 +1391,143 @@ RENDER.simular = B => {
   if (SIM.ult){ B.querySelector("#sGo").click(); }
 };
 
+/* ───────────── simulador de bloqueos marítimos ───────────── */
+// Modelo didáctico del lado económico: cuánto petróleo, gas, comercio, trigo y chips corta un bloqueo,
+// cuánto absorben las rutas alternativas, los oleoductos y las reservas estratégicas, y qué países sufren más.
+const BLQ = {p: "ormuz", c: 100, d: 30, ult: null};
+const CIERRES = [[100, "Total"], [60, "Grave (ataques constantes)"], [30, "Parcial (amenazas y seguros caros)"]];
+const NIVEL = g => g >= 50 ? "muy alto" : g >= 25 ? "alto" : g >= 10 ? "medio" : "bajo";
+const ROL = {imp: "Importa", exp: "Exporta", tra: "Vive del tránsito"};
+function bloquear(){
+  const b = BQ.p[BLQ.p], l = L[BLQ.p], c = BLQ.c / 100, D = BLQ.d, W = BQ.mundo.pet;
+  const cort = b.pet * c, nr = cort * (1 - b.abs) / W;
+  const serie = []; let dp = 0, sp = 0, sg = 0, sf = 0, pico = 0, picoG = 0, picoF = 0, res = 0, byF = 0;
+  for (let t = 0; t <= D; t++){
+    const k7 = Math.min(1, t / 7);                                   // una semana para llenar los oleoductos que esquivan el paso
+    const desv = cort * b.abs, by = Math.min(b.by * k7, cort - desv), falta = cort - desv - by;
+    res = t >= 10 && falta > .5 ? Math.min(4, falta) : 0;           // reservas estratégicas de la AIE desde el día 10
+    // la ruta larga retiene barriles en el mar: los primeros días llegan tarde (los inventarios cubren la mayoría)
+    const transito = desv * Math.min(1, b.dias / 30) * (t < b.dias ? .25 : .08);
+    const resp = W * .04 * (dp / 100) * Math.min(1, t / 60) + (falta > .5 ? Math.min(1.5, 1.5 * t / 120) : 0); // menos demanda, más producción en otros sitios
+    const n = Math.max(0, falta - res + transito - resp) / W;
+    dp = 600 * n / (1 + 3 * n) + 120 * nr * Math.exp(-t / 25);     // escasez y pánico de los primeros días
+    const g = (6 * b.gnl * c * (1 - b.abs) + .06 * b.gnl * c * b.abs * b.dias) * (1 - .3 * Math.min(1, t / 90));
+    const f = Math.min(400, (2 * b.com * c * b.abs * b.dias * (.6 + .4 * k7) + 3 * b.com * c * (1 - b.abs)) * (1 - .4 * Math.min(1, t / 120)));
+    serie.push([t, dp, g]);
+    if (t){ sp += dp; sg += g; sf += f; }
+    pico = Math.max(pico, dp); picoG = Math.max(picoG, g); picoF = Math.max(picoF, f); byF = by;
+  }
+  const mP = sp / D, mG = sg / D, mF = sf / D, fy = D / 365;
+  const trigo = 2.5 * b.trigo * c * (1 - b.abs) * (1 - .3 * Math.min(1, D / 180));
+  const comCut = b.com * c * (1 - b.abs), comDesv = b.com * c * b.abs, chips = b.chips * c;
+  // regla del FMI: un petróleo un 10 % más caro durante un año resta unos 0,15 puntos al crecimiento mundial
+  const pib = -((.015 * mP + .004 * mG + .0008 * mF + .01 * trigo) * fy + .1 * comCut * fy + (chips ? 5 * chips / 100 * Math.min(1, fy) ** .7 : 0));
+  const dur = .5 + .5 * Math.min(1, D / 60);
+  const mit = b.chips ? 0 : b.abs * (1 - Math.min(.7, b.dias / 20));
+  const paises = b.imp.map(([id, dep, rol, txt]) => ({id, rol, txt, g: dep * c * (rol === "tra" ? 1 : 1 - mit) * dur})).sort((x, y) => y.g - x.g);
+  BLQ.ult = {b, l, D, c, cort, serie, pico, fin: serie[serie.length - 1][1], picoG, picoF, mP, trigo, comCut, comDesv, chips, pib, paises, res, by: byF};
+  S.bloq = {l, rutas: b.rutas, imp: Object.fromEntries(paises.map(p => [p.id, p.g])), gana: new Set(b.gana.map(g => g[0]))};
+  rangoCoro(); pedir();
+  return BLQ.ult;
+}
+const bloqHash = () => `bloq=${BLQ.p},c:${BLQ.c},d:${BLQ.d}`;
+function leerBloq(v){
+  const [p, ...r] = v.split(","); if (!BQ.p[p]) return false;
+  const o = Object.fromEntries(r.map(x => x.split(":")));
+  Object.assign(BLQ, {p, c: CIERRES.some(x => x[0] === +o.c) ? +o.c : 100, d: [7, 30, 90, 180].includes(+o.d) ? +o.d : 30, ult: true});
+  return true;
+}
+const pct = v => (v >= 0 ? "+" : "−") + fmt(Math.abs(Math.round(v))) + " %";
+function graficaBloq(serie, D, gas){
+  const top = Math.max(20, ...serie.map(p => Math.max(p[1], gas ? p[2] : 0))) * 1.1;
+  const W = 560, H = 150, x = d => 40 + d / D * (W - 50), y = v => 12 + (1 - v / top) * (H - 34);
+  const linea = i => serie.map(p => `${x(p[0]).toFixed(1)},${y(p[i]).toFixed(1)}`).join(" ");
+  const paso = top > 200 ? 100 : top > 80 ? 50 : top > 40 ? 20 : 10;
+  const gy = []; for (let v = 0; v <= top; v += paso) gy.push(v);
+  const ticks = [0, .25, .5, .75, 1].map(f => Math.round(D * f));
+  return `<svg class="sim-g" viewBox="0 0 ${W} ${H}" role="img" aria-label="Subida del precio del petróleo${gas ? " y del gas" : ""} día a día">
+    ${gy.map(v => `<line x1="40" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" class="g-l"/><text x="34" y="${y(v) + 4}" text-anchor="end">+${v}%</text>`).join("")}
+    ${ticks.map(d => `<text x="${x(d)}" y="${H - 4}" text-anchor="middle">${d === 0 ? "día 0" : d}</text>`).join("")}
+    <polyline points="${linea(1)}" fill="none" stroke="#d9a441" stroke-width="2"/>${gas ? `<polyline points="${linea(2)}" fill="none" stroke="#5ec4d6" stroke-width="2"/>` : ""}
+  </svg><p class="nota"><span style="color:#d9a441">━</span> petróleo${gas ? ` · <span style="color:#5ec4d6">━</span> gas licuado` : ""}. Subida sobre el precio previo. Los primeros días pesan el pánico y la escasez; después entran los oleoductos, las rutas alternativas, las reservas estratégicas y la caída de la demanda.</p>`;
+}
+function promptBloq(R){
+  const b = R.b, cierre = CIERRES.find(x => x[0] === BLQ.c)[1].toLowerCase();
+  return `Analiza este escenario hipotético del simulador de bloqueos de ORBIS.
+
+Paso bloqueado: ${R.l.n}. ${b.res}
+Cierre: ${cierre}. Duración: ${R.D} días.
+
+Resultado del modelo:
+${b.pet ? `- Petróleo bloqueado: ${fmt(R.cort, 1)} millones de barriles diarios. Precio: ${pct(R.pico)} en el pico y ${pct(R.fin)} al final.\n` : ""}${b.gnl ? `- Gas licuado: ${pct(R.picoG)} en el pico.\n` : ""}${b.com ? `- Comercio marítimo mundial: ${fmt(R.comDesv, 1)} % desviado${b.alt ? ` por ${b.alt} (${b.dias} días más)` : ""} y ${fmt(R.comCut, 1)} % cortado.\n` : ""}${R.trigo ? `- Trigo: ${pct(R.trigo)}.\n` : ""}${R.chips ? `- Chips avanzados cortados: ${fmt(R.chips)} % de la producción mundial.\n` : ""}- Crecimiento mundial a un año: ${Math.abs(R.pib) < .05 ? "efecto casi nulo" : fmt(R.pib, 1) + " puntos"} (orientativo).
+
+Países más afectados:
+${R.paises.slice(0, 8).map(p => `- ${A[p.id].n} (impacto ${NIVEL(p.g)}): ${p.txt}.`).join("\n")}
+${b.gana.length ? `Ganan: ${b.gana.map(([id, t]) => `${A[id].n} (${t})`).join("; ")}.` : ""}
+
+Escribe un análisis breve con estos apartados: 1) Qué se corta y por qué importa. 2) Quién sufre más y cómo reaccionaría. 3) Respuestas posibles (escoltas navales, reservas, rutas, diplomacia, sanciones). 4) Lo que el modelo no capta. 5) Riesgo de escalada militar. Máximo 350 palabras. Es un ejercicio de prospectiva, no una predicción.`;
+}
+RENDER.bloqueos = B => {
+  B.innerHTML = `<p class="lead" style="font-size:16px">Elige un paso estratégico y ciérralo. El simulador calcula cuánto petróleo, gas, comercio, trigo o chips se corta, cuánto absorben las rutas alternativas y las reservas, y qué países sufren más.</p>
+  <h4>PASO QUE SE CIERRA</h4><div class="chips" id="bP">${Object.keys(BQ.p).map(id => `<button class="chip ${BLQ.p === id ? "on" : ""}" data-p="${id}"><i style="background:${LU.cats[L[id].cat].c}"></i>${esc(id === "taiwan_est" ? "Taiwán (bloqueo de la isla)" : L[id].n)}</button>`).join("")}</div>
+  <div class="sim-op bq-op">
+    <label>CIERRE<select id="bC">${CIERRES.map(([v, n]) => `<option value="${v}" ${BLQ.c === v ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+    <label>DURACIÓN<select id="bD">${[7, 30, 90, 180].map(d => `<option value="${d}" ${BLQ.d === d ? "selected" : ""}>${d} días</option>`).join("")}</select></label>
+  </div>
+  <button class="btn pri sim-go" id="bGo">CERRAR EL PASO</button>
+  <div id="bRes"></div>
+  <p class="nota" style="margin-top:18px">Modelo didáctico. ${esc(BQ.fuente)} Los precios son subidas orientativas sobre la situación previa, no previsiones; el efecto en el crecimiento usa la regla del FMI (un petróleo un 10 % más caro durante un año resta unos 0,15 puntos).</p>`;
+  const limpia = () => { BLQ.ult = null; S.bloq = null; rangoCoro(); pedir(); B.querySelector("#bRes").innerHTML = ""; };
+  B.querySelectorAll("[data-p]").forEach(b => b.onclick = () => { BLQ.p = b.dataset.p; B.querySelectorAll("[data-p]").forEach(x => x.classList.toggle("on", x === b)); limpia(); B.querySelector("#bGo").click(); });
+  B.querySelector("#bC").onchange = e => { BLQ.c = +e.target.value; limpia(); };
+  B.querySelector("#bD").onchange = e => { BLQ.d = +e.target.value; limpia(); };
+  B.querySelector("#bGo").onclick = () => {
+    const R = bloquear(), b = R.b, res = B.querySelector("#bRes");
+    const cif = [
+      b.pet && [pct(R.pico), "PETRÓLEO · PICO"], b.pet && [pct(R.fin), `PETRÓLEO · DÍA ${R.D}`],
+      b.gnl && [pct(R.picoG), "GAS LICUADO · PICO"], b.com && [pct(R.picoF), "FLETES · PICO"],
+      R.trigo && [pct(R.trigo), "TRIGO"], R.chips && ["−" + fmt(R.chips) + " %", "CHIPS AVANZADOS"],
+      [Math.abs(R.pib) < .05 ? "≈ 0" : fmt(R.pib, 1), "PUNTOS DE CRECIMIENTO MUNDIAL"]
+    ].filter(Boolean);
+    const claves = [];
+    if (b.pet) claves.push(`Quedan bloqueados ${fmt(R.cort, 1)} millones de barriles diarios de petróleo, el ${fmt(R.cort / BQ.mundo.pet * 100, 1)} % del consumo mundial.${b.by ? ` ${b.byn.charAt(0).toUpperCase() + b.byn.slice(1)} ${b.byn.startsWith("los") ? "pueden" : "puede"} esquivar el paso con hasta ${fmt(b.by, 1)} millones.` : ""}${R.res ? ` Las reservas estratégicas de la AIE aportan ${fmt(R.res, 1)} millones diarios desde el décimo día.` : ""}`);
+    if (b.gnl) claves.push(`Afecta al ${fmt(b.gnl * R.c)} % del gas licuado que se comercia en el mundo.`);
+    if (b.com) claves.push(b.alt ? `El ${fmt(b.com * R.c, 1)} % del comercio marítimo mundial ${b.abs >= .8 ? "se desvía" : "solo puede salvarse en parte"} por ${b.alt}${b.dias ? `, con ${b.dias} días más de viaje` : ""}.` : `El ${fmt(b.com * R.c, 1)} % del comercio marítimo mundial no tiene ruta alternativa.`);
+    if (R.trigo) claves.push(`Sale por aquí cerca del ${b.trigo} % del trigo que se exporta en el mundo.`);
+    if (R.chips) claves.push(`Taiwán fabrica cerca del ${b.chips} % de los chips más avanzados. No hay sustituto a corto plazo: los coches, los teléfonos, los centros de datos y la defensa de medio mundo se paran.`);
+    const fila = (p, gana) => `<button class="vin bq ${gana ? "gana" : ""}" data-go="a:${p.id}"><i style="background:${gana ? "#7fbf8f" : "#e0503f"}"></i><div><b>${esc(A[p.id].n)} <em>${gana ? "gana" : "impacto " + NIVEL(p.g)}</em></b><small>${gana ? "" : ROL[p.rol] + " · "}${esc(p.txt)}</small>${gana ? "" : `<span class="bar"><i style="width:${Math.min(100, p.g)}%;background:#e0503f"></i></span>`}</div></button>`;
+    res.innerHTML = `<h3>${esc(R.l.n)}: ${{100: "cierre total", 60: "cierre grave", 30: "cierre parcial"}[BLQ.c]} durante ${R.D} días</h3>
+      <p class="prose">${esc(b.res)}</p>
+      <div class="sim-cifras">${cif.map(([v, n]) => `<div><b>${v}</b><span>${n}</span></div>`).join("")}</div>
+      <h4>LO ESENCIAL</h4><ul class="lst">${claves.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      ${b.pet || b.gnl ? `<h4>PRECIOS DÍA A DÍA</h4>${graficaBloq(R.serie, R.D, !!b.gnl)}` : ""}
+      <h4>QUIÉN SUFRE MÁS</h4>${R.paises.map(p => fila(p)).join("")}
+      ${b.gana.length ? `<h4>QUIÉN GANA</h4>${b.gana.map(([id, txt]) => fila({id, txt}, true)).join("")}` : ""}
+      <p class="nota">En el mapa, los países afectados se tiñen de rojo, los que ganan de verde y la ruta alternativa aparece en línea discontinua.</p>
+      <div class="links" style="border:0;padding:0;margin-top:14px"><button class="btn" id="bLink">COPIAR ENLACE A ESTE BLOQUEO</button><button class="btn" data-go="l:${R.l.id}">FICHA DEL PASO</button></div>
+      <h4>ANÁLISIS CON IA</h4><div id="bIA"><button class="btn pri" id="bIAgo">ANALIZAR EL BLOQUEO CON IA ABIERTA</button><p class="nota">Usa ${esc(iaNombre())}${iaListo() ? "" : IA.motor === "web" ? ", que se descarga la primera vez y funciona en tu navegador" : ""}. <a href="#ver=asistente" data-cfg>Cambiar modelo</a></p></div>`;
+    history.replaceState(null, "", "#" + bloqHash());
+    res.querySelector("#bLink").onclick = async e => {
+      const u = location.origin + location.pathname + "#" + bloqHash();
+      try{ await navigator.clipboard.writeText(u); e.target.textContent = "ENLACE COPIADO"; }
+      catch{ prompt("Copia este enlace:", u); }
+      setTimeout(() => e.target.textContent = "COPIAR ENLACE A ESTE BLOQUEO", 2200);
+    };
+    res.querySelector("[data-cfg]").onclick = e => { e.preventDefault(); seccion("asistente"); };
+    res.querySelector("#bIAgo").onclick = () => chatIA(res.querySelector("#bIA"), {inicial: {etiqueta: "Analiza este bloqueo", texto: promptBloq(R)}, placeholder: "Pregunta sobre el bloqueo: ¿qué haría China?…"});
+    if (S.view !== "mapa") vista("mapa");
+    // encuadre: la ruta alternativa entera si la hay; si no, el paso
+    const pts = b.rutas.flat(); let lon = R.l.lon, lat = R.l.lat, s = 3.2;
+    if (pts.length){
+      const los = pts.map(p => p[1]), las = pts.map(p => p[0]);
+      const sp = Math.max(Math.max(...los) - Math.min(...los), (Math.max(...las) - Math.min(...las)) * 1.3);
+      if (sp > 15){ lon = (Math.max(...los) + Math.min(...los)) / 2; lat = (Math.max(...las) + Math.min(...las)) / 2; s = Math.max(2.4, Math.min(6, (Wd - $("#panel").offsetWidth - 100) * .55 / sp)); }
+    }
+    volar(lon, lat, MOVIL() ? Math.min(s, 3) : s);
+  };
+  if (BLQ.ult) B.querySelector("#bGo").click();
+};
+
 /* ───────────── búsqueda ───────────── */
 let IDX = [], gsel = -1;
 function indexar(){
@@ -1379,9 +1590,10 @@ function contar(el, n){
   const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
 }
 function hash(){
-  const m = location.hash.match(/^#(a|l|p|e|ver|sim)=([^&]+)/); if (!m) return false;
+  const m = location.hash.match(/^#(a|l|p|e|ver|sim|bloq)=([^&]+)/); if (!m) return false;
   const [, k, v] = m, id = decodeURIComponent(v);
   if (k === "sim"){ if (leerSim(id)) seccion("simular"); else return false; }
+  else if (k === "bloq"){ if (leerBloq(id)) seccion("bloqueos"); else return false; }
   else if (k === "ver") seccion(id); else abrir(k, k === "e" ? +id : id, true);
   return true;
 }

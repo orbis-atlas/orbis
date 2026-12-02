@@ -325,3 +325,24 @@ table.rank{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
 .coro select{background:rgba(0,0,0,.5);border:1px solid var(--line-2);color:var(--txt);font-size:11px;padding:2px 4px;letter-spacing:0}
 .coro-esc{display:inline-block;width:46px;height:8px;background:linear-gradient(90deg,rgba(140,200,230,.07),rgba(140,200,230,.62));border:1px solid var(--line)}
 @media (max-width:820px){.coro span,.coro-esc{display:none}.coro select{max-width:118px}}
+
+/* bloqueos marítimos */
+.bq-op{grid-template-columns:1fr 1fr}
+.bq .bar{display:block;height:4px;margin-top:6px}
+.bq em{font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#f08a7c;margin-left:6px}
+.bq.gana em{color:#7fbf8f}
+/* briefing del día */
+.brf{border:1px solid var(--line-2);border-left:2px solid var(--ice);padding:12px 14px;margin:12px 0 14px;background:rgba(140,200,230,.03)}
+.brf-h{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.brf-h b{font:600 11px var(--mono);letter-spacing:.24em;color:var(--ice)}
+.brf-h span{font-size:11px;color:var(--txt-faint)}
+.brf-b{font-family:var(--serif);font-size:15px;line-height:1.55;color:var(--txt)}
+.brf-b:not(:empty){margin-top:10px}
+.brf-b p+p,.brf-b ul,.brf-b ul+p{margin-top:8px}
+.brf-b ul{padding-left:18px}
+.brf-b li+li{margin-top:6px}
+.brf-b h5{font:600 11px var(--mono);letter-spacing:.2em;color:var(--ice);margin:4px 0}
+.brf-b .bar{margin-top:8px}
+.brf-a{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.brf-a a{color:var(--ice)}
+.ia-oir{margin-top:10px}

@@ -20,6 +20,7 @@
   "shortcuts": [
     {"name": "Últimas noticias", "url": "./#ver=noticias"},
     {"name": "Simulador de conflictos", "url": "./#ver=simular"},
+    {"name": "Bloqueos marítimos", "url": "./#ver=bloqueos"},
     {"name": "Asistente IA", "url": "./#ver=asistente"}
   ]
 }

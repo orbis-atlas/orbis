@@ -1,0 +1,215 @@
+{
+"fuente": "Cifras aproximadas de 2023-2024 según la EIA (petróleo en tránsito), la AIE y la UNCTAD (comercio marítimo). Las dependencias de cada país son estimaciones de ORBIS.",
+"mundo": {"pet": 103, "nota": "Consumo mundial de petróleo, en millones de barriles diarios"},
+"p": {
+"ormuz": {"pet": 20, "gnl": 20, "com": 3, "trigo": 0, "chips": 0,
+  "by": 2.6, "byn": "los oleoductos Este-Oeste de Arabia Saudí (hasta Yanbu) y Habshan-Fujairah de Emiratos",
+  "alt": null, "abs": 0, "dias": 0,
+  "res": "Por Ormuz sale una de cada cinco toneladas del petróleo que consume el mundo y una quinta parte del gas licuado. No hay ruta marítima alternativa: solo dos oleoductos que esquivan el estrecho y pueden llevar unos 2,6 millones de barriles diarios.",
+  "rutas": [[[25.9,49.7],[25.0,45.0],[24.1,38.1]], [[23.8,53.6],[24.6,55.2],[25.1,56.35]]],
+  "imp": [
+    ["irak", 95, "exp", "Casi todo su crudo sale por Basora; el oleoducto a Turquía apenas funciona"],
+    ["catar", 100, "exp", "Todo su gas licuado, una quinta parte del mundial, sale por Ormuz"],
+    ["iran", 90, "exp", "Su terminal de Jask, fuera del estrecho, es muy pequeña"],
+    ["emiratos", 55, "exp", "Desvía una parte por el oleoducto a Fujairah"],
+    ["arabia", 60, "exp", "El oleoducto Este-Oeste lleva parte de su crudo al mar Rojo"],
+    ["japon", 75, "imp", "Cerca de tres cuartas partes de su crudo vienen del Golfo"],
+    ["pakistan", 70, "imp", "Crudo saudí y emiratí y gas licuado de Catar"],
+    ["corea_s", 60, "imp", "Unas tres quintas partes de su crudo"],
+    ["taiwan", 55, "imp", "Crudo del Golfo y gas de Catar, con muy pocas reservas"],
+    ["india", 45, "imp", "Crudo de Irak, Arabia y Emiratos y gas de Catar, pese al crudo ruso"],
+    ["bangladesh", 45, "imp", "Depende del gas licuado de Catar"],
+    ["china", 40, "imp", "Unas dos quintas partes de su crudo importado"],
+    ["singapur", 45, "imp", "Sus refinerías procesan crudo del Golfo"],
+    ["tailandia", 40, "imp", "Crudo de Emiratos y Arabia"],
+    ["italia", 12, "imp", "Crudo de Irak y gas de Catar"],
+    ["espana", 8, "imp", "Algo de crudo del Golfo y gas catarí"],
+    ["eeuu", 5, "imp", "Importa poco del Golfo, pero sufre la subida del precio mundial"]
+  ],
+  "gana": [
+    ["rusia", "Vende más crudo y más caro a Asia"],
+    ["noruega", "Su petróleo y su gas valen mucho más"],
+    ["eeuu", "Primer productor mundial: sus exportadores de crudo y gas ganan"],
+    ["canada", "Exportador de crudo a precio alto"],
+    ["brasil", "Su crudo del presal gana mercado en Asia"]
+  ]
+},
+"malaca": {"pet": 23, "gnl": 22, "com": 25, "trigo": 0, "chips": 0,
+  "by": 0.4, "byn": "el oleoducto de Myanmar a China",
+  "alt": "los estrechos de Sonda y Lombok, en Indonesia", "abs": 0.9, "dias": 3,
+  "res": "Es el paso con más petróleo del mundo y por él va cerca de una cuarta parte del comercio marítimo. Tiene alternativas, los estrechos indonesios de Sonda y Lombok, pero alargan el viaje unos tres días y encarecen fletes y seguros.",
+  "rutas": [[[6,92],[-4,98],[-10,112],[-8.7,115.75],[-6,117.5],[-1,118.6],[4,119.8],[6,125],[12,128]]],
+  "imp": [
+    ["singapur", 90, "tra", "Su puerto, uno de los mayores del mundo, vive del estrecho"],
+    ["china", 75, "imp", "El «dilema de Malaca»: tres cuartas partes de su crudo importado pasan por aquí"],
+    ["japon", 80, "imp", "Casi todo su petróleo y gran parte de su comercio con Europa y el Golfo"],
+    ["corea_s", 80, "imp", "Casi todo su crudo y gas del Golfo"],
+    ["taiwan", 80, "imp", "Su energía importada llega por Malaca"],
+    ["malasia", 60, "tra", "Sus puertos de Klang y Tanjung Pelepas dependen del estrecho"],
+    ["vietnam", 35, "imp", "Su comercio con Europa, India y el Golfo"],
+    ["filipinas", 35, "imp", "Crudo del Golfo y comercio con Europa"],
+    ["india", 25, "imp", "Su comercio con China, Japón y el sudeste asiático"],
+    ["emiratos", 25, "exp", "Su crudo hacia Asia oriental se retrasa"],
+    ["arabia", 25, "exp", "Su crudo hacia China, Japón y Corea se retrasa"]
+  ],
+  "gana": [
+    ["indonesia", "Los estrechos de Sonda y Lombok absorben el tráfico desviado"],
+    ["rusia", "Su crudo por el Pacífico y el oleoducto a China ganan valor"],
+    ["australia", "Su gas y su carbón llegan a Asia sin pasar por Malaca"]
+  ]
+},
+"bab": {"pet": 8.6, "gnl": 8, "com": 12, "trigo": 0, "chips": 0,
+  "by": 1.5, "byn": "el oleoducto Este-Oeste saudí hasta Yanbu, ya dentro del mar Rojo",
+  "alt": "el cabo de Buena Esperanza", "abs": 0.95, "dias": 12,
+  "res": "Cerrarlo vacía también el canal de Suez para el tráfico entre Asia y Europa. La alternativa es rodear África por el cabo de Buena Esperanza: entre 10 y 14 días más, más combustible y fletes mucho más caros. Es lo que pasó con los ataques hutíes desde finales de 2023.",
+  "rutas": [[[12,51],[2,52],[-12,44.5],[-26,36],[-35.5,20],[-30,10],[-10,4],[5,-15],[20,-20],[35.9,-8]]],
+  "imp": [
+    ["egipto", 70, "tra", "Los ingresos del canal de Suez cayeron más de la mitad en 2024"],
+    ["jordania", 55, "imp", "Su único puerto, Áqaba, está en el mar Rojo"],
+    ["israel", 30, "imp", "El puerto de Eilat quedó casi parado en 2024"],
+    ["sudan", 45, "imp", "Port Sudan es su salida al mar"],
+    ["arabia", 20, "exp", "Sus puertos del mar Rojo pierden la ruta hacia el sur"],
+    ["grecia", 30, "imp", "Su flota mercante y sus puertos viven de la ruta de Suez"],
+    ["italia", 30, "imp", "Los puertos mediterráneos pierden la ruta de Asia"],
+    ["turquia", 20, "imp", "Su comercio con Asia y el Golfo"],
+    ["espana", 20, "imp", "Algeciras y Valencia pierden tráfico de Asia"],
+    ["alemania", 20, "imp", "Su comercio con Asia tarda dos semanas más"],
+    ["paises_bajos", 20, "imp", "Rotterdam recibe los barcos de Asia mucho más tarde"],
+    ["francia", 18, "imp", "Su comercio con Asia y el Golfo"],
+    ["india", 25, "imp", "Su comercio con Europa y su gasóleo exportado"],
+    ["china", 15, "imp", "Sus exportaciones a Europa se encarecen"]
+  ],
+  "gana": [
+    ["sudafrica", "Sus puertos atienden la ruta del Cabo"],
+    ["marruecos", "Tánger Med gana peso en la nueva ruta atlántica"]
+  ]
+},
+"suez": {"pet": 9, "gnl": 7, "com": 12, "trigo": 0, "chips": 0,
+  "by": 1.5, "byn": "el oleoducto SUMED, que cruza Egipto del mar Rojo al Mediterráneo",
+  "alt": "el cabo de Buena Esperanza", "abs": 0.95, "dias": 12,
+  "res": "Por el canal pasa cerca del 12 % del comercio mundial. El bloqueo del Ever Given en 2021 duró seis días y retuvo unos 400 barcos. Sin canal, el tráfico entre Asia y Europa rodea África.",
+  "rutas": [[[12,51],[2,52],[-12,44.5],[-26,36],[-35.5,20],[-30,10],[-10,4],[5,-15],[20,-20],[35.9,-8]]],
+  "imp": [
+    ["egipto", 75, "tra", "El canal es una de sus mayores fuentes de divisas"],
+    ["grecia", 35, "imp", "Su flota y sus puertos viven de la ruta de Suez"],
+    ["italia", 30, "imp", "Los puertos mediterráneos pierden la ruta de Asia"],
+    ["turquia", 22, "imp", "Su comercio con Asia y el Golfo"],
+    ["israel", 15, "imp", "Su comercio con Asia"],
+    ["espana", 20, "imp", "Algeciras y Valencia pierden tráfico de Asia"],
+    ["alemania", 20, "imp", "Su comercio con Asia tarda dos semanas más"],
+    ["paises_bajos", 22, "imp", "Rotterdam recibe los barcos de Asia mucho más tarde"],
+    ["francia", 18, "imp", "Su comercio con Asia y el Golfo"],
+    ["arabia", 15, "exp", "Su crudo hacia Europa debe rodear África o usar el SUMED"],
+    ["india", 25, "imp", "Su comercio con Europa"],
+    ["china", 15, "imp", "Sus exportaciones a Europa se encarecen"]
+  ],
+  "gana": [
+    ["sudafrica", "Sus puertos atienden la ruta del Cabo"],
+    ["marruecos", "Tánger Med gana peso en la ruta atlántica"],
+    ["noruega", "Su gas compite mejor en Europa frente al gas que llegaba por Suez"]
+  ]
+},
+"panama": {"pet": 1, "gnl": 4, "com": 5, "trigo": 0, "chips": 0,
+  "by": 0, "byn": "",
+  "alt": "el estrecho de Magallanes o, para contenedores, el tren entre las dos costas de EEUU", "abs": 0.85, "dias": 14,
+  "res": "Por el canal pasa cerca del 5 % del comercio marítimo mundial y buena parte del que une Asia con la costa este de EEUU: contenedores, gas licuado y cereal estadounidense. La alternativa por el sur del continente alarga el viaje unas dos semanas.",
+  "rutas": [[[8.5,-79.6],[0,-84],[-20,-77],[-40,-76],[-53.5,-71],[-52.5,-68],[-40,-56],[-20,-36],[0,-38],[11,-58],[12.5,-74]]],
+  "imp": [
+    ["panama", 85, "tra", "El canal es su principal fuente de divisas e ingresos públicos"],
+    ["ecuador", 30, "imp", "Su comercio con la costa este de EEUU y Europa"],
+    ["peru", 25, "imp", "Sus minerales y alimentos hacia EEUU y Europa"],
+    ["chile", 25, "imp", "Su cobre y su fruta hacia la costa este de EEUU y Europa"],
+    ["colombia", 20, "imp", "Une sus dos costas y su comercio con Asia"],
+    ["eeuu", 15, "imp", "Cerca del 40 % de sus contenedores entre Asia y la costa este"],
+    ["japon", 10, "imp", "Gas licuado y cereal de la costa este de EEUU"],
+    ["corea_s", 10, "imp", "Gas licuado estadounidense"],
+    ["china", 8, "imp", "Su comercio con la costa este de EEUU y con Brasil"]
+  ],
+  "gana": [
+    ["mexico", "Su corredor interoceánico del istmo de Tehuantepec se vuelve atractivo"],
+    ["canada", "Sus puertos del Pacífico conectan Asia con el interior de Norteamérica"]
+  ]
+},
+"bosforo": {"pet": 3.4, "gnl": 0, "com": 3, "trigo": 30, "chips": 0,
+  "by": 0, "byn": "",
+  "alt": "el tren, el Danubio y los puertos rusos del Báltico", "abs": 0.15, "dias": 0,
+  "res": "Es la única salida del mar Negro. Por él salen cerca de un tercio del trigo que se exporta en el mundo, el crudo de Kazajistán y parte del ruso. Sin el Bósforo, Ucrania y el sur de Rusia quedan casi encerrados.",
+  "rutas": [],
+  "imp": [
+    ["ucrania", 80, "exp", "Casi todo su cereal sale por Odesa"],
+    ["kazajistan", 70, "exp", "El oleoducto CPC desemboca en Novorossiisk"],
+    ["rusia", 30, "exp", "Su trigo y parte de su crudo salen por el mar Negro"],
+    ["rumania", 35, "exp", "Su puerto de Constanza y el Danubio"],
+    ["egipto", 50, "imp", "Mayor importador de trigo del mundo, sobre todo ruso y ucraniano"],
+    ["turquia", 20, "imp", "Importa trigo ruso y lo exporta como harina"],
+    ["libia", 25, "imp", "Depende del trigo del mar Negro"],
+    ["yemen", 30, "imp", "Su pan viene en buena parte del mar Negro"],
+    ["bangladesh", 15, "imp", "Trigo ruso y ucraniano"],
+    ["indonesia", 10, "imp", "Trigo ucraniano"]
+  ],
+  "gana": [
+    ["eeuu", "Su trigo y su crudo ganan mercado"],
+    ["canada", "Exporta más trigo a mejor precio"],
+    ["australia", "Exporta más trigo a mejor precio"],
+    ["argentina", "Su trigo gana mercado en África y Oriente Medio"],
+    ["francia", "El mayor exportador de trigo de la UE"]
+  ]
+},
+"oresund": {"pet": 3, "gnl": 3, "com": 3, "trigo": 2, "chips": 0,
+  "by": 0, "byn": "",
+  "alt": "el canal de Kiel, solo para buques medianos", "abs": 0.25, "dias": 1,
+  "res": "Son la única salida del Báltico. Por ellos sale casi la mitad del crudo que Rusia exporta por mar, muchas veces en su «flota en la sombra», y llega el comercio de Finlandia, los países bálticos y el este de Polonia y Alemania.",
+  "rutas": [[[55,13.5],[54.4,10.8],[54.3,9.9],[53.9,9.1],[54.2,7.5]]],
+  "imp": [
+    ["rusia", 45, "exp", "Primorsk y Ust-Luga exportan casi la mitad de su crudo por mar"],
+    ["finlandia", 80, "imp", "Casi todo su comercio exterior va por el Báltico"],
+    ["polonia", 35, "imp", "Su terminal de gas de Świnoujście y el puerto de Gdansk"],
+    ["suecia", 30, "imp", "Sus puertos del este, como Estocolmo"],
+    ["alemania", 10, "imp", "Los puertos de Rostock y Lübeck"]
+  ],
+  "gana": [
+    ["noruega", "Su crudo y su gas sustituyen a los rusos en Europa"],
+    ["eeuu", "Su gas licuado gana mercado en el norte de Europa"]
+  ]
+},
+"gibraltar": {"pet": 2.5, "gnl": 5, "com": 8, "trigo": 3, "chips": 0,
+  "by": 0, "byn": "",
+  "alt": "camión y tren, o dando la vuelta a África para entrar por Suez", "abs": 0.3, "dias": 10,
+  "res": "Es la puerta occidental del Mediterráneo. Sin él, el comercio del Mediterráneo con América y el norte de Europa tendría que dar la vuelta a África y entrar por Suez, o pasar a camión y tren.",
+  "rutas": [],
+  "imp": [
+    ["marruecos", 35, "imp", "Tánger Med es su gran puerto"],
+    ["argelia", 30, "exp", "Su gas licuado y su crudo hacia el Atlántico"],
+    ["italia", 30, "imp", "Su comercio con América y el norte de Europa"],
+    ["grecia", 25, "imp", "Sus navieras y su comercio atlántico"],
+    ["espana", 25, "imp", "Algeciras y los puertos mediterráneos"],
+    ["turquia", 25, "imp", "Su comercio con América y el norte de Europa"],
+    ["egipto", 20, "imp", "Importa gas licuado y cereal atlánticos"],
+    ["israel", 25, "imp", "Su comercio con América y Europa"],
+    ["francia", 10, "imp", "Marsella pierde la ruta atlántica"]
+  ],
+  "gana": [
+    ["paises_bajos", "Rotterdam gana el tráfico de los puertos mediterráneos"],
+    ["alemania", "Hamburgo gana tráfico hacia el centro de Europa"]
+  ]
+},
+"taiwan_est": {"pet": 3, "gnl": 6, "com": 20, "trigo": 0, "chips": 90,
+  "by": 0, "byn": "",
+  "alt": "el este de Taiwán, por el mar de Filipinas", "abs": 0.9, "dias": 1,
+  "res": "Un bloqueo de la isla, no solo del estrecho. En 2022 pasó por el estrecho casi la mitad de la flota mundial de contenedores, que puede rodear la isla por el este. Lo grave es otra cosa: Taiwán fabrica cerca del 90 % de los chips más avanzados del mundo y solo guarda gas para unos once días.",
+  "rutas": [[[22,117],[21.3,120.9],[22.5,122.3],[25.5,123.2],[30,125]]],
+  "imp": [
+    ["taiwan", 100, "imp", "Importa casi toda su energía y solo guarda gas para unos once días"],
+    ["japon", 30, "imp", "Su crudo del Golfo pasa junto a Taiwán y sus fábricas usan chips taiwaneses"],
+    ["corea_s", 25, "imp", "Su crudo y sus cadenas de electrónica"],
+    ["filipinas", 30, "imp", "Su comercio con el norte de Asia"],
+    ["china", 30, "imp", "Importa chips taiwaneses y sufriría sanciones occidentales"],
+    ["eeuu", 25, "imp", "Apple, Nvidia o AMD dependen de TSMC"],
+    ["vietnam", 15, "imp", "Su industria electrónica usa componentes taiwaneses"],
+    ["alemania", 15, "imp", "Su industria del automóvil necesita chips"],
+    ["paises_bajos", 15, "imp", "ASML vende a TSMC buena parte de sus máquinas"]
+  ],
+  "gana": []
+}
+}
+}
