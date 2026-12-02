@@ -527,6 +527,8 @@ function abrir(k, id, fly){
   if (k === "a" && !A[id] || k === "l" && !L[id] || k === "p" && !P[id] || k === "e" && !EV.e[id] || k === "w" && !ARM[id]) return;
   S.sel = {k, id};
   if (hablando) callar();
+  // abrir una ficha devuelve al mapa de hoy: se para la campaña (sigue en su panel, lista para reanudar)
+  if (S.camp){ salirCamp(); botonPlay(); }
   ({a: fichaActor, l: fichaLugar, p: fichaPensador, e: fichaEvento, w: fichaArma})[k](id);
   ds.hidden = false; dsB.scrollTop = 0;
   if (MOVIL()) $("#panel").hidden = true;
