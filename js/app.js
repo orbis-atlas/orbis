@@ -1007,6 +1007,7 @@ async function escribirBriefing(box){
   acc.innerHTML = `<button class="btn" data-stop>DETENER</button>`;
   acc.querySelector("[data-stop]").onclick = () => corte.abort();
   try{
+    if (!(await permisoDescarga(out, corte.signal))){ briefing(box); return; }
     if (!iaListo()){
       out.innerHTML = `<p class="ia-esp">Preparando ${esc(iaNombre())}. La primera vez se descarga y queda guardado en el navegador.</p><div class="bar"><i style="width:0"></i></div><small class="ia-esp"></small>`;
       iaProg = (p, t) => { const i = out.querySelector(".bar i"), s = out.querySelector("small"); if (i) i.style.width = (p * 100).toFixed(1) + "%"; if (s) s.textContent = t; };
@@ -1028,19 +1029,44 @@ async function escribirBriefing(box){
 // En el navegador con WebLLM (modelos abiertos Qwen y Llama sobre WebGPU) o en un servidor local
 // compatible con la API de OpenAI (Ollama, LM Studio, llama.cpp). Nada sale del equipo del usuario.
 const IA_MODELOS = [
-  ["Qwen2.5-1.5B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 1,5 B", "descarga ≈1 GB · rápido"],
-  ["Qwen2.5-3B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 3 B", "descarga ≈2 GB · razona mejor"],
-  ["Llama-3.2-3B-Instruct-q4f16_1-MLC", "Llama 3.2 · 3 B", "descarga ≈2 GB"],
-  ["Qwen2.5-7B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 7 B", "descarga ≈5 GB · el mejor, pide una GPU potente"]
+  ["Qwen2.5-1.5B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 1,5 B", "descarga ≈1 GB · rápido", 1],
+  ["Qwen2.5-3B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 3 B", "descarga ≈2 GB · razona mejor", 2],
+  ["Llama-3.2-3B-Instruct-q4f16_1-MLC", "Llama 3.2 · 3 B", "descarga ≈2 GB", 2],
+  ["Qwen2.5-7B-Instruct-q4f16_1-MLC", "Qwen 2.5 · 7 B", "descarga ≈5 GB · el mejor, pide una GPU potente", 5]
 ];
+// teléfonos y tabletas: el modelo ligero por defecto y aviso antes de descargar (el iPad moderno se presenta como Mac)
+const ES_MOVIL = navigator.userAgentData?.mobile ?? (/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
 const WEBLLM = "https://esm.run/@mlc-ai/web-llm@0.2.89";
 const IA = Object.assign({motor: "web", modelo: IA_MODELOS[0][0], url: "http://localhost:11434/v1", local: "qwen2.5:7b"}, JSON.parse(localStorage.getItem("orbis.ia") || "{}"));
 const guardaIA = () => localStorage.setItem("orbis.ia", JSON.stringify(IA));
+// en el móvil se usa el modelo de 1,5 B salvo que el usuario haya elegido otro a sabiendas desde el móvil
+if (ES_MOVIL && !IA.movilOk) IA.modelo = IA_MODELOS[0][0];
 const WEBGPU = "gpu" in navigator;
 let iaEng = null, iaEngId = null, iaCarga = null, iaProg = null;
 const iaListo = () => IA.motor === "local" || (iaEng && iaEngId === IA.modelo);
 const iaNombre = () => IA.motor === "local" ? `${IA.local} · servidor local` : IA_MODELOS.find(m => m[0] === IA.modelo)?.[1] || IA.modelo;
 
+// ¿el modelo ya está descargado? WebLLM lo guarda en la caché «webllm/model»
+async function iaEnCache(id){
+  try{ if (!(await caches.has("webllm/model"))) return false; return (await (await caches.open("webllm/model")).keys()).some(r => r.url.includes(id)); }
+  catch{ return false; }
+}
+// en el móvil o con datos móviles, pide permiso antes de bajar el modelo; resuelve true si se puede descargar
+async function permisoDescarga(el, signal){
+  if (IA.motor !== "web" || !WEBGPU || iaListo()) return true;
+  const con = navigator.connection || {};
+  const datos = con.type === "cellular" || con.saveData;
+  if (!ES_MOVIL && !datos) return true;
+  if (await iaEnCache(IA.modelo)) return true;
+  const m = IA_MODELOS.find(x => x[0] === IA.modelo) || IA_MODELOS[0];
+  const red = con.type === "cellular" ? "Parece que estás con <b>datos móviles</b>: mejor espera a tener wifi." : con.type === "wifi" ? "Estás conectado por wifi." : "Si estás con datos móviles, mejor espera a tener wifi.";
+  return new Promise(ok => {
+    el.innerHTML = `<p>Para usar la IA hay que descargar una sola vez el modelo <b>${esc(m[1])}</b> (cerca de <b>${m[3]} GB</b>). Después queda guardado en el navegador y funciona sin conexión.</p><p class="ia-esp">${red}</p><div class="links" style="border:0;padding:0;margin-top:10px"><button class="btn pri" type="button" data-si>DESCARGAR AHORA</button><button class="btn" type="button" data-no>AHORA NO</button></div>`;
+    el.querySelector("[data-si]").onclick = () => ok(true);
+    el.querySelector("[data-no]").onclick = () => ok(false);
+    signal?.addEventListener("abort", () => ok(false));
+  });
+}
 async function iaPreparar(){
   if (iaListo()) return;
   if (!WEBGPU) throw new Error("Este navegador no tiene WebGPU. Usa Chrome o Edge recientes (en escritorio o Android), o elige «Servidor local» en el Asistente IA.");
@@ -1118,6 +1144,7 @@ function chatIA(cont, ops = {}){
     const r = burbuja("ia", `<p class="ia-esp">Pensando…</p>`);
     corte = new AbortController(); go.textContent = "DETENER"; ta.value = "";
     try{
+      if (!(await permisoDescarga(r, corte.signal))){ hist.pop(); r.innerHTML = `<p class="ia-esp">Descarga aplazada. Cuando tengas wifi, vuelve a preguntar.</p>`; return; }
       if (!iaListo()){
         prog.hidden = false; r.innerHTML = `<p class="ia-esp">Preparando el modelo ${esc(iaNombre())}. La primera vez se descarga y queda guardado en el navegador.</p>`;
         iaProg = (p, t) => { prog.querySelector("i").style.width = (p * 100).toFixed(1) + "%"; prog.querySelector("small").textContent = t; };
@@ -1159,11 +1186,11 @@ function contextoAtlas(){
 const milTexto = a => { const m = a.mil; return `${fmt(m.act)} mil efectivos activos y ${fmt(m.res)} mil reservistas, ${fmt(m.tan)} carros de combate, ${fmt(m.cmb)} aviones de combate, ${fmt(m.hel)} helicópteros de ataque, ${m.sub} submarinos, ${m.sup} buques de superficie principales, ${m.pa} portaaviones, ${fmt(a.ind.nuc || 0)} ojivas nucleares, gasto militar ${a.ind.gm ? fmt(a.ind.gm) + " mil millones de dólares" : "desconocido"}`; };
 
 RENDER.asistente = B => {
-  const opt = IA_MODELOS.map(([id, n, d]) => `<option value="${id}" ${IA.modelo === id ? "selected" : ""}>${n} — ${d}</option>`).join("");
+  const opt = IA_MODELOS.map(([id, n, d], i) => `<option value="${id}" ${IA.modelo === id ? "selected" : ""}>${n} — ${d}${ES_MOVIL && i ? " · no recomendado en el móvil" : ""}</option>`).join("");
   B.innerHTML = `<p class="lead" style="font-size:16px">Un asistente con <b>inteligencia artificial de código abierto</b> que conoce los datos del atlas, la ficha que tengas abierta y los últimos titulares. También analiza los escenarios del simulador.</p>
   <div class="ia-conf">
     <label class="ia-op"><input type="radio" name="motor" value="web" ${IA.motor === "web" ? "checked" : ""}><span><b>En el navegador</b><small>WebLLM ejecuta modelos abiertos (Qwen, Llama) en tu tarjeta gráfica. Gratis, privado y sin servidor; necesita WebGPU (Chrome o Edge) y descargar el modelo una vez.${WEBGPU ? "" : " <em>Este navegador no tiene WebGPU.</em>"}</small></span></label>
-    <div class="ia-sub" data-m="web"><select id="iaMod" aria-label="Modelo">${opt}</select></div>
+    <div class="ia-sub" data-m="web"><select id="iaMod" aria-label="Modelo">${opt}</select>${ES_MOVIL ? `<p class="nota">En el teléfono conviene <b>Qwen 2.5 · 1,5 B</b>: los modelos mayores piden más memoria de la que suele tener un móvil y pueden cerrar la pestaña. Antes de descargar se pide confirmación.</p>` : ""}</div>
     <label class="ia-op"><input type="radio" name="motor" value="local" ${IA.motor === "local" ? "checked" : ""}><span><b>Servidor local</b><small>Usa Ollama, LM Studio o llama.cpp en tu ordenador, con modelos más grandes (Llama, Qwen, Mistral, Gemma…).</small></span></label>
     <div class="ia-sub" data-m="local"><input id="iaUrl" value="${esc(IA.url)}" aria-label="Dirección del servidor"><input id="iaLoc" value="${esc(IA.local)}" aria-label="Nombre del modelo">
       <p class="nota">Con Ollama: <code>ollama pull ${esc(IA.local)}</code> y arráncalo permitiendo esta página: <code>$env:OLLAMA_ORIGINS="${esc(location.origin)}"; ollama serve</code> (PowerShell) o <code>OLLAMA_ORIGINS=${esc(location.origin)} ollama serve</code> (macOS y Linux).</p></div>
@@ -1172,7 +1199,11 @@ RENDER.asistente = B => {
   const sub = () => B.querySelectorAll(".ia-sub").forEach(d => d.hidden = d.dataset.m !== IA.motor);
   const nuevo = () => chatIA(B.querySelector("#iaChat"), {contexto: contextoAtlas, sugerencias: ["Hazme el briefing de hoy", "¿Qué está pasando hoy en el mundo?", "Explícame la ficha que tengo abierta", "¿Qué pasaría si se cerrara el estrecho de Ormuz?", "¿Por qué importa tanto Taiwán?"]});
   B.querySelectorAll("[name=motor]").forEach(r => r.onchange = () => { IA.motor = r.value; guardaIA(); sub(); nuevo(); });
-  B.querySelector("#iaMod").onchange = e => { IA.modelo = e.target.value; guardaIA(); nuevo(); };
+  B.querySelector("#iaMod").onchange = e => {
+    const v = e.target.value, pesado = v !== IA_MODELOS[0][0];
+    if (ES_MOVIL && pesado && !confirm("Este modelo pide más memoria de la que suelen tener los teléfonos y puede cerrar la pestaña. ¿Usarlo de todos modos?")){ e.target.value = IA.modelo; return; }
+    IA.modelo = v; if (ES_MOVIL) IA.movilOk = pesado; guardaIA(); nuevo();
+  };
   B.querySelector("#iaUrl").onchange = e => { IA.url = e.target.value.trim(); guardaIA(); nuevo(); };
   B.querySelector("#iaLoc").onchange = e => { IA.local = e.target.value.trim(); guardaIA(); nuevo(); };
   sub(); nuevo();
