@@ -351,3 +351,23 @@ NOTAS = {
 "kenia": "Ejército ligero, curtido en las misiones contra Al Shabab en Somalia.",
 "nicaragua": "Su material pesado es casi todo de origen soviético o ruso.",
 }
+
+# generación de los aviones de caza (4.5 = «cuarta generación y media»)
+GEN = {"f35": 5, "f22": 5, "j20": 5, "su57": 5, "rafale": 4.5, "typhoon": 4.5, "gripen": 4.5, "su35": 4.5, "j16": 4.5, "j10": 4.5, "su34": 4.5,
+       "f15": 4, "f16": 4, "fa18": 4, "su30": 4, "su27": 4, "mig29": 4, "mig31": 4, "j11": 4, "jf17": 4, "tejas": 4, "fa50": 4, "f2": 4, "mirage2000": 4, "f14": 4, "tornado": 4,
+       "kfir": 3, "f5": 3, "f4": 3, "mig21": 3, "mig23": 3, "j7": 3, "jaguar": 3, "a4": 3}
+# capacidades especiales
+TAGS = {
+ "furtivo": "f35 f22 j20 su57 b2",
+ "nuclear": "b2 b52 tu160 tu95 tu22m h6 minuteman trident yars bulava iskander kalibr kinzhal df41 df21 df26 agni shaheen hwasong18 jericho m51 ohio vanguard triomphant borei type094 arihant f35 f15 f16 tornado rafale mirage2000 su34",
+ "hipersonico": "kinzhal df17 fattah",
+ "propnuclear": "nimitz ford cdg virginia ohio astute vanguard triomphant suffren borei yasen type094 type093 arihant kirov",
+ "antibuque": "exocet hf3 neptune brahmos df21 df26 kalibr",
+ "antimisil": "patriot thaad arrow s400 sampt honda",
+}
+# de qué diseño deriva cada uno
+FAM = {"pt91": "t72", "t90": "t72", "zulfiqar": "t72", "j11": "su27", "su30": "su27", "su35": "su27", "su34": "su27", "j16": "j11", "j7": "mig21", "f2": "f16",
+       "t155": "k9", "anadolu": "juancarlos", "lav3": "piranha", "stryker": "lav3", "s400": "s300", "type214": "type212", "mi24": "mi17", "k1": "m1"}
+# correcciones a mano de la ficha técnica (None quita el dato)
+FT_FIX = {"m109": {"num": "≈ 10.000"}, "tejas": {"num": "≈ 40"}, "su35": {"num": "≈ 150"}, "ka52": {"num": "≈ 200"}, "akash": {"num": None}, "archer": {"num": None},
+          "merkava": {"num": "≈ 2.200"}, "f15": {"num": "≈ 1.200"}, "fa18": {"num": "≈ 1.480"}, "tos1": {"num": None}, "guarani": {"coste": None}, "shahab3": {"long": "16 m"}}

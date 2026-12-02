@@ -3,12 +3,13 @@
 import json, os, sys, time, urllib.parse, urllib.request
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from armas_datos import S, P, NOTAS
+from armas_datos import S, P, NOTAS, GEN, TAGS, FAM
 OUT = os.path.join(AQUI, "..", "data", "armas.json")
 UA = {"User-Agent": "ORBIS-atlas-build/1.0 (https://github.com/orbis-atlas/orbis)"}
 
 ids = [s[0] for s in S]
 assert len(ids) == len(set(ids)), "ids repetidos"
+for i in list(GEN) + list(FAM) + list(FAM.values()) + [x for l in TAGS.values() for x in l.split()]: assert i in ids, i
 for p, l in P.items():
     for i in l.split():
         assert i in ids, (p, i)
@@ -76,6 +77,10 @@ for (i, t, n, c, o, y, d) in S:
     oid, _, on = o.partition("/")
     e = {"id": i, "n": n, "c": c, "o": oid or None, "y": y, "d": d, "w": v.get("w"), "we": v.get("we"), "img": v.get("img"), "imgf": v.get("imgf")}
     if on: e["on"] = on
+    if i in GEN: e["gen"] = GEN[i]
+    tg = [k for k, l in TAGS.items() if i in l.split()]
+    if tg: e["tag"] = tg
+    if i in FAM: e["base"] = FAM[i]
     out.append({k: x for k, x in e.items() if x is not None})
 doc = {"fuente": "Inventarios aproximados a 2025 según The Military Balance (IISS), SIPRI y fuentes abiertas; imágenes de Wikimedia Commons con sus licencias.",
        "cats": CATS, "s": out, "p": {k: v.split() for k, v in P.items()}, "notas": NOTAS}

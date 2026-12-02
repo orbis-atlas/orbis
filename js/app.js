@@ -99,6 +99,7 @@ function rangoCoro(){
 function colorPais(id){
   if (S.bloq){ const g = S.bloq.imp[id]; if (g) return `rgba(224,80,63,${(.1 + Math.min(1, g / 70) * .5).toFixed(3)})`; return S.bloq.gana.has(id) ? "rgba(127,191,143,.3)" : null; }
   if (S.sel?.k === "w"){ const s = ARM[S.sel.id]; return OPER[s.id]?.includes(id) ? AR.cats[s.c].c + "70" : null; }
+  if (S.xmap) return S.xmap[id] || null;
   const a = A[id], m = CORO[S.coro]; if (!a || S.coro === "no") return null;
   if (S.coro === "bloque") return AC.bloques[a.b].c + "2e";
   const v = m.v(a); if (!(v > 0) || !coroRango) return null;
@@ -717,6 +718,7 @@ const IC = {
   noticias: "M3 4h11v12H5a2 2 0 0 1-2-2zM14 7h3v7a2 2 0 0 1-2 2M6 7h5M6 10h5M6 13h3",
   bloqueos: "M10 2l7 8-7 8-7-8zM7 7l6 6M13 7l-6 6",
   armas: "M2 13h16l-2 3H4zM5 13v-3h9v3M9 10V8h8",
+  armlab: "M7 2h6M8 2v5l-5 9a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2l-5-9V2M5.5 12h9",
   simular: "M3 3l9 9M3 3h3.5M3 3v3.5M17 3l-9 9M17 3h-3.5M17 3v3.5M5.5 12.5l2 2M14.5 12.5l-2 2M4 16l2-2M16 16l-2-2",
   asistente: "M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8zM16 14l.7 1.8 1.8.7-1.8.7L16 19l-.7-1.8-1.8-.7 1.8-.7z",
   acerca: "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M10 9v5M10 6v.1"
@@ -734,6 +736,7 @@ const SECC = [
   ["glosario", "GLOSARIO", "Conceptos clave de la geopolítica"],
   ["comparar", "COMPARAR POTENCIAS", "Cara a cara y clasificación por indicadores"],
   ["armas", "ARMAMENTO", "Carros, aviones, buques, misiles y drones: quién fabrica qué y quién lo usa"],
+  ["armlab", "LABORATORIO DE ARMAS", "Diez experiencias: adivina, compara, embarga y haz desfilar los arsenales del mundo"],
   ["simular", "SIMULADOR DE CONFLICTOS", "Enfrenta bandos con su capacidad militar y lánzalo 500 veces"],
   ["bloqueos", "BLOQUEOS MARÍTIMOS", "Cierra Ormuz, Malaca o Suez y mira quién se queda sin petróleo, gas o comercio"],
   ["asistente", "ASISTENTE IA", "Inteligencia artificial de código abierto que conoce el atlas"],
@@ -741,7 +744,7 @@ const SECC = [
   ["acerca", "ACERCA DE ORBIS", "Qué es, de dónde salen los datos y cómo usarlo"]
 ];
 const CATSEC = {conflictos: "conflicto", pasos: "paso", recursos: "recurso", bases: "base", hitos: "hito"};
-const ANCHO = new Set(["comparar", "indice", "simular", "bloqueos", "armas"]);
+const ANCHO = new Set(["comparar", "indice", "simular", "bloqueos", "armas", "armlab"]);
 let secAct = null;
 
 function rail(){
@@ -754,6 +757,7 @@ function seccion(id){
   const s = SECC.find(x => x[0] === id); if (!s) return;
   if (id !== "simular" && S.sim){ S.sim = null; pedir(); }
   if (id !== "bloqueos" && S.bloq){ S.bloq = null; rangoCoro(); pedir(); }
+  if (id !== "armlab" && S.xmap){ S.xmap = null; pedir(); }
   secAct = id;
   $("#panelT").textContent = s[1];
   $("#panel").classList.toggle("ancho", ANCHO.has(id));
@@ -765,7 +769,7 @@ function seccion(id){
   (RENDER[id] || (() => B.innerHTML = ""))(B);
   if (!S.sel && !(id === "simular" && location.hash.startsWith("#sim=")) && !(id === "bloqueos" && location.hash.startsWith("#bloq="))) history.replaceState(null, "", `#ver=${id}`);
 }
-function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } if (S.bloq){ S.bloq = null; rangoCoro(); pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
+function cerrarPanel(){ $("#panel").hidden = true; secAct = null; if (S.sim){ S.sim = null; pedir(); } if (S.bloq){ S.bloq = null; rangoCoro(); pedir(); } if (S.xmap){ S.xmap = null; pedir(); } marcaNoticias(); document.querySelectorAll("#rail button").forEach(b => b.classList.remove("on")); }
 $("#panelX").onclick = cerrarPanel;
 
 const RENDER = {};
@@ -1206,7 +1210,36 @@ function arsenal(id){
     const xs = l.filter(i => ARM[i].c === c); if (!xs.length) continue;
     h += `<div class="ars-c"><span style="color:${cat.c}">${esc(cat.n.toUpperCase())}</span><div class="ars">${xs.map(tarjetaArma).join("")}</div></div>`;
   }
-  return h + `<p class="nota">Toca un arma para ver su ficha. ${esc(AR.fuente)}</p>`;
+  return h + `<div class="links" style="border:0;padding:0;margin-top:10px"><button class="btn" data-dsf="${l.join(",")}">VER SU ARSENAL EN DESFILE</button></div><p class="nota">Toca un arma para ver su ficha. ${esc(AR.fuente)}</p>`;
+}
+// campos de la ficha técnica, en el orden en que se muestran
+const FT_N = [["trip", "Tripulación"], ["desp", "Desplazamiento"], ["peso", "Peso"], ["long", "Longitud"], ["vel", "Velocidad máxima"], ["mach", "Velocidad (Mach)"], ["alc", "Alcance"], ["radio", "Radio de combate"], ["techo", "Techo de vuelo"], ["cal", "Calibre"], ["coste", "Coste unitario"], ["num", "Unidades fabricadas"]];
+const TAG = {
+  furtivo: ["Furtivo", "#9fc5e8", "Diseñado para escapar al radar"],
+  nuclear: ["Capacidad nuclear", "#e0503f", "Puede lanzar armas nucleares, o es en sí un arma nuclear"],
+  hipersonico: ["Hipersónico", "#e0a23f", "Vuela a más de cinco veces la velocidad del sonido"],
+  propnuclear: ["Propulsión nuclear", "#7fbf8f", "Un reactor le da autonomía casi ilimitada"],
+  antibuque: ["Antibuque", "#5e8fd6", "Hecho para hundir barcos"],
+  antimisil: ["Antimisil", "#a98be0", "Intercepta misiles balísticos o de crucero"]
+};
+const GEN_N = {5: "5.ª generación", 4.5: "Generación 4,5", 4: "4.ª generación", 3: "3.ª generación"};
+const GEN_C = {5: "#e0503f", 4.5: "#e0a23f", 4: "#6fa8dc", 3: "#7f909b"};
+// primer número de un valor de la ficha («≈ 10.300 (2017)» -> 10300) y su unidad («72 km/h» -> «km/h»)
+const numFt = v => { const m = String(v || "").replace(/\.(?=\d{3})/g, "").replace(",", ".").match(/\d+(\.\d+)?/); return m ? +m[0] : null; };
+const uniFt = v => String(v || "").replace(/^[^\d]*[\d.,]+\s*/, "").split(/[\s(]/)[0];
+const etiquetas = s => `${s.gen ? `<span class="w-tag" style="--c:${GEN_C[s.gen]}" title="Generación del caza">Caza de ${GEN_N[s.gen].toLowerCase()}</span>` : ""}${(s.tag || []).map(t => `<span class="w-tag" style="--c:${TAG[t][1]}" title="${esc(TAG[t][2])}">${TAG[t][0]}</span>`).join("")}`;
+const mini = (s, extra = "") => `<button class="fam-n" data-go="w:${s.id}">${s.img ? `<img loading="lazy" src="${esc(s.img)}" alt="" referrerpolicy="no-referrer">` : `<span class="arm-x" style="color:${AR.cats[s.c].c}">${icoArma(s.c)}</span>`}<span><b>${esc(s.n)}</b><small>${esc(origen(s))} · ${s.y}${extra}</small></span></button>`;
+function ctxArma(s){
+  const ft = s.ft ? FT_N.filter(([k]) => s.ft[k]).map(([k, n]) => `${n.toLowerCase()} ${s.ft[k]}`).join(", ") : "";
+  const riv = AR.s.filter(x => x.c === s.c && x.o !== s.o).sort((a, b) => (OPER[b.id]?.length || 0) - (OPER[a.id]?.length || 0)).slice(0, 5).map(x => `${x.n} (${origen(x)})`);
+  return `Ficha de arma abierta en el atlas: ${s.n} (${AR.cats[s.c].n.toLowerCase()}, diseñado en ${origen(s)}, en servicio desde ${s.y}). ${s.d}.`
+    + (ft ? ` Ficha técnica: ${ft}.` : "")
+    + (s.gen ? ` Caza de ${GEN_N[s.gen].toLowerCase()}.` : "")
+    + (s.tag ? ` Capacidades: ${s.tag.map(t => TAG[t][0].toLowerCase()).join(", ")}.` : "")
+    + (s.base ? ` Deriva del ${ARM[s.base].n}.` : "")
+    + (s.gu ? ` Usado en: ${s.gu.map(g => g[0]).join(", ")}.` : "")
+    + ` Lo usan: ${(OPER[s.id] || []).map(i => A[i].n).join(", ") || "ningún país del atlas"}.`
+    + ` Rivales de su categoría: ${riv.join(", ")}.`;
 }
 function fichaArma(id){
   const s = ARM[id], cat = AR.cats[s.c], ops = (OPER[id] || []).sort((a, b) => A[a].n.localeCompare(A[b].n, "es"));
@@ -1214,20 +1247,45 @@ function fichaArma(id){
   // sistemas del mismo tipo fabricados por otros: sus rivales en el mercado y en el campo de batalla
   const rivales = AR.s.filter(x => x.c === s.c && x.id !== id && x.o !== s.o).sort((a, b) => (OPER[b.id]?.length || 0) - (OPER[a.id]?.length || 0)).slice(0, 6);
   const mismos = AR.s.filter(x => x.c === s.c && x.id !== id && x.o === s.o).slice(0, 6);
+  const serie = AR.s.filter(x => x.c === s.c).sort((a, b) => a.y - b.y || a.n.localeCompare(b.n, "es"));
+  const k = serie.indexOf(s), ant = serie[k - 1], sig = serie[k + 1];
+  const base = s.base && ARM[s.base], hijos = AR.s.filter(x => x.base === id), herm = base ? AR.s.filter(x => x.base === s.base && x.id !== id) : [];
+  const ft = s.ft ? FT_N.filter(([k]) => s.ft[k]) : [];
   let h = `${s.img ? `<figure class="arm-f"><img src="${esc(s.img)}" alt="${esc(s.n)}" referrerpolicy="no-referrer"><figcaption><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(s.imgf || "")}" target="_blank" rel="noopener">Imagen: Wikimedia Commons ↗</a></figcaption></figure>` : ""}
   <div class="ds-k"><i style="background:${cat.c}"></i>${esc(cat.n.toUpperCase())}</div>
   <div class="ds-n">${esc(s.n)}</div>
   <div class="ds-s">${esc(origen(s))} · en servicio desde ${s.y}</div>
+  ${s.gen || s.tag ? `<div class="w-tags">${etiquetas(s)}</div>` : ""}
   <div class="dato" style="border-color:${cat.c};background:${cat.c}12">${esc(s.d)}</div>
+  ${ft.length ? `<h4>FICHA TÉCNICA</h4><dl class="ft">${ft.map(([k, n]) => `<div><dt>${n}</dt><dd>${esc(s.ft[k])}</dd></div>`).join("")}</dl><p class="nota" style="margin-top:6px">De la ficha de Wikipedia, pasada al sistema métrico. Los datos cambian según la versión del sistema.</p>` : ""}
   ${s.w ? wikiCaja(s.w, true) : ""}
   <h4>LO USAN ${ops.length} ${ops.length === 1 ? "PAÍS" : "PAÍSES"} DEL ATLAS</h4>
   <div class="chips">${ops.map(p => `<button class="chip" data-go="a:${p}"><i style="background:${AC.bloques[A[p].b].c}"></i>${esc(A[p].n)}</button>`).join("") || `<span class="sub" style="margin:0">Ninguno de los países del atlas.</span>`}</div>
   <p class="nota" style="margin-top:0">En el mapa se tiñen los países que lo usan.</p>
+  ${s.gu ? `<h4>EN COMBATE · ${s.gu.length} ${s.gu.length === 1 ? "GUERRA U OPERACIÓN" : "GUERRAS Y OPERACIONES"}</h4><div class="chips">${s.gu.map(([g, es_]) => `<a class="chip" href="https://${es_ ? "es" : "en"}.wikipedia.org/wiki/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)}${es_ ? "" : " (en inglés)"} ↗</a>`).join("")}</div>` : ""}
+  ${base || hijos.length ? `<h4>FAMILIA</h4>${base ? `<p class="nota" style="margin:0 0 6px">Deriva de:</p>${mini(base)}` : ""}${herm.length ? `<p class="nota" style="margin:8px 0 6px">Hermanos de diseño:</p>${herm.map(x => mini(x)).join("")}` : ""}${hijos.length ? `<p class="nota" style="margin:8px 0 6px">De él nacieron:</p>${hijos.map(x => mini(x)).join("")}` : ""}<button class="btn" data-xp="familias" style="margin-top:8px">ÁRBOL DE FAMILIAS</button>` : ""}
+  <h4>LÍNEA DE TIEMPO · ${esc(cat.n.toUpperCase())}</h4>
+  <div class="tl" role="list">${serie.map(x => `<button role="listitem" class="${x === s ? "on" : ""}" data-go="w:${x.id}" title="${esc(x.n)} · ${esc(origen(x))}"><i style="background:${colOrg(x.o)}"></i><b>${x.y}</b><span>${esc(x.n)}</span></button>`).join("")}</div>
   ${mismos.length ? `<h4>MÁS ${esc(cat.n.toUpperCase())} DE ${esc(nomOrg(s.o).toUpperCase())}</h4><div class="ars">${mismos.map(x => tarjetaArma(x.id)).join("")}</div>` : ""}
   ${rivales.length ? `<h4>SUS RIVALES</h4><div class="ars">${rivales.map(x => tarjetaArma(x.id)).join("")}</div>` : ""}
-  <div class="links">${s.w ? `<a class="btn pri" href="https://es.wikipedia.org/wiki/${encodeURIComponent(s.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a>` : ""}<a class="btn" href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.we)}" target="_blank" rel="noopener">WIKIPEDIA EN INGLÉS ↗</a><button class="btn" data-cat="1">CATÁLOGO DE ARMAS</button></div>`;
+  <h4>PREGUNTA A LA IA</h4><div id="wIA"><button class="btn pri" id="wIAgo">CONVERSAR SOBRE EL ${esc(s.n.toUpperCase())}</button></div>
+  <div class="links">${ant ? `<button class="btn" data-go="w:${ant.id}" title="${esc(ant.n)}">← ${ant.y}</button>` : ""}${sig ? `<button class="btn" data-go="w:${sig.id}" title="${esc(sig.n)}">${sig.y} →</button>` : ""}<button class="btn pri" id="wDuel">COMPARAR CON OTRA</button><button class="btn" id="wLink">COPIAR ENLACE</button>${s.w ? `<a class="btn" href="https://es.wikipedia.org/wiki/${encodeURIComponent(s.w)}" target="_blank" rel="noopener">WIKIPEDIA ↗</a>` : ""}<a class="btn" href="https://en.wikipedia.org/wiki/${encodeURIComponent(s.we)}" target="_blank" rel="noopener">WIKIPEDIA EN INGLÉS ↗</a><button class="btn" data-cat="1">CATÁLOGO DE ARMAS</button></div>`;
   dsB.innerHTML = h;
   dsB.querySelector("[data-cat]").onclick = () => { armCat = s.c; seccion("armas"); };
+  dsB.querySelector("[data-xp]")?.addEventListener("click", () => xpIr("familias"));
+  // el rival del duelo: el más extendido de otro fabricante y, si es un caza, de su misma generación
+  const par = (s.gen && AR.s.filter(x => x.c === s.c && x.o !== s.o && x.gen === s.gen).sort((a, b) => (OPER[b.id]?.length || 0) - (OPER[a.id]?.length || 0))[0]) || rivales[0] || serie.find(x => x !== s);
+  dsB.querySelector("#wDuel").onclick = () => { xpDuelo = [id, par.id]; xpIr("duelo"); };
+  dsB.querySelector("#wLink").onclick = async e => {
+    const u = location.origin + location.pathname + "#w=" + id;
+    try{ await navigator.clipboard.writeText(u); e.target.textContent = "ENLACE COPIADO"; }
+    catch{ prompt("Copia este enlace:", u); }
+  };
+  dsB.querySelector("#wIAgo").onclick = () => chatIA(dsB.querySelector("#wIA"), {contexto: () => ctxArma(s),
+    sugerencias: [`¿Para qué sirve el ${s.n}?`, "¿Cómo se compara con sus rivales?", "¿Qué ventajas y puntos débiles tiene?", s.gu ? "¿Qué papel ha tenido en combate?" : "¿Por qué lo compran estos países?"],
+    placeholder: `Pregunta sobre el ${s.n}…`});
+  // la ficha aún no es visible al pintarse: se centra la línea de tiempo en el siguiente fotograma
+  requestAnimationFrame(() => { const tl = dsB.querySelector(".tl"), on = tl?.querySelector(".on"); if (on) tl.scrollLeft += on.getBoundingClientRect().left - tl.getBoundingClientRect().left - tl.clientWidth / 2 + on.offsetWidth / 2; });
 }
 let armCat = null, armOrg = null, armQ = "";
 RENDER.armas = B => {
@@ -1254,6 +1312,345 @@ RENDER.armas = B => {
   B.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { armOrg = armOrg === b.dataset.o ? null : b.dataset.o; B.querySelectorAll("[data-o]").forEach(x => x.classList.toggle("on", x.dataset.o === armOrg)); pinta(); });
   pinta();
 };
+
+/* ───────────── laboratorio de armas: diez experiencias ───────────── */
+let xp = null, xpDuelo = null, xpEmb = "rusia", xpCap = "furtivo", xpAno = 1991;
+const XP = [
+  ["adivina", "ADIVINA EL ARMA", "Diez fotos y cuatro nombres: ¿distingues un T-90 de un Leopard?", "M10 18a8 8 0 1 0 0-16a8 8 0 1 0 0 16M7.5 7.5a2.5 2.5 0 1 1 3 2.4c-.5.2-.5.6-.5 1.1M10 14v.1"],
+  ["fabrica", "¿QUIÉN LO FABRICA?", "Del Rafale al Shahed: adivina qué país diseñó cada arma", "M2 17V9l5 3V9l5 3V4h6v13z"],
+  ["duelo", "DUELO DE ARMAS", "Dos sistemas cara a cara, dato a dato, y la IA de árbitro", "M3 3l9 9M3 3h3.5M3 3v3.5M17 3l-9 9M17 3h-3.5M17 3v3.5M5.5 12.5l2 2M14.5 12.5l-2 2M4 16l2-2M16 16l-2-2"],
+  ["proveedores", "MAPA DE PROVEEDORES", "El mundo coloreado según de dónde vienen sus armas", "M10 2a8 8 0 1 0 0 16a8 8 0 1 0 0-16M2 10h16M10 2c3 3 3 13 0 16M10 2c-3 3-3 13 0 16"],
+  ["embargo", "EMBARGO DE ARMAS", "Corta el grifo a un fabricante y mira quién se queda sin recambios", "M10 2a8 8 0 1 0 0 16a8 8 0 1 0 0-16M4.3 4.3l11.4 11.4"],
+  ["carrera", "CARRERA ARMAMENTÍSTICA", "De 1950 a hoy: cómo se llenaron los arsenales, año a año", "M2 17h16M4 17v-4M8 17V9M12 17v-6M16 17V4"],
+  ["familias", "ÁRBOL DE FAMILIAS", "Qué arma nació de cuál: del Su-27 al J-11, del T-72 al T-90", "M10 3v6M5 14v-5h10v5M10 3a1.5 1.5 0 1 0 0 .1M5 15a1.5 1.5 0 1 0 0 .1M15 15a1.5 1.5 0 1 0 0 .1"],
+  ["generaciones", "GENERACIONES DE CAZAS", "Quién vuela cazas furtivos de 5.ª generación y quién sigue en la 3.ª", ICA.avion],
+  ["capacidades", "CAPACIDADES ESPECIALES", "Furtivos, hipersónicos, nucleares, antimisiles: quién tiene qué", "M10 2l2.4 5 5.6.8-4 3.9 1 5.5-5-2.7-5 2.7 1-5.5-4-3.9 5.6-.8z"],
+  ["desfile", "DESFILE", "Pase de fotos a pantalla completa, narrado en voz alta", "M3 4h14v10H3zM8.5 7v4l3.5-2zM6 17h8"]
+];
+const XPR = {};
+function xpIr(id){
+  xp = id;
+  if (secAct === "armlab" && !$("#panel").hidden) RENDER.armlab($("#panelB")); else seccion("armlab");
+  $("#panelB").scrollTop = 0;
+}
+// tinte del mapa propio de cada experiencia: {idPaís: color}
+function xpMapa(m){ S.xmap = m; if (m && S.view === "mapa" && !S.sel) encuadre(); pedir(); }
+const verMapa = () => MOVIL() ? `<button class="btn" data-vm style="margin:4px 0 12px">VER EN EL MAPA</button>` : "";
+function xpVerMapa(B){ B.querySelectorAll("[data-vm]").forEach(b => b.onclick = () => { $("#panel").hidden = true; if (S.view !== "mapa") vista("mapa"); encuadre(); }); }
+const chipPais = (p, extra = "") => `<button class="chip" data-go="a:${p}"><i style="background:${AC.bloques[A[p].b].c}"></i>${esc(A[p].n)}${extra}</button>`;
+// cuántos países del atlas usan armas diseñadas en cada país (sin contarse a sí mismo)
+function clientes(){
+  const cli = {};
+  for (const [p, l] of Object.entries(AR.p)) if (A[p]) l.forEach(i => { const o = ARM[i]?.o; if (o && o !== p) (cli[o] ||= new Set()).add(p); });
+  return Object.entries(cli).map(([o, s]) => [o, s.size]).sort((a, b) => b[1] - a[1]);
+}
+const arsenalDe = p => (AR.p[p] || []).filter(i => ARM[i] && A[p]);
+
+RENDER.armlab = B => {
+  xpMapa(null);
+  if (!xp){
+    B.innerHTML = `<p class="lead">Diez maneras de explorar los ${AR.s.length} sistemas de armas del atlas: juega, compara, corta el suministro y mira cómo cambia el mapa.</p>
+    <div class="grid-ix">${XP.map(([id, t, d, ic], i) => `<button class="ix" data-x="${id}"><svg viewBox="0 0 20 20"><path d="${ic}"/></svg><b><span class="xp-i">${String(i + 1).padStart(2, "0")}</span> ${t}</b><small>${d}</small></button>`).join("")}</div>
+    <p class="nota">${esc(AR.fuente)}</p>`;
+    B.querySelectorAll("[data-x]").forEach(b => b.onclick = () => xpIr(b.dataset.x));
+    return;
+  }
+  const x = XP.find(e => e[0] === xp);
+  B.innerHTML = `<button class="btn" id="xpV">← LAS 10 EXPERIENCIAS</button><h3 class="xp-h"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${x[3]}"/></svg>${x[1]}</h3><p class="nota" style="margin:-4px 0 14px">${x[2]}</p><div id="xpB"></div>`;
+  B.querySelector("#xpV").onclick = () => xpIr(null);
+  XPR[xp](B.querySelector("#xpB"));
+};
+
+/* 1 y 2 · concursos de fotos */
+function xpQuiz(B, hacer, nombre){
+  const qs = [], vistos = new Set(); let n = 0;
+  while (qs.length < 10 && n++ < 600){ const q = hacer(); if (!q || vistos.has(q.k) || new Set(q.op).size < 4) continue; vistos.add(q.k); q.op = baraja(q.op); qs.push(q); }
+  let i = 0, pts = 0;
+  const pinta = () => {
+    if (i >= qs.length){
+      const msg = pts >= 9 ? "Ojo de analista de inteligencia: reconocerías un convoy desde un satélite." : pts >= 6 ? "Buen conocimiento de los arsenales del mundo." : pts >= 3 ? "Vas aprendiendo. Repasa el catálogo y vuelve a intentarlo." : "Los arsenales se parecen mucho entre sí: explora el catálogo y repite.";
+      B.innerHTML = `<p class="q-n">RESULTADO · ${nombre}</p><p class="score">${pts}<span style="font-size:24px;color:var(--txt-faint)"> / ${qs.length}</span></p><p class="q-x" style="margin:12px 0 20px">${msg}</p><button class="btn pri" id="otra">OTRA RONDA</button>`;
+      B.querySelector("#otra").onclick = () => xpQuiz(B, hacer, nombre); return;
+    }
+    const q = qs[i];
+    B.innerHTML = `<p class="q-n">PREGUNTA ${i + 1} DE ${qs.length} · ${pts} ACIERTOS</p>${q.img ? `<figure class="arm-f xp-img"><img src="${esc(q.img)}" alt="Foto del arma que hay que adivinar" referrerpolicy="no-referrer"></figure>` : ""}<p class="q-q">${esc(q.q)}</p><div class="q-o">${q.op.map(o => `<button>${esc(o)}</button>`).join("")}</div><div id="qx"></div>`;
+    if (qs[i + 1]?.img) new Image().src = qs[i + 1].img;
+    B.querySelectorAll(".q-o button").forEach(b => b.onclick = () => {
+      const ok = b.textContent === q.ok; if (ok) pts++;
+      B.querySelectorAll(".q-o button").forEach(x => { x.disabled = true; if (x.textContent === q.ok) x.classList.add("ok"); else if (x === b) x.classList.add("ko"); });
+      B.querySelector("#qx").innerHTML = `<p class="q-x">${ok ? "Correcto." : `Era <b>${esc(q.ok)}</b>.`} ${esc(q.x)}</p><div class="links" style="border:0;margin-top:10px;padding:0"><button class="btn" data-go="${q.go}">VER FICHA</button><button class="btn pri" id="sig">${i + 1 < qs.length ? "SIGUIENTE →" : "VER RESULTADO"}</button></div>`;
+      B.querySelector("#sig").onclick = () => { i++; pinta(); $("#panelB").scrollTop = 0; };
+    });
+  };
+  pinta();
+}
+const usan = s => { const n = OPER[s.id]?.length || 0; return n ? `Lo usan ${n} ${n === 1 ? "país" : "países"} del atlas.` : ""; };
+XPR.adivina = B => xpQuiz(B, () => {
+  const s = baraja(AR.s.filter(x => x.img))[0];
+  // los distractores son de la misma categoría, para que no baste con distinguir un barco de un avión
+  return {k: s.id, img: s.img, q: "¿Qué arma es esta?", ok: s.n, op: [s.n, ...elige(AR.s.filter(x => x.c === s.c), 3, s).map(x => x.n)], x: `${s.d}. Diseñado en ${origen(s)}, en servicio desde ${s.y}. ${usan(s)}`, go: "w:" + s.id};
+}, "ADIVINA EL ARMA");
+XPR.fabrica = B => {
+  const grandes = Object.keys(COL_ORG).map(nomOrg), todos = [...new Set(AR.s.map(origen))];
+  xpQuiz(B, () => {
+    const s = baraja(AR.s)[0], ok = origen(s);
+    const otros = baraja([...new Set([...baraja(grandes).slice(0, 5), ...baraja(todos).slice(0, 2)])].filter(o => o !== ok)).slice(0, 3);
+    return {k: s.id, img: s.img, q: `¿Qué país diseñó el ${s.n}?`, ok, op: [ok, ...otros], x: `${s.d} (${s.y}). ${usan(s)}`, go: "w:" + s.id};
+  }, "¿QUIÉN LO FABRICA?");
+};
+
+/* 3 · duelo */
+const MEJOR = new Set(["vel", "mach", "alc", "radio", "techo", "cal", "num"]);
+XPR.duelo = B => {
+  if (!xpDuelo || !ARM[xpDuelo[0]] || !ARM[xpDuelo[1]]) xpDuelo = ["leo2", "t90"];
+  const sel = (n, v) => `<select class="filt" data-d="${n}" aria-label="Arma ${n + 1}">${Object.entries(AR.cats).map(([k, c]) => `<optgroup label="${esc(c.n)}">${AR.s.filter(s => s.c === k).sort((a, b) => a.n.localeCompare(b.n, "es")).map(s => `<option value="${s.id}" ${s.id === v ? "selected" : ""}>${esc(s.n)}</option>`).join("")}</optgroup>`).join("")}</select>`;
+  B.innerHTML = `<div class="du-s">${sel(0, xpDuelo[0])}<span>VS</span>${sel(1, xpDuelo[1])}</div><div class="links" style="border:0;padding:0;margin:0 0 12px"><button class="btn" id="duR">AL AZAR (MISMA CATEGORÍA)</button><button class="btn" id="duX">⇄ INTERCAMBIAR</button></div><div id="duT"></div><h4>EL ÁRBITRO</h4><div id="duIA"><button class="btn pri" id="duIAgo">PEDIR A LA IA QUE ANALICE EL DUELO</button></div>`;
+  const pinta = () => {
+    const [a, b] = xpDuelo.map(i => ARM[i]);
+    const filas = [
+      ["Categoría", AR.cats[a.c].n, AR.cats[b.c].n],
+      ["Diseñado en", origen(a), origen(b)],
+      ["En servicio desde", a.y, b.y, "y"],
+      ...FT_N.filter(([k]) => a.ft?.[k] || b.ft?.[k]).map(([k, n]) => [n, a.ft?.[k] || "—", b.ft?.[k] || "—", k]),
+      ["Países que lo usan", OPER[a.id]?.length || 0, OPER[b.id]?.length || 0, "ops"],
+      ["Guerras y operaciones", a.gu?.length || 0, b.gu?.length || 0, "gu"],
+      ["Capacidades", [a.gen ? "caza " + GEN_N[a.gen].toLowerCase() : "", ...(a.tag || []).map(t => TAG[t][0].toLowerCase())].filter(Boolean).join(", ") || "—", [b.gen ? "caza " + GEN_N[b.gen].toLowerCase() : "", ...(b.tag || []).map(t => TAG[t][0].toLowerCase())].filter(Boolean).join(", ") || "—"]
+    ];
+    let pa = 0, pb = 0;
+    const tr = ([n, x, y, k]) => {
+      let ca = "", cb = "";
+      // solo se marca el ganador cuando los dos valores son comparables (mismo campo y misma unidad)
+      if (k && (MEJOR.has(k) || ["y", "ops", "gu"].includes(k))){
+        const nx = numFt(x), ny = numFt(y);
+        if (nx != null && ny != null && nx !== ny && (k === "y" || k === "ops" || k === "gu" || uniFt(x) === uniFt(y))){ if (nx > ny){ ca = "win"; pa++; } else { cb = "win"; pb++; } }
+      }
+      return `<tr><td class="${ca}">${esc(String(x))}</td><th>${esc(n)}</th><td class="${cb}">${esc(String(y))}</td></tr>`;
+    };
+    const cab = s => `<div class="du-c" data-go="w:${s.id}">${s.img ? `<img src="${esc(s.img)}" alt="${esc(s.n)}" referrerpolicy="no-referrer">` : `<span class="arm-x" style="color:${AR.cats[s.c].c}">${icoArma(s.c)}</span>`}<b>${esc(s.n)}</b></div>`;
+    const cuerpo = filas.map(tr).join("");
+    B.querySelector("#duT").innerHTML = `<div class="du-h">${cab(a)}${cab(b)}</div><table class="du"><tbody>${cuerpo}</tbody></table>
+      <p class="du-m"><b>${pa}</b> datos a favor del ${esc(a.n)} · <b>${pb}</b> del ${esc(b.n)}</p><p class="nota">Se marca en verde el valor más alto cuando los dos son comparables (más moderno, más rápido, más alcance, más usado). Un duelo real depende de la doctrina, el entrenamiento y el apoyo, no solo de la ficha técnica.</p>`;
+  };
+  const cambiar = () => { pinta(); B.querySelectorAll("[data-d]").forEach(s => s.value = xpDuelo[s.dataset.d]); B.querySelector("#duIA").innerHTML = `<button class="btn pri" id="duIAgo">PEDIR A LA IA QUE ANALICE EL DUELO</button>`; enlazaIA(); };
+  const enlazaIA = () => B.querySelector("#duIAgo").onclick = () => {
+    const [a, b] = xpDuelo.map(i => ARM[i]);
+    chatIA(B.querySelector("#duIA"), {inicial: {etiqueta: `Compara el ${a.n} con el ${b.n}`, texto: `Compara estos dos sistemas de armas para un público general, en español y en menos de 250 palabras: para qué fue pensado cada uno, en qué es mejor cada cual, cómo les ha ido en combate real si lo hay, y en qué situación ganaría cada uno. Termina con una frase de veredicto prudente.\n\nA) ${ctxArma(a)}\n\nB) ${ctxArma(b)}`}, placeholder: "¿Y si se enfrentaran en Ucrania?…"});
+  };
+  B.querySelectorAll("[data-d]").forEach(s => s.onchange = () => { xpDuelo[s.dataset.d] = s.value; cambiar(); });
+  B.querySelector("#duX").onclick = () => { xpDuelo.reverse(); cambiar(); };
+  B.querySelector("#duR").onclick = () => { const c = ARM[xpDuelo[0]].c, [x, y] = baraja(AR.s.filter(s => s.c === c)); xpDuelo = [x.id, y.id]; cambiar(); };
+  pinta(); enlazaIA();
+};
+
+/* 4 · mapa de proveedores */
+XPR.proveedores = B => {
+  const prin = {};
+  for (const p of Object.keys(AR.p)){
+    const l = arsenalDe(p); if (!l.length) continue;
+    const c = {}; l.forEach(i => { const o = ARM[i].o || "_"; c[o] = (c[o] || 0) + 1; });
+    const [o, n] = Object.entries(c).sort((a, b) => b[1] - a[1])[0];
+    prin[p] = {o: o === p ? "propio" : o, n, t: l.length};
+  }
+  const col = o => o === "propio" ? "#e8e8e8" : colOrg(o);
+  xpMapa(Object.fromEntries(Object.entries(prin).map(([p, x]) => [p, col(x.o) + (x.o === "propio" ? "55" : "88")])));
+  const grupos = {}; for (const [p, x] of Object.entries(prin)) (grupos[x.o] ||= []).push(p);
+  const orden = Object.entries(grupos).sort((a, b) => b[1].length - a[1].length);
+  B.innerHTML = `<p class="prose">Cada país se tiñe con el color de su <b>proveedor principal</b>: el país que diseñó más sistemas de su arsenal. Los que se arman sobre todo con diseños propios aparecen en blanco.</p>${verMapa()}
+  <div class="xp-ley">${orden.map(([o, l]) => `<span><i style="background:${col(o)}"></i>${o === "propio" ? "Fabricación propia" : esc(nomOrg(o))} · ${l.length}</span>`).join("")}</div>
+  ${orden.map(([o, l]) => `<h4 style="color:${col(o)}">${o === "propio" ? "SE ARMAN SOBRE TODO A SÍ MISMOS" : "PROVEEDOR PRINCIPAL: " + esc(nomOrg(o).toUpperCase())} · ${l.length}</h4><div class="chips">${l.sort((a, b) => A[a].n.localeCompare(A[b].n, "es")).map(p => chipPais(p, ` <span style="color:var(--txt-faint)">${Math.round(prin[p].n / prin[p].t * 100)} %</span>`)).join("")}</div>`).join("")}
+  <p class="nota">El porcentaje es la parte de sus sistemas principales que viene de ese proveedor. Se cuentan tipos de sistema, no unidades.</p>`;
+  xpVerMapa(B);
+};
+
+/* 5 · embargo */
+XPR.embargo = B => {
+  const rank = clientes().slice(0, 10);
+  if (!rank.some(r => r[0] === xpEmb)) xpEmb = rank[0][0];
+  B.innerHTML = `<p class="prose">Elige un fabricante y simula que deja de vender armas, recambios y munición. Cuanto más rojo, más parte de su arsenal depende de él.</p>
+  <div class="chips" id="emO">${rank.map(([o, n]) => `<button class="chip ${o === xpEmb ? "on" : ""}" data-o="${o}"><i style="background:${colOrg(o)}"></i>${esc(nomOrg(o))} <span style="color:var(--txt-faint)">${n}</span></button>`).join("")}</div>${verMapa()}<div id="emR"></div>`;
+  const pinta = () => {
+    const o = xpEmb, res = [];
+    for (const p of Object.keys(AR.p)){
+      if (p === o) continue;
+      const l = arsenalDe(p), d = l.filter(i => ARM[i].o === o); if (!d.length) continue;
+      res.push({p, sh: d.length / l.length, d});
+    }
+    res.sort((a, b) => b.sh - a.sh || b.d.length - a.d.length);
+    const m = Object.fromEntries(res.map(r => [r.p, `rgba(224,80,63,${(.12 + r.sh * .6).toFixed(3)})`])); m[o] = colOrg(o) + "aa";
+    xpMapa(m);
+    const graves = res.filter(r => r.sh >= .5);
+    B.querySelector("#emR").innerHTML = `<div class="xp-k"><div><b>${res.length}</b><small>países afectados</small></div><div><b>${graves.length}</b><small>pierden la mitad o más de su arsenal</small></div><div><b>${new Set(res.flatMap(r => r.d)).size}</b><small>sistemas sin recambios</small></div></div>
+      ${res.map(r => `<button class="vin bq" data-go="a:${r.p}"><i style="background:rgba(224,80,63,${(.3 + r.sh * .7).toFixed(2)})"></i><div><b>${esc(A[r.p].n)} <em>${Math.round(r.sh * 100)} % del arsenal</em></b><small>${r.d.map(i => esc(ARM[i].n)).join(" · ")}</small><span class="bar"><i style="width:${r.sh * 100}%;background:#e0503f"></i></span></div></button>`).join("")}
+      <p class="nota">Un embargo no desarma de golpe: los ejércitos tiran de reservas, canibalizan piezas y buscan proveedores alternativos. Pero en meses o años los aviones dejan de volar y los carros de rodar sin repuestos. Es lo que pasó a Irán tras 1979 con sus F-14 estadounidenses.</p>
+      <h4>ANÁLISIS</h4><div id="emIA"><button class="btn pri" id="emIAgo">PEDIR A LA IA QUE ANALICE EL EMBARGO</button></div>`;
+    B.querySelector("#emIAgo").onclick = () => chatIA(B.querySelector("#emIA"), {inicial: {etiqueta: `Analiza un embargo de armas de ${nomOrg(o)}`, texto: `Analiza en español, en menos de 250 palabras, qué pasaría si ${nomOrg(o)} cortara la venta de armas, recambios y munición a todos sus clientes. Quiénes quedarían más expuestos y por qué, qué alternativas tendrían y a quién beneficiaría. Datos del atlas (parte de su arsenal que depende de ${nomOrg(o)}): ${res.slice(0, 14).map(r => `${A[r.p].n} ${Math.round(r.sh * 100)} % (${r.d.slice(0, 4).map(i => ARM[i].n).join(", ")})`).join("; ")}.`}, placeholder: "¿Quién ocuparía su lugar?…"});
+  };
+  B.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { xpEmb = b.dataset.o; B.querySelectorAll("[data-o]").forEach(x => x.classList.toggle("on", x === b)); pinta(); });
+  pinta(); xpVerMapa(B);
+};
+
+/* 6 · carrera armamentística */
+XPR.carrera = B => {
+  const y0 = Math.min(...AR.s.map(s => s.y)), y1 = new Date().getFullYear();
+  xpAno = Math.max(y0, Math.min(y1, xpAno));
+  const tot = {}; for (const p of Object.keys(AR.p)) tot[p] = arsenalDe(p).length;
+  B.innerHTML = `<p class="prose">Mueve el año y mira qué sistemas de los arsenales actuales ya existían. El mapa se ilumina según la parte del arsenal de hoy que cada país podría tener en esa fecha.</p>
+  <div class="cr-ctl"><button class="btn pri" id="crP">▶ REPRODUCIR</button><input type="range" id="crY" min="${y0}" max="${y1}" value="${xpAno}" aria-label="Año"><b id="crN">${xpAno}</b></div>${verMapa()}<div id="crR"></div>`;
+  const pinta = () => {
+    const Y = xpAno, ya = AR.s.filter(s => s.y <= Y);
+    B.querySelector("#crN").textContent = Y; B.querySelector("#crY").value = Y;
+    const m = {};
+    for (const p of Object.keys(AR.p)){ const l = arsenalDe(p); if (!l.length) continue; const f = l.filter(i => ARM[i].y <= Y).length / l.length; if (f > 0) m[p] = `rgba(140,200,230,${(.08 + f * .6).toFixed(3)})`; }
+    xpMapa(m);
+    const org = {}; ya.forEach(s => { const o = s.o || "_"; org[o] = (org[o] || 0) + 1; });
+    const top = Object.entries(org).sort((a, b) => b[1] - a[1]).slice(0, 8), mx = Math.max(...Object.values(org), 1);
+    const nuevos = AR.s.filter(s => s.y === Y);
+    B.querySelector("#crR").innerHTML = `<h4>SISTEMAS DE HOY QUE YA EXISTÍAN EN ${Y} · ${ya.length} DE ${AR.s.length}</h4>
+      ${top.map(([o, n]) => `<div class="sim-p"><span>${esc(o === "_" ? "Otros" : nomOrg(o))}</span><div class="bar"><i style="width:${n / mx * 100}%;background:${colOrg(o)}"></i></div><b>${n}</b></div>`).join("")}
+      <h4>ENTRAN EN SERVICIO EN ${Y}</h4>${nuevos.length ? `<div class="ars">${nuevos.map(s => tarjetaArma(s.id)).join("")}</div>` : `<p class="sub">Ningún sistema del catálogo se estrenó este año.</p>`}
+      <p class="nota">Se usa el año de entrada en servicio del primer modelo; muchos sistemas antiguos siguen vivos gracias a modernizaciones.</p>`;
+  };
+  let t = null;
+  const parar = () => { clearInterval(t); t = null; B.querySelector("#crP").textContent = "▶ REPRODUCIR"; };
+  B.querySelector("#crY").oninput = e => { xpAno = +e.target.value; pinta(); };
+  B.querySelector("#crP").onclick = () => {
+    if (t) return parar();
+    if (xpAno >= y1) xpAno = y0;
+    B.querySelector("#crP").textContent = "❚❚ PAUSA";
+    t = setInterval(() => { if (!B.isConnected || xp !== "carrera" || $("#panel").hidden && !MOVIL()){ clearInterval(t); return; } if (xpAno >= y1) return parar(); xpAno++; pinta(); }, RM ? 900 : 450);
+  };
+  pinta(); xpVerMapa(B);
+};
+
+/* 7 · árbol de familias */
+XPR.familias = B => {
+  const hijos = id => AR.s.filter(s => s.base === id).sort((a, b) => a.y - b.y);
+  const raices = AR.s.filter(s => !s.base && hijos(s.id).length).sort((a, b) => a.y - b.y);
+  const rama = s => `<li>${mini(s)}${hijos(s.id).length ? `<ul>${hijos(s.id).map(rama).join("")}</ul>` : ""}</li>`;
+  B.innerHTML = `<p class="prose">Pocas armas nacen de cero: copias con licencia, versiones mejoradas o rediseños completos. Estas son las familias del catálogo, del diseño original a sus descendientes.</p>
+  ${Object.entries(AR.cats).map(([k, c]) => { const r = raices.filter(s => s.c === k); return r.length ? `<h4 style="color:${c.c}">${esc(c.n.toUpperCase())}</h4><ul class="fam">${r.map(rama).join("")}</ul>` : ""; }).join("")}
+  <p class="nota">Toca un arma para ver su ficha. Ejemplos célebres: el chino J-11 es una copia del ruso Su-27; el japonés F-2 nació del F-16; el carro T-90 es una evolución del T-72.</p>`;
+};
+
+/* 8 · generaciones de cazas */
+XPR.generaciones = B => {
+  const mejor = {};
+  for (const p of Object.keys(AR.p)){
+    const c = arsenalDe(p).map(i => ARM[i]).filter(s => s.gen); if (!c.length) continue;
+    const g = Math.max(...c.map(s => s.gen)); mejor[p] = {g, s: c.filter(s => s.gen === g)};
+  }
+  xpMapa(Object.fromEntries(Object.entries(mejor).map(([p, x]) => [p, GEN_C[x.g] + "88"])));
+  const gens = [5, 4.5, 4, 3];
+  const sin = Object.keys(AR.p).filter(p => A[p] && arsenalDe(p).length && !mejor[p]);
+  B.innerHTML = `<p class="prose">Los cazas se agrupan por generaciones: la <b>3.ª</b> (años sesenta, misiles y radar), la <b>4.ª</b> (maniobrables y multirol), la <b>4,5</b> (electrónica moderna y menor firma de radar) y la <b>5.ª</b> (furtivos, con sensores fusionados). El mapa tiñe cada país con su mejor caza.</p>${verMapa()}
+  <div class="xp-ley">${gens.map(g => `<span><i style="background:${GEN_C[g]}"></i>${GEN_N[g]} · ${Object.values(mejor).filter(x => x.g === g).length}</span>`).join("")}</div>
+  ${gens.map(g => { const ps = Object.keys(mejor).filter(p => mejor[p].g === g).sort((a, b) => A[a].n.localeCompare(A[b].n, "es")); const cz = AR.s.filter(s => s.gen === g); return `<h4 style="color:${GEN_C[g]}">${GEN_N[g].toUpperCase()} · ${ps.length} PAÍSES</h4><div class="ars">${cz.map(s => tarjetaArma(s.id)).join("")}</div><div class="chips" style="margin-top:8px">${ps.map(p => chipPais(p, ` <span style="color:var(--txt-faint)">${esc(mejor[p].s.map(s => s.n).join(", "))}</span>`)).join("") || `<span class="sub" style="margin:0">Ningún país del atlas.</span>`}</div>`; }).join("")}
+  ${sin.length ? `<h4>SIN CAZAS DE COMBATE EN EL CATÁLOGO</h4><div class="chips">${sin.map(p => chipPais(p)).join("")}</div>` : ""}`;
+  xpVerMapa(B);
+};
+
+/* 9 · capacidades especiales */
+XPR.capacidades = B => {
+  const tiene = {}; // país -> set de capacidades
+  for (const p of Object.keys(AR.p)) arsenalDe(p).forEach(i => (ARM[i].tag || []).forEach(t => (tiene[p] ||= new Set()).add(t)));
+  const rk = Object.entries(tiene).sort((a, b) => b[1].size - a[1].size || A[a[0]].n.localeCompare(A[b[0]].n, "es"));
+  B.innerHTML = `<p class="prose">Algunas armas cambian las reglas del juego. Elige una capacidad para ver qué sistemas la tienen y qué países la poseen.</p>
+  <div class="chips" id="cpT">${Object.entries(TAG).map(([k, t]) => `<button class="chip ${k === xpCap ? "on" : ""}" data-t="${k}"><i style="background:${t[1]}"></i>${t[0]} <span style="color:var(--txt-faint)">${AR.s.filter(s => s.tag?.includes(k)).length}</span></button>`).join("")}</div>${verMapa()}
+  <div id="cpR"></div>
+  <h4>QUIÉN LO TIENE TODO</h4><p class="nota" style="margin:-4px 0 8px">Países ordenados por cuántas de las seis capacidades reúnen.</p>
+  ${rk.slice(0, 15).map(([p, s]) => `<button class="sim-p org" data-go="a:${p}"><span>${esc(A[p].n)}</span><div class="cp-d">${Object.keys(TAG).map(t => `<i title="${TAG[t][0]}" style="background:${s.has(t) ? TAG[t][1] : "transparent"}"></i>`).join("")}</div><b>${s.size}</b></button>`).join("")}`;
+  const pinta = () => {
+    const t = TAG[xpCap], ss = AR.s.filter(s => s.tag?.includes(xpCap));
+    const ps = Object.keys(tiene).filter(p => tiene[p].has(xpCap)).sort((a, b) => A[a].n.localeCompare(A[b].n, "es"));
+    xpMapa(Object.fromEntries(ps.map(p => [p, t[1] + "88"])));
+    B.querySelector("#cpR").innerHTML = `<div class="dato" style="border-color:${t[1]};background:${t[1]}12"><b>${t[0]}.</b> ${esc(t[2])}. ${ss.length} sistemas en el catálogo, en manos de ${ps.length} países del atlas.</div>
+      <div class="ars">${ss.map(s => tarjetaArma(s.id)).join("")}</div>
+      <h4>LA TIENEN</h4><div class="chips">${ps.map(p => chipPais(p, ` <span style="color:var(--txt-faint)">${esc(arsenalDe(p).filter(i => ARM[i].tag?.includes(xpCap)).map(i => ARM[i].n).join(", "))}</span>`)).join("")}</div>`;
+  };
+  B.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { xpCap = b.dataset.t; B.querySelectorAll("[data-t]").forEach(x => x.classList.toggle("on", x === b)); pinta(); });
+  pinta(); xpVerMapa(B);
+};
+
+/* 10 · desfile */
+XPR.desfile = B => {
+  const ps = Object.keys(AR.p).filter(p => A[p] && arsenalDe(p).length).sort((a, b) => A[a].n.localeCompare(A[b].n, "es"));
+  B.innerHTML = `<p class="prose">Un pase de fotos a pantalla completa. Con la narración activada, el atlas lee la ficha de cada arma y pasa a la siguiente cuando termina.</p>
+  <label class="xp-f">QUÉ DESFILA<select class="filt" id="dfQ"><option value="">Todo el catálogo</option><optgroup label="Por categoría">${Object.entries(AR.cats).map(([k, c]) => `<option value="c:${k}">${esc(c.n)}</option>`).join("")}</optgroup><optgroup label="El arsenal de un país">${ps.map(p => `<option value="p:${p}">${esc(A[p].n)}</option>`).join("")}</optgroup><optgroup label="Una capacidad">${Object.entries(TAG).map(([k, t]) => `<option value="t:${k}">${t[0]}</option>`).join("")}</optgroup></select></label>
+  <label class="xp-f">ORDEN<select class="filt" id="dfO"><option value="y">Cronológico</option><option value="r">Al azar</option></select></label>
+  ${VOZ ? `<label class="xp-c"><input type="checkbox" id="dfV" checked> Narrar en voz alta</label>` : ""}
+  <button class="btn pri" id="dfGo" style="margin-top:6px">EMPEZAR EL DESFILE</button>`;
+  B.querySelector("#dfGo").onclick = () => {
+    const q = B.querySelector("#dfQ").value, [k, v] = q.split(":");
+    let l = !q ? AR.s.map(s => s.id) : k === "c" ? AR.s.filter(s => s.c === v).map(s => s.id) : k === "p" ? arsenalDe(v) : AR.s.filter(s => s.tag?.includes(v)).map(s => s.id);
+    l = B.querySelector("#dfO").value === "r" ? baraja(l) : l.sort((a, b) => ARM[a].y - ARM[b].y);
+    desfile(l, !!B.querySelector("#dfV")?.checked);
+  };
+};
+function desfile(lista, voz){
+  if (!lista.length) return;
+  document.querySelector(".dsf")?.remove();
+  callar();
+  const el = document.createElement("div");
+  el.className = "dsf"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Desfile de armas");
+  el.innerHTML = `<div class="dsf-img"><img alt="" referrerpolicy="no-referrer"></div>
+    <div class="dsf-t"><div class="dsf-k"></div><div class="dsf-n"></div><div class="dsf-s"></div><p class="dsf-d"></p></div>
+    <div class="dsf-c"><button class="btn" data-a="ant" aria-label="Anterior">←</button><button class="btn pri" data-a="pp">❚❚ PAUSA</button><button class="btn" data-a="sig" aria-label="Siguiente">→</button>
+    ${VOZ ? `<button class="btn oir" data-a="voz" data-t="NARRACIÓN" data-l="Narración" aria-pressed="false">${OIR_SVG}<span>NARRACIÓN</span></button>` : ""}<button class="btn" data-a="ficha">FICHA</button><span class="dsf-i"></span><button class="btn" data-a="x" aria-label="Cerrar el desfile">✕ CERRAR</button></div>
+    <div class="dsf-p"><i></i></div>`;
+  document.body.append(el);
+  let i = 0, play = true, t0 = 0, raf = 0;
+  const vb = el.querySelector("[data-a=voz]"), img = el.querySelector("img"), pr = el.querySelector(".dsf-p i");
+  const DUR = 6500;
+  const marcaVoz = () => vb?.classList.toggle("on", voz);
+  const muestra = () => {
+    const s = ARM[lista[i]], c = AR.cats[s.c];
+    img.style.opacity = 0;
+    // a pantalla completa se pide una miniatura más grande; si Commons no la tiene, se vuelve a la de 500 px
+    const src = s.img ? s.img.replace("/500px-", "/960px-") : "";
+    img.onload = () => img.style.opacity = 1;
+    img.onerror = () => { if (s.img && img.src !== s.img) img.src = s.img; };
+    if (src) img.src = src; else img.removeAttribute("src");
+    el.querySelector(".dsf-img").style.setProperty("--c", c.c);
+    el.querySelector(".dsf-k").innerHTML = `<i style="background:${c.c}"></i>${esc(c.n.toUpperCase())}`;
+    el.querySelector(".dsf-n").textContent = s.n;
+    el.querySelector(".dsf-s").textContent = `${origen(s)} · ${s.y}${OPER[s.id]?.length ? ` · lo usan ${OPER[s.id].length} países` : ""}`;
+    el.querySelector(".dsf-d").textContent = s.d + ".";
+    el.querySelector(".dsf-i").textContent = `${i + 1} / ${lista.length}`;
+    const n = ARM[lista[(i + 1) % lista.length]]; if (n.img) new Image().src = n.img.replace("/500px-", "/960px-");
+    t0 = performance.now();
+    if (voz && play && VOZ) hablar([`${s.n}.`, `${s.d}.`, `Diseñado en ${origen(s)} y en servicio desde ${s.y}.`], vb);
+  };
+  // avanza cuando acaba la narración o, sin voz, al cabo de unos segundos
+  const tic = now => {
+    raf = requestAnimationFrame(tic);
+    if (!play) return;
+    const dt = now - t0;
+    pr.style.width = voz ? (hablando ? "100%" : "0") : Math.min(100, dt / DUR * 100) + "%";
+    if (voz ? !hablando && dt > 1500 : dt > DUR){ if (i + 1 >= lista.length){ play = false; el.querySelector("[data-a=pp]").textContent = "▶ OTRA VEZ"; return; } i++; muestra(); }
+  };
+  const cerrar = () => { cancelAnimationFrame(raf); callar(); el.remove(); removeEventListener("keydown", tecla, true); };
+  const ir = d => { i = (i + d + lista.length) % lista.length; callar(); muestra(); };
+  const pp = () => {
+    if (!play && i + 1 >= lista.length && !hablando){ i = 0; play = true; muestra(); el.querySelector("[data-a=pp]").textContent = "❚❚ PAUSA"; return; }
+    play = !play; el.querySelector("[data-a=pp]").textContent = play ? "❚❚ PAUSA" : "▶ SEGUIR";
+    if (play) muestra(); else callar();
+  };
+  const tecla = e => {
+    if (e.key === "Escape") cerrar(); else if (e.key === "ArrowRight") ir(1); else if (e.key === "ArrowLeft") ir(-1); else if (e.key === " ") pp(); else return;
+    e.preventDefault(); e.stopImmediatePropagation();
+  };
+  addEventListener("keydown", tecla, true);
+  el.querySelector(".dsf-c").onclick = e => {
+    const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
+    if (a === "ant") ir(-1); else if (a === "sig") ir(1); else if (a === "pp") pp(); else if (a === "x") cerrar();
+    else if (a === "ficha"){ const id = lista[i]; cerrar(); abrir("w", id, true); }
+    else if (a === "voz"){ voz = !voz; marcaVoz(); callar(); t0 = performance.now(); if (voz && play) muestra(); }
+  };
+  marcaVoz(); muestra(); raf = requestAnimationFrame(tic);
+  el.querySelector("[data-a=pp]").focus();
+}
+// el arsenal de cada país puede desfilar desde su ficha
+document.addEventListener("click", e => { const b = e.target.closest("[data-dsf]"); if (b) desfile(b.dataset.dsf.split(","), false); });
 
 /* ───────────── simulador de conflictos ───────────── */
 // Modelo didáctico: reparte el poder de cada bando por dominios (tierra, aire, mar), lo corrige por
