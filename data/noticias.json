@@ -1,5 +1,5 @@
 {
-"act": "2026-12-02T16:16:46Z",
+"act": "2026-12-03T18:19:47Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,137 +9,605 @@
 ],
 "n": [
 {
-"t": "Un dron ruso se estrella frente a la Embajada de Alemania en Kiev en un nuevo ataque contra las delegaciones diplomáticas europeas",
-"u": "https://www.dw.com/es/un-dron-ruso-se-estrella-frente-a-la-embajada-de-alemania-en-kiev-en-un-nuevo-ataque-contra-las-delegaciones-diplomáticas-europeas/a-80121373?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T15:50:00Z",
-"r": "La explosión rompió las ventanas del edificio, sin que se hayan registrado víctimas. Ayer, un ataque similar dañó la residencia del embajador británico en la capital de Ucrania.",
+"t": "Rusia acusa sin pruebas a Europa de planear una “guerra nuclear” y de querer tomar Kaliningrado",
+"u": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+"m": "El País",
+"f": "2026-12-03T18:16:50Z",
+"r": "La propaganda rusa publica de forma sincronizada una supuesta charla entre Macron y Burnham",
 "a": [
 "rusia",
+"francia"
+],
+"l": []
+},
+{
+"t": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
+"u": "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-03T17:55:02Z",
+"r": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Hezbolá eleva la tensión en Líbano en respuesta a la decisión del Gobierno de juzgarlo por su actividad militar",
+"u": "https://elpais.com/internacional/2026-12-03/hezbola-eleva-la-tension-en-libano-en-respuesta-a-la-decision-del-gobierno-de-juzgarlo-por-su-actividad-militar.html",
+"m": "El País",
+"f": "2026-12-03T17:05:41Z",
+"r": "El intento del Gobierno de Beirut de implementar la reciente ilegalización de la milicia chií saca a la calle a sus seguidores en medio de un fuerte despliegue de soldados por la ciudad",
+"a": [],
+"l": []
+},
+{
+"t": "Japón: polémica por planes con submarinos de propulsión nuclear",
+"u": "https://www.dw.com/es/japón-polémica-por-planes-con-submarinos-de-propulsión-nuclear/a-80133628?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T16:45:00Z",
+"r": "Japón considera ahora que necesita una mayor capacidad militar para mantener a raya a sus rivales. Los activistas antinucleares sostienen que estos submarinos son arriesgados, costosos y contravienen su Constitución.",
+"a": [
+"japon"
+],
+"l": []
+},
+{
+"t": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+"u": "https://www.dw.com/es/trump-dice-que-está-muy-contento-con-el-trabajo-de-hegseth/a-80134658?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T16:42:00Z",
+"r": "\"Ganamos la guerra en Venezuela en un día y le estamos dando una gran paliza a Irán\", recordó el líder de la Casa Blanca.",
+"a": [
+"eeuu",
+"iran",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Le Pen cuestiona la alianza francoalemana y apuesta por una minoría de bloqueo para cambiar la UE",
+"u": "https://elpais.com/internacional/2026-12-03/le-pen-cuestiona-alianza-franco-alemana-y-apuesta-por-una-minoria-de-bloqueo-para-cambiar-la-ue.html",
+"m": "El País",
+"f": "2026-12-03T16:03:45Z",
+"r": "La líder de la extrema derecha francesa avisa de que no cederá al “chantaje” de Berlín si llega al Elíseo el año que viene",
+"a": [
+"ue",
 "alemania",
-"reino_unido",
+"francia"
+],
+"l": []
+},
+{
+"t": "La UE prepara ayuda energética para Ucrania ante el invierno y los ataques rusos a infraestructuras críticas",
+"u": "https://www.europapress.es/internacional/noticia-ue-prepara-ayuda-energetica-ucrania-invierno-ataques-rusos-infraestructuras-criticas-20261203164725.html",
+"m": "Europa Press",
+"f": "2026-12-03T15:47:25Z",
+"r": "La Unión Europea prepara el envío de más ayuda energética a Ucrania de cara a los próximos meses de invierno, ante el nuevo incremento de los ataques rusos contra las infraestructuras críticas del país y los esfuerzos del Kremlin por forzar la rendición de la…",
+"a": [
+"rusia",
+"ue",
 "ucrania"
 ],
 "l": []
 },
 {
-"t": "Rusia convoca a los embajadores de Libia y Albania por el ataque de Ucrania en el puerto de Benghazi",
-"u": "https://www.europapress.es/internacional/noticia-rusia-convoca-embajadores-libia-albania-ataque-ucrania-puerto-benghazi-20261202164723.html",
+"t": "La ultraderecha europea podría perder millones en fondos de la UE",
+"u": "https://www.dw.com/es/la-ultraderecha-europea-podría-perder-millones-en-fondos-de-la-ue/a-80133086?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T15:47:00Z",
+"r": "Expertos de la UE acusan a miembros neerlandeses y polacos del partido ultraderechista Europa de las Naciones Soberanas de vulnerar valores comunitarios. La formación, que incluye a la AfD alemana, arriesga millones.",
+"a": [
+"ue",
+"alemania"
+],
+"l": []
+},
+{
+"t": "Ximena Santaolalla busca justicia contra su expadrastro",
+"u": "https://www.france24.com/es/programas/ellas-hoy/20261203-ximena-santaolalla-busca-justicia-contra-su-expadrastro",
+"m": "France 24",
+"f": "2026-12-03T15:03:00Z",
+"r": "La escritora mexicana Ximena Santaolalla reiteró en Ellas Hoy su pedido de protección para que niñas y niños no sufran los años de abusos por los que denunció a su expadrastro, el empresario Francisco Aguirre. También hablamos de la flagelación de Parastoo…",
+"a": [
+"iran",
+"mexico",
+"colombia"
+],
+"l": []
+},
+{
+"t": "Trump alaba a su secretario de Defensa y desmiente que vaya a cesarlo",
+"u": "https://www.europapress.es/internacional/noticia-trump-alaba-secretario-defensa-desmiente-vaya-cesarlo-20261203155200.html",
 "m": "Europa Press",
-"f": "2026-12-02T15:47:23Z",
-"r": "Acusa a Trípoli y Tirana de permitir el uso de su territorio para el bombardeo del 22 de noviembre contra buques rusos en el este de Libia",
-"a": [
-"rusia",
-"ucrania",
-"libia"
-],
-"l": []
-},
-{
-"t": "Grecia prevé enviar migrantes a Ruanda a partir del mes de abril",
-"u": "https://www.europapress.es/internacional/noticia-grecia-preve-enviar-migrantes-ruanda-partir-mes-abril-20261202162858.html",
-"m": "Europa Press",
-"f": "2026-12-02T15:28:58Z",
-"r": "Las autoridades de Grecia han informado este miércoles de que tienen previsto comenzar en abril a trasladar a Ruanda a migrantes cuyas solicitudes de asilo hayan sido denegadas en el marco del acuerdo alcanzado junto a otros países, como Alemania, Austria,…",
-"a": [
-"alemania",
-"paises_bajos",
-"grecia"
-],
-"l": []
-},
-{
-"t": "Hospitales, escuelas y 20.000 tiendas de campaña, golpeadas por las inundaciones en Gaza",
-"u": "https://www.france24.com/es/medio-oriente/20261202-hospitales-escuelas-y-20-000-tiendas-de-campa%C3%B1a-golpeadas-por-las-inundaciones-en-gaza",
-"m": "France 24",
-"f": "2026-12-02T15:27:33Z",
-"r": "Lluvias torrenciales en la Franja de Gaza inundan miles de tiendas de campaña de los refugiados por la guerra y anegan salas de hospitales y escuelas con agua fangosa, debido al deterioro de las infraestructuras de alcantarillado por los ataques israelíes.…",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Sin acuerdo en la OTAN mientras se intensifican los ataques rusos en Ucrania",
-"u": "https://www.france24.com/es/europa/20261202-la-otan-discute-en-bruselas-los-pr%C3%B3ximos-pasos-en-ucrania-ante-una-amenaza-de-met%C3%A1stasis-de-la-guerra",
-"m": "France 24",
-"f": "2026-12-02T15:17:41Z",
-"r": "",
-"a": [
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Los hutíes de Yemen: de insurgencia local a actor clave de desestabilización en Medio Oriente",
-"u": "https://www.france24.com/es/programas/expreso-de-oriente/20261202-los-hut%C3%ADes-de-yemen-de-insurgencia-local-a-actor-clave-de-desestabilizaci%C3%B3n-en-medio-oriente",
-"m": "France 24",
-"f": "2026-12-02T15:10:10Z",
-"r": "Hasta 2023, los hutíes eran vistos principalmente como una insurgencia local confinada al conflicto en Yemen. Sin embargo, tras el inicio de la ofensiva militar de Israel en Gaza, el movimiento dio un salto estratégico que lo proyectó fuera de sus fronteras y…",
+"f": "2026-12-03T14:52:00Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha desmentido completamente que vaya a cesar a su secretario de Defensa, Pete Hegseth, y se ha deshecho en elogios hacia la labor del expresentador de Fox News en escenarios internacionales de conflicto como Irán…",
 "a": [
 "eeuu",
-"israel",
-"yemen"
+"iran",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Rusia amenaza con represalias tras la detención de un periodista de la cadena estatal Channel One en Washington",
+"u": "https://www.europapress.es/internacional/noticia-rusia-amenaza-represalias-detencion-periodista-cadena-estatal-channel-one-washington-20261203153905.html",
+"m": "Europa Press",
+"f": "2026-12-03T14:39:05Z",
+"r": "Las autoridades rusas han exigido nuevamente a Estados Unidos la liberación \"inmediata\" del corresponsal de Channel One Mijail Akinchenko, detenido la víspera por agentes del Departamento de Seguridad Nacional (DHS) cerca de su domicilio en Washington, y ha…",
+"a": [
+"eeuu",
+"rusia"
+],
+"l": []
+},
+{
+"t": "Japón despliega cazas para mantener la alerta ante la presencia de patrullas chinas sobre aguas en disputa",
+"u": "https://www.europapress.es/internacional/noticia-japon-despliega-cazas-mantener-alerta-presencia-patrullas-chinas-aguas-disputa-20261203150559.html",
+"m": "Europa Press",
+"f": "2026-12-03T14:05:59Z",
+"r": "Las autoridades de Japón han informado este jueves de que han desplegado cazas tras detectar un bombardero de la Fuerza Aérea china sobre aguas en disputa del mar de China Meridional, al tiempo que han afirmado que su objetivo es mantener la alerta ante la…",
+"a": [
+"china",
+"japon"
 ],
 "l": [
-"gaza",
-"mar_rojo"
+"mcm"
 ]
 },
 {
-"t": "Seguidores de Netanyahu se manifiestan en Israel por posible formación de Gobierno de Eisenkot",
-"u": "https://www.france24.com/es/video/20261202-seguidores-de-netanyahu-se-manifiestan-en-israel-por-posible-formaci%C3%B3n-de-gobierno-de-eisenkot",
+"t": "Israel: los únicos seis diputados de Bennett lo abandonan por frustrar un Gobierno de Eisenkot",
+"u": "https://www.france24.com/es/video/20261203-israel-los-%C3%BAnicos-seis-diputados-de-bennett-lo-abandonan-por-frustrar-un-gobierno-de-eisenkot",
 "m": "France 24",
-"f": "2026-12-02T14:59:55Z",
-"r": "En Israel, el centrista Gadi Eisenkot, rival del primer ministro saliente, Benjamin Netanyahu, asegura estar a punto de formar Gobierno tras alcanzar acuerdos de coalición con los partidos de su sector político. Sin embargo, esta posibilidad suscita el…",
+"f": "2026-12-03T14:04:26Z",
+"r": "El ex primer ministro israelí Naftali Bennett fue abandonado este jueves 3 de diciembre por todos los miembros de su bancada parlamentaria, después de haberse opuesto la víspera a la formación de un Gobierno minoritario encabezado por Gadi Eisenkot con el…",
 "a": [
 "israel"
 ],
 "l": []
 },
 {
-"t": "Directo París y las propuestas de los candidatos presidenciales Le Pen y Mélenchon de dejar la OTAN",
-"u": "https://www.france24.com/es/video/20261202-directo-par%C3%ADs-y-las-propuestas-de-los-candidatos-presidenciales-le-pen-y-m%C3%A9lenchon-de-dejar-la-otan",
-"m": "France 24",
-"f": "2026-12-02T14:58:33Z",
-"r": "La participación de Francia en la Organización del Tratado del Atlántico Norte (OTAN) hace parte de los temas de debate en las campañas presidenciales de 2027. Los dos candidatos favoritos en las encuestas, Marine Le Pen y Jean-Luc Mélenchon, proponen…",
+"t": "Registrado un terremoto de magnitud 5,5 en el norte de Turquía",
+"u": "https://www.europapress.es/internacional/noticia-registrado-terremoto-magnitud-55-norte-turquia-20261203145025.html",
+"m": "Europa Press",
+"f": "2026-12-03T13:50:25Z",
+"r": "Las autoridades turcas han informado este jueves de un terremoto de magnitud 5,5 en la escala Richter que ha afectado a la ciudad de Corum, en el norte del país, sin que se haya informado de víctimas por el momento.",
 "a": [
-"francia",
+"turquia"
+],
+"l": []
+},
+{
+"t": "Alemania convoca al embajador ruso tras el ataque que dañó su sede diplomática en Kiev",
+"u": "https://elpais.com/internacional/2026-12-03/alemania-convoca-al-embajador-ruso-tras-el-ataque-que-dano-su-sede-diplomatica-en-kiev.html",
+"m": "El País",
+"f": "2026-12-03T13:36:05Z",
+"r": "La legación germana sufrió desperfectos tras la explosión de un dron, en un bombardeo en el que fallecieron una veintena de civiles",
+"a": [
+"rusia",
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El PP y Vox abren las negociaciones para formar Gobierno en España tras su mayoría parlamentaria",
+"u": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
+"m": "France 24",
+"f": "2026-12-03T12:57:12Z",
+"r": "El líder del Partido Popular (PP), Alberto Núñez Feijóo, y el presidente de Vox, Santiago Abascal, iniciaron las conversaciones para definir las condiciones de un nuevo Gobierno en España, después de que ambas formaciones sumaran una mayoría absoluta en las…",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Un nuevo temporal de lluvias agrava la penuria de los miles de palestinos desplazados en Gaza",
+"u": "https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html",
+"m": "El País",
+"f": "2026-12-03T12:20:44Z",
+"r": "Más de 20.000 tiendas de campaña y varias dependencias hospitalarias han quedado inundadas. “No dormimos, pasamos la noche de pie”, cuenta una mujer",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Un grupo de congresistas de EEUU solicita la destitución de Witkoff como enviado especial para Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-grupo-congresistas-eeuu-solicita-destitucion-witkoff-enviado-especial-ucrania-20261203125533.html",
+"m": "Europa Press",
+"f": "2026-12-03T11:55:33Z",
+"r": "Cerca de 40 congresistas de la Cámara de Representantes de Estados Unidos ha solicitado a través de una carta al presidente, Donald Trump, y al secretario de Estado, Marco Rubio, la destitución del enviado especial Steve Witkoff de las negociaciones de paz…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Estados Unidos detiene al corresponsal de uno de los principales canales del Kremlin",
+"u": "https://elpais.com/internacional/2026-12-03/estados-unidos-detiene-al-corresponsal-de-uno-de-los-principales-canales-del-kremlin.html",
+"m": "El País",
+"f": "2026-12-03T11:51:05Z",
+"r": "Moscú exige la “liberación inmediata” de Mijaíl Akínchenko y denuncia “el uso de coacciones y cargos inverosímiles” contra sus periodistas. Se desconocen los motivos del arresto",
+"a": [
+"eeuu",
+"rusia"
+],
+"l": []
+},
+{
+"t": "Kim Jong-un finaliza su viaje de Estado a China en Tianjin, escaparate de la modernización industrial del gigante asiático",
+"u": "https://elpais.com/internacional/2026-12-03/kim-jong-un-finaliza-su-viaje-de-estado-a-china-en-tianjin-escaparate-de-la-modernizacion-industrial-del-gigante-asiatico.html",
+"m": "El País",
+"f": "2026-12-03T11:44:27Z",
+"r": "El líder norcoreano recorre un museo de planificación urbana y el puerto de la ciudad, el principal del norte de China, después de reunirse con Xi en Pekín",
+"a": [
+"china",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Líbano entrega a Francia a un exgeneral sirio acusado de ataques con arsenal químico",
+"u": "https://elpais.com/internacional/2026-12-03/el-exgeneral-sirio-bassam-el-hasan-detenido-en-francia-por-crimenes-de-guerra-y-contra-la-humanidad.html",
+"m": "El País",
+"f": "2026-12-03T11:33:55Z",
+"r": "Bassam el Hasan, sobre quien pesaba una orden de detención de la justicia francesa, fue arrestado en Beirut y extraditado por su presunta complicidad en crímenes contra la humanidad y de guerra contra civiles en el verano de 2013",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+"u": "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
+"m": "France 24",
+"f": "2026-12-03T10:39:08Z",
+"r": "Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por Ucrania durante la noche y que atacaron…",
+"a": [
+"rusia",
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Berlín convoca a embajador ruso por daños a embajada alemana en Kiev",
+"u": "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T10:38:00Z",
+"r": "Durante un ataque ruso, un dron se estrelló en las inmediaciones de la embajada de Alemania en Kiev. El Gobierno alemán reacciona con una señal diplomática.",
+"a": [
+"rusia",
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Alemania convoca al embajador de Rusia por los daños en su Embajada en Ucrania en un ataque contra Kiev",
+"u": "https://www.europapress.es/internacional/noticia-alemania-convoca-embajador-rusia-danos-embajada-ucrania-ataque-contra-kiev-20261203112744.html",
+"m": "Europa Press",
+"f": "2026-12-03T10:27:44Z",
+"r": "El ministro de Exteriores alemán, Johann Wadephul, ha citado este jueves al embajador de Rusia en Berlín, Sergei Nechaeve, para trasladarle su protesta por los desperfectos ocasionados en la sede diplomática germana en Kiev durante ataque aéreo atribuido a…",
+"a": [
+"rusia",
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Los miembros de la facción de Bennett le dejan solo y anuncian negociaciones \"independientes\" con Eisenkot en Israel",
+"u": "https://www.europapress.es/internacional/noticia-miembros-faccion-bennett-le-dejan-solo-anuncian-negociaciones-independientes-eisenkot-israel-20261203111348.html",
+"m": "Europa Press",
+"f": "2026-12-03T10:13:48Z",
+"r": "Los seis miembros de la facción del partido israelí encabezado por Naftali Bennett, Yachad, han anunciado este jueves que le dejan solo y han anunciado negociaciones \"independientes\" con Gadi Eisenkot, encargado de formar el nuevo Gobierno, tras los…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "El Ejército de EE. UU. fija para el sábado la ejecución de Hasan, quien pide suspenderla a la Corte Suprema",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261203-el-ej%C3%A9rcito-de-ee-uu-fija-para-el-s%C3%A1bado-la-ejecuci%C3%B3n-de-hasan-quien-pide-suspenderla-a-la-corte-suprema",
+"m": "France 24",
+"f": "2026-12-03T09:51:48Z",
+"r": "El ejército estadounidense anunció que Nidal Hasan, condenado por matar a 13 personas en la base de Fort Hood en 2009, será ejecutado por fusilamiento el sábado, después de que un tribunal de apelaciones levantara una suspensión judicial. Sin embargo, Hasan…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+"u": "https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T09:41:00Z",
+"r": "China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".",
+"a": [
+"china",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Aumenta a cinco muertos y una treintena de heridos el balance por ataque a un centro comercial en Kiev",
+"u": "https://www.europapress.es/internacional/noticia-menos-cuatro-muertos-doce-heridos-ataque-drones-rusos-contra-centro-comercial-kiev-20261203102418.html",
+"m": "Europa Press",
+"f": "2026-12-03T09:24:18Z",
+"r": "MADRID, 3 (EUROPA PRESS) Al menos cinco personas han muerto y una treintena ha resultado heridas este jueves tras un ataque con drones rusos contra un centro comercial del distrito de Obolon, en Kiev, según han informado las autoridades ucranianas respecto al…",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Indonesia anuncia hallazgo de millonarias reservas de tierras raras",
+"u": "https://www.dw.com/es/indonesia-anuncia-hallazgo-de-millonarias-reservas-de-tierras-raras/a-80126047?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-03T09:22:00Z",
+"r": "Según el presidente Prabowo Subianto, Indonesia descubrió el mes pasado nuevos yacimientos de tierras raras valorados en más de 200.000 millones de dólares. No dio detalles sobre el hallazgo o el cálculo del valor.",
+"a": [
+"indonesia"
+],
+"l": []
+},
+{
+"t": "Eisenkot ultima el apoyo de los ultraortodoxos para formar Gobierno en Israel",
+"u": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+"m": "El País",
+"f": "2026-12-03T09:17:45Z",
+"r": "El candidato a primer ministro espera a que los líderes rabínicos den el visto bueno a un acuerdo y piensa ya en el lunes para la investidura",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
+"u": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+"m": "El País",
+"f": "2026-12-03T09:09:12Z",
+"r": "El Partido Laborista se oponía a la continuidad de Jorgen Watne Frydnes por su polémico papel al frente de la sociedad que controla la isla de Utoya, según la prensa local",
+"a": [
+"noruega"
+],
+"l": []
+},
+{
+"t": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
+"u": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-03T08:28:21Z",
+"r": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
+"a": [
+"noruega"
+],
+"l": []
+},
+{
+"t": "Haití busca recuperar una zona estratégica, bajo control de pandillas, con apoyo militar salvadoreño",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261203-hait%C3%AD-busca-recuperar-una-zona-estrat%C3%A9gica-bajo-control-de-pandillas-con-apoyo-militar-salvadore%C3%B1o",
+"m": "France 24",
+"f": "2026-12-03T07:43:35Z",
+"r": "Las autoridades haitianas anunciaron el miércoles una operación conjunta con soldados salvadoreños para recuperar Carrefour, un municipio estratégico cercano a Puerto Príncipe controlado por pandillas desde hace tres años. El despliegue coincide con la…",
+"a": [
+"el_salvador",
+"haiti"
+],
+"l": []
+},
+{
+"t": "En directo: Arabia Saudita y los rebeldes hutíes se acusan de ataques con misiles contra sus respectivas capitales",
+"u": "https://www.france24.com/es/medio-oriente/20261203-en-directo-arabia-saudita-y-los-rebeldes-hut%C3%ADes-se-acusan-de-ataques-con-misiles-contra-sus-respectivas-capitales",
+"m": "France 24",
+"f": "2026-12-03T07:00:50Z",
+"r": "Arabia Saudita y los hutíes de Yemen informaron este jueves de nuevos ataques contra sus respectivas capitales: cuatro personas resultaron heridas en Riad tras la interceptación de un misil hutí, mientras que la televisión hutí denunció bombardeos saudíes…",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Caso Nvidia: el director jurídico dijo que Huang consultó sobre contratar a su amante, presunta espía china",
+"u": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261203-esc%C3%A1ndalo-en-nvidia-el-director-jur%C3%ADdico-declar%C3%B3-que-jensen-huang-le-consult%C3%B3-sobre-contratar-a-su-amante",
+"m": "France 24",
+"f": "2026-12-03T06:20:38Z",
+"r": "La empresaria china Alice Huang, señalada por sus presuntos vínculos con la inteligencia de Beijing, pidió al director ejecutivo de Nvidia, Jensen Huang, con quien mantenía una relación extramatrimonial, que la contratara para un puesto de relaciones con el…",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+"u": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-03T04:53:38Z",
+"r": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "El Ejército de EEUU fija para este sábado la ejecución por fusilamiento del autor de la masacre de Fort Hood",
+"u": "https://www.europapress.es/internacional/noticia-ejercito-eeuu-fija-sabado-ejecucion-fusilamiento-autor-masacre-fort-hood-20261203053752.html",
+"m": "Europa Press",
+"f": "2026-12-03T04:37:52Z",
+"r": "El cambio se produce horas después de que un tribunal anulara la suspensión cautelar y aprobase la ejecución, prevista inicialmente para este jueves",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El laberinto judicial de Sarkozy: el expresidente francés tiene dos condenas firmes y tres procesos pendientes",
+"u": "https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html",
+"m": "El País",
+"f": "2026-12-03T04:30:01Z",
+"r": "El exdirigente conservador ha estado implicado en otras seis investigaciones en las que ha quedado exculpado o ha declarado solo como testigo",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Marruecos impulsa su rearme con una industria de defensa propia y el apoyo de Israel",
+"u": "https://elpais.com/internacional/2026-12-03/marruecos-impulsa-su-rearme-con-una-industria-de-defensa-propia-y-el-apoyo-de-israel.html",
+"m": "El País",
+"f": "2026-12-03T04:30:01Z",
+"r": "El primer importador de armas de África pone en marcha un plan para cubrir el 40% de los arsenales de sus Fuerzas Armadas y crea cuatro núcleos de producción de drones con empresas israelíes, indias y turcas",
+"a": [
+"israel",
+"marruecos"
+],
+"l": []
+},
+{
+"t": "Kenia comienza a producir petróleo tras 15 años de espera",
+"u": "https://www.france24.com/es/video/20261203-kenia-comienza-a-producir-petr%C3%B3leo-tras-15-a%C3%B1os-de-espera",
+"m": "France 24",
+"f": "2026-12-03T02:06:46Z",
+"r": "Tras años de retrasos, Kenia inicia la producción comercial de petróleo en la cuenca de Lokichar, un proyecto que podría transformar la economía del país y diversificar sus exportaciones. Con reservas estimadas en 560 millones de barriles, el gobierno espera…",
+"a": [
+"kenia"
+],
+"l": []
+},
+{
+"t": "El nuevo golpe de Rusia a Ucrania: un ataque a su emblemática ópera y ante la embajada alemana en un solo día",
+"u": "https://www.france24.com/es/europa/20261203-el-nuevo-golpe-de-rusia-a-ucrania-un-ataque-a-su-emblem%C3%A1tica-%C3%B3pera-y-a-la-embajada-alemana-en-un-solo-d%C3%ADa",
+"m": "France 24",
+"f": "2026-12-03T01:41:53Z",
+"r": "Un ataque ruso con drones dañó este miércoles 2 de diciembre la Ópera Nacional de Ucrania, un edificio de 125 años en el centro histórico de Kiev, y la embajada de Alemania, ubicada a pocos metros. Un contrabajista que tocaba en la orquesta desde 1980 murió a…",
+"a": [
+"rusia",
+"ue",
+"alemania",
+"ucrania",
 "otan"
 ],
 "l": []
 },
 {
-"t": "OTAN, dividida sobre derribar misiles rusos en Ucrania; Rubio teme que la guerra se extienda",
-"u": "https://www.france24.com/es/video/20261202-otan-dividida-sobre-derribar-misiles-rusos-en-ucrania-rubio-teme-que-la-guerra-se-extienda",
+"t": "Emiratos Árabes abandona grupo mediador en la crisis de Sudán",
+"u": "https://www.france24.com/es/video/20261203-emiratos-%C3%A1rabes-abandona-grupo-mediador-en-la-crisis-de-sud%C3%A1n",
 "m": "France 24",
-"f": "2026-12-02T14:57:53Z",
-"r": "La Organización del Tratado del Atlántico Norte (OTAN) sigue dividida sobre derribar misiles rusos en espacio aéreo ucraniano: Polonia y Lituania apoyan estudiarlo, mientras que Alemania y Suecia piden cautela. Por su parte, el secretario de Estado de Estados…",
+"f": "2026-12-03T00:30:49Z",
+"r": "La guerra civil en Sudán, que comenzó en 2023 con el enfrentamiento entre el Ejército y las Fuerzas de Apoyo Rápido (FAR), sigue provocando una grave crisis humanitaria y diplomática. Ahora, Emiratos Árabes Unidos ha decidido abandonar el grupo internacional…",
 "a": [
-"eeuu",
+"emiratos",
+"sudan"
+],
+"l": [
+"sudan"
+]
+},
+{
+"t": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida",
+"m": "France 24",
+"f": "2026-12-02T22:36:52Z",
+"r": "Los choferes cumplieron este miércoles 2 de diciembre el tercer día de paro con marchas en La Paz, donde la Policía los dispersó con gases lacrimógenos, y bloqueos de rutas en Santa Cruz y Oruro. Reclaman al Gobierno de Rodrigo Paz la derogación del decreto…",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Con balas reales: 33 días secuestrado por las FARC",
+"u": "https://www.france24.com/es/programas/reporteros/20261202-con-balas-reales-33-d%C3%ADas-secuestrado-por-las-farc",
+"m": "France 24",
+"f": "2026-12-02T21:08:29Z",
+"r": "Lo que empezó como un operativo antinarcóticos en la selva colombiana terminó en un combate entre el Ejército y las FARC. Con su cámara encendida, el periodista de France 24 Roméo Langlois retrata la crudeza de los enfrentamientos, en los que cayó herido…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Johan Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
+"u": "https://www.dw.com/es/johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-nos-dejaremos-intimidar/a-80123750?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-02T19:06:00Z",
+"r": "El ministro alemán de Exteriores dejó claro que seguirá apoyando a Ucrania, después del ataque ruso que ha alcanzado parcialmente a la Embajada de Alemania en Ucrania y aseguró que todo el personal está sano y salvo.",
+"a": [
 "rusia",
 "alemania",
-"francia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Alemania: más críticas por planes de centro de deportación en Ruanda",
+"u": "https://www.dw.com/es/alemania-más-críticas-por-planes-de-centro-de-deportación-en-ruanda/a-80122016?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-02T18:31:00Z",
+"r": "El centro de retorno es un proyecto piloto dentro del \"giro en la política migratoria\" del Gobierno alemán, que está generando una fuerte resistencia por parte de diversas organizaciones y del ámbito político.",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Colombia: ataques con explosivos afectan a la sede del medio Caracol y a un edificio policial en Cali",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-colombia-ataques-con-explosivos-afectan-a-la-sede-del-medio-caracol-y-a-un-edificio-policial-en-cali",
+"m": "France 24",
+"f": "2026-12-02T18:26:09Z",
+"r": "En la madrugada de este miércoles, se registraron dos ataques con artefactos explosivos en Cali, uno contra un edificio en el que funcionan Caracol Radio y la Librería Nacional, entre otras empresas; y otro contra un puesto de vigilancia policial. Aunque se…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Marco Rubio alerta del riesgo de que la guerra en Ucrania se extienda a otros países",
+"u": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
+"m": "El País",
+"f": "2026-12-02T16:51:19Z",
+"r": "El secretario de Estado de EE UU no ve como algo “polémico” que Polonia derribe misiles rusos en el espacio aéreo ucranio",
+"a": [
+"eeuu",
 "polonia",
 "ucrania"
 ],
 "l": []
 },
 {
-"t": "La OTAN discute en Bruselas los próximos pasos en Ucrania ante una \"amenaza de metástasis\" de la guerra",
-"u": "https://www.france24.com/es/europa/20261202-la-otan-discute-en-bruselas-los-pr%C3%B3ximos-pasos-en-ucrania-ante-una-amenaza-de-met%C3%A1stasis-de-la-guerra",
-"m": "France 24",
-"f": "2026-12-02T14:57:22Z",
-"r": "Los titulares de Exteriores de la alianza militar se reúnen en la capital belga para alinear posturas y discutir las exigencias de seguridad europeas tras el fin de la guerra en Ucrania. El encuentro servirá para discutir la propuesta de Polonia sobre el…",
+"t": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+"u": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-02T16:43:00Z",
+"r": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
 "a": [
-"eeuu",
 "ue",
-"polonia",
-"ucrania",
-"otan"
+"uruguay"
 ],
 "l": []
+},
+{
+"t": "Rusia causa al menos 16 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+"u": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
+"m": "El País",
+"f": "2026-12-02T16:28:58Z",
+"r": "Los ataques de Moscú, esta vez en pleno día, alcanzan también a otras regiones",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
 },
 {
 "t": "Ecuador vota dividido en las locales: ¿pierde impulso político Daniel Noboa?",
@@ -153,166 +621,13 @@
 "l": []
 },
 {
-"t": "Marco Rubio: la guerra de Ucrania puede \"metastatizarse\"",
-"u": "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T14:53:00Z",
-"r": "La OTAN debate derribar misiles rusos sobre Ucrania. El secretario de Estado de Estados Unidos, Marco Rubio, alertó de que la guerra en Ucrania puede llegar a afectar incluso a miembros de la OTAN.",
-"a": [
-"eeuu",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Letonia descarta cerrar la frontera con Rusia y Bielorrusia y solo endurecerá controles",
-"u": "https://www.europapress.es/internacional/noticia-letonia-descarta-cerrar-frontera-rusia-bielorrusia-solo-endurecera-controles-20261202151908.html",
-"m": "Europa Press",
-"f": "2026-12-02T14:19:08Z",
-"r": "Las autoridades letonas han descartado este miércoles cerrar la frontera con Rusia, después de la decisión tomada por Estonia y que ha obligado a revisar su situación, apostando por el momento solo por endurecer los controles.",
-"a": [
-"rusia",
-"bielorrusia"
-],
-"l": []
-},
-{
-"t": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania",
-"u": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html",
-"m": "El País",
-"f": "2026-12-02T13:30:47Z",
-"r": "León XIV califica de “racistas” la quema de templos y expresa su “especial cercanía a las comunidades cristianas palestinas”",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "El Ejército de Etiopía se acerca a la frontera con Eritrea en un clima prebélico",
-"u": "https://elpais.com/internacional/2026-12-02/el-ejercito-de-etiopia-se-acerca-a-la-frontera-con-eritrea-en-un-clima-prebelico.html",
-"m": "El País",
-"f": "2026-12-02T13:26:49Z",
-"r": "Adís Abeba acusa a su vecino de combatir junto a los rebeldes de Tigray y Asmara refuerza su presencia militar en la zona",
-"a": [
-"etiopia"
-],
-"l": []
-},
-{
-"t": "En directo: un incendio de gran magnitud se desata cerca de la Ópera Nacional de Kiev tras un ataque ruso",
-"u": "https://www.france24.com/es/europa/20261202-la-otan-sigue-dividida-sobre-la-posibilidad-de-derribar-misiles-rusos-en-el-espacio-a%C3%A9reo-de-ucrania",
-"m": "France 24",
-"f": "2026-12-02T12:57:17Z",
-"r": "Al menos diez personas murieron este miércoles en nuevos ataques rusos contra Ucrania: seis en un bombardeo contra una estación de autobuses de Járkiv y otras cuatro en un ataque con drones contra el distrito de Dnipró, en Kiev. Las ofensivas también…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Estonia investiga otro intento de ataque contra la empresa de defensa que suministra drones a Ucrania",
-"u": "https://www.europapress.es/internacional/noticia-estonia-investiga-otro-intento-ataque-contra-empresa-defensa-suministra-drones-ucrania-20261202135114.html",
-"m": "Europa Press",
-"f": "2026-12-02T12:51:14Z",
-"r": "Las Fiscalía de Estonia está investigando un nuevo intento de ataque contra la fábrica de la empresa de defensa estonia Threod Systems, en la localidad de Viimsi, en el norte del país, que habría tenido lugar el pasado lunes, cuando una persona fue detenida…",
-"a": [
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Feijóo visitará Ucrania en 2027, invitado por Zelenski",
-"u": "https://www.dw.com/es/feijóo-visitará-ucrania-en-2027-invitado-por-zelenski/a-80114994?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T12:11:00Z",
-"r": "\"He trasmitido al presidente Zelenski que creo en la causa ucraniana\", dijo el ganador de las elecciones en España, el conservador Alberto Núñez Feijóo, al confirmar que atenderá la invitación a visitar Ucrania.",
-"a": [
-"ucrania",
-"espana"
-],
-"l": []
-},
-{
-"t": "\"Vinieron en manada, decididos a cazar\": el persistente miedo de las mujeres trans en Argentina tras un brutal ataque contra ellas en Buenos Aires",
+"t": "\"Vinieron en manada, decididos a cazar\": el persistente miedo de las mujeres trans en Argentina tras un brutal ataque en Buenos Aires",
 "u": "https://www.bbc.com/mundo/articles/c6wy4p8v34ygo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-02T12:01:44Z",
 "r": "El violento ataque contra trabajadoras sexuales en Buenos Aires se da en un momento de creciente agresión a las personas trans en Argentina.",
 "a": [
 "argentina"
-],
-"l": []
-},
-{
-"t": "Pentágono afirma que China probó un arma espacial",
-"u": "https://www.dw.com/es/pentágono-afirma-que-china-probó-un-arma-espacial/a-80115139?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T11:29:00Z",
-"r": "China probó recientemente una nueva arma en el espacio, un avance que podría amenazar la \"seguridad nacional de Estados Unidos\", según un responsable del Pentágono, sin dar más detalles. China no confirma ni desmiente.",
-"a": [
-"eeuu",
-"china"
-],
-"l": []
-},
-{
-"t": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-"u": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-"m": "El País",
-"f": "2026-12-02T11:21:13Z",
-"r": "El secretario de Estado de EE UU se muestra “preocupado” por el impacto de misiles, drones y ataques en países de la OTAN. Rutte afirma durante una reunión de la Alianza Atlántica en Bruselas que Rusia conoce las “líneas rojas”",
-"a": [
-"eeuu",
-"rusia",
-"ue",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Al menos doce muertos y decenas de heridos en ataques de Rusia sobre Kiev y Járkov",
-"u": "https://www.europapress.es/internacional/noticia-menos-seis-muertos-doce-heridos-ataque-rusia-contra-autobus-noreste-ucrania-20261202121454.html",
-"m": "Europa Press",
-"f": "2026-12-02T11:14:54Z",
-"r": "Las autoridades ucranianas han informado este miércoles de la muerte de al menos doce personas, así como de decenas de heridos como consecuencia de nuevos ataques del Ejército ruso sobre la capital, Kiev, y Járkov, además de otra serie de bombardeos en…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Los aliados de la OTAN discrepan sobre la propuesta polaca de derribar misiles rusos en territorio ucraniano",
-"u": "https://www.europapress.es/internacional/noticia-aliados-otan-discrepan-propuesta-polaca-derribar-misiles-rusos-espacio-aereo-ucraniano-20261202120054.html",
-"m": "Europa Press",
-"f": "2026-12-02T11:00:54Z",
-"r": "Los aliados de la OTAN han escenificado este miércoles sus diferencias sobre la propuesta de Polonia para derribar misiles y drones rusos que se dirijan hacia territorio de la Alianza Atlántica cuando todavía sobrevuelan Ucrania, una iniciativa que cuenta con…",
-"a": [
-"eeuu",
-"alemania",
-"polonia",
-"ucrania",
-"italia",
-"suecia"
-],
-"l": []
-},
-{
-"t": "Un despacho oficial sobre raíles y a prueba de balas: así es el tren que usa Kim Jong-un en sus viajes a otros países",
-"u": "https://elpais.com/internacional/2026-12-02/un-despacho-oficial-sobre-railes-y-a-prueba-de-balas-asi-es-el-tren-que-usa-kim-jong-un-en-sus-viajes-a-otros-paises.html",
-"m": "El País",
-"f": "2026-12-02T10:50:37Z",
-"r": "El líder de Corea del Norte ha llegado a China en su famoso ferrocarril verde blindado, que circula a baja velocidad y está equipado para trayectos de varios días",
-"a": [
-"china",
-"corea_n"
 ],
 "l": []
 },
@@ -340,149 +655,6 @@
 "l": []
 },
 {
-"t": "Justicia tailandesa mantiene absolución del exmandatario Thaksin por lesa majestad",
-"u": "https://www.dw.com/es/justicia-tailandesa-mantiene-absolución-del-exmandatario-thaksin-por-lesa-majestad/a-80115080?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T10:30:00Z",
-"r": "Un tribunal de apelaciones de Tailandia mantuvo la absolución dictada por una instancia inferior para el influyente ex primer ministro Thaksin Shinawatra por una acusación de lesa majestad, dijo el acusado a los medios.",
-"a": [
-"tailandia"
-],
-"l": []
-},
-{
-"t": "EEUU asegura que China llevó a cabo recientemente una prueba con armamento en el espacio",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-asegura-china-llevo-cabo-recientemente-prueba-armamento-espacio-20261202105955.html",
-"m": "Europa Press",
-"f": "2026-12-02T09:59:55Z",
-"r": "El Gobierno de Estados Unidos ha asegurado que China realizó recientemente una prueba con armas espaciales, un hecho que no ha sido confirmado por Pekín y que ha llevado al presidente estadounidense, Donald Trump, a afirmar que Washington \"también realiza…",
-"a": [
-"eeuu",
-"china"
-],
-"l": []
-},
-{
-"t": "Kim refuerza su alianza con Xi tras dejar sin respuesta los intentos de Trump de reunirse con él",
-"u": "https://elpais.com/internacional/2026-12-02/kim-refuerza-su-alianza-con-xi-tras-dejar-sin-respuesta-los-intentos-de-trump-de-reunirse-con-el.html",
-"m": "El País",
-"f": "2026-12-02T09:32:45Z",
-"r": "El líder norcoreano concluye su visita a Pekín con un té y un almuerzo junto a su homólogo chino",
-"a": [
-"eeuu",
-"china",
-"corea_n"
-],
-"l": []
-},
-{
-"t": "La Justicia francesa condena a un año de inhabilitación a un alcalde por negarse a casar a un argelino en situación irregular",
-"u": "https://elpais.com/internacional/2026-12-02/la-justicia-francesa-condena-a-un-ano-de-inhabilitacion-a-un-alcalde-por-negarse-a-casar-a-un-argelino-en-situacion-irregular.html",
-"m": "El País",
-"f": "2026-12-02T09:28:53Z",
-"r": "Robert Ménard, cofundador de Reporteros sin Fronteras y hoy una de las figuras más mediáticas de la ultraderecha, vetó la unión al considerar que la boda estaba amañada. Ha recibido el apoyo de los candidatos a la presidencia Bruno Retailleau y David Lisnard",
-"a": [
-"francia",
-"argelia"
-],
-"l": []
-},
-{
-"t": "EEUU advierte de la \"metástasis\" de la guerra en Ucrania y del riesgo de que se extienda a otros países",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-advierte-metastasis-guerra-ucrania-riesgo-extienda-otros-paises-20261202101320.html",
-"m": "Europa Press",
-"f": "2026-12-02T09:13:20Z",
-"r": "El secretario de Estado de Estados Unidos, Marco Rubio, ha advertido del \"preocupante\" riesgo de \"metástasis\" en la guerra de Ucrania y del peligro de que se extienda \"a otros países\", incluidos los miembros de la OTAN, ante el aumento \"alarmante\" de las…",
-"a": [
-"eeuu",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Rutte asegura que Rusia conoce las \"líneas rojas\" de la OTAN pese a la \"ambigüedad\" sobre el artículo 5",
-"u": "https://www.europapress.es/internacional/noticia-rutte-asegura-rusia-conoce-lineas-rojas-otan-pese-ambiguedad-articulo-20261202092449.html",
-"m": "Europa Press",
-"f": "2026-12-02T08:24:49Z",
-"r": "El secretario general de la OTAN, Mark Rutte, ha asegurado que Rusia conoce las \"líneas rojas\" de la Alianza Atlántica pese a la deliberada \"ambigüedad\" que mantienen los aliados sobre la aplicación del artículo 5 del Tratado de Washington, relativo a la…",
-"a": [
-"eeuu",
-"rusia",
-"otan"
-],
-"l": []
-},
-{
-"t": "Europa aumenta las compras de gas licuado ruso al filo de la prohibición total",
-"u": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
-"m": "El País",
-"f": "2026-12-02T05:00:00Z",
-"r": "Los Veintisiete transfieren más de 10.000 millones al consorcio gasista siberiano Yamal LNG en lo que va de año, un récord desde los días más crudos de la crisis energética",
-"a": [
-"rusia"
-],
-"l": []
-},
-{
-"t": "Una flota de drones ‘invisibles’ kamikaze intimida a Rusia en su ruta para transportar armas",
-"u": "https://elpais.com/internacional/2026-12-02/una-flota-de-drones-invisibles-kamikaze-intimida-a-rusia-en-su-ruta-para-transportar-armas.html",
-"m": "El País",
-"f": "2026-12-02T04:30:01Z",
-"r": "El hundimiento de una corbeta rusa en Libia obliga a otro convoy vinculado a la industria de defensa a dar media vuelta en el Mediterráneo. Los materiales y geometría de estas lanchas de ataque permite sortear los radares de los barcos",
-"a": [
-"rusia",
-"libia"
-],
-"l": []
-},
-{
-"t": "Gadi Eisenkot promete que pronto será el primer ministro de Israel tras llamada de Trump",
-"u": "https://www.dw.com/es/gadi-eisenkot-promete-que-pronto-será-el-primer-ministro-de-israel-tras-llamada-de-trump/a-80112950?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T04:03:00Z",
-"r": "El aspirante a primer ministro Gadi Eisenkot anunció que alcanzó acuerdos de coalición con los líderes de todos los partidos de su amplio bloque.",
-"a": [
-"eeuu",
-"israel"
-],
-"l": []
-},
-{
-"t": "20 años de France 24: nuestros periodistas relatan la guerra en Ucrania",
-"u": "https://www.france24.com/es/video/20261202-20-a%C3%B1os-de-france-24-nuestros-periodistas-relatan-la-guerra-en-ucrania",
-"m": "France 24",
-"f": "2026-12-02T03:47:24Z",
-"r": "\"Cuando Vladímir Putin pronunció ese discurso, comprendí que iba a atacar\". El 24 de febrero de 2022, Rusia lanzó una invasión a gran escala de Ucrania. Desde entonces, los equipos de France 24 han cubierto la guerra, desde las grandes ciudades blanco de los…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Informe desde Washington: Muere el magnate Warren Buffett a los 96 años",
-"u": "https://www.france24.com/es/video/20261202-informe-desde-washington-muere-el-magnate-warren-buffett-a-los-96-a%C3%B1os",
-"m": "France 24",
-"f": "2026-12-02T03:25:55Z",
-"r": "La muerte de Warren Buffett a los 96 años marca el final de una era en el mundo de las finanzas. Conocido como el \"Oráculo de Omaha\", el inversor transformó a Berkshire Hathaway en uno de los mayores conglomerados empresariales del mundo y dejó una huella…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Guatemala registra un aumento de los diagnósticos de VIH: la población joven, la más afectada",
-"u": "https://www.france24.com/es/video/20261202-guatemala-registra-un-aumento-de-los-diagn%C3%B3sticos-de-vih-la-poblaci%C3%B3n-joven-la-m%C3%A1s-afectada",
-"m": "France 24",
-"f": "2026-12-02T03:23:38Z",
-"r": "En el marco del Día Mundial del Sida, autoridades sanitarias y organizaciones sociales en Guatemala impulsan campañas de prevención, pruebas gratuitas de VIH y actividades de concienciación ante el aumento de nuevos diagnósticos en el país. Los datos muestran…",
-"a": [
-"guatemala"
-],
-"l": []
-},
-{
 "t": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-guatemala-vuelven-las-%C3%A9pocas-oscuras-de-la-violencia-pol%C3%ADtica-y-la-penetraci%C3%B3n-del-narco",
 "m": "France 24",
@@ -490,64 +662,6 @@
 "r": "Guatemala atraviesa una profunda crisis de seguridad a contadas semanas de que se inaugure el proceso electoral para elegir presidente, diputados y alcaldes en junio de 2027. Dos asesinatos de personas de la vida pública, intimidaciones a iniciativas…",
 "a": [
 "guatemala"
-],
-"l": []
-},
-{
-"t": "Informe desde San Salvador: juicio masivo contra más de 500 presuntos pandilleros",
-"u": "https://www.france24.com/es/video/20261202-informe-desde-san-salvador-juicio-masivo-contra-m%C3%A1s-de-500-presuntos-pandilleros",
-"m": "France 24",
-"f": "2026-12-02T02:24:29Z",
-"r": "El Salvador inició uno de los mayores procesos judiciales de su historia contra 563 presuntos líderes y miembros de la pandilla Barrio 18, acusados de cerca de 15.000 delitos, entre ellos homicidios, extorsiones, tráfico de armas, trata de personas y actos de…",
-"a": [
-"el_salvador"
-],
-"l": []
-},
-{
-"t": "Netanyahu organiza una protesta en Jerusalén contra un gobierno de Eisenkot con apoyo palestino",
-"u": "https://www.france24.com/es/video/20261202-netanyahu-organiza-una-protesta-en-jerusal%C3%A9n-contra-un-gobierno-de-eisenkot-con-apoyo-palestino",
-"m": "France 24",
-"f": "2026-12-02T02:22:55Z",
-"r": "La política israelí atraviesa horas decisivas. Mientras Benjamín Netanyahu intenta mantener el poder y moviliza a sus seguidores contra una posible coalición alternativa, su rival Gadi Eisenkot avanza en las negociaciones para formar gobierno con el respaldo…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "¿Qué mensaje político envían Xi Jinping y Kim Jong-un con su reciente encuentro?",
-"u": "https://www.france24.com/es/video/20261202-qu%C3%A9-mensaje-pol%C3%ADtico-env%C3%ADan-xi-jinping-y-kim-jong-un-con-su-reciente-encuentro",
-"m": "France 24",
-"f": "2026-12-02T02:21:22Z",
-"r": "La reunión entre Xi Jinping y Kim Jong Un ha despertado interés internacional por el contexto geopolítico en el que se produce. La visita de Estado del líder norcoreano a China, la primera de este nivel en más de cuatro décadas, refuerza los lazos entre ambos…",
-"a": [
-"eeuu",
-"china",
-"corea_n"
-],
-"l": []
-},
-{
-"t": "La ONU acusa a Israel de cometer presuntos crímenes de guerra en Líbano",
-"u": "https://www.france24.com/es/video/20261202-la-onu-acusa-a-israel-de-cometer-presuntos-cr%C3%ADmenes-de-guerra-en-l%C3%ADbano",
-"m": "France 24",
-"f": "2026-12-02T01:39:32Z",
-"r": "Naciones Unidas concluyó en un reciente informe que tanto Israel como Hezbolá habrían cometido graves violaciones del derecho internacional durante el conflicto en Líbano. El documento señala posibles crímenes de guerra y crímenes de lesa humanidad,…",
-"a": [
-"israel",
-"onu"
-],
-"l": []
-},
-{
-"t": "Muere a los 96 años el histórico inversor estadounidense Warren Buffett",
-"u": "https://www.europapress.es/internacional/noticia-muere-96-anos-historico-inversor-estadounidense-warren-buffett-20261202003510.html",
-"m": "Europa Press",
-"f": "2026-12-01T23:35:10Z",
-"r": "El histórico inversor estadounidense Warren Buffett, presidente emérito y histórico líder del conglomerado empresarial Berkshire Hathaway, ha fallecido a los 96 años, según ha anunciado la propia compañía a través de un comunicado.",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -564,59 +678,12 @@
 "l": []
 },
 {
-"t": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
-"u": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
-"m": "El País",
-"f": "2026-12-01T19:38:38Z",
-"r": "El pacto, con el partido de Bennett, permitirá conformar un Ejecutivo en minoría, con el apoyo de una formación ultraortodoxa y al menos una árabe. El previsible próximo primer ministro habla por vez primera con Trump",
-"a": [
-"eeuu",
-"israel"
-],
-"l": []
-},
-{
-"t": "Ana Peyró Llopis, primera jueza española del Tribunal Penal Internacional: “El TPI es la única oportunidad para las víctimas de que haya rendición de cuentas”",
-"u": "https://elpais.com/internacional/2026-12-01/ana-peyro-llopis-primera-jueza-espanola-del-tribunal-penal-internacional-el-tpi-es-la-unica-oportunidad-para-las-victimas-de-que-haya-rendicion-de-cuentas.html",
-"m": "El País",
-"f": "2026-12-01T19:17:32Z",
-"r": "La jurista quiere contribuir a que el organismo tenga una sola voz para fortalecerse en medio de las sanciones que le han sido impuestas por EE UU, junto a sus jueces y fiscales",
-"a": [
-"eeuu",
-"espana"
-],
-"l": []
-},
-{
 "t": "Fuera de nuestra tierra",
 "u": "https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html",
 "m": "El País",
 "f": "2026-12-01T18:39:20Z",
 "r": "Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total",
 "a": [],
-"l": []
-},
-{
-"t": "Muere una turista rusa en Sudáfrica tras ser atacada por un hipopótamo",
-"u": "https://elpais.com/internacional/2026-12-01/muere-una-turista-rusa-en-sudafrica-tras-ser-atacada-por-un-hipopotamo.html",
-"m": "El País",
-"f": "2026-12-01T17:48:29Z",
-"r": "La mujer regresaba junto a su marido por la noche al establecimiento en el que se hospedaban",
-"a": [
-"rusia",
-"sudafrica"
-],
-"l": []
-},
-{
-"t": "El nuevo telón de acero en Europa: concertinas, dientes de dragón y bloques de hormigón blindan la frontera de Estonia con Rusia",
-"u": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
-"m": "El País",
-"f": "2026-12-01T17:37:49Z",
-"r": "El país báltico cierra por primera vez en 35 años los cinco cruces fronterizos para el paso de peatones y vehículos con la Federación Rusa",
-"a": [
-"rusia"
-],
 "l": []
 },
 {
@@ -652,28 +719,6 @@
 "onu"
 ],
 "l": []
-},
-{
-"t": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
-"u": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-01T12:52:35Z",
-"r": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "Un grupo de colonos israelíes incendia una iglesia en un pueblo palestino cristiano de Cisjordania",
-"u": "https://elpais.com/internacional/2026-12-01/un-grupo-de-colonos-israelies-incendia-una-iglesia-en-un-pueblo-palestino-cristiano-de-cisjordania.html",
-"m": "El País",
-"f": "2026-12-01T10:33:12Z",
-"r": "Los radicales intentan quemar otro templo en una localidad distinta y dejan pintadas en hebreo con frases como “Guerra religiosa” y “Cristianos, fuera de nuestro país”",
-"a": [],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
@@ -721,39 +766,6 @@
 "l": []
 },
 {
-"t": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-"u": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-11-30T13:23:41Z",
-"r": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
-"u": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-11-30T10:39:12Z",
-"r": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
-"u": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-11-30T01:22:40Z",
-"r": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
 "t": "El antiguo carcelero de Lula publica sus confidencias en prisión y desata una polémica",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261129-el-antiguo-carcelero-de-lula-publica-sus-confidencias-en-prisi%C3%B3n-y-desata-una-pol%C3%A9mica",
 "m": "France 24",
@@ -761,17 +773,6 @@
 "r": "Un agente de la Policía Federal que estuvo a cargo de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones privadas, críticas a jueces y episodios de la vida íntima de Lula. La publicación…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
-"u": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-11-29T11:03:53Z",
-"r": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y…",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -798,29 +799,6 @@
 "l": [
 "malvinas"
 ]
-},
-{
-"t": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
-"m": "France 24",
-"f": "2026-11-28T12:54:36Z",
-"r": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\".…",
-"a": [
-"costa_rica",
-"onu"
-],
-"l": []
-},
-{
-"t": "La escritora Ximena Santaolalla acusa a su padrastro de abusar de ella durante nueve años",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-la-escritora-ximena-santaolalla-acusa-a-su-padrastro-de-abusar-de-ella-durante-nueve-a%C3%B1os",
-"m": "France 24",
-"f": "2026-11-28T01:52:42Z",
-"r": "La autora mexicana Ximena Santaolalla afirma que su padrastro, Francisco Aguirre Gómez, la agredió sexualmente a diario entre los 5 y los 14 años. El empresario, que dejó la presidencia del conglomerado mediático Grupo Radio Centro la semana pasada, no se ha…",
-"a": [
-"mexico"
-],
-"l": []
 }
 ]
 }
