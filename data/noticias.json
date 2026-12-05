@@ -1,5 +1,5 @@
 {
-"act": "2026-12-05T13:30:31Z",
+"act": "2026-12-05T21:56:57Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,11 +9,322 @@
 ],
 "n": [
 {
-"t": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+"t": "Ejecutado por fusilamiento el autor de tiroteo en base militar de EEUU",
+"u": "https://www.dw.com/es/ejecutado-por-fusilamiento-el-autor-de-tiroteo-en-base-militar-de-eeuu/a-80151327?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T21:09:00Z",
+"r": "\"Nuestros soldados llevaron a cabo esta misión con profesionalismo y disciplina\", afirmó el secretario interino del Ejército.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+"u": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+"m": "El País",
+"f": "2026-12-05T21:08:55Z",
+"r": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+"u": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-05T20:44:07Z",
+"r": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Irán informa de explosiones en cinco petroleros en Ormuz",
+"u": "https://www.europapress.es/internacional/noticia-iran-informa-explosiones-cinco-petroleros-ormuz-20261205213642.html",
+"m": "Europa Press",
+"f": "2026-12-05T20:36:42Z",
+"r": "La Guardia Revolucionaria iraní ha informado este domingo de hasta cinco explosiones en otros tantos petroleros que se han incendiado tras intentar cruzar la estratégica ruta marítima del estrecho de Ormuz sin la autorización iraní.",
+"a": [
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Nidal Hasan es ejecutado en el primer fusilamiento militar en EEUU desde hace 65 años",
+"u": "https://www.europapress.es/internacional/noticia-nidal-hasan-ejecutado-primer-fusilamiento-militar-eeuu-hace-65-anos-20261205204800.html",
+"m": "Europa Press",
+"f": "2026-12-05T19:48:00Z",
+"r": "El psiquiatra militar Nidal Hasan, condenado a la pena capital por la muerte de trece militares en un ataque perpetrado en 2009 en la base militar de Fort Hood, en Texas, ha sido ejecutado este sábado en esas mismas instalaciones militares en el que supone el…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "¿\"Fuego amigo\" o ataque? Las dudas tras el accidente de un F-16 en Ormuz",
+"u": "https://www.france24.com/es/video/20261205-fuego-amigo-o-ataque-las-dudas-tras-el-accidente-de-un-f-16-en-ormuz",
+"m": "France 24",
+"f": "2026-12-05T19:18:28Z",
+"r": "El accidente de un caza F-16 estadounidense cerca del estrecho de Ormuz ha generado interrogantes en medio de las tensiones entre Washington y Teherán. Aunque el piloto logró eyectarse y fue rescatado con vida, las causas del incidente siguen bajo…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Al menos ocho muertos en un asalto a un complejo minero en Pakistán reivindicado por separatistas",
+"u": "https://www.france24.com/es/asia-pac%C3%ADfico/20261205-al-menos-ocho-muertos-en-un-asalto-a-un-complejo-minero-en-pakist%C3%A1n-reivindicado-por-separatistas",
+"m": "France 24",
+"f": "2026-12-05T19:08:24Z",
+"r": "Hombres armados atacaron el campamento en un proyecto minero de cobre y oro operado por una empresa canadiense en la provincia suroccidental de Baluchistán, en Pakistán, donde perdieron la vida tres empleados extranjeros y cinco civiles paquistaníes. Los…",
+"a": [
+"pakistan",
+"canada"
+],
+"l": []
+},
+{
+"t": "Las dudas persisten sobre la misión de El Salvador en Haití: ¿golpe de imagen de Bukele o progreso real?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-las-dudas-persisten-sobre-la-misi%C3%B3n-de-el-salvador-en-hait%C3%AD-golpe-de-imagen-de-bukele-o-progreso-real",
+"m": "France 24",
+"f": "2026-12-05T18:57:20Z",
+"r": "Las tropas salvadoreñas desplegadas en Haití a finales de octubre han ayudado a las fuerzas haitianas a recuperar terreno en Puerto Príncipe, que durante años habían cedido a manos de las pandillas. Si bien los residentes locales han acogido la operación…",
+"a": [
+"el_salvador",
+"haiti"
+],
+"l": []
+},
+{
+"t": "Araqchi subraya que EEUU \"no ha conseguido ninguno de sus objetivos\" con la guerra contra Irán",
+"u": "https://www.europapress.es/internacional/noticia-araqchi-subraya-eeuu-no-conseguido-ninguno-objetivos-guerra-contra-iran-20261205195352.html",
+"m": "Europa Press",
+"f": "2026-12-05T18:53:52Z",
+"r": "El ministro de Asuntos Exteriores iraní, Abbas Araqchi, ha resaltado este sábado desde Doha que Estados Unidos \"no ha conseguido ninguno de sus objetivos\" declarados antes de la guerra lanzada contra Irán y ha reivindicado una solución diplomática a largo…",
+"a": [
+"eeuu",
+"iran",
+"catar"
+],
+"l": []
+},
+{
+"t": "Un grupo insurgente baluchí mata a ocho personas y toma decenas de rehenes en una mina en Pakistán",
+"u": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
+"m": "El País",
+"f": "2026-12-05T18:46:42Z",
+"r": "Las fuerzas de seguridad han rescatado a más de 950 personas en un operativo en el que los siete atacantes han sido abatidos y un soldado ha perdido la vida",
+"a": [
+"pakistan"
+],
+"l": []
+},
+{
+"t": "¿Por qué falló el \"Acuerdo de Bonn\" en Afganistán?",
+"u": "https://www.dw.com/es/¿por-qué-falló-el-acuerdo-de-bonn-en-afganistán/a-80150162?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T18:33:00Z",
+"r": "En 2001, un acuerdo que preveía un orden político pos-talibán en Afganistán generó optimismo de cara al futuro. DW analiza qué fue lo que falló.",
+"a": [
+"afganistan"
+],
+"l": []
+},
+{
+"t": "Más de 600.000 militares rusos han muerto en Ucrania",
+"u": "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T17:59:00Z",
+"r": "La jefa del MI6 afirmó que Rusia ha sufrido más de 1,6 millones de bajas en Ucrania desde que comenzó la guerra y que 50.000 de sus efectivos mueren o resultan heridos cada mes.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El avance de Vox en España apuntala la normalización de Le Pen y la ultraderecha europea",
+"u": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
+"m": "El País",
+"f": "2026-12-05T17:48:27Z",
+"r": "El Reagrupamiento Nacional, animado por el crecimiento de sus socios europeos, prepara ya su asalto a la normativa de la UE",
+"a": [
+"ue",
+"espana"
+],
+"l": []
+},
+{
+"t": "TikTok retira contenidos sobre migración irregular por \"incumplir las normas\" tras una petición de Senegal",
+"u": "https://www.europapress.es/internacional/noticia-tiktok-retira-contenidos-migracion-irregular-incumplir-normas-peticion-senegal-20261205184245.html",
+"m": "Europa Press",
+"f": "2026-12-05T17:42:45Z",
+"r": "La plataforma TikTok ha empezado a retirar contenidos relacionados con la migración irregular por \"incumplimientos\" de sus normas, después de una solicitud de la Policía de Senegal alegando que la misma estaba siendo usada para incitar a los migrantes a…",
+"a": [],
+"l": []
+},
+{
+"t": "El Ejército de EE. UU. ejecuta a Nidal Hasan, primer fusilamiento en 65 años",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-el-ej%C3%A9rcito-de-ee-uu-se-prepara-para-fusilar-a-nidal-hasan-un-hecho-in%C3%A9dito-en-m%C3%A1s-de-60-a%C3%B1os",
+"m": "France 24",
+"f": "2026-12-05T17:33:07Z",
+"r": "Un pelotón de fusilamiento del Ejército estadounidense ejecutó este sábado a Nidal Hasan, un expsiquiatra de las Fuerzas Armadas que mató a 13 personas en un tiroteo en 2009 en la base militar de Fort Hood. La ejecución tuvo lugar a las 13:15 hora local en…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Líder de Hezbolá promete mantener protestas contra el gobierno",
+"u": "https://www.dw.com/es/líder-de-hezbolá-promete-mantener-protestas-contra-el-gobierno/a-80150966?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T17:11:00Z",
+"r": "Naim Qasem afirmó que el grupo respaldado por Irán estaba lanzando una campaña política contra lo que describió como esfuerzos del gobierno libanés por socavar al movimiento.",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "Mangione pide limitar a 25 años de cárcel su condena por el asesinato del consejero delegado de UnitedHealtcare",
+"u": "https://www.europapress.es/internacional/noticia-mangione-pide-limitar-25-anos-carcel-condena-asesinato-consejero-delegado-unitedhealtcare-20261205181049.html",
+"m": "Europa Press",
+"f": "2026-12-05T17:10:49Z",
+"r": "Luigi Mangione --el joven acusado por la muerte a tiros en diciembre de 2024 de Brian Thompson, consejero delegado de UnitedHealthcare-- ha solicitado a un juez federal limitar a 25 los años de prisión a los que puede ser condenado.",
+"a": [],
+"l": []
+},
+{
+"t": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos",
+"u": "https://www.france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos",
+"m": "France 24",
+"f": "2026-12-05T16:51:49Z",
+"r": "Una docena de civiles ucranianos murieron entre la noche del viernes y la madrugada del sábado en una serie de ataques aéreos rusos contra múltiples regiones del país. Los aliados occidentales de Kiev presionan al Kremlin para establecer \"sin más demora\" una…",
+"a": [
+"rusia",
+"reino_unido",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "¿Quiénes son los baluchis y por qué piden independencia de Pakistán?",
+"u": "https://www.france24.com/es/video/20261205-qui%C3%A9nes-son-los-baluchis-y-por-qu%C3%A9-piden-independencia-de-pakist%C3%A1n",
+"m": "France 24",
+"f": "2026-12-05T16:50:06Z",
+"r": "La provincia de Baluchistán, en el suroeste de Pakistán, vuelve a estar en el centro de la atención tras un secuestro reivindicado por el Frente de Liberación Baluchi (BLA). El grupo insurgente exige la liberación de militantes encarcelados a cambio de los…",
+"a": [
+"pakistan",
+"peru"
+],
+"l": []
+},
+{
+"t": "Mercosur: la disputa entre Milei y Lula que sacude al bloque",
+"u": "https://www.france24.com/es/video/20261205-mercosur-la-disputa-entre-milei-y-lula-que-sacude-al-bloque",
+"m": "France 24",
+"f": "2026-12-05T16:24:23Z",
+"r": "La presidencia pro tempore del Mercosur pasó de Uruguay a Argentina en medio de crecientes diferencias sobre el futuro del bloque. Durante la cumbre, Javier Milei cuestionó el funcionamiento del mercado común y defendió que los países miembros puedan negociar…",
+"a": [
+"brasil",
+"argentina",
+"uruguay"
+],
+"l": []
+},
+{
+"t": "Gaza: crisis humanitaria se agrava mientras avanza plan de despliegue de fuerza internacional",
+"u": "https://www.france24.com/es/video/20261205-gaza-crisis-humanitaria-se-agrava-mientras-avanza-plan-de-despliegue-de-fuerza-internacional",
+"m": "France 24",
+"f": "2026-12-05T16:22:39Z",
+"r": "La situación en Gaza sigue marcada por la crisis humanitaria mientras avanzan los planes para el período posterior al conflicto. La organización respaldada por Estados Unidos encargada de la reconstrucción anunció que una fuerza internacional de…",
+"a": [
+"eeuu"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+"u": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-05T16:18:06Z",
+"r": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Tres petroleros son atacados en el estrecho de Ormuz",
+"u": "https://www.dw.com/es/tres-petroleros-son-atacados-en-el-estrecho-de-ormuz/a-80150199?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T14:47:00Z",
+"r": "Hasta ahora no se ha determinado el origen de los ataques que se suceden con cierta frecuencia mientras sigue el bloqueo en el estrecho de Ormuz.",
+"a": [],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Pete Hegseth, el gran entusiasta de la ejecución de Nidal Hasan, el autor de la matanza de Fort Hood",
+"u": "https://elpais.com/us/2026-12-05/pete-hegseth-el-gran-entusiasta-de-la-ejecucion-de-nidal-hasan-el-autor-de-la-matanza-de-fort-hood.html",
+"m": "El País",
+"f": "2026-12-05T14:28:14Z",
+"r": "El secretario de Defensa llegó a abogar por la retransmisión del fusilamiento en directo por internet",
+"a": [],
+"l": []
+},
+{
+"t": "Trump nombra al embajador ante la ONU Mike Waltz como secretario de prensa de la Casa Blanca",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-trump-nombra-al-embajador-ante-la-onu-mike-waltz-como-secretario-de-prensa-de-la-casa-blanca",
+"m": "France 24",
+"f": "2026-12-05T14:02:07Z",
+"r": "El presidente de EE. UU., Donald Trump, designó al embajador ante la ONU Mike Waltz como su próximo secretario de prensa, lo que supone el regreso del exasesor de seguridad nacional al círculo íntimo de la Administración, a pesar del escándalo de seguridad…",
+"a": [
+"eeuu",
+"onu"
+],
+"l": []
+},
+{
+"t": "Un herido crítico por disparos de un agente del ICE en San Antonio, Texas",
+"u": "https://www.europapress.es/internacional/noticia-herido-critico-disparos-agente-ice-san-antonio-texas-20261205144030.html",
+"m": "Europa Press",
+"f": "2026-12-05T13:40:30Z",
+"r": "Un hombre identificado como José Marcos Izaguirre está herido de carácter crítico tras ser tiroteado por un agente del Servicio de Inmigración y Control de Aduanas (ICE, por sus siglas en inglés) durante una persecución a pie en San Antonio, Texas.",
+"a": [
+"filipinas"
+],
+"l": []
+},
+{
+"t": "El joven catalán detenido por el ICE en Estados Unidos regresa a Catalunya",
+"u": "https://www.europapress.es/catalunya/noticia-joven-catalan-detenido-ice-estados-unidos-regresa-catalunya-20261205143922.html",
+"m": "Europa Press",
+"f": "2026-12-05T13:39:22Z",
+"r": "El conseller de Unión Europea y Acción Exterior de la Generalitat, Jaume Duch, ha anunciado que el joven catalán de 22 años detenido por el Servicio de Inmigración y Control de Aduanas (ICE) en Estados Unidos el pasado noviembre ha podido regresar a casa y se…",
+"a": [
+"eeuu",
+"ue"
+],
+"l": []
+},
+{
+"t": "En directo: Irán asegura que explotó e incendió cinco buques en el estrecho de Ormuz",
 "u": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz",
 "m": "France 24",
 "f": "2026-12-05T13:20:04Z",
-"r": "La agencia de noticias iraní Mehr se retractó el sábado de su afirmación inicial de que Irán había derribado un jet F-16 estadounidense sobre el estrecho de Ormuz. Un funcionario militar iraní aseguró que la aeronave fue víctima de 'fuego amigo' de otro avión…",
+"r": "La Guardia Revolucionaria informó en un comunicado que los petroleros atacados transferían cargas en \"rutas no autorizadas\". La agencia de noticias iraní Mehr se retractó más temprano de su afirmación inicial de que Irán había derribado un jet F-16…",
 "a": [
 "eeuu",
 "iran"
@@ -33,22 +344,6 @@
 ],
 "l": [
 "mar_rojo"
-]
-},
-{
-"t": "Un proyectil causa un incendio en un petrolero al este de Emiratos",
-"u": "https://www.europapress.es/internacional/noticia-proyectil-causa-incendio-petrolero-emiratos-20261205133357.html",
-"m": "Europa Press",
-"f": "2026-12-05T12:33:57Z",
-"r": "Un proyectil no identificado ha causado un incendio que ya ha sido sofocado tras impactar en un petrolero que estaba al este de Emiratos Árabes Unidos, al sur del estrecho de Ormuz, ruta mercantil estratégica afectada por el cierre impuesto por Irán en…",
-"a": [
-"eeuu",
-"iran",
-"israel",
-"emiratos"
-],
-"l": [
-"ormuz"
 ]
 },
 {
@@ -91,17 +386,6 @@
 "l": []
 },
 {
-"t": "Guterres cuestiona la sobrerrepresentación europea en el Consejo de Seguridad de la ONU",
-"u": "https://www.europapress.es/internacional/noticia-guterres-cuestiona-sobrerrepresentacion-europea-consejo-seguridad-onu-20261205130112.html",
-"m": "Europa Press",
-"f": "2026-12-05T12:01:12Z",
-"r": "El secretario general de Naciones Unidas, António Guterres, ha advertido este sábado de que las divisiones geopolíticas y la falta de representatividad del Consejo de Seguridad, donde considera que existe una representación europea desproporcionada, están…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "Ucrania sufre nuevo ataque nocturno sobre Kiev y otras regiones",
 "u": "https://www.dw.com/es/ucrania-sufre-nuevo-ataque-nocturno-sobre-kiev-y-otras-regiones/a-80148945?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -109,17 +393,6 @@
 "r": "Drones, misiles balísticos y misiles de crucero cayeron sobre territorio ucraniano en una nueva noche de ataques mutuos.",
 "a": [
 "ucrania"
-],
-"l": []
-},
-{
-"t": "Aumentan a 51 los muertos desde finales de octubre por consumir alcohol adulterado en Irán",
-"u": "https://www.europapress.es/internacional/noticia-aumentan-51-muertos-finales-octubre-consumir-alcohol-adulterado-iran-20261205122854.html",
-"m": "Europa Press",
-"f": "2026-12-05T11:28:54Z",
-"r": "Al menos 51 personas han muerto y otras 1.045 han sufrido intoxicaciones tras consumir bebidas alcohólicas adulteradas en varias provincias de Irán desde el pasado 31 de octubre, según ha informado este sábado el Ministerio de Sanidad iraní.",
-"a": [
-"iran"
 ],
 "l": []
 },
@@ -164,17 +437,6 @@
 ]
 },
 {
-"t": "Al menos cinco muertos, 14 heridos y casi 1.000 rescatados tras un ataque a una mina de oro en Pakistán",
-"u": "https://www.europapress.es/internacional/noticia-menos-cinco-muertos-14-heridos-cerca-1000-rescatados-ataque-mina-oro-pakistan-20261205102445.html",
-"m": "Europa Press",
-"f": "2026-12-05T09:24:45Z",
-"r": "Al menos cinco personas han muerto y otras 14 han resultado heridas tras el ataque perpetrado por un grupo de hombres armados contra el campamento minero de Reko Diq, en la provincia paquistaní de Baluchistán, en el oeste del país. Las fuerzas de seguridad…",
-"a": [
-"pakistan"
-],
-"l": []
-},
-{
 "t": "Al menos 5 muertos y 14 heridos en ataque a mina en Pakistán",
 "u": "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -183,15 +445,6 @@
 "a": [
 "pakistan"
 ],
-"l": []
-},
-{
-"t": "Mueren más de 20 migrantes, incluidos cuatro menores, en un naufragio frente a la costa de Túnez",
-"u": "https://www.europapress.es/internacional/noticia-mueren-mas-20-migrantes-incluidos-cuatro-menores-naufragio-frente-costa-tunez-20261205094309.html",
-"m": "Europa Press",
-"f": "2026-12-05T08:43:09Z",
-"r": "Al menos 23 migrantes, entre ellos cuatro menores de edad, han fallecido este viernes tras hundirse la embarcación en la que viajaban frente a la costa de Túnez, según ha informado la emisora tunecina Mosaique FM.",
-"a": [],
 "l": []
 },
 {
@@ -231,17 +484,15 @@
 "l": []
 },
 {
-"t": "EEUU rescata a piloto de avión estrellado cerca del estrecho de Ormuz",
-"u": "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avión-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T04:30:00Z",
-"r": "El militar, cuya identidad no fue revelada, fue localizado y rescatado por una embarcación no tripulada tras el presunto derribo de la aeronave.",
+"t": "La destitución del presidente del Comité del Nobel de la Paz desata un escándalo político en Noruega",
+"u": "https://elpais.com/internacional/2026-12-05/la-destitucion-del-presidente-del-comite-del-nobel-de-la-paz-desata-un-escandalo-politico-en-noruega.html",
+"m": "El País",
+"f": "2026-12-05T04:30:01Z",
+"r": "La decisión de no renovar a Jorgen Watne Frydnes se produce una semana antes de la ceremonia de entrega y no tiene precedentes en la historia del premio",
 "a": [
-"eeuu"
+"noruega"
 ],
-"l": [
-"ormuz"
-]
+"l": []
 },
 {
 "t": "\"Derroté a la extrema derecha\": Lula encara a Milei y advierte de la \"línea roja” que amenaza el Mercosur",
@@ -306,21 +557,6 @@
 "l": []
 },
 {
-"t": "Reino Unido, OTAN y UE urgen a Rusia negociaciones de paz con Ucrania",
-"u": "https://www.dw.com/es/reino-unido-otan-y-ue-urgen-a-rusia-negociaciones-de-paz-con-ucrania/a-80147257?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T02:39:00Z",
-"r": "\"Instamos a Rusia a acordar una fecha y a participar de forma constructiva en negociaciones sin más demora\", señalaron en un comunicado conjunto.",
-"a": [
-"rusia",
-"ue",
-"reino_unido",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
 "t": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
 "u": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo",
 "m": "France 24",
@@ -328,39 +564,6 @@
 "r": "La derecha conservadora venció en las elecciones legislativas del 29 de noviembre a los socialistas de Pedro Sánchez y se prepara para gobernar con el apoyo de la extrema derecha, algo inédito desde el fin del franquismo hace medio siglo. El partido Vox atrae…",
 "a": [
 "espana"
-],
-"l": []
-},
-{
-"t": "Bolton, exasesor de Trump, sentenciado a seis meses de prisión por retener información clasificada",
-"u": "https://www.france24.com/es/video/20261205-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prisi%C3%B3n-por-retener-informaci%C3%B3n-clasificada",
-"m": "France 24",
-"f": "2026-12-05T01:53:05Z",
-"r": "John Bolton, exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE. UU., fue sentenciado este viernes 4 de diciembre por un tribunal federal a seis meses de prisión tras llegar a un acuerdo con la Fiscalía y…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Cuba denuncia violación al espacio aéreo tras sobrevuelo de avión pequeño sobre La Habana",
-"u": "https://www.france24.com/es/video/20261205-cuba-denuncia-violaci%C3%B3n-al-espacio-a%C3%A9reo-tras-sobrevuelo-de-avi%C3%B3n-peque%C3%B1o-sobre-la-habana",
-"m": "France 24",
-"f": "2026-12-05T01:52:10Z",
-"r": "El Gobierno cubano de Miguel Díaz-Canel denunció este 4 de diciembre una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavilla con mensajes a favor de las \"libertades…",
-"a": [
-"cuba"
-],
-"l": []
-},
-{
-"t": "¿Qué acciones han permitido verificar las denuncias de acoso del Gobierno de Colombia a la prensa?",
-"u": "https://www.france24.com/es/video/20261205-qu%C3%A9-acciones-han-permitido-verificar-las-denuncias-de-acoso-del-gobierno-de-colombia-a-la-prensa",
-"m": "France 24",
-"f": "2026-12-05T01:52:05Z",
-"r": "Un grupo de periodistas en Colombia, directores de medios de comunicación, profesores universitarios, líderes de opinión, escritores y políticos firmaron una carta denunciando una serie de medidas que atentan contra la libertad de prensa. Son en total 482…",
-"a": [
-"colombia"
 ],
 "l": []
 },
@@ -402,17 +605,6 @@
 "l": []
 },
 {
-"t": "Claves del caso de Nidal Hasan, el exmilitar de EE. UU. que será fusilado este 5 de diciembre",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-claves-del-caso-de-nidal-hasan-el-exmilitar-de-ee-uu-que-ser%C3%A1-fusilado-este-5-de-diciembre",
-"m": "France 24",
-"f": "2026-12-04T23:31:23Z",
-"r": "El Ejército estadounidense prepara su primera ejecución por fusilamiento desde 1945: la de Nidal Hasan, el exmayor del Ejército que protagonizó un tiroteo en la base militar Fort Hood de Texas en 2009, en el que murieron 13 personas y 30 resultaron heridas.…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
 "u": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
 "m": "El País",
@@ -433,65 +625,6 @@
 "r": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
 "a": [
 "cuba"
-],
-"l": []
-},
-{
-"t": "Del fútbol a las crisis: el cubrimiento de France 24 en Argentina",
-"u": "https://www.france24.com/es/video/20261204-del-f%C3%BAtbol-a-las-crisis-el-cubrimiento-de-france-24-en-argentina",
-"m": "France 24",
-"f": "2026-12-04T22:37:39Z",
-"r": "🇦🇷 Con motivo de su 20.º aniversario, France 24 repasa los grandes acontecimientos que han marcado las últimas décadas. Con su red de 200 corresponsales en todo el mundo, el canal ha cubierto la actualidad desde el terreno..📍 Desde Buenos Aires, nuestro…",
-"a": [
-"argentina"
-],
-"l": []
-},
-{
-"t": "20 años de France 24: Nuestros reporteros repasan los atentados de París de noviembre de 2015",
-"u": "https://www.france24.com/es/video/20261204-20-a%C3%B1os-de-france-24-nuestros-reporteros-repasan-los-atentados-de-par%C3%ADs-de-noviembre-de-2015",
-"m": "France 24",
-"f": "2026-12-04T21:35:00Z",
-"r": "\"Esa noche, me sentí como si estuviera en una ciudad en guerra\". El 13 de noviembre de 2015, París y Saint-Denis sufrieron los ataques terroristas más mortíferos de la historia de Francia. Desde las terrazas de los cafés hasta los hospitales y las calles…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Comisión Europea cuestiona a Rusia por supuesta falsa conversación entre Macron y Burnham",
-"u": "https://www.france24.com/es/video/20261204-comisi%C3%B3n-europea-cuestiona-a-rusia-por-supuesta-falsa-conversaci%C3%B3n-entre-macron-y-burnham",
-"m": "France 24",
-"f": "2026-12-04T20:23:32Z",
-"r": "La Comisión Europea afirmó este viernes que la difusión de la transcripción de una supuesta conversación entre el primer ministro británico, Andy Burnham, y el presidente francés, Emmanuel Macron, sigue el manual de propaganda ruso. Bruselas sostuvo que Moscú…",
-"a": [
-"rusia",
-"ue",
-"francia",
-"reino_unido",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "John Bolton pagará seis meses de prisión por retener información clasificada; Trump celebra el fallo",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-john-bolton-pagar%C3%A1-seis-meses-de-prisi%C3%B3n-por-retener-informaci%C3%B3n-clasificada-trump-celebra-el-fallo",
-"m": "France 24",
-"f": "2026-12-04T20:16:40Z",
-"r": "John Bolton, exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE. UU., fue sentenciado este viernes 4 de diciembre por un tribunal federal a seis meses de prisión tras llegar a un acuerdo con la Fiscalía y…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Condenado a seis meses de cárcel el exasesor de Seguridad Nacional de EEUU John Bolton",
-"u": "https://www.europapress.es/internacional/noticia-condenado-seis-meses-carcel-exasesor-seguridad-nacional-eeuu-john-bolton-20261204200538.html",
-"m": "Europa Press",
-"f": "2026-12-04T19:05:38Z",
-"r": "Un tribunal federal de Estados Unidos ha condenado este viernes a seis meses de cárcel al exasesor de Seguridad Nacional John Bolton por manejo indebido de información clasificada, un cargo del que se declaró culpable el pasado junio.",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -576,37 +709,6 @@
 "l": []
 },
 {
-"t": "Condenado a cadena perpetua un estudiante británico por asesinar a una mujer inspirado en la serie ‘Dexter’",
-"u": "https://elpais.com/internacional/2026-12-04/condenado-a-cadena-perpetua-un-estudiante-britanico-por-asesinar-a-una-mujer-inspirado-en-la-serie-dexter.html",
-"m": "El País",
-"f": "2026-12-04T15:00:53Z",
-"r": "Benjamin Day, de 20 años, emuló al famoso asesino de la serie televisiva interpretado por Michael C. Hall",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
-"u": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-"m": "El País",
-"f": "2026-12-04T13:18:57Z",
-"r": "La institución afirma que el suceso tuvo lugar en una zona “de armas no nucleares” en Sarov, una ciudad cerrada y secreta destinada al desarrollo del arsenal atómico",
-"a": [
-"rusia"
-],
-"l": []
-},
-{
-"t": "Gambia vota con canicas en unas presidenciales en las que Adama Barrow busca un tercer mandato",
-"u": "https://www.europapress.es/internacional/noticia-gambia-vota-canicas-presidenciales-adama-barrow-busca-tercer-mandato-20261204132234.html",
-"m": "Europa Press",
-"f": "2026-12-04T12:22:34Z",
-"r": "El mandatario, que incumplió su promesa de 2016 de estar tres años en el poder, concurre azuzado por la corrupción y el aumento de la migración",
-"a": [],
-"l": []
-},
-{
 "t": "Zelenski insta a EE UU a entregar los misiles antiaéreos Patriot que prometió para defender a Ucrania de los ataques rusos",
 "u": "https://elpais.com/internacional/2026-12-04/zelenski-insta-a-ee-uu-a-entregar-los-misiles-antiaereos-patriot-que-prometio-para-defender-a-ucrania-de-los-ataques-rusos.html",
 "m": "El País",
@@ -633,44 +735,6 @@
 "l": []
 },
 {
-"t": "Alemania exporta una cifra récord de armas a Israel en 2026",
-"u": "https://elpais.com/internacional/2026-12-04/alemania-exporta-una-cifra-record-de-armas-a-israel-en-2026.html",
-"m": "El País",
-"f": "2026-12-04T11:27:51Z",
-"r": "Berlín ha aprobado ya la venta de armamento valorado en 900 millones de euros y espera alcanzar los 1.000 millones, el monto más alto de la última década, alegando el final de la ofensiva en Gaza. La mitad del coste corresponde a un submarino",
-"a": [
-"alemania",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Francia devuelve a la Guayana los restos de indígenas exhibidos en zoos humanos en el siglo XIX",
-"u": "https://elpais.com/internacional/2026-12-04/francia-devuelve-a-la-guayana-los-restos-de-indigenas-exhibidos-en-zoos-humanos-en-el-siglo-xix.html",
-"m": "El País",
-"f": "2026-12-04T10:59:46Z",
-"r": "La restitución ha sido posible gracias al trabajo de las comunidades de las que procedían. Emmanuel Macron, califica esta práctica como una “parte oscura de la historia” de su país",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
-"u": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
-"m": "El País",
-"f": "2026-12-04T10:18:00Z",
-"r": "“Por supuesto que es falso, la cuestión es por qué se ha hecho”, afirma el embajador británico tras ser convocado por el Kremlin para dar explicaciones",
-"a": [
-"rusia",
-"francia",
-"reino_unido"
-],
-"l": []
-},
-{
 "t": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
 "u": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -682,17 +746,6 @@
 "l": []
 },
 {
-"t": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
-"u": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
-"m": "El País",
-"f": "2026-12-04T04:45:01Z",
-"r": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero los datos son similares o menores a los del pasado, incluso con Ejecutivos de centroizquierda. En esencia, depende de la voluntad de los países de origen",
-"a": [
-"italia"
-],
-"l": []
-},
-{
 "t": "El independentismo avanza en Taiwán",
 "u": "https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html",
 "m": "El País",
@@ -700,6 +753,17 @@
 "r": "La mejora del partido gobernante en las municipales despeja a Lai Ching-te el camino hacia la reelección en 2028",
 "a": [
 "taiwan"
+],
+"l": []
+},
+{
+"t": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
+"u": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
+"m": "El País",
+"f": "2026-12-04T04:45:01Z",
+"r": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero los datos son similares o menores a los del pasado, incluso con Ejecutivos de centroizquierda. En esencia, depende de la voluntad de los países de origen",
+"a": [
+"italia"
 ],
 "l": []
 },
@@ -723,18 +787,6 @@
 "a": [
 "rusia",
 "turquia"
-],
-"l": []
-},
-{
-"t": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
-"u": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
-"m": "El País",
-"f": "2026-12-04T03:09:18Z",
-"r": "María Corina Machado recibe al excandidato presidencial opositor en el aeropuerto de Caracas en medio de cientos de seguidores",
-"a": [
-"venezuela",
-"espana"
 ],
 "l": []
 },
@@ -780,17 +832,6 @@
 "r": "Con cerca de 75 millones de consumidores en mora, Brasil enfrenta una crisis de sobreendeudamiento que amenaza la estabilidad económica y familiar de millones de personas. En un escenario marcado por el desempleo, la inflación y la dependencia del crédito…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-"u": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-03T20:35:32Z",
-"r": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
-"a": [
-"noruega"
 ],
 "l": []
 },
@@ -906,50 +947,6 @@
 "r": "En la madrugada de este miércoles, se registraron dos ataques con artefactos explosivos en Cali, uno contra un edificio en el que funcionan Caracol Radio y la Librería Nacional, entre otras empresas; y otro contra un puesto de vigilancia policial. Aunque se…",
 "a": [
 "colombia"
-],
-"l": []
-},
-{
-"t": "Ecuador vota dividido en las locales: ¿pierde impulso político Daniel Noboa?",
-"u": "https://www.france24.com/es/programas/el-debate/20261202-ecuador-vota-dividido-en-las-locales-pierde-impulso-pol%C3%ADtico-daniel-noboa",
-"m": "France 24",
-"f": "2026-12-02T14:55:51Z",
-"r": "Más de 13 millones de ecuatorianos acudieron a las urnas el domingo en unas elecciones locales que dejaron un mapa político fragmentado. Los resultados ponen a prueba el alcance real del poder del presidente Daniel Noboa frente a un correísmo que, pese a…",
-"a": [
-"ecuador"
-],
-"l": []
-},
-{
-"t": "\"Vinieron en manada, decididos a cazar\": el persistente miedo de las mujeres trans en Argentina tras un brutal ataque en Buenos Aires",
-"u": "https://www.bbc.com/mundo/articles/c6wy4p8v34ygo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-02T12:01:44Z",
-"r": "El violento ataque contra trabajadoras sexuales en Buenos Aires se da en un momento de creciente agresión a las personas trans en Argentina.",
-"a": [
-"argentina"
-],
-"l": []
-},
-{
-"t": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-"u": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-02T10:45:52Z",
-"r": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
-"a": [
-"suecia"
-],
-"l": []
-},
-{
-"t": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-guatemala-vuelven-las-%C3%A9pocas-oscuras-de-la-violencia-pol%C3%ADtica-y-la-penetraci%C3%B3n-del-narco",
-"m": "France 24",
-"f": "2026-12-02T02:40:26Z",
-"r": "Guatemala atraviesa una profunda crisis de seguridad a contadas semanas de que se inaugure el proceso electoral para elegir presidente, diputados y alcaldes en junio de 2027. Dos asesinatos de personas de la vida pública, intimidaciones a iniciativas…",
-"a": [
-"guatemala"
 ],
 "l": []
 }
