@@ -1,5 +1,5 @@
 {
-"act": "2026-12-04T19:15:10Z",
+"act": "2026-12-05T02:32:24Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,13 +9,94 @@
 ],
 "n": [
 {
-"t": "El Departamento de Estado niega la participación del Gobierno de EE. UU. en el incidente aéreo en Cuba",
-"u": "http://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
+"t": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
+"u": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo",
 "m": "France 24",
-"f": "2026-12-04T19:01:10Z",
-"r": "",
+"f": "2026-12-05T02:06:06Z",
+"r": "La derecha conservadora venció en las elecciones legislativas del 29 de noviembre a los socialistas de Pedro Sánchez y se prepara para gobernar con el apoyo de la extrema derecha, algo inédito desde el fin del franquismo hace medio siglo. El partido Vox atrae…",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Bolton, exasesor de Trump, sentenciado a seis meses de prisión por retener información clasificada",
+"u": "https://www.france24.com/es/video/20261205-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prisi%C3%B3n-por-retener-informaci%C3%B3n-clasificada",
+"m": "France 24",
+"f": "2026-12-05T01:53:05Z",
+"r": "John Bolton, exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE. UU., fue sentenciado este viernes 4 de diciembre por un tribunal federal a seis meses de prisión tras llegar a un acuerdo con la Fiscalía y…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Cuba denuncia violación al espacio aéreo tras sobrevuelo de avión pequeño sobre La Habana",
+"u": "https://www.france24.com/es/video/20261205-cuba-denuncia-violaci%C3%B3n-al-espacio-a%C3%A9reo-tras-sobrevuelo-de-avi%C3%B3n-peque%C3%B1o-sobre-la-habana",
+"m": "France 24",
+"f": "2026-12-05T01:52:10Z",
+"r": "El Gobierno cubano de Miguel Díaz-Canel denunció este 4 de diciembre una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavilla con mensajes a favor de las \"libertades…",
 "a": [
 "cuba"
+],
+"l": []
+},
+{
+"t": "¿Qué acciones han permitido verificar las denuncias de acoso del Gobierno de Colombia a la prensa?",
+"u": "https://www.france24.com/es/video/20261205-qu%C3%A9-acciones-han-permitido-verificar-las-denuncias-de-acoso-del-gobierno-de-colombia-a-la-prensa",
+"m": "France 24",
+"f": "2026-12-05T01:52:05Z",
+"r": "Un grupo de periodistas en Colombia, directores de medios de comunicación, profesores universitarios, líderes de opinión, escritores y políticos firmaron una carta denunciando una serie de medidas que atentan contra la libertad de prensa. Son en total 482…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Engañados para ir al frente: México investigará señalamientos sobre reclutamiento por parte de Rusia",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-enga%C3%B1ados-para-ir-al-frente-m%C3%A9xico-investigar%C3%A1-se%C3%B1alamientos-sobre-reclutamiento-por-parte-de-rusia",
+"m": "France 24",
+"f": "2026-12-05T01:19:17Z",
+"r": "La embajada de Ucrania en México felicitó a las autoridades de ese país luego de que la presidenta Claudia Sheinbaum reconociera en su habitual conferencia de prensa matutina la denuncia de que Rusia está captando a jóvenes mexicanos bajo engaño para…",
+"a": [
+"rusia",
+"ucrania",
+"mexico"
+],
+"l": []
+},
+{
+"t": "Lula se enzarza con Milei en la cumbre del Mercosur y crece la tensión en el bloque",
+"u": "https://www.france24.com/es/video/20261205-lula-se-enzarza-con-milei-en-la-cumbre-del-mercosur-y-crece-la-tensi%C3%B3n-en-el-bloque",
+"m": "France 24",
+"f": "2026-12-05T00:38:53Z",
+"r": "🇦🇷🇧🇷 En la 69ª edición de la Cumbre de Jefes de Estado del Mercosur y Estados Asociados, Argentina y Brasil escenificaron su ruptura, con visiones encontradas de sus líderes sobre el destino del bloque.",
+"a": [
+"brasil",
+"argentina"
+],
+"l": []
+},
+{
+"t": "Putin no asistirá a la cumbre del G20 organizada por Trump en Florida",
+"u": "https://www.dw.com/es/putin-no-asistirá-a-la-cumbre-del-g20-organizada-por-trump-en-florida/a-80147207?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T00:12:00Z",
+"r": "La delegación rusa en la reunión de líderes de las 20 principales economías estará encabezada por el canciller Serguéi Lavrov.",
+"a": [
+"eeuu",
+"rusia"
+],
+"l": []
+},
+{
+"t": "Claves del caso de Nidal Hasan, el exmilitar de EE. UU. que será fusilado este 5 de diciembre",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-claves-del-caso-de-nidal-hasan-el-exmilitar-de-ee-uu-que-ser%C3%A1-fusilado-este-5-de-diciembre",
+"m": "France 24",
+"f": "2026-12-04T23:31:23Z",
+"r": "El Ejército estadounidense prepara su primera ejecución por fusilamiento desde 1945: la de Nidal Hasan, el exmayor del Ejército que protagonizó un tiroteo en la base militar Fort Hood de Texas en 2009, en el que murieron 13 personas y 30 resultaron heridas.…",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -23,8 +104,125 @@
 "t": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
 "u": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
-"f": "2026-12-04T18:49:08Z",
+"f": "2026-12-04T22:40:11Z",
 "r": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
+"a": [
+"cuba"
+],
+"l": []
+},
+{
+"t": "Del fútbol a las crisis: el cubrimiento de France 24 en Argentina",
+"u": "https://www.france24.com/es/video/20261204-del-f%C3%BAtbol-a-las-crisis-el-cubrimiento-de-france-24-en-argentina",
+"m": "France 24",
+"f": "2026-12-04T22:37:39Z",
+"r": "🇦🇷 Con motivo de su 20.º aniversario, France 24 repasa los grandes acontecimientos que han marcado las últimas décadas. Con su red de 200 corresponsales en todo el mundo, el canal ha cubierto la actualidad desde el terreno..📍 Desde Buenos Aires, nuestro…",
+"a": [
+"argentina"
+],
+"l": []
+},
+{
+"t": "20 años de France 24: Nuestros reporteros repasan los atentados de París de noviembre de 2015",
+"u": "https://www.france24.com/es/video/20261204-20-a%C3%B1os-de-france-24-nuestros-reporteros-repasan-los-atentados-de-par%C3%ADs-de-noviembre-de-2015",
+"m": "France 24",
+"f": "2026-12-04T21:35:00Z",
+"r": "\"Esa noche, me sentí como si estuviera en una ciudad en guerra\". El 13 de noviembre de 2015, París y Saint-Denis sufrieron los ataques terroristas más mortíferos de la historia de Francia. Desde las terrazas de los cafés hasta los hospitales y las calles…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Zelenski anuncia una subida del salario mínimo a las Fuerzas de Defensa de Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-anuncia-subida-salario-minimo-fuerzas-defensa-ucrania-20261204221519.html",
+"m": "Europa Press",
+"f": "2026-12-04T21:15:19Z",
+"r": "El presidente de Ucrania, Volodimir Zelenski, ha anunciado que, a partir de este próximo 1 de enero, entrará en vigor la subida de sueldo neto mínimo de las Fuerzas de Defensa del país hasta las 40.000 grivnas, unos 820 euros.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "¿Guerra de satélites? De qué son capaces las armas espaciales",
+"u": "https://www.dw.com/es/¿guerra-de-satélites-de-qué-son-capaces-las-armas-espaciales/a-80146705?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-04T20:37:00Z",
+"r": "Rusia, China y ahora también Alemania: cada vez más países buscan armarse en el espacio. ¿Por qué los satélites son los principales objetivos y en qué se diferencian las armas espaciales?",
+"a": [
+"china",
+"rusia",
+"alemania"
+],
+"l": []
+},
+{
+"t": "Al menos un muerto, dos heridos y daños en la sede de la radio pública en un nuevo bombardeo ruso sobre Kiev",
+"u": "https://www.europapress.es/internacional/noticia-menos-muerto-dos-heridos-danos-sede-radio-publica-nuevo-bombardeo-ruso-kiev-20261204212637.html",
+"m": "Europa Press",
+"f": "2026-12-04T20:26:37Z",
+"r": "Al menos una persona ha muerto y otras dos han resultado heridas durante una nueva serie de bombardeos rusos sobre la capital de Ucrania, Kiev, según ha informado su alcalde, Vitali Klitschko.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Comisión Europea cuestiona a Rusia por supuesta falsa conversación entre Macron y Burnham",
+"u": "https://www.france24.com/es/video/20261204-comisi%C3%B3n-europea-cuestiona-a-rusia-por-supuesta-falsa-conversaci%C3%B3n-entre-macron-y-burnham",
+"m": "France 24",
+"f": "2026-12-04T20:23:32Z",
+"r": "La Comisión Europea afirmó este viernes que la difusión de la transcripción de una supuesta conversación entre el primer ministro británico, Andy Burnham, y el presidente francés, Emmanuel Macron, sigue el manual de propaganda ruso. Bruselas sostuvo que Moscú…",
+"a": [
+"rusia",
+"ue",
+"francia",
+"reino_unido",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Rusia: ¿qué revela el accidente en su principal centro nuclear?",
+"u": "https://www.dw.com/es/rusia-¿qué-revela-el-accidente-en-su-principal-centro-nuclear/a-80146826?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-04T20:18:00Z",
+"r": "Cinco personas mueren en un incendio en un centro ruso de investigación nuclear. Las autoridades aseguran que la situación está bajo control. Expertos descartan paralelismos con Chernóbil, pero persisten las dudas.",
+"a": [
+"rusia"
+],
+"l": []
+},
+{
+"t": "John Bolton pagará seis meses de prisión por retener información clasificada; Trump celebra el fallo",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-john-bolton-pagar%C3%A1-seis-meses-de-prisi%C3%B3n-por-retener-informaci%C3%B3n-clasificada-trump-celebra-el-fallo",
+"m": "France 24",
+"f": "2026-12-04T20:16:40Z",
+"r": "John Bolton, exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE. UU., fue sentenciado este viernes 4 de diciembre por un tribunal federal a seis meses de prisión tras llegar a un acuerdo con la Fiscalía y…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Condenado a seis meses de cárcel el exasesor de Seguridad Nacional de EEUU John Bolton",
+"u": "https://www.europapress.es/internacional/noticia-condenado-seis-meses-carcel-exasesor-seguridad-nacional-eeuu-john-bolton-20261204200538.html",
+"m": "Europa Press",
+"f": "2026-12-04T19:05:38Z",
+"r": "Un tribunal federal de Estados Unidos ha condenado este viernes a seis meses de cárcel al exasesor de Seguridad Nacional John Bolton por manejo indebido de información clasificada, un cargo del que se declaró culpable el pasado junio.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El Departamento de Estado niega la participación del Gobierno de EE. UU. en el incidente aéreo en Cuba",
+"u": "http://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
+"m": "France 24",
+"f": "2026-12-04T19:01:10Z",
+"r": "",
 "a": [
 "cuba"
 ],
@@ -125,7 +323,7 @@
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
 "m": "France 24",
 "f": "2026-12-04T17:02:26Z",
-"r": "El Gobierno cubano denunció este viernes una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de \"elecciones…",
+"r": "El Gobierno cubano denunció este viernes 4 de diciembre una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de…",
 "a": [
 "eeuu",
 "cuba"
@@ -140,28 +338,6 @@
 "r": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación.",
 "a": [
 "rusia"
-],
-"l": []
-},
-{
-"t": "Eisenkot se reúne con Herzog: ¿concluirá a tiempo las negociaciones para formar gobierno en Israel?",
-"u": "https://www.france24.com/es/medio-oriente/20261204-eisenkot-se-re%C3%BAne-con-herzog-concluir%C3%A1-a-tiempo-las-negociaciones-para-formar-gobierno-en-israel",
-"m": "France 24",
-"f": "2026-12-04T16:48:55Z",
-"r": "El partido Yashar informó que su líder Gadi Eisenkot, que tiene el mandato para convertirse en primer ministro, se encontró con el presidente Isaac Herzog para \"actualizarlo\" sobre las negociaciones de formación de un gobierno en Israel. El político opositor…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Mercosur realiza en Montevideo una cumbre marcada por las diferencias entre sus líderes",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
-"m": "France 24",
-"f": "2026-12-04T16:40:17Z",
-"r": "",
-"a": [
-"uruguay"
 ],
 "l": []
 },
@@ -201,62 +377,12 @@
 "l": []
 },
 {
-"t": "El líder opositor de Israel pone sobre la mesa un gobierno de \"emergencia nacional\" en minoría",
-"u": "https://www.europapress.es/internacional/noticia-lider-opositor-israel-pone-mesa-gobierno-emergencia-nacional-minoria-20261204165539.html",
-"m": "Europa Press",
-"f": "2026-12-04T15:55:39Z",
-"r": "El líder opositor israelí y encargado actual de la formación de un nuevo Gobierno, Gadi Eisenkot, ha planteado la opción de someter a votacion un \"Gobierno de emergencia nacional\" sin los partidos árabes, esto es, en minoría, a 48 horas de que expire el…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "EE. UU.: Tribunal anula aplazamiento de fusilamiento de Hasan y fija la fecha para el 5 de diciembre",
-"u": "https://www.france24.com/es/video/20261204-ee-uu-tribunal-anula-aplazamiento-de-fusilamiento-de-hasan-y-fija-la-fecha-para-el-5-de-diciembre",
-"m": "France 24",
-"f": "2026-12-04T15:33:40Z",
-"r": "La ejecución por fusilamiento de Nidal Hasan, el exmayor del Ejército estadounidense condenado por matar a 13 personas en 2009 en Fort Hood, Texas, está prevista para el sábado 5 de diciembre. Sería la primera llevada a cabo por las Fuerzas Armadas…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "¿La guerra en Ucrania se está extendiendo a las fronteras de otros países?",
-"u": "https://www.france24.com/es/video/20261204-la-guerra-en-ucrania-se-est%C3%A1-extendiendo-a-las-fronteras-de-otros-pa%C3%ADses",
-"m": "France 24",
-"f": "2026-12-04T15:14:07Z",
-"r": "Crece el temor de que la guerra en Ucrania se extienda a otros países. En las últimas semanas, Polonia ha denunciado la violación de su espacio aéreo por parte de Rusia y Kiev ha atacado buques rusos en la costa Libia, despertando la preocupación de países…",
-"a": [
-"eeuu",
-"rusia",
-"ue",
-"polonia",
-"ucrania",
-"libia"
-],
-"l": []
-},
-{
 "t": "Condenado a cadena perpetua un estudiante británico por asesinar a una mujer inspirado en la serie ‘Dexter’",
 "u": "https://elpais.com/internacional/2026-12-04/condenado-a-cadena-perpetua-un-estudiante-britanico-por-asesinar-a-una-mujer-inspirado-en-la-serie-dexter.html",
 "m": "El País",
 "f": "2026-12-04T15:00:53Z",
 "r": "Benjamin Day, de 20 años, emuló al famoso asesino de la serie televisiva interpretado por Michael C. Hall",
 "a": [
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "\"Watergate al revés: el escándalo que amenaza a Trump\": 'Channel 4'",
-"u": "https://www.france24.com/es/programas/revista-de-prensa/20261204-watergate-al-rev%C3%A9s-el-esc%C3%A1ndalo-que-amenaza-a-trump-channel-4",
-"m": "France 24",
-"f": "2026-12-04T14:57:47Z",
-"r": "El respaldo de Donald Trump a Jensen Huang, de Nvidia, se ha convertido en un lastre político, señala el 'New York Times', tras el fuerte escrutinio bipartidista en el Congreso. Ahora, el medio británico 'Channel 4' lo compara con el 'Watergate', pero al…",
-"a": [
-"eeuu",
 "reino_unido"
 ],
 "l": []
@@ -277,30 +403,6 @@
 "l": []
 },
 {
-"t": "Haití: tropas de El Salvador realizan operación militar en la ciudad costera de Carrefour",
-"u": "https://www.france24.com/es/video/20261204-hait%C3%AD-tropas-de-el-salvador-realizan-operaci%C3%B3n-militar-en-la-ciudad-costera-de-carrefour",
-"m": "France 24",
-"f": "2026-12-04T14:22:33Z",
-"r": "Las tropas militares salvadoreñas en Haití y las fuerzas locales realizaron un asalto marítimo conjunto en el municipio costero de Carrefour. La población está controlada por la pandilla de Christ-Roi Chery, conocido como \"Krisla\", que tiene aisladas a las…",
-"a": [
-"el_salvador",
-"haiti"
-],
-"l": []
-},
-{
-"t": "Cazas polacos interceptan un avión de reconocimiento ruso en espacio aéreo del Báltico",
-"u": "https://www.europapress.es/internacional/noticia-cazas-polacos-interceptan-avion-reconocimiento-ruso-espacio-aereo-baltico-20261204150556.html",
-"m": "Europa Press",
-"f": "2026-12-04T14:05:56Z",
-"r": "El ministro de Defensa de Polonia, Wladyslaw Kosiniak-Kamysz, ha informado este viernes de que dos cazas de la Fuerza Aérea han interceptado un avión ruso de reconocimiento en aguas internacionales del mar Báltico, si bien ha matizado que no se produjo…",
-"a": [
-"rusia",
-"polonia"
-],
-"l": []
-},
-{
 "t": "Israel anuncia la detención de tres colonos tras un nuevo ataque con quema de vehículos en Cisjordania",
 "u": "https://www.europapress.es/internacional/noticia-israel-anuncia-detencion-tres-colonos-nuevo-ataque-quema-vehiculos-cisjordania-20261204150416.html",
 "m": "Europa Press",
@@ -312,18 +414,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "Venezuela: Edmundo González regresa a Caracas tras más de dos años de exilio en España",
-"u": "https://www.france24.com/es/video/20261204-venezuela-edmundo-gonz%C3%A1lez-regresa-a-caracas-tras-m%C3%A1s-de-dos-a%C3%B1os-de-exilio-en-espa%C3%B1a",
-"m": "France 24",
-"f": "2026-12-04T14:03:52Z",
-"r": "El líder opositor venezolano Edmundo González Urrutia regresó a su país tras más de dos años de exilio en España. Tras las elecciones de 2024, duramente cuestionadas por la oposición, el Gobierno de Nicolás Maduro emitió una orden de detención en su contra,…",
-"a": [
-"venezuela",
-"espana"
-],
-"l": []
 },
 {
 "t": "Netanyahu ofrece una comisión estatal de investigación sobre el 7-O en el marco de un Gobierno de unidad en Israel",
@@ -379,19 +469,6 @@
 "r": "Las autoridades de Rusia han achacado este viernes a una \"detonación\" de \"una carga propulsora\" el incidente en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, suceso que se ha saldado con la muerte de cinco empleados y…",
 "a": [
 "rusia"
-],
-"l": []
-},
-{
-"t": "La UE y EEUU mantienen hoy nuevos contactos para abordar los próximos pasos hacia la paz en Ucrania",
-"u": "https://www.europapress.es/internacional/noticia-ue-eeuu-mantienen-hoy-nuevos-contactos-abordar-proximos-pasos-paz-ucrania-20261204132355.html",
-"m": "Europa Press",
-"f": "2026-12-04T12:23:55Z",
-"r": "La Unión Europea y Estados Unidos mantendrán nuevos contactos este viernes para abordar los próximos pasos en las negociaciones para poner fin a la guerra en Ucrania, según ha anunciado la Comisión Europea, que ha reivindicado la participación de los europeos…",
-"a": [
-"eeuu",
-"ue",
-"ucrania"
 ],
 "l": []
 },
@@ -481,17 +558,6 @@
 "rusia",
 "francia",
 "reino_unido"
-],
-"l": []
-},
-{
-"t": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
-"u": "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-04T08:16:00Z",
-"r": "El Centro Nuclear Federal ruso, en la ciudad cerrada de Sarov, informó de una explosión accidental durante labores de mantenimiento en una de sus plantas, que dejó cinco víctimas mortales entre los empleados.",
-"a": [
-"rusia"
 ],
 "l": []
 },
@@ -611,18 +677,6 @@
 "l": []
 },
 {
-"t": "Carney rechaza fijar plazos para alcanzar acuerdo comercial con EE.UU.",
-"u": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-ee-uu/a-80137119?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-04T01:13:00Z",
-"r": "El primer ministro canadiense dijo que su gobierno se tomará el tiempo necesario para conseguir un acuerdo favorable a los intereses de su país.",
-"a": [
-"eeuu",
-"canada"
-],
-"l": []
-},
-{
 "t": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
 "u": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
 "m": "El País",
@@ -645,19 +699,6 @@
 "brasil"
 ],
 "l": []
-},
-{
-"t": "Le Pen promete revocar el reconocimiento francés del Estado palestino",
-"u": "https://www.dw.com/es/le-pen-promete-revocar-el-reconocimiento-francés-del-estado-palestino/a-80136870?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-03T20:42:00Z",
-"r": "Sim embargo, aseguró que será \"la primera en defender con fervor la existencia de dos Estados\" cuando Hamás desaparezca.",
-"a": [
-"francia"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
@@ -730,6 +771,17 @@
 "l": []
 },
 {
+"t": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
+"u": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
+"m": "El País",
+"f": "2026-12-03T04:43:49Z",
+"r": "El consejero delegado de Nvidia, salpicado por el escándalo de su relación con una supuesta espía china, comparece en el Congreso el jueves por segunda vez esta semana",
+"a": [
+"china"
+],
+"l": []
+},
+{
 "t": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida",
 "m": "France 24",
@@ -764,30 +816,6 @@
 "l": []
 },
 {
-"t": "Johan Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
-"u": "https://www.dw.com/es/johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-nos-dejaremos-intimidar/a-80123750?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T19:06:00Z",
-"r": "El ministro alemán de Exteriores dejó claro que seguirá apoyando a Ucrania, después del ataque ruso que ha alcanzado parcialmente a la Embajada de Alemania en Ucrania y aseguró que todo el personal está sano y salvo.",
-"a": [
-"rusia",
-"alemania",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Alemania: más críticas por planes de centro de deportación en Ruanda",
-"u": "https://www.dw.com/es/alemania-más-críticas-por-planes-de-centro-de-deportación-en-ruanda/a-80122016?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T18:31:00Z",
-"r": "El centro de retorno es un proyecto piloto dentro del \"giro en la política migratoria\" del Gobierno alemán, que está generando una fuerte resistencia por parte de diversas organizaciones y del ámbito político.",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "Colombia: ataques con explosivos afectan a la sede del medio Caracol y a un edificio policial en Cali",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-colombia-ataques-con-explosivos-afectan-a-la-sede-del-medio-caracol-y-a-un-edificio-policial-en-cali",
 "m": "France 24",
@@ -795,18 +823,6 @@
 "r": "En la madrugada de este miércoles, se registraron dos ataques con artefactos explosivos en Cali, uno contra un edificio en el que funcionan Caracol Radio y la Librería Nacional, entre otras empresas; y otro contra un puesto de vigilancia policial. Aunque se…",
 "a": [
 "colombia"
-],
-"l": []
-},
-{
-"t": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
-"u": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T16:43:00Z",
-"r": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
-"a": [
-"ue",
-"uruguay"
 ],
 "l": []
 },
@@ -840,18 +856,6 @@
 "r": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
 "a": [
 "suecia"
-],
-"l": []
-},
-{
-"t": "Fotógrafa mexicana Cristina Mittermeier, premio Campeones de la Tierra 2026 de la ONU por su apoyo a la conservación marina",
-"u": "https://www.dw.com/es/fotógrafa-mexicana-cristina-mittermeier-premio-campeones-de-la-tierra-2026-de-la-onu-por-su-apoyo-a-la-conservación-marina/a-80113943?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-02T10:40:00Z",
-"r": "La fotógrafa mexicana Cristina Mittermeier gana el premio Campeones de la Tierra 2026, el galardón ambiental más importante de la ONU, otorgado por el Programa de Naciones Unidas para el Medio Ambiente (PNUMA).",
-"a": [
-"mexico",
-"onu"
 ],
 "l": []
 },
