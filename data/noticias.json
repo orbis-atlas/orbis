@@ -1,5 +1,5 @@
 {
-"act": "2026-12-05T21:56:57Z",
+"act": "2026-12-06T03:20:39Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,11 +9,59 @@
 ],
 "n": [
 {
-"t": "Ejecutado por fusilamiento el autor de tiroteo en base militar de EEUU",
-"u": "https://www.dw.com/es/ejecutado-por-fusilamiento-el-autor-de-tiroteo-en-base-militar-de-eeuu/a-80151327?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T21:09:00Z",
-"r": "\"Nuestros soldados llevaron a cabo esta misión con profesionalismo y disciplina\", afirmó el secretario interino del Ejército.",
+"t": "Informe desde Ciudad de Guatemala: EE. UU. advierte posibles ataques de maras en lugares turísticos",
+"u": "https://www.france24.com/es/video/20261206-informe-desde-ciudad-de-guatemala-ee-uu-advierte-posibles-ataques-de-maras-en-lugares-tur%C3%ADsticos",
+"m": "France 24",
+"f": "2026-12-06T02:46:45Z",
+"r": "La embajada de Estados Unidos en Ciudad de Guatemala emitió en sus redes sociales una advertencia sobre posibles ataques de la pandilla Mara Salvatrucha en varios sectores de la capital, un llamado al que se sumó la embajada de Francia, pidiendo a sus…",
+"a": [
+"eeuu",
+"francia",
+"guatemala"
+],
+"l": []
+},
+{
+"t": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
+"u": "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
+"m": "France 24",
+"f": "2026-12-06T01:26:19Z",
+"r": "Siete atacantes murieron en el enfrentamiento con fuerzas de seguridad durante un asalto y toma de rehenes en el campamento minero de Reko Diq, Pakistán, el sábado 5 de diciembre. El Ejército de Liberación de Baluchistán, una de las varias organizaciones…",
+"a": [
+"pakistan"
+],
+"l": []
+},
+{
+"t": "Guatemala: ¿por qué la embajada de Estado Unidos advierte sobre posibles ataques de la MS-13?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
+"m": "France 24",
+"f": "2026-12-06T01:04:59Z",
+"r": "",
+"a": [
+"guatemala"
+],
+"l": []
+},
+{
+"t": "Guatemala: ¿por qué la embajada de Estados Unidos advierte sobre posibles ataques de la MS-13?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
+"m": "France 24",
+"f": "2026-12-06T01:00:41Z",
+"r": "La embajada de Estados Unidos en Guatemala alertó sobre posibles ataques de la pandilla Mara Salvatrucha (MS-13) contra bares y clubes nocturnos de la capital del país centroamericano. La alerta se basa en información que la sede diplomática calificó como…",
+"a": [
+"eeuu",
+"francia",
+"guatemala"
+],
+"l": []
+},
+{
+"t": "Informe desde Washington: Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado",
+"u": "https://www.france24.com/es/video/20261206-informe-desde-washington-nidal-hasan-autor-del-tiroteo-en-fort-hood-fue-ejecutado",
+"m": "France 24",
+"f": "2026-12-06T00:45:07Z",
+"r": "Un pelotón de fusilamiento del Ejército estadounidense ejecutó a Nidal Hasan este sábado 5 de diciembre por la masacre a tiros que perpetró en Fort Hood, siendo la primera vez en más de 60 años que las Fuerzas Armadas de Estados Unidos ejecutan una sentencia…",
 "a": [
 "eeuu"
 ],
@@ -23,8 +71,68 @@
 "t": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
 "u": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
 "m": "El País",
-"f": "2026-12-05T21:08:55Z",
+"f": "2026-12-05T23:18:24Z",
 "r": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-tensiones-pol%C3%ADticas-marcan-el-primer-acto-p%C3%BAblico-de-mar%C3%ADa-corina-machado-y-edmundo-gonz%C3%A1lez",
+"m": "France 24",
+"f": "2026-12-05T22:25:14Z",
+"r": "Simpatizantes del oficialismo venezolano perturbaron el transcurso de la caravana encabezada por la líder opositora María Corina Machado, en el marco de la peregrinación hacia el santuario de la Virgen de Coromoto en Guanare. También se celebró una misa con…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Waltz, nuevo portavoz de la Casa Blanca: ¿Qué se puede esperar de su nombramiento?",
+"u": "https://www.france24.com/es/video/20261205-waltz-nuevo-portavoz-de-la-casa-blanca-qu%C3%A9-se-puede-esperar-de-su-nombramiento",
+"m": "France 24",
+"f": "2026-12-05T22:13:24Z",
+"r": "El presidente estadounidense Donald Trump anunció que el embajador ante las Naciones Unidas, Mike Waltz, quien dejó un alto cargo de seguridad nacional en 2025 después de haber agregado sin darse cuenta a un periodista a un chat confidencial en Signal sobre…",
+"a": [
+"eeuu",
+"yemen",
+"onu"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Hezbolá anuncia una campaña pacífica contra el Gobierno libanés \"sometido\" a EEUU e Israel",
+"u": "https://www.europapress.es/internacional/noticia-hezbola-anuncia-campana-pacifica-contra-gobierno-libanes-sometido-eeuu-israel-20261205224436.html",
+"m": "Europa Press",
+"f": "2026-12-05T21:44:36Z",
+"r": "El secretario general del partido-milicia chií libanés Hezbolá, Naim Qasem, ha anunciado este sábado la puesta en marcha de un movimiento para enfrentarse por todos los medios pacíficos al Gobierno libanés, al que considera \"sometido\" a Estados Unidos y a…",
+"a": [
+"eeuu",
+"israel"
+],
+"l": []
+},
+{
+"t": "Trump destaca la \"justa\" ejecución del \"despiadado terrorista\" Nidal Hasan",
+"u": "https://www.europapress.es/internacional/noticia-trump-destaca-justa-ejecucion-despiadado-terrorista-nidal-hasan-20261205222354.html",
+"m": "Europa Press",
+"f": "2026-12-05T21:23:54Z",
+"r": "El presidente estadoundiense, Donald Trump, ha recogido este sábado en redes sociales la \"justa\" ejecución del \"despiadado asesino terrorista\" Nidal Hasan, ejecutado por un pelotón de fusilamiento militar por la muerte de trece personas en un ataque contra…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Ejecutado por fusilamiento el autor de tiroteo en base militar de EEUU",
+"u": "https://www.dw.com/es/ejecutado-por-fusilamiento-el-autor-de-tiroteo-en-base-militar-de-eeuu/a-80151327?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-05T21:09:00Z",
+"r": "\"Nuestros soldados llevaron a cabo esta misión con profesionalismo y disciplina\", afirmó el secretario interino del Ejército.",
 "a": [
 "eeuu"
 ],
@@ -228,32 +336,6 @@
 "l": []
 },
 {
-"t": "Mercosur: la disputa entre Milei y Lula que sacude al bloque",
-"u": "https://www.france24.com/es/video/20261205-mercosur-la-disputa-entre-milei-y-lula-que-sacude-al-bloque",
-"m": "France 24",
-"f": "2026-12-05T16:24:23Z",
-"r": "La presidencia pro tempore del Mercosur pasó de Uruguay a Argentina en medio de crecientes diferencias sobre el futuro del bloque. Durante la cumbre, Javier Milei cuestionó el funcionamiento del mercado común y defendió que los países miembros puedan negociar…",
-"a": [
-"brasil",
-"argentina",
-"uruguay"
-],
-"l": []
-},
-{
-"t": "Gaza: crisis humanitaria se agrava mientras avanza plan de despliegue de fuerza internacional",
-"u": "https://www.france24.com/es/video/20261205-gaza-crisis-humanitaria-se-agrava-mientras-avanza-plan-de-despliegue-de-fuerza-internacional",
-"m": "France 24",
-"f": "2026-12-05T16:22:39Z",
-"r": "La situación en Gaza sigue marcada por la crisis humanitaria mientras avanzan los planes para el período posterior al conflicto. La organización respaldada por Estados Unidos encargada de la reconstrucción anunció que una fuerza internacional de…",
-"a": [
-"eeuu"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
 "u": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -285,18 +367,6 @@
 "l": []
 },
 {
-"t": "Trump nombra al embajador ante la ONU Mike Waltz como secretario de prensa de la Casa Blanca",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-trump-nombra-al-embajador-ante-la-onu-mike-waltz-como-secretario-de-prensa-de-la-casa-blanca",
-"m": "France 24",
-"f": "2026-12-05T14:02:07Z",
-"r": "El presidente de EE. UU., Donald Trump, designó al embajador ante la ONU Mike Waltz como su próximo secretario de prensa, lo que supone el regreso del exasesor de seguridad nacional al círculo íntimo de la Administración, a pesar del escándalo de seguridad…",
-"a": [
-"eeuu",
-"onu"
-],
-"l": []
-},
-{
 "t": "Un herido crítico por disparos de un agente del ICE en San Antonio, Texas",
 "u": "https://www.europapress.es/internacional/noticia-herido-critico-disparos-agente-ice-san-antonio-texas-20261205144030.html",
 "m": "Europa Press",
@@ -320,20 +390,6 @@
 "l": []
 },
 {
-"t": "En directo: Irán asegura que explotó e incendió cinco buques en el estrecho de Ormuz",
-"u": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz",
-"m": "France 24",
-"f": "2026-12-05T13:20:04Z",
-"r": "La Guardia Revolucionaria informó en un comunicado que los petroleros atacados transferían cargas en \"rutas no autorizadas\". La agencia de noticias iraní Mehr se retractó más temprano de su afirmación inicial de que Irán había derribado un jet F-16…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
 "t": "Coalición liderada por Arabia Saudita denuncia nuevo ataque de hutíes",
 "u": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -341,33 +397,6 @@
 "r": "Los rebeldes de Yemen siguen en su ofensiva por controlar el mar Rojo y alejar la influencia saudita.",
 "a": [
 "yemen"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
-"t": "¿Nvidia es realmente un peligro para EE. UU.?",
-"u": "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261205-nvidia-es-realmente-un-peligro-para-ee-uu",
-"m": "France 24",
-"f": "2026-12-05T12:32:18Z",
-"r": "En esta edición de Una Semana en el Mundo analizamos qué dejó la comparecencia del CEO de Nvidia, Jensen Huang, ante el Congreso de EE. UU. ¿Qué intereses tiene Donald Trump en la compañía? ¿Sabía la empresa que sus chips acababan en China? ¿Es Alice Huang…",
-"a": [
-"eeuu",
-"china"
-],
-"l": []
-},
-{
-"t": "¿Quién es Mike Waltz, el nuevo portavoz de la Casa Blanca?",
-"u": "https://www.france24.com/es/video/20261205-qui%C3%A9n-es-mike-waltz-el-nuevo-portavoz-de-la-casa-blanca",
-"m": "France 24",
-"f": "2026-12-05T12:28:45Z",
-"r": "La llegada de Mike Waltz a la secretaría de prensa de la Casa Blanca marca un nuevo movimiento en el equipo de Donald Trump. Tras desempeñarse como asesor de seguridad nacional y embajador ante la ONU, Waltz asumirá el cargo el 1 de enero en medio de…",
-"a": [
-"eeuu",
-"yemen",
-"onu"
 ],
 "l": [
 "mar_rojo"
@@ -392,32 +421,6 @@
 "f": "2026-12-05T11:59:00Z",
 "r": "Drones, misiles balísticos y misiles de crucero cayeron sobre territorio ucraniano en una nueva noche de ataques mutuos.",
 "a": [
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Al menos un muerto y seis heridos en ataques aéreos de las fuerzas ucranianas en Zaporiyia",
-"u": "https://www.europapress.es/internacional/noticia-menos-muerto-seis-heridos-ataques-aereos-fuerzas-ucranianas-zaporiyia-20261205120902.html",
-"m": "Europa Press",
-"f": "2026-12-05T11:09:02Z",
-"r": "Al menos una persona ha fallecido y otras seis han resultado heidas en la provincia ucraniana de Zaporiyia --parcialmente ocupada por las tropas rusas-- como consecuencia de ataques aéreos atribuidos a las Fuerzas Armadas de Ucrania, según han informado este…",
-"a": [
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "La UE acusa a Rusia de \"aterrorizar\" a la población ucraniana con sus \"continuos\" ataques a objetivos civiles",
-"u": "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html",
-"m": "Europa Press",
-"f": "2026-12-05T10:13:01Z",
-"r": "La Unión Europea ha condenado este sábado los ataques \"continuos y sistemáticos\" de Rusia contra la población y la infraestructura civil de Ucrania y ha advertido de que estas acciones podrían constituir crímenes de guerra, al considerar que Moscú busca…",
-"a": [
-"rusia",
-"ue",
 "ucrania"
 ],
 "l": []
@@ -505,65 +508,6 @@
 "israel",
 "brasil",
 "argentina"
-],
-"l": []
-},
-{
-"t": "Sergio Ángel: 'Incursión aérea en Cuba podría presionar un cambio frente a lo que viven los cubanos'",
-"u": "https://www.france24.com/es/video/20261205-sergio-%C3%A1ngel-incursi%C3%B3n-a%C3%A9rea-en-cuba-podr%C3%ADa-presionar-un-cambio-frente-a-lo-que-viven-los-cubanos",
-"m": "France 24",
-"f": "2026-12-05T02:48:22Z",
-"r": "El Gobierno cubano denunció una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de \"elecciones libres\". El…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Lula defiende la política comercial común y Milei desafía las reglas del Mercosur en tensa cumbre",
-"u": "https://www.france24.com/es/video/20261205-lula-defiende-la-pol%C3%ADtica-comercial-com%C3%BAn-y-milei-desaf%C3%ADa-las-reglas-del-mercosur-en-tensa-cumbre",
-"m": "France 24",
-"f": "2026-12-05T02:47:28Z",
-"r": "Al recibir de Uruguay la presidencia pro tempore del Mercosur, el presidente argentino, Javier Milei, criticó el funcionamiento del bloque y aseguró que trabajará para que sus miembros puedan cerrar acuerdos comerciales por su cuenta con terceros países. Por…",
-"a": [
-"brasil",
-"argentina",
-"uruguay"
-],
-"l": []
-},
-{
-"t": "Unesco incluye al zellige, un mosaico cerámico de Argelia, en su lista de patrimonio inmaterial",
-"u": "https://www.france24.com/es/video/20261205-unesco-incluye-al-zellige-un-mosaico-cer%C3%A1mico-de-argelia-en-su-lista-de-patrimonio-inmaterial",
-"m": "France 24",
-"f": "2026-12-05T02:44:56Z",
-"r": "El zellige, azulejo de cerámica esmaltada distintivo de cualquier ciudad en Argelia, fue inscrito en la Lista del Patrimonio Cultural Inmaterial de la Humanidad de la Unesco. El Gobierno argelino celebró la decisión, mientras que Marruecos, que se había…",
-"a": [
-"argelia",
-"marruecos"
-],
-"l": []
-},
-{
-"t": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
-"u": "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
-"m": "France 24",
-"f": "2026-12-05T02:44:04Z",
-"r": "Este 24 de diciembre se llevó a cabo un homenaje en la plaza de Los Inválidos en París a las víctimas del atentado racista ocurrido en Trappes y La Verrière, el pasado 23 de octubre, en el que Pengo Bossio Wangi, un joven de 26 años, perdió la vida. Su madre,…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
-"u": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo",
-"m": "France 24",
-"f": "2026-12-05T02:06:06Z",
-"r": "La derecha conservadora venció en las elecciones legislativas del 29 de noviembre a los socialistas de Pedro Sánchez y se prepara para gobernar con el apoyo de la extrema derecha, algo inédito desde el fin del franquismo hace medio siglo. El partido Vox atrae…",
-"a": [
-"espana"
 ],
 "l": []
 },
@@ -872,17 +816,6 @@
 "l": []
 },
 {
-"t": "Indonesia anuncia hallazgo de millonarias reservas de tierras raras",
-"u": "https://www.dw.com/es/indonesia-anuncia-hallazgo-de-millonarias-reservas-de-tierras-raras/a-80126047?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-03T09:22:00Z",
-"r": "Según el presidente Prabowo Subianto, Indonesia descubrió el mes pasado nuevos yacimientos de tierras raras valorados en más de 200.000 millones de dólares. No dio detalles sobre el hallazgo o el cálculo del valor.",
-"a": [
-"indonesia"
-],
-"l": []
-},
-{
 "t": "Haití busca recuperar una zona estratégica, bajo control de pandillas, con apoyo militar salvadoreño",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261203-hait%C3%AD-busca-recuperar-una-zona-estrat%C3%A9gica-bajo-control-de-pandillas-con-apoyo-militar-salvadore%C3%B1o",
 "m": "France 24",
@@ -948,6 +881,60 @@
 "a": [
 "colombia"
 ],
+"l": []
+},
+{
+"t": "Ecuador vota dividido en las locales: ¿pierde impulso político Daniel Noboa?",
+"u": "https://www.france24.com/es/programas/el-debate/20261202-ecuador-vota-dividido-en-las-locales-pierde-impulso-pol%C3%ADtico-daniel-noboa",
+"m": "France 24",
+"f": "2026-12-02T14:55:51Z",
+"r": "Más de 13 millones de ecuatorianos acudieron a las urnas el domingo en unas elecciones locales que dejaron un mapa político fragmentado. Los resultados ponen a prueba el alcance real del poder del presidente Daniel Noboa frente a un correísmo que, pese a…",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
+"t": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
+"u": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-02T10:45:52Z",
+"r": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
+"a": [
+"suecia"
+],
+"l": []
+},
+{
+"t": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-guatemala-vuelven-las-%C3%A9pocas-oscuras-de-la-violencia-pol%C3%ADtica-y-la-penetraci%C3%B3n-del-narco",
+"m": "France 24",
+"f": "2026-12-02T02:40:26Z",
+"r": "Guatemala atraviesa una profunda crisis de seguridad a contadas semanas de que se inaugure el proceso electoral para elegir presidente, diputados y alcaldes en junio de 2027. Dos asesinatos de personas de la vida pública, intimidaciones a iniciativas…",
+"a": [
+"guatemala"
+],
+"l": []
+},
+{
+"t": "Cuarta presidencia de Lula da Silva: ¿qué hará con la seguridad de Brasil?",
+"u": "https://www.france24.com/es/programas/en-contexto/20261201-cuarta-presidencia-de-lula-da-silva-qu%C3%A9-har%C3%A1-con-la-seguridad-de-brasil",
+"m": "France 24",
+"f": "2026-12-01T20:27:00Z",
+"r": "En nuestra sección En Contexto analizamos el nombramiento del vicepresidente de Brasil, Geraldo Alckmin, como titular del nuevo Ministerio de Seguridad Pública del próximo Gobierno de Luiz Inácio Lula da Silva. Cuál es la experiencia de Alckmin y los…",
+"a": [
+"eeuu",
+"brasil"
+],
+"l": []
+},
+{
+"t": "Fuera de nuestra tierra",
+"u": "https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html",
+"m": "El País",
+"f": "2026-12-01T18:39:20Z",
+"r": "Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total",
+"a": [],
 "l": []
 }
 ]
