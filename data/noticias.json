@@ -1,5 +1,5 @@
 {
-"act": "2026-12-06T13:44:00Z",
+"act": "2026-12-06T21:57:58Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,17 +9,283 @@
 ],
 "n": [
 {
-"t": "En directo: Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
+"t": "Eisenkot anuncia un Gobierno en Israel y se dispone a destronar a Netanyahu",
+"u": "https://www.france24.com/es/video/20261206-eisenkot-anuncia-un-gobierno-en-israel-y-se-dispone-a-destronar-a-netanyahu",
+"m": "France 24",
+"f": "2026-12-06T21:06:38Z",
+"r": "El líder de la oposición israelí, Gadi Eisenkot, informó al presidente Isaac Herzog que ha logrado un acuerdo para formar gobierno pocas horas antes de que se cumpliera el plazo a la media noche del 6 de diciembre. Nuestra corresponsal en Jerusalén para…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+"u": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+"m": "El País",
+"f": "2026-12-06T21:06:12Z",
+"r": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de estabilidad y fuerza”",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "En directo: ejército estadounidense evalúa como producto de fuego amigo el derribo de un F-16",
 "u": "https://www.france24.com/es/medio-oriente/20261206-en-directo-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
 "m": "France 24",
-"f": "2026-12-06T13:33:57Z",
-"r": "Nafez Sabih, jefe del brazo armado de Hamás en Gaza, murió en un ataque aéreo israelí durante la noche, según confirmaron Israel y el movimiento palestino este domingo. La operación, realizada junto con el servicio de seguridad interior Shin Bet, alcanzó un…",
+"f": "2026-12-06T20:56:31Z",
+"r": "",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Francia, Italia y España podrían reformar la UE, afirma Marine Le Pen",
+"u": "https://www.dw.com/es/francia-italia-y-españa-podrían-reformar-la-ue-afirma-marine-le-pen/a-80154107?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-06T20:52:00Z",
+"r": "\"El renacimiento de Europa que queremos ya ha comenzado en Italia y, esperamos, llegará pronto a Francia\", aseguró la líder francesa, quien encabeza los sondeos de opinión para las elecciones presidenciales de abril.",
+"a": [
+"ue",
+"francia",
+"italia",
+"espana"
+],
+"l": []
+},
+{
+"t": "EEUU confirma el derribo por fuego amigo de un F-16 en el golfo Pérsico",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-confirma-derribo-fuego-amigo-16-golfo-persico-20261206214019.html",
+"m": "Europa Press",
+"f": "2026-12-06T20:40:19Z",
+"r": "El Mando Central de las Fuerzas Armadas estadounidenses (CENTCOM) ha informado este domingo de que el derribo de un caza F-16 en el golfo Pérsico el pasado viernes se produjo debido a una \"designación de objetivo incorrecta\" por parte de otro avión…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Mueren cinco niños tras un deslizamiento de tierra durante las tormentas en Ecuador",
+"u": "https://www.europapress.es/internacional/noticia-mueren-cinco-ninos-deslizamiento-tierra-tormentas-ecuador-20261206212934.html",
+"m": "Europa Press",
+"f": "2026-12-06T20:29:34Z",
+"r": "Cinco menores de edad han muerto en la noche del sábado al domingo debido a un deslizamiento de tierra ocurrido en medio de las tormentas de El Niño en el barrio de Nuevo Israel de la ciudad de Santo Domingo de los Tsáchilas.",
+"a": [
+"israel",
+"ecuador",
+"rep_dominicana"
+],
+"l": []
+},
+{
+"t": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+"u": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-06T20:15:44Z",
+"r": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Eisenkot informa al presidente de Israel de que ha logrado formar gobierno",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-informa-presidente-israel-logrado-formar-gobierno-presentarse-investidura-20261206203019.html",
+"m": "Europa Press",
+"f": "2026-12-06T19:30:19Z",
+"r": "El líder del partido Yashar, Gadi Eisenkot, ha informado este domingo al presidente israelí, Isaac Herzog, de que ha \"conseguido\" formar un gobierno que podrá presentar próximamente para su aprobación en la Knesset o Parlamento israelí.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Le Pen apela al \"renacimiento nacional y europeo\" en el que incluye a Abascal y Feijóo",
+"u": "https://www.europapress.es/internacional/noticia-le-pen-apela-renacimiento-nacional-europeo-incluye-abascal-feijoo-20261206201806.html",
+"m": "Europa Press",
+"f": "2026-12-06T19:18:06Z",
+"r": "La candidata de extrema derecha a la Presidencia de Francia Marine Le Pen ha hecho este domingo un llamamiento a impulsar el \"renacimiento nacional y europeo\" en el que ha incluido a la primera ministra italiana, Giorgia Meloni, y a su \"amigo\" Santiago…",
+"a": [
+"francia",
+"italia"
+],
+"l": []
+},
+{
+"t": "Unas 80 personas son asesinadas en el centro de Nigeria por el conflicto entre agricultores y pastores",
+"u": "https://elpais.com/internacional/2026-12-06/decenas-de-personas-son-asesinadas-en-el-centro-de-nigeria-por-el-conflicto-entre-agricultores-y-pastores.html",
+"m": "El País",
+"f": "2026-12-06T19:14:19Z",
+"r": "Amnistía Internacional pide al presidente Tinubu que garantice la seguridad de la población y haga rendir cuentas a los culpables",
+"a": [
+"nigeria"
+],
+"l": []
+},
+{
+"t": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
+"u": "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-06T19:02:00Z",
+"r": "Los fulani, que son mayoritariamente musulmanes, se encuentran inmersos en una crisis con comunidades cristianas indígenas que se dedican principalmente a la agricultura.",
+"a": [
+"nigeria"
+],
+"l": []
+},
+{
+"t": "Hamás confirma la muerte de su jefe militar, Nafez Sabih, en un bombardeo israelí en Gaza",
+"u": "https://www.france24.com/es/video/20261206-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-nafez-sabih-en-un-bombardeo-israel%C3%AD-en-gaza",
+"m": "France 24",
+"f": "2026-12-06T18:42:31Z",
+"r": "Hamás confirmó la muerte de su jefe militar, Nafez Sabih, en un bombardeo israelí contra un edificio residencial de la ciudad de Gaza durante la noche del 5 al 6 de diciembre. Israel, que anunció antes el ataque, ha tenido como objetivo a cinco jefes del…",
 "a": [
 "israel"
 ],
 "l": [
 "gaza"
 ]
+},
+{
+"t": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
+"u": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+"m": "El País",
+"f": "2026-12-06T18:32:46Z",
+"r": "La candidata francesa y la primera ministra italiana rompen en Roma su distancia de los últimos años ante la perspectiva de formar una minoría de bloqueo en la UE si ambas ganan sus elecciones",
+"a": [
+"ue",
+"francia",
+"italia",
+"espana"
+],
+"l": []
+},
+{
+"t": "Trump pide \"una rebaja gigantesca\" de tipos de interés a la Fed",
+"u": "https://www.europapress.es/internacional/noticia-trump-pide-rebaja-gigantesca-tipos-interes-fed-20261206192851.html",
+"m": "Europa Press",
+"f": "2026-12-06T18:28:51Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha defendido este domingo la necesidad de una \"rebaja gigantesca\" de tipos de interés a la Reserva Federal estadounidense para impulsar la economía.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
+"u": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
+"m": "El País",
+"f": "2026-12-06T18:27:46Z",
+"r": "El actual presidente obtiene el 39% de los votos y se beneficia de la división de la oposición en seis candidaturas diferentes",
+"a": [],
+"l": []
+},
+{
+"t": "Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
+"u": "https://www.france24.com/es/video/20261206-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
+"m": "France 24",
+"f": "2026-12-06T17:55:41Z",
+"r": "El dirigente de Hamás Bassem Naim lamentó en X la muerte de Nafez Sabih y de sus compañeros, que calificó de \"una pérdida inmensa\". También criticó la impotencia de quienes presencian la muerte de los líderes palestinos y aseguró que su asesinato no quebrará…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Un proyectil de los hutíes impacta en la Torre Al Faisaliá de Riad",
+"u": "https://www.europapress.es/internacional/noticia-proyectil-huties-impacta-torre-faisalia-riad-20261206184059.html",
+"m": "Europa Press",
+"f": "2026-12-06T17:40:59Z",
+"r": "Las milicias hutíes han logrado impactar este domingo con un proyectil en una de las torres más emblemáticas de Riad, la capital de Arabia Saudí, la Torre Al Faisaliá, causando daños menores y ningún herido.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Le Pen y Meloni se reúnen en Roma tras años de relaciones tensas por diferencias sobre Ucrania y la UE",
+"u": "https://www.france24.com/es/europa/20261206-le-pen-y-meloni-se-re%C3%BAnen-en-roma-tras-a%C3%B1os-de-relaciones-tensas-por-diferencias-sobre-ucrania-y-la-ue",
+"m": "France 24",
+"f": "2026-12-06T17:40:20Z",
+"r": "La candidata presidencial francesa de extrema derecha, Marine Le Pen, interviene en la reunión anual de Hermanos de Italia, el partido liderado por la primera ministra Giorgia Meloni, con quien se reunió en Roma tras años de discrepancias. El encuentro sirve…",
+"a": [
+"ue",
+"francia",
+"ucrania",
+"italia"
+],
+"l": []
+},
+{
+"t": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+"u": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+"m": "El País",
+"f": "2026-12-06T17:02:50Z",
+"r": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El presidente Barrow es el candidato más votado de las presidenciales de Gambia con el 85% escrutado",
+"u": "https://www.europapress.es/internacional/noticia-presidente-barrow-candidato-mas-votado-presidenciales-gambia-85-escrutado-20261206172943.html",
+"m": "Europa Press",
+"f": "2026-12-06T16:29:43Z",
+"r": "El presidente saliente de Gambia, Adama Barrow, ha sido el más votado en las elecciones presidenciales celebradas este sábado en Gambia con un 39% de apoyo, según el recuento oficial correspondiente al escrutinio de 45 de las 53 circunscripciones del país, un…",
+"a": [],
+"l": []
+},
+{
+"t": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
+"u": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-06T16:04:06Z",
+"r": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "\"Lo logré\": Gadi Eisenkot informa al presidente Isaac Herzog que ha alcanzado a formar gobierno",
+"u": "https://www.france24.com/es/medio-oriente/20261206-israel-eisenkot-tiene-hasta-medianoche-del-domingo-para-formar-gobierno-a-14-esca%C3%B1os-de-la-mayor%C3%ADa-absoluta",
+"m": "France 24",
+"f": "2026-12-06T14:35:48Z",
+"r": "El líder de la oposición israelí, Gadi Eisenkot, informó tres horas antes de que expirara el plazo que ha logrado un acuerdo para formar gobierno y convertirse en primer ministro en lugar de Benjamin Netanyahu. Eisenkot notificó al presidente Isaac Herzog y…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Carrera contrarreloj en Israel para que Eisenkot forme gobierno y releve a Netanyahu",
+"u": "https://www.france24.com/es/video/20261206-carrera-contrarreloj-en-israel-para-que-eisenkot-forme-gobierno-y-releve-a-netanyahu",
+"m": "France 24",
+"f": "2026-12-06T13:40:35Z",
+"r": "Continúa la carrera contrarreloj para que Gadi Eisenkot forme gobierno en Israel. El líder del partido Yashar! y exjefe del Estado Mayor intenta poner fin a la era del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones del 27 de octubre,…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Gadi Eisenkot prevé anunciar este domingo un nuevo gobierno en Israel, que destronaría a Netanyahu",
+"u": "https://www.france24.com/es/video/20261206-gadi-eisenkot-prev%C3%A9-anunciar-este-domingo-un-nuevo-gobierno-en-israel-que-destronar%C3%ADa-a-netanyahu",
+"m": "France 24",
+"f": "2026-12-06T13:39:27Z",
+"r": "El líder de Yashar! y exjefe del Estado Mayor, Gadi Eisenkot, prevé anunciar este 6 de diciembre si logró formar Gobierno en Israel. Si lo consigue, pondría fin a la era del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones del 27 de…",
+"a": [
+"israel"
+],
+"l": []
 },
 {
 "t": "Ucrania ataca con drones planta química cercana a Moscú",
@@ -34,20 +300,6 @@
 "l": []
 },
 {
-"t": "Militares israelíes matan a un hombre con síndrome de Down en una incursión en Siria",
-"u": "https://www.europapress.es/internacional/noticia-militares-israelies-matan-hombre-sindrome-dawn-incursion-siria-20261206130706.html",
-"m": "Europa Press",
-"f": "2026-12-06T12:07:06Z",
-"r": "El sirio de 47 años y con síndrome de Down Muaz Salama al Bair murió tiroteado por militares israelíes durante una incursión en una localidad siria el 22 de octubre, según ha denunciado la organización pro Derechos Humanos Human Rights Watch (HRW), que…",
-"a": [
-"siria",
-"onu"
-],
-"l": [
-"siria"
-]
-},
-{
 "t": "Australia: miles rinden homenaje a las víctimas de Bondi un año después del ataque antisemita",
 "u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-australia-miles-homenajean-a-las-v%C3%ADctimas-de-bondi-un-a%C3%B1o-despu%C3%A9s-del-ataque-antisemita",
 "m": "France 24",
@@ -59,19 +311,7 @@
 "l": []
 },
 {
-"t": "China expulsa un pesquero japonés de las aguas en disputa de las islas Diaoyu/Senkaku",
-"u": "https://www.europapress.es/internacional/noticia-china-expulsa-pesquero-japones-aguas-disputa-islas-diaoyu-senkaku-20261206124535.html",
-"m": "Europa Press",
-"f": "2026-12-06T11:45:35Z",
-"r": "La Guardia Costera Chian (CCG) ha expulsado al pesquero japonés 'Tsurumaru' de las aguas en disputa de las islas Diaoyu --Senkaku, por su nombre en japonés-- tras detectar su entrada en las aguas territoriales insulares entre el sábado y el domingo, un…",
-"a": [
-"china",
-"japon"
-],
-"l": []
-},
-{
-"t": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+"t": "Australia conmemora el primer aniversario del tiroteo masivo en Bondi Beach durante una celebración de Hanukkah",
 "u": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-06T10:31:34Z",
@@ -95,19 +335,6 @@
 ]
 },
 {
-"t": "Al menos seis muertos y una docena de heridos en nuevos ataques de las FDI en la ciudad en Gaza pese al alto el fuego",
-"u": "https://www.europapress.es/internacional/noticia-menos-seis-muertos-docena-heridos-nuevos-ataques-fdi-ciudad-gaza-pese-alto-fuego-20261206112344.html",
-"m": "Europa Press",
-"f": "2026-12-06T10:23:44Z",
-"r": "Al menos seis personas han fallecido y otras doce han resultado heridas, entre ellas mujeres y niños, un ataque aéreo israelí contra un edificio residencial en el barrio de Al Sahaba, en la ciudad de Gaza, perpetrado durante la madrugada de este domingo pese…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Primero Sánchez, después Macron: el europeísmo se bate en retirada",
 "u": "https://elpais.com/internacional/2026-12-05/primero-sanchez-despues-macron-el-europeismo-se-bate-en-retirada.html",
 "m": "El País",
@@ -119,19 +346,6 @@
 "espana"
 ],
 "l": []
-},
-{
-"t": "La OMS denuncia la muerte de dos trabajadores en un nuevo ataque armado que amenaza la respuesta al ébola en RDC",
-"u": "https://www.europapress.es/internacional/noticia-oms-denuncia-muerte-dos-trabajadores-nuevo-ataque-armado-amenaza-respuesta-ebola-rdc-20261206105831.html",
-"m": "Europa Press",
-"f": "2026-12-06T09:58:31Z",
-"r": "La Organización Mundial de la Salud (OMS) ha denunciado la muerte de dos conductores de una empresa encargad de transportar suministros para combatir el brote de ébola en República Democrática del Congo (RDC), en un nuevo episodio de la creciente violencia…",
-"a": [
-"rd_congo"
-],
-"l": [
-"kivu"
-]
 },
 {
 "t": "Minera Barrick confirma 8 muertos tras ataque al proyecto en Pakistán",
@@ -146,7 +360,7 @@
 "l": []
 },
 {
-"t": "El Ejército israelí anuncia la muerte del jefe del brazo militar de Hamás en la Franja de Gaza",
+"t": "El Ejército israelí mata al jefe del brazo militar de Hamás en la Franja de Gaza",
 "u": "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
 "m": "Europa Press",
 "f": "2026-12-06T08:40:55Z",
@@ -157,18 +371,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "EEUU condena el \"cobarde ataque terrorista\" contra una mina de oro en Pakistán y agradece la intervención del Ejército",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-condena-cobarde-ataque-terrorista-contra-mina-oro-pakistan-agradece-intervencion-ejercito-20261206091222.html",
-"m": "Europa Press",
-"f": "2026-12-06T08:12:22Z",
-"r": "Estados Unidos ha condenado el ataque perpetrado este sábado contra los trabajadores de las instalaciones de Reko Diq, la mina de oro y cobre más importante de Pakistán, y ha expresado sus condolencias a los familiares de las víctimas mortales, al tiempo que…",
-"a": [
-"eeuu",
-"pakistan"
-],
-"l": []
 },
 {
 "t": "Israel advierte que Irán desarrolla armas químicas, ¿qué hay detrás?",
@@ -194,31 +396,6 @@
 "l": []
 },
 {
-"t": "Los hutíes de Yemen confirman la muerte ocho personas y 15 heridos en una nueva oleada de ataques aéreos saudíes",
-"u": "https://www.europapress.es/internacional/noticia-huties-yemen-confirman-muerte-ocho-personas-15-heridos-nueva-oleada-ataques-aereos-saudies-20261206073945.html",
-"m": "Europa Press",
-"f": "2026-12-06T06:39:45Z",
-"r": "Al menos ocho personas han muerto y otras diez han resultado heridas este sábado en lo que la milicia rebele hutí de Yemen ha denunciado como una serie de bombardeos ejecutados por Arabia Saudí, en un contexto marcado por el repunte de las hostilidades…",
-"a": [
-"arabia",
-"yemen"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
-"t": "La policía detiene a cinco personas tras el incendio que provocó 26 muertos en un túnel en el este de China",
-"u": "https://www.europapress.es/internacional/noticia-policia-detiene-cinco-personas-incendio-provoco-26-muertos-tunel-china-20261206063018.html",
-"m": "Europa Press",
-"f": "2026-12-06T05:30:18Z",
-"r": "Las autoridades chinas han detenido a cinco personas, incluidos los conductores de un autobús de pasajeros y un camión, por el incendio en un túnel de la autopista que ha dejado 26 muertes en la provincia de Fujian, en el este de China.",
-"a": [
-"china"
-],
-"l": []
-},
-{
 "t": "La relevancia de los partidos árabes expande el discurso racista en Israel",
 "u": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
 "m": "El País",
@@ -230,16 +407,13 @@
 "l": []
 },
 {
-"t": "Alejandra Torres Camprubí, abogada de Gambia contra Myanmar en La Haya: “Hemos aprendido cómo probar un genocidio”",
-"u": "https://elpais.com/internacional/2026-12-06/alejandra-torres-camprubi-abogada-de-gambia-contra-myanmar-en-la-haya-hemos-aprendido-como-probar-un-genocidio.html",
+"t": "El ‘Watergate’ en ciernes de Donald Trump",
+"u": "https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html",
 "m": "El País",
 "f": "2026-12-06T04:45:01Z",
-"r": "La letrada estima que sin la sentencia “histórica” contra el Estado birmano sería “prácticamente imposible” que Sudáfrica gane en un futuro contra Israel",
+"r": "El escándalo de Nvidia, que afecta a la seguridad nacional, divide al partido republicano y alcanza de lleno a la Casa Blanca por influir en la restitución de Huang",
 "a": [
-"israel",
-"sudafrica",
-"paises_bajos",
-"myanmar"
+"eeuu"
 ],
 "l": []
 },
@@ -256,13 +430,16 @@
 "l": []
 },
 {
-"t": "El ‘Watergate’ en ciernes de Donald Trump",
-"u": "https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html",
+"t": "Alejandra Torres Camprubí, abogada de Gambia contra Myanmar en La Haya: “Hemos aprendido cómo probar un genocidio”",
+"u": "https://elpais.com/internacional/2026-12-06/alejandra-torres-camprubi-abogada-de-gambia-contra-myanmar-en-la-haya-hemos-aprendido-como-probar-un-genocidio.html",
 "m": "El País",
 "f": "2026-12-06T04:45:01Z",
-"r": "El escándalo de Nvidia, que afecta a la seguridad nacional, divide al partido republicano y alcanza de lleno a la Casa Blanca por influir en la restitución de Huang",
+"r": "La letrada estima que sin la sentencia “histórica” contra el Estado birmano sería “prácticamente imposible” que Sudáfrica gane en un futuro contra Israel",
 "a": [
-"eeuu"
+"israel",
+"sudafrica",
+"paises_bajos",
+"myanmar"
 ],
 "l": []
 },
@@ -311,17 +488,6 @@
 "l": []
 },
 {
-"t": "Guatemala: ¿por qué la embajada de Estado Unidos advierte sobre posibles ataques de la MS-13?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
-"m": "France 24",
-"f": "2026-12-06T01:04:59Z",
-"r": "",
-"a": [
-"guatemala"
-],
-"l": []
-},
-{
 "t": "Guatemala: ¿por qué la embajada de Estados Unidos advierte sobre posibles ataques de la MS-13?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
 "m": "France 24",
@@ -331,17 +497,6 @@
 "eeuu",
 "francia",
 "guatemala"
-],
-"l": []
-},
-{
-"t": "Informe desde Washington: Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado",
-"u": "https://www.france24.com/es/video/20261206-informe-desde-washington-nidal-hasan-autor-del-tiroteo-en-fort-hood-fue-ejecutado",
-"m": "France 24",
-"f": "2026-12-06T00:45:07Z",
-"r": "Un pelotón de fusilamiento del Ejército estadounidense ejecutó a Nidal Hasan este sábado 5 de diciembre por la masacre a tiros que perpetró en Fort Hood, siendo la primera vez en más de 60 años que las Fuerzas Armadas de Estados Unidos ejecutan una sentencia…",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -368,32 +523,6 @@
 "l": []
 },
 {
-"t": "Waltz, nuevo portavoz de la Casa Blanca: ¿Qué se puede esperar de su nombramiento?",
-"u": "https://www.france24.com/es/video/20261205-waltz-nuevo-portavoz-de-la-casa-blanca-qu%C3%A9-se-puede-esperar-de-su-nombramiento",
-"m": "France 24",
-"f": "2026-12-05T22:13:24Z",
-"r": "El presidente estadounidense Donald Trump anunció que el embajador ante las Naciones Unidas, Mike Waltz, quien dejó un alto cargo de seguridad nacional en 2025 después de haber agregado sin darse cuenta a un periodista a un chat confidencial en Signal sobre…",
-"a": [
-"eeuu",
-"yemen",
-"onu"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
-"t": "Ejecutado por fusilamiento el autor de tiroteo en base militar de EEUU",
-"u": "https://www.dw.com/es/ejecutado-por-fusilamiento-el-autor-de-tiroteo-en-base-militar-de-eeuu/a-80151327?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T21:09:00Z",
-"r": "\"Nuestros soldados llevaron a cabo esta misión con profesionalismo y disciplina\", afirmó el secretario interino del Ejército.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
 "u": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -401,32 +530,6 @@
 "r": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "¿\"Fuego amigo\" o ataque? Las dudas tras el accidente de un F-16 en Ormuz",
-"u": "https://www.france24.com/es/video/20261205-fuego-amigo-o-ataque-las-dudas-tras-el-accidente-de-un-f-16-en-ormuz",
-"m": "France 24",
-"f": "2026-12-05T19:18:28Z",
-"r": "El accidente de un caza F-16 estadounidense cerca del estrecho de Ormuz ha generado interrogantes en medio de las tensiones entre Washington y Teherán. Aunque el piloto logró eyectarse y fue rescatado con vida, las causas del incidente siguen bajo…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Al menos ocho muertos en un asalto a un complejo minero en Pakistán reivindicado por separatistas",
-"u": "https://www.france24.com/es/asia-pac%C3%ADfico/20261205-al-menos-ocho-muertos-en-un-asalto-a-un-complejo-minero-en-pakist%C3%A1n-reivindicado-por-separatistas",
-"m": "France 24",
-"f": "2026-12-05T19:08:24Z",
-"r": "Hombres armados atacaron el campamento en un proyecto minero de cobre y oro operado por una empresa canadiense en la provincia suroccidental de Baluchistán, en Pakistán, donde perdieron la vida tres empleados extranjeros y cinco civiles paquistaníes. Los…",
-"a": [
-"pakistan",
-"canada"
 ],
 "l": []
 },
@@ -443,29 +546,6 @@
 "l": []
 },
 {
-"t": "¿Por qué falló el \"Acuerdo de Bonn\" en Afganistán?",
-"u": "https://www.dw.com/es/¿por-qué-falló-el-acuerdo-de-bonn-en-afganistán/a-80150162?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T18:33:00Z",
-"r": "En 2001, un acuerdo que preveía un orden político pos-talibán en Afganistán generó optimismo de cara al futuro. DW analiza qué fue lo que falló.",
-"a": [
-"afganistan"
-],
-"l": []
-},
-{
-"t": "Más de 600.000 militares rusos han muerto en Ucrania",
-"u": "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-05T17:59:00Z",
-"r": "La jefa del MI6 afirmó que Rusia ha sufrido más de 1,6 millones de bajas en Ucrania desde que comenzó la guerra y que 50.000 de sus efectivos mueren o resultan heridos cada mes.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "El avance de Vox en España apuntala la normalización de Le Pen y la ultraderecha europea",
 "u": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
 "m": "El País",
@@ -474,30 +554,6 @@
 "a": [
 "ue",
 "espana"
-],
-"l": []
-},
-{
-"t": "El Ejército de EE. UU. ejecuta a Nidal Hasan, primer fusilamiento en 65 años",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-el-ej%C3%A9rcito-de-ee-uu-se-prepara-para-fusilar-a-nidal-hasan-un-hecho-in%C3%A9dito-en-m%C3%A1s-de-60-a%C3%B1os",
-"m": "France 24",
-"f": "2026-12-05T17:33:07Z",
-"r": "Un pelotón de fusilamiento del Ejército estadounidense ejecutó este sábado a Nidal Hasan, un expsiquiatra de las Fuerzas Armadas que mató a 13 personas en un tiroteo en 2009 en la base militar de Fort Hood. La ejecución tuvo lugar a las 13:15 hora local en…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos",
-"u": "https://www.france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos",
-"m": "France 24",
-"f": "2026-12-05T16:51:49Z",
-"r": "Una docena de civiles ucranianos murieron entre la noche del viernes y la madrugada del sábado en una serie de ataques aéreos rusos contra múltiples regiones del país. Los aliados occidentales de Kiev presionan al Kremlin para establecer \"sin más demora\" una…",
-"a": [
-"rusia",
-"reino_unido",
-"ucrania"
 ],
 "l": []
 },
@@ -522,24 +578,14 @@
 "l": []
 },
 {
-"t": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-"u": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+"t": "El caso de Nvidia abre grietas entre los republicanos y Trump",
+"u": "https://elpais.com/us/2026-12-05/el-caso-de-nvidia-abre-grietas-entre-los-republicanos-y-trump.html",
 "m": "El País",
-"f": "2026-12-05T12:07:04Z",
-"r": "Llega al puesto tras el paso fugaz de Katie Zacharia, quien duró apenas cinco días en el cargo",
+"f": "2026-12-05T09:30:00Z",
+"r": "El presidente de EE UU mantiene su apoyo a Jensen Huang, pero lo matiza ante el riesgo de verse arrastrado por las críticas a su aliado tecnológico y consejero delegado del gigante de los semiconductores",
 "a": [
-"eeuu",
-"onu"
+"eeuu"
 ],
-"l": []
-},
-{
-"t": "Los populares sucumben al empuje ultra y dinamitan el equilibrio de las mayorías en el Parlamento Europeo",
-"u": "https://elpais.com/internacional/2026-12-05/los-populares-sucumben-al-empuje-ultra-y-dinamitan-el-equilibrio-de-las-mayorias-en-el-parlamento-europeo.html",
-"m": "El País",
-"f": "2026-12-05T04:45:01Z",
-"r": "Las tres formaciones más conservadoras de la Eurocámara logran imponer partes esenciales de su agenda pese a contar con solo 197 de los 720 escaños",
-"a": [],
 "l": []
 },
 {
@@ -594,30 +640,6 @@
 "l": []
 },
 {
-"t": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
-"u": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
-"m": "El País",
-"f": "2026-12-04T23:26:32Z",
-"r": "Los primeros indicios apuntan a que el F-16 fue derribado, según medios estadounidenses",
-"a": [
-"eeuu"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
-"u": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-04T22:40:11Z",
-"r": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
-"a": [
-"cuba"
-],
-"l": []
-},
-{
 "t": "¿Se prepara Alemania para una guerra en el espacio?",
 "u": "https://www.dw.com/es/¿se-prepara-alemania-para-una-guerra-en-el-espacio/a-80146457?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -625,17 +647,6 @@
 "r": "Alemania prevé invertir cerca de 7.000 millones de euros en armamento espacial. ¿Qué amenazas busca contrarrestar y qué consecuencias podría tener un conflicto en el espacio para la vida en la Tierra?",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
-"u": "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
-"m": "El País",
-"f": "2026-12-04T18:07:12Z",
-"r": "Francia celebra un homenaje a quienes sufrieron el ataque en el que el autor disparó al azar por la calle buscando personas que no fueran blancas",
-"a": [
-"francia"
 ],
 "l": []
 },
@@ -718,17 +729,6 @@
 "r": "La mejora del partido gobernante en las municipales despeja a Lai Ching-te el camino hacia la reelección en 2028",
 "a": [
 "taiwan"
-],
-"l": []
-},
-{
-"t": "Expulsar migrantes es más fácil de decir que de hacer: Meloni no logra cambiar las cifras en cuatro años",
-"u": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
-"m": "El País",
-"f": "2026-12-04T04:45:01Z",
-"r": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero los datos son similares o menores a los del pasado, incluso con Ejecutivos de centroizquierda. En esencia, depende de la voluntad de los países de origen",
-"a": [
-"italia"
 ],
 "l": []
 },
@@ -893,17 +893,6 @@
 "l": []
 },
 {
-"t": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-"u": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-02T10:45:52Z",
-"r": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
-"a": [
-"suecia"
-],
-"l": []
-},
-{
 "t": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-guatemala-vuelven-las-%C3%A9pocas-oscuras-de-la-violencia-pol%C3%ADtica-y-la-penetraci%C3%B3n-del-narco",
 "m": "France 24",
@@ -912,27 +901,6 @@
 "a": [
 "guatemala"
 ],
-"l": []
-},
-{
-"t": "Cuarta presidencia de Lula da Silva: ¿qué hará con la seguridad de Brasil?",
-"u": "https://www.france24.com/es/programas/en-contexto/20261201-cuarta-presidencia-de-lula-da-silva-qu%C3%A9-har%C3%A1-con-la-seguridad-de-brasil",
-"m": "France 24",
-"f": "2026-12-01T20:27:00Z",
-"r": "En nuestra sección En Contexto analizamos el nombramiento del vicepresidente de Brasil, Geraldo Alckmin, como titular del nuevo Ministerio de Seguridad Pública del próximo Gobierno de Luiz Inácio Lula da Silva. Cuál es la experiencia de Alckmin y los…",
-"a": [
-"eeuu",
-"brasil"
-],
-"l": []
-},
-{
-"t": "Fuera de nuestra tierra",
-"u": "https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html",
-"m": "El País",
-"f": "2026-12-01T18:39:20Z",
-"r": "Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total",
-"a": [],
 "l": []
 }
 ]
