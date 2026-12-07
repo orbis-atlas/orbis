@@ -1,5 +1,5 @@
 {
-"act": "2026-12-06T21:57:58Z",
+"act": "2026-12-07T03:38:11Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,148 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Manifestantes opositores exigen a Sheinbaum una renovación del INE para las elecciones de 2027",
+"u": "https://www.france24.com/es/video/20261207-manifestantes-opositores-exigen-a-sheinbaum-una-renovaci%C3%B3n-del-ine-para-las-elecciones-de-2027",
+"m": "France 24",
+"f": "2026-12-07T02:49:44Z",
+"r": "Miles de manifestantes opositores al Gobierno de Claudia Sheinbaum salieron a las calles de Ciudad de México y otras ciudades del país, para exigir un organismo electoral independiente de cara a las elecciones federales de 2027. El Instituto Nacional…",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "Los hutíes atacan emblemática torre de capital de Arabia Saudita",
+"u": "https://www.dw.com/es/los-hutíes-atacan-emblemática-torre-de-capital-de-arabia-saudita/a-80154238?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-07T01:47:00Z",
+"r": "Un portavoz hutí justificó el ataque en Riad, diciendo que fue una respuesta “a los bombardeos sauditas en Yemen”.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "EEUU ataca frente a Omán un buque con gas licuado por \"vulnerar el bloqueo naval contra Irán\"",
+"u": "https://www.europapress.es/internacional/noticia-registrado-incidente-fuerzas-militares-buque-gas-licuado-frente-oman-20261207020931.html",
+"m": "Europa Press",
+"f": "2026-12-07T01:09:31Z",
+"r": "El Mando Central de las Fuerzas Armadas estadounidenses (CENTCOM) ha reivindicado este domingo un ataque aéreo contra un buque cisterna de gas licuado de petróleo (GLP) al que ha \"inutilizado\" con \"munición de precisión\" asegurando que había \"ignorado…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Eisenkot al anunciar un pacto para formar gobierno: es hora de \"cambiar el rumbo\"",
+"u": "https://www.france24.com/es/medio-oriente/20261207-eisenkot-al-anunciar-un-pacto-para-formar-gobierno-es-hora-de-cambiar-el-rumbo",
+"m": "France 24",
+"f": "2026-12-07T01:04:54Z",
+"r": "El exjefe militar israelí informó este 6 de diciembre al presidente Isaac Herzog que está listo para formar gobierno, lo que supondría el fin del periodo de Benjamin Netanyahu como primer ministro. Mientras Likud y su líder acusan a Eisenkot de elegir…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Israel: Eisenkot informó al presidente Herzog que logró un acuerdo para la formación de gobierno",
+"u": "https://www.france24.com/es/video/20261207-israel-eisenkot-inform%C3%B3-al-presidente-herzog-que-logr%C3%B3-un-acuerdo-para-la-formaci%C3%B3n-de-gobierno",
+"m": "France 24",
+"f": "2026-12-07T00:36:40Z",
+"r": "Gadi Eisenkot, el líder opositor israelí, se ha dedicado desde noviembre a negociar la formación de un nuevo Gobierno con posibles aliados en la Knéset, después de que el presidente Isaac Herzog le encomendara esa tarea tras las elecciones del 27 de octubre.…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "¿Advertencia o propaganda? Jefe de la CIA amenaza a Cuba con la misma operación militar en Venezuela",
+"u": "https://www.france24.com/es/video/20261207-advertencia-o-propaganda-jefe-de-la-cia-amenaza-a-cuba-con-la-misma-operaci%C3%B3n-militar-en-venezuela",
+"m": "France 24",
+"f": "2026-12-07T00:19:19Z",
+"r": "Desde el Foro de Defensa Nacional en California, el director de la CIA, John Ratcliff, lanzó una contundente advertencia a Cuba, afirmando que las autoridades de La Habana no deberían dejar que les pase lo mismo que le pasó Gobierno de Nicolás Maduro en…",
+"a": [
+"venezuela",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Más de 800 migrantes marcan el récord de llegadas diario de 2026 en Reino Unido, que registra tres muertes en el Canal",
+"u": "https://www.europapress.es/internacional/noticia-mas-800-migrantes-marcan-record-llegadas-diario-2026-reino-unido-registra-tres-muertes-canal-20261207011041.html",
+"m": "Europa Press",
+"f": "2026-12-07T00:10:41Z",
+"r": "Dos hombres han sido detenidos \"como sospechosos de homicidio involuntario\" tras la muerte de una niña turca de once años en una de las embarcaciones del viernes",
+"a": [
+"reino_unido",
+"turquia"
+],
+"l": []
+},
+{
+"t": "EE.UU. derriba por error uno de sus propios cazas F-16 cerca de Ormuz",
+"u": "https://www.dw.com/es/ee-uu-derriba-por-error-uno-de-sus-propios-cazas-f-16-cerca-de-ormuz/a-80154222?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-07T00:03:00Z",
+"r": "El CENTCOM informó en un comunicado que el incidente ocurrió después de \"varios ataques de drones y misiles\" por parte de Irán.",
+"a": [
+"eeuu",
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Dimite el ministro de Trabajo de Bolivia tras las críticas por sus declaraciones machistas",
+"u": "https://www.europapress.es/internacional/noticia-dimite-ministro-trabajo-bolivia-criticas-declaraciones-machistas-20261206233735.html",
+"m": "Europa Press",
+"f": "2026-12-06T22:37:35Z",
+"r": "El ministro de Trabajo, Empleo y Previsión Social de Bolivia, Williams Bascopé, ha anunciado este domingo su dimisión en medio de la polémica generada tras unas declaraciones del pasado jueves en las que dijo que \"jamás en la vida le des poder a una mujer\".",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+"u": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html",
+"m": "El País",
+"f": "2026-12-06T22:07:39Z",
+"r": "El primer ministro en funciones de Israel exhorta a varios diputados del bloque opuesto a cambiar de bando y votar contra la investidura",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
+"u": "https://www.dw.com/es/eisenkot-anuncia-que-formará-un-gobierno-de-emergencia-en-minoría/a-80154177?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-06T22:07:00Z",
+"r": "El exjefe militar que busca desplazar al primer ministro Benjamin Netanyahu informó al presidente que formó un gobierno, lo que se espera enfrente un voto de confianza en los próximos días en el Parlamento.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "¿Qué tan estable sería un Gobierno liderado por Gadi Eisenkot?",
+"u": "https://www.france24.com/es/video/20261206-qu%C3%A9-tan-estable-ser%C3%ADa-un-gobierno-liderado-por-gadi-eisenkot",
+"m": "France 24",
+"f": "2026-12-06T21:41:07Z",
+"r": "Tras el anuncio de Gadi Eisenkot de que logró un acuerdo que le permite formar gobierno antes de que se cumpliera el plazo, empiezan a surgir las interrogantes sobre el futuro político de Israel y las implicaciones de una eventual salida de Benjamin…",
+"a": [
+"israel",
+"argentina"
+],
+"l": []
+},
 {
 "t": "Eisenkot anuncia un Gobierno en Israel y se dispone a destronar a Netanyahu",
 "u": "https://www.france24.com/es/video/20261206-eisenkot-anuncia-un-gobierno-en-israel-y-se-dispone-a-destronar-a-netanyahu",
@@ -60,7 +202,7 @@
 "u": "https://www.europapress.es/internacional/noticia-eeuu-confirma-derribo-fuego-amigo-16-golfo-persico-20261206214019.html",
 "m": "Europa Press",
 "f": "2026-12-06T20:40:19Z",
-"r": "El Mando Central de las Fuerzas Armadas estadounidenses (CENTCOM) ha informado este domingo de que el derribo de un caza F-16 en el golfo Pérsico el pasado viernes se produjo debido a una \"designación de objetivo incorrecta\" por parte de otro avión…",
+"r": "Afirmando que \"no hay nada de 'amigo' en el llamado fuego amigo\", el Pentágono anuncia que abandona la expresión y la sustituye por \"ataque erróneo\"",
 "a": [
 "eeuu"
 ],
@@ -235,15 +377,6 @@
 "l": []
 },
 {
-"t": "El presidente Barrow es el candidato más votado de las presidenciales de Gambia con el 85% escrutado",
-"u": "https://www.europapress.es/internacional/noticia-presidente-barrow-candidato-mas-votado-presidenciales-gambia-85-escrutado-20261206172943.html",
-"m": "Europa Press",
-"f": "2026-12-06T16:29:43Z",
-"r": "El presidente saliente de Gambia, Adama Barrow, ha sido el más votado en las elecciones presidenciales celebradas este sábado en Gambia con un 39% de apoyo, según el recuento oficial correspondiente al escrutinio de 45 de las 53 circunscripciones del país, un…",
-"a": [],
-"l": []
-},
-{
 "t": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
 "u": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -277,17 +410,6 @@
 "l": []
 },
 {
-"t": "Gadi Eisenkot prevé anunciar este domingo un nuevo gobierno en Israel, que destronaría a Netanyahu",
-"u": "https://www.france24.com/es/video/20261206-gadi-eisenkot-prev%C3%A9-anunciar-este-domingo-un-nuevo-gobierno-en-israel-que-destronar%C3%ADa-a-netanyahu",
-"m": "France 24",
-"f": "2026-12-06T13:39:27Z",
-"r": "El líder de Yashar! y exjefe del Estado Mayor, Gadi Eisenkot, prevé anunciar este 6 de diciembre si logró formar Gobierno en Israel. Si lo consigue, pondría fin a la era del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones del 27 de…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Ucrania ataca con drones planta química cercana a Moscú",
 "u": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -296,17 +418,6 @@
 "a": [
 "rusia",
 "ucrania"
-],
-"l": []
-},
-{
-"t": "Australia: miles rinden homenaje a las víctimas de Bondi un año después del ataque antisemita",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-australia-miles-homenajean-a-las-v%C3%ADctimas-de-bondi-un-a%C3%B1o-despu%C3%A9s-del-ataque-antisemita",
-"m": "France 24",
-"f": "2026-12-06T12:00:00Z",
-"r": "Multitudes se reunieron este domingo en la playa de Bondi, en Sídney, durante la festividad judía de Janucá, para conmemorar el primer aniversario del tiroteo que dejó 16 muertos y decenas de heridos. La Policía informó que un hombre de 32 años fue detenido…",
-"a": [
-"australia"
 ],
 "l": []
 },
@@ -335,31 +446,6 @@
 ]
 },
 {
-"t": "Primero Sánchez, después Macron: el europeísmo se bate en retirada",
-"u": "https://elpais.com/internacional/2026-12-05/primero-sanchez-despues-macron-el-europeismo-se-bate-en-retirada.html",
-"m": "El País",
-"f": "2026-12-06T10:08:51Z",
-"r": "La salida del líder socialista español anuncia un repliegue de los defensores de una UE más integrada",
-"a": [
-"ue",
-"francia",
-"espana"
-],
-"l": []
-},
-{
-"t": "Minera Barrick confirma 8 muertos tras ataque al proyecto en Pakistán",
-"u": "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-06T09:01:00Z",
-"r": "Tras el agresión, la minera canadiense detuvo todas las actividades en el yacimiento de Reko Diq.",
-"a": [
-"pakistan",
-"canada"
-],
-"l": []
-},
-{
 "t": "El Ejército israelí mata al jefe del brazo militar de Hamás en la Franja de Gaza",
 "u": "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
 "m": "Europa Press",
@@ -371,29 +457,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "Israel advierte que Irán desarrolla armas químicas, ¿qué hay detrás?",
-"u": "https://www.dw.com/es/israel-advierte-que-irán-desarrolla-armas-químicas-¿qué-hay-detrás/a-80151309?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-06T08:01:00Z",
-"r": "Mientras Israel Katz, aliado de Netanyahu, advierte sobre una nueva amenaza de armas químicas por parte de Irán, expertos señalan a DW que tales acusaciones merecen ser examinadas, aunque por ahora no demuestran peligro.",
-"a": [
-"iran",
-"israel"
-],
-"l": []
-},
-{
-"t": "Lula se opera para extirpar un cáncer de piel en el brazo y se somete a una cirugía de párpados",
-"u": "https://www.europapress.es/internacional/noticia-lula-opera-extirpar-cancer-piel-brazo-somete-cirugia-parpados-20261206081032.html",
-"m": "Europa Press",
-"f": "2026-12-06T07:10:32Z",
-"r": "El presidente de Brasil, Luiz Inácio Lula da Silva, ha sido operado este sábado en el Hospital Sirio-Libanés de Sao Paulo para extirparle un cáncer de piel en el brazo derecho, y además se ha sometido a una cirugía plástica en los párpados inferiores.",
-"a": [
-"brasil"
-],
-"l": []
 },
 {
 "t": "La relevancia de los partidos árabes expande el discurso racista en Israel",
@@ -444,47 +507,12 @@
 "l": []
 },
 {
-"t": "Informe desde Ciudad de Guatemala: EE. UU. advierte posibles ataques de maras en lugares turísticos",
-"u": "https://www.france24.com/es/video/20261206-informe-desde-ciudad-de-guatemala-ee-uu-advierte-posibles-ataques-de-maras-en-lugares-tur%C3%ADsticos",
-"m": "France 24",
-"f": "2026-12-06T02:46:45Z",
-"r": "La embajada de Estados Unidos en Ciudad de Guatemala emitió en sus redes sociales una advertencia sobre posibles ataques de la pandilla Mara Salvatrucha en varios sectores de la capital, un llamado al que se sumó la embajada de Francia, pidiendo a sus…",
-"a": [
-"eeuu",
-"francia",
-"guatemala"
-],
-"l": []
-},
-{
-"t": "Bolsonaro recibe el alta médica después de 16 días internado en el hospital",
-"u": "https://www.europapress.es/internacional/noticia-bolsonaro-recibe-alta-medica-despues-16-dias-internado-hospital-20261206031457.html",
-"m": "Europa Press",
-"f": "2026-12-06T02:14:57Z",
-"r": "El expresidente Jair Bolsonaro ha sido dado de alta este sábado, tras pasar 16 días hospitalizado en el Hospital DF Star de Brasilia por un diagnóstico de obstrucción intestinal y neumonía. El exmandatario padece estas dolencias como consecuencia del intento…",
-"a": [
-"brasil"
-],
-"l": []
-},
-{
 "t": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
 "u": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
 "m": "El País",
 "f": "2026-12-06T01:36:52Z",
 "r": "Un grupo de chavistas lanza piedras contra los vehículos de la caravana y se registraron escaramuzas en la misa que marcó el final del recorrido",
 "a": [],
-"l": []
-},
-{
-"t": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
-"u": "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
-"m": "France 24",
-"f": "2026-12-06T01:26:19Z",
-"r": "Siete atacantes murieron en el enfrentamiento con fuerzas de seguridad durante un asalto y toma de rehenes en el campamento minero de Reko Diq, Pakistán, el sábado 5 de diciembre. El Ejército de Liberación de Baluchistán, una de las varias organizaciones…",
-"a": [
-"pakistan"
-],
 "l": []
 },
 {
@@ -578,13 +606,14 @@
 "l": []
 },
 {
-"t": "El caso de Nvidia abre grietas entre los republicanos y Trump",
-"u": "https://elpais.com/us/2026-12-05/el-caso-de-nvidia-abre-grietas-entre-los-republicanos-y-trump.html",
+"t": "México eleva sus expectativas de crecimiento económico para 2027 de la mano de un acuerdo comercial provisional con Estados Unidos",
+"u": "https://elpais.com/mexico/economia/2026-12-05/mexico-eleva-sus-expectativas-de-crecimiento-economico-para-2027-de-la-mano-de-un-acuerdo-comercial-provisional-con-estados-unidos.html",
 "m": "El País",
 "f": "2026-12-05T09:30:00Z",
-"r": "El presidente de EE UU mantiene su apoyo a Jensen Huang, pero lo matiza ante el riesgo de verse arrastrado por las críticas a su aliado tecnológico y consejero delegado del gigante de los semiconductores",
+"r": "La mayoría de los pronósticos de las multilaterales y organismos financieros se han ajustado al alza ante un mayor dinamismo en el comercio exterior y de la inversión",
 "a": [
-"eeuu"
+"eeuu",
+"mexico"
 ],
 "l": []
 },
@@ -636,28 +665,6 @@
 "a": [
 "brasil",
 "argentina"
-],
-"l": []
-},
-{
-"t": "¿Se prepara Alemania para una guerra en el espacio?",
-"u": "https://www.dw.com/es/¿se-prepara-alemania-para-una-guerra-en-el-espacio/a-80146457?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-04T18:40:00Z",
-"r": "Alemania prevé invertir cerca de 7.000 millones de euros en armamento espacial. ¿Qué amenazas busca contrarrestar y qué consecuencias podría tener un conflicto en el espacio para la vida en la Tierra?",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Alemania: ¿qué implicaría un gobierno regional de ultraderecha?",
-"u": "https://www.dw.com/es/alemania-¿qué-implicaría-un-gobierno-regional-de-ultraderecha/a-80144911?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-04T17:44:00Z",
-"r": "Menos inmigración y diversidad, más patriotismo: el partido alemán AfD quiere transformar la sociedad de Sajonia-Anhalt. ¿Hasta qué punto podría concretar sus planes si llega al poder?",
-"a": [
-"alemania"
 ],
 "l": []
 },
@@ -889,17 +896,6 @@
 "r": "Más de 13 millones de ecuatorianos acudieron a las urnas el domingo en unas elecciones locales que dejaron un mapa político fragmentado. Los resultados ponen a prueba el alcance real del poder del presidente Daniel Noboa frente a un correísmo que, pese a…",
 "a": [
 "ecuador"
-],
-"l": []
-},
-{
-"t": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-guatemala-vuelven-las-%C3%A9pocas-oscuras-de-la-violencia-pol%C3%ADtica-y-la-penetraci%C3%B3n-del-narco",
-"m": "France 24",
-"f": "2026-12-02T02:40:26Z",
-"r": "Guatemala atraviesa una profunda crisis de seguridad a contadas semanas de que se inaugure el proceso electoral para elegir presidente, diputados y alcaldes en junio de 2027. Dos asesinatos de personas de la vida pública, intimidaciones a iniciativas…",
-"a": [
-"guatemala"
 ],
 "l": []
 }
