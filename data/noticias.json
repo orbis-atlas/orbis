@@ -1,5 +1,5 @@
 {
-"act": "2026-12-08T18:50:00Z",
+"act": "2026-12-09T04:54:32Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,14 +9,447 @@
 ],
 "n": [
 {
-"t": "La ONU ordena a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
+"t": "Lecciones alemanas sobre Vox",
+"u": "https://elpais.com/internacional/2026-12-09/lecciones-alemanas-sobre-vox.html",
+"m": "El País",
+"f": "2026-12-09T04:30:01Z",
+"r": "Los partidos de centro germanos se echan las manos a la cabeza por la llegada de AfD al poder: en España llevamos años blanqueando a Vox y el PP les está abriendo las puertas del Gobierno",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Kazajistán: pulso de potencias en el corazón de Asia",
+"u": "https://elpais.com/internacional/2026-12-09/kazajistan-pulso-de-potencias-en-el-corazon-de-asia.html",
+"m": "El País",
+"f": "2026-12-09T04:30:01Z",
+"r": "China, Rusia y Estados Unidos compiten para proyectar influencia y aprovechar los ingentes recursos naturales del país centroasiático",
+"a": [
+"eeuu",
+"china",
+"rusia",
+"kazajistan"
+],
+"l": []
+},
+{
+"t": "Reino Unido inicia una operación contra casos de violaciones como el de Gisèle Pelicot tras detectar \"cientos de redes\"",
+"u": "https://www.europapress.es/internacional/noticia-reino-unido-inicia-operacion-contra-casos-violaciones-gisele-pelicot-detectar-cientos-redes-20261209051419.html",
+"m": "Europa Press",
+"f": "2026-12-09T04:14:19Z",
+"r": "La Agencia Nacional contra el Crimen (NCA, por sus siglas en inglés) de Reino Unido ha anunciado una operación para atajar junto a otras autoridades la \"creciente amenaza de los delitos sexuales organizados y la violencia doméstica\", en particular los casos…",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "Informe desde Guayaquil: la ONU pide a Ecuador restituir derechos políticos de Rafael Correa",
+"u": "https://www.france24.com/es/video/20261209-informe-desde-guayaquil-la-onu-pide-a-ecuador-restituir-derechos-pol%C3%ADticos-de-rafael-correa",
 "m": "France 24",
-"f": "2026-12-08T18:37:05Z",
-"r": "El Comité de Derechos Humanos de Naciones Unidas concluyó que el Estado ecuatoriano vulneró los derechos del expresidente Rafael Correa y pidió revisar el proceso judicial por el que fue condenado a ocho años de prisión e inhabilitado políticamente. El…",
+"f": "2026-12-09T03:46:02Z",
+"r": "La ONU pidió a Ecuador revisar la condena contra Rafael Correa y restituir sus derechos políticos. El Comité de Derechos Humanos de la ONU concluyó que el Estado ecuatoriano vulneró garantías del debido proceso en el caso por el que el expresidente fue…",
 "a": [
 "ecuador",
 "onu"
+],
+"l": []
+},
+{
+"t": "AfD hace historia: la ultraderecha gobierna un estado alemán por primera vez desde 1945",
+"u": "https://www.france24.com/es/video/20261209-afd-hace-historia-la-ultraderecha-gobierna-un-estado-alem%C3%A1n-por-primera-vez-desde-1945",
+"m": "France 24",
+"f": "2026-12-09T03:42:51Z",
+"r": "Alternativa para Alemania (AfD) alcanza un hito histórico en la política alemana. El partido, fundado en 2013 como una fuerza euroescéptica, pasó de ser una formación minoritaria a convertirse en la principal fuerza de oposición en el Bundestag y, por primera…",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Lecornu impone parte del presupuesto sin someterlo a votación y enfrentaría mociones de censura",
+"u": "https://www.france24.com/es/video/20261209-lecornu-impone-parte-del-presupuesto-sin-someterlo-a-votaci%C3%B3n-y-enfrentar%C3%ADa-mociones-de-censura",
+"m": "France 24",
+"f": "2026-12-09T03:36:31Z",
+"r": "Francia vuelve a recurrir al artículo 49.3 para sacar adelante una parte clave de su presupuesto. El primer ministro Sebastian Lecornu impuso en la Asamblea Nacional parte del proyecto de ley de financiación de la seguridad social para 2027 sin votación, una…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Reportan 5.100 evacuados de pueblo azotado por violencia en Indonesia",
+"u": "https://www.dw.com/es/reportan-5-100-evacuados-de-pueblo-azotado-por-violencia-en-indonesia/a-80174448?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-09T03:35:00Z",
+"r": "Los disturbios estallaron en la localidad de Kendari, en la región de Papúa, donde un ataque contra una residencia universitaria dejó 64 muertos.",
+"a": [
+"indonesia"
+],
+"l": []
+},
+{
+"t": "¿Es el Gobierno de Estados Unidos vulnerable a una nueva generación de ciberataques?",
+"u": "https://www.france24.com/es/video/20261209-es-el-gobierno-de-estados-unidos-vulnerable-a-una-nueva-generaci%C3%B3n-de-ciberataques",
+"m": "France 24",
+"f": "2026-12-09T03:30:59Z",
+"r": "Un nuevo escenario de amenazas para Estados Unidos: un hackeo que habría permitido acceder a información sensible sobre pagos, proveedores y operaciones en el exterior, con posibles implicaciones de inteligencia más allá del impacto económico. La irrupción de…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Multitudinaria marcha en Siria en el aniversario de la caída de Asad",
+"u": "https://www.dw.com/es/multitudinaria-marcha-en-siria-en-el-aniversario-de-la-caída-de-asad/a-80174251?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-09T03:21:00Z",
+"r": "La caída de Bashar al Asad puso fin a casi 14 años de guerra civil que causó el desplazamiento de más de 13 millones de personas.",
+"a": [
+"siria"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "Ataque hutí daña torre emblemática de Arabia Saudita y deja 13 heridos",
+"u": "https://www.dw.com/es/ataque-hutí-daña-torre-emblemática-de-arabia-saudita-y-deja-13-heridos/a-80174352?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-09T03:18:00Z",
+"r": "El ataque alcanzó a la torre Kingdom Centre, una de las más altas de Riad, donde se escucharon dos explosiones.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": []
+},
+{
+"t": "Al menos trece heridos en un ataque hutí contra el rascacielos Kingdom Centre en Riad, Arabia Saudí",
+"u": "https://www.europapress.es/internacional/noticia-huties-atacan-rascacielos-kingdom-centre-arabia-saudi-ordenar-evacuacion-20261209022831.html",
+"m": "Europa Press",
+"f": "2026-12-09T01:28:31Z",
+"r": "Al menos trece personas han resultado heridas en el ataque ejecutado por los rebeldes yemeníes hutíes contra el rascacielos Kingdom Centre, situado en el centro financiero de la capital de Arabia Saudí, Riad, según ha confirmado la Defensa Civil saudí tras un…",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Arrestado en Rusia un boliviano vinculado a una red de reclutamiento fraudulento en Bolivia para la guerra de Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-arrestado-rusia-boliviano-vinculado-red-reclutamiento-fraudulento-bolivia-guerra-ucrania-20261209015144.html",
+"m": "Europa Press",
+"f": "2026-12-09T00:51:44Z",
+"r": "El Ministerio de Exteriores de Bolivia ha anunciado este martes la detención en Rusia \"con fines de extradición\" de un hombre de nacionalidad boliviana investigado por su presunta participación \"en una red de captación y envío irregular de connacionales\" a la…",
+"a": [
+"rusia",
+"ucrania",
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Ocasio-Cortez descarta competir por la Casa Blanca en 2028 porque su labor en Nueva York \"no ha terminado\"",
+"u": "https://www.europapress.es/internacional/noticia-schumer-aprueba-candidatura-ocasio-cortez-senado-eeuu-asegura-seria-gran-senadora-20261209014924.html",
+"m": "Europa Press",
+"f": "2026-12-09T00:49:24Z",
+"r": "La legisladora del ala progresista de los demócratas afirma sentirse \"profundamente honrada\" por quienes la consideraban para una candidatura presidencial",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Polémico jefe de Comunicaciones de la Casa Blanca deja el cargo",
+"u": "https://www.dw.com/es/polémico-jefe-de-comunicaciones-de-la-casa-blanca-deja-el-cargo/a-80174184?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-09T00:45:00Z",
+"r": "Steven Cheung, conocido por su estilo provocador y por insultar a los periodistas, afirmó que ha sido un honor trabajar para \"el mejor presidente de la historia\".",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador",
+"m": "France 24",
+"f": "2026-12-09T00:42:01Z",
+"r": "El futuro de Rafael Correa en Ecuador puede entrar en una nueva etapa después de que el Comité de Derechos Humanos de Naciones Unidas determinara que el Estado ecuatoriano vulneró los derechos fundamentales del expresidente durante el proceso judicial que…",
+"a": [
+"ecuador",
+"onu"
+],
+"l": []
+},
+{
+"t": "Honduras denuncia al expresidente Juan Orlando Hernández por fraude al Estado",
+"u": "https://www.europapress.es/internacional/noticia-honduras-denuncia-expresidente-juan-orlando-hernandez-fraude-estado-20261209010539.html",
+"m": "Europa Press",
+"f": "2026-12-09T00:05:39Z",
+"r": "La Procuraduría General de la República (PGR) de Honduras ha anunciado que ha presentado una denuncia penal ante el Ministerio Público contra el expresidente Juan Orlando Hernández y otros dos antiguos altos cargos por un presunto delito de fraude en…",
+"a": [
+"honduras"
+],
+"l": []
+},
+{
+"t": "EE.UU. anuncia próximas conversaciones con Europa, OTAN y Ucrania",
+"u": "https://www.dw.com/es/ee-uu-anuncia-próximas-conversaciones-con-europa-otan-y-ucrania/a-80174086?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-09T00:02:00Z",
+"r": "El enviado del presidente Donald Trump, Jared Kushner, dijo que buscan \"planificar medidas de seguridad para la posguerra y el apoyo a Ucrania\".",
+"a": [
+"eeuu",
+"ucrania",
+"otan"
+],
+"l": []
+},
+{
+"t": "El ejército de Afganistán lanza ataques aéreos contra Pakistán",
+"u": "https://www.dw.com/es/el-ejército-de-afganistán-lanza-ataques-aéreos-contra-pakistán/a-80174101?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-08T23:50:00Z",
+"r": "Las autoridades afganas afirman que los ataques tenían como objetivo una instalación vinculada a la agencia de espionaje paquistaní (ISI).",
+"a": [
+"pakistan",
+"afganistan"
+],
+"l": []
+},
+{
+"t": "Pinochet, 20 años después: una figura que sigue dividiendo a Chile",
+"u": "https://www.france24.com/es/video/20261208-pinochet-20-a%C3%B1os-despu%C3%A9s-una-figura-que-sigue-dividiendo-a-chile",
+"m": "France 24",
+"f": "2026-12-08T23:36:01Z",
+"r": "A dos décadas de la muerte de Augusto Pinochet, su figura sigue dividiendo a Chile. Mientras algunos sectores destacan su gobierno, otros recuerdan las más de 40.000 víctimas de violaciones a los derechos humanos documentadas oficialmente durante la dictadura.",
+"a": [
+"chile"
+],
+"l": []
+},
+{
+"t": "Israel: la exención militar de los ultraortodoxos, tema que complica la formación de gobierno",
+"u": "https://www.france24.com/es/video/20261208-israel-la-exenci%C3%B3n-militar-de-los-ultraortodoxos-tema-que-complica-la-formaci%C3%B3n-de-gobierno",
+"m": "France 24",
+"f": "2026-12-08T23:32:51Z",
+"r": "La exención del servicio militar para los judíos ultraortodoxos vuelve a ser un tema clave en la política israelí. Mientras algunos partidos exigen mantener este beneficio para apoyar la formación de un nuevo gobierno de Gadi Eisenkot, otros consideran…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "La progresista Ocasio-Cortez aparca sus aspiraciones presidenciales en EE. UU.: ¿qué barajan los demócratas?",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261208-la-progresista-ocasio-cortez-aparca-sus-aspiraciones-presidenciales-en-ee-uu-qu%C3%A9-barajan-los-dem%C3%B3cratas",
+"m": "France 24",
+"f": "2026-12-08T23:04:46Z",
+"r": "La decisión de la legisladora estadounidense Alexandria Ocasio-Cortez de postularse al Senado de Estados Unidos para las elecciones de 2028 sorprendió a partidarios y figuras políticas que la consideraban una opción para la nominación presidencial demócrata.…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Somalia: los combates en Baidoa agravan la crisis y ponen a prueba el sistema federal",
+"u": "https://www.france24.com/es/video/20261208-somalia-los-combates-en-baidoa-agravan-la-crisis-ante-el-auge-secesionista",
+"m": "France 24",
+"f": "2026-12-08T22:34:56Z",
+"r": "Los combates en Baidoa profundizan la crisis política de Somalia y ponen a prueba la estabilidad de su sistema federal. La ciudad, clave para la ayuda humanitaria y refugio de miles de desplazados, se ha convertido en escenario de enfrentamientos entre…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Siria, dos años después de la caída de Bashar al-Assad: entre la celebración y la reconstrucción",
+"u": "https://www.france24.com/es/video/20261208-siria-dos-a%C3%B1os-despu%C3%A9s-de-la-ca%C3%ADda-de-bashar-al-assad-entre-la-celebraci%C3%B3n-y-la-reconstrucci%C3%B3n",
+"m": "France 24",
+"f": "2026-12-08T22:29:18Z",
+"r": "Dos años después de la caída de Bashar al-Assad, Siria sigue buscando reconstruirse. En Alepo y Damasco, miles de sirios celebran la libertad recuperada tras décadas de gobierno de la familia Assad y destacan cambios como la liberación de presos y el fin de…",
+"a": [
+"siria"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
+"u": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
+"m": "France 24",
+"f": "2026-12-08T22:09:01Z",
+"r": "La advertencia de Trump está vinculada a las negociaciones presupuestarias en el Congreso, donde republicanos y demócratas todavía no lograron un acuerdo para financiar la Administración federal. El plazo vence el viernes 11 de diciembre y, si no se aprueba…",
+"a": [
+"eeuu",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Los talibán bombardean Pakistán en respuesta al ataque paquistaní contra la provincia de Nimroz",
+"u": "https://www.europapress.es/internacional/noticia-taliban-bombardean-pakistan-respuesta-ataque-paquistani-contra-provincia-nimroz-20261208222011.html",
+"m": "Europa Press",
+"f": "2026-12-08T21:20:11Z",
+"r": "Los talibán afganos han anunciado el comienzo de una serie de bombardeos contra Pakistán en represalia al \"cruel bombardeo\" lanzado por el Ejército paquistaní contra la provincia afgana de Nimroz (este) y que ha dejado al menos 30 muertos, entre ellos, según…",
+"a": [
+"pakistan",
+"afganistan"
+],
+"l": []
+},
+{
+"t": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+"u": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-08T21:10:21Z",
+"r": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "China y el G20: así quiere Pekín cambiar las reglas del juego",
+"u": "https://www.dw.com/es/china-y-el-g20-así-quiere-pekín-cambiar-las-reglas-del-juego/a-80173616?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-08T20:14:00Z",
+"r": "El gigante asiático busca moldear el orden económico mundial más a la medida de sus intereses. En la cumbre de Miami, tendrá oportunidad de obtener mayor influencia y reconocimiento, y consolidar su rol como voz del Sur.",
+"a": [
+"china"
+],
+"l": []
+},
+{
+"t": "Hutíes de Yemen amenazan rascacielos de Riad tras nuevo ataque saudita",
+"u": "https://www.dw.com/es/hutíes-de-yemen-amenazan-rascacielos-de-riad-tras-nuevo-ataque-saudita/a-80173624?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-08T20:02:00Z",
+"r": "La advertencia de los rebeldes se produce después de numerosos ataques sauditas contra Saná y varias regiones controladas por las fuerzas insurgentes.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+"u": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-08T20:00:00Z",
+"r": "Tras 1945, Ulrich Siegmund es el primer representante de un partido clasificado como extremista de derecha por los servicios de inteligencia que dirige un estado federado alemán, Sajonia-Anhalt. Crónica desde Magdeburgo.",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+"u": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+"m": "El País",
+"f": "2026-12-08T19:17:27Z",
+"r": "El canciller Friedrich Merz califica de “profundo punto de inflexión para Alemania” la llegada al poder de la extrema derecha",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Alemania: preocupación tras la histórica victoria de la AfD",
+"u": "https://www.dw.com/es/alemania-preocupación-tras-la-histórica-victoria-de-la-afd/a-80173030?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-08T19:13:00Z",
+"r": "Ulrich Siegmund, del partido ultraderechista Alternativa para Alemania (AfD), es el nuevo jefe de Gobierno de Sajonia-Anhalt. Por primera vez desde 1945, la ultraderecha gobierna un estado federado alemán. Reacciones.",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
+"u": "https://www.france24.com/es/video/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
+"m": "France 24",
+"f": "2026-12-08T18:56:12Z",
+"r": "Lecornu activó el artículo 49.3 de la Constitución, que permite al Gobierno aprobar un proyecto de ley sin una votación parlamentaria. La decisión constituye el primer paso para avanzar con el presupuesto, después de que las discusiones en la Cámara Baja…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Muerte de un hombre asiático tras una agresión en el metro de Nueva York desata indignación",
+"u": "https://www.france24.com/es/video/20261208-muerte-de-un-hombre-asi%C3%A1tico-tras-una-agresi%C3%B3n-en-el-metro-de-nueva-york-desata-indignaci%C3%B3n",
+"m": "France 24",
+"f": "2026-12-08T18:54:18Z",
+"r": "Jie Cai Liang, conocido como Jacky, regresaba a casa tras una larga jornada de trabajo en un restaurante chino cuando fue agredido por tres adolescentes en el metro de Nueva York. El ataque comenzó dentro de un tren y continuó en el andén de una estación de…",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "¿Qué implica para Alemania la llegada de la AfD al gobierno de Sajonia-Anhalt?",
+"u": "https://www.france24.com/es/video/20261208-qu%C3%A9-implica-para-alemania-la-llegada-de-la-afd-al-gobierno-de-sajonia-anhalt",
+"m": "France 24",
+"f": "2026-12-08T18:50:27Z",
+"r": "La elección de Ulrich Siegmund como jefe de Gobierno de Sajonia-Anhalt abre un nuevo escenario político en Alemania. En esta conversación con el doctor Nikolais Werz, especialista en política comparada, analizamos los apoyos que hicieron posible la victoria…",
+"a": [
+"ue",
+"alemania"
+],
+"l": []
+},
+{
+"t": "La ONU ordena a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
+"m": "France 24",
+"f": "2026-12-08T18:42:51Z",
+"r": "",
+"a": [
+"ecuador",
+"onu"
+],
+"l": []
+},
+{
+"t": "Cientos de personas protestan en Berlín tras la elección del ultraderechista Ulrich Siegmund en Sajonia-Anhalt",
+"u": "https://www.europapress.es/internacional/noticia-cientos-personas-protestan-berlin-eleccion-ultraderechista-ulrich-siegmund-sajonia-anhalt-20261208194107.html",
+"m": "Europa Press",
+"f": "2026-12-08T18:41:07Z",
+"r": "Cientos de personas se han concentrado este martes por la tarde en Berlín para protestar contra la elección del dirigente de Alternativa para Alemania Ulrich Siegmund como jefe del Gobierno del estado de Sajonia-Anhalt, el primer ultraderechista en alcanzar…",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
+"m": "France 24",
+"f": "2026-12-08T18:37:05Z",
+"r": "El Comité de Derechos Humanos de Naciones Unidas concluyó en un dictamen publicado este martes 8 de diciembre que el Estado ecuatoriano vulneró los derechos del expresidente de izquierda Rafael Correa y pidió revisar el proceso judicial por el que fue…",
+"a": [
+"ecuador",
+"onu"
+],
+"l": []
+},
+{
+"t": "Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EEUU por Nueva York en 2028",
+"u": "https://www.europapress.es/internacional/noticia-alexandria-ocasio-cortez-anuncia-presentara-senado-eeuu-nueva-york-2028-20261208192620.html",
+"m": "Europa Press",
+"f": "2026-12-08T18:26:20Z",
+"r": "La congresista demócrata Alexandria Ocasio-Cortez, uno de los exponentes de la ola progresista en Estados Unidos, ha anunciado este miércoles que se presentará a las elecciones al Senado de Estados Unidos en representación de su estado de Nueva York.",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -32,28 +465,6 @@
 "l": []
 },
 {
-"t": "Gobierno de Macron activa polémico método para aprobar presupuesto",
-"u": "https://www.dw.com/es/gobierno-de-macron-activa-polémico-método-para-aprobar-presupuesto/a-80172669?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-08T17:41:00Z",
-"r": "De triunfar la medida parlamentaria contra el primer ministro galo, el presidente Macron deberá nombrar un sustituto en el cargo.",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "AfD contra las iglesias: ¿fin del asilo religioso en Alemania?",
-"u": "https://www.france24.com/es/programas/en-foco/20261208-afd-contra-las-iglesias-fin-del-asilo-religioso-en-alemania",
-"m": "France 24",
-"f": "2026-12-08T17:25:10Z",
-"r": "Desde hace décadas, iglesias de Alemania acogen a solicitantes de asilo amenazados de deportación. Este asilo religioso se apoya en un acuerdo entre el Estado y las iglesias, sin reconocimiento legal propio. Ahora, en Sajonia-Anhalt, el partido de extrema…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "El líder de la ultraderechista AfD envuelve una agenda radical en simpatía y cercanía",
 "u": "https://elpais.com/internacional/2026-12-08/el-lider-de-la-ultraderechista-afd-envuelve-una-agenda-radical-en-simpatia-y-cercania.html",
 "m": "El País",
@@ -61,19 +472,6 @@
 "r": "Ulrich Siegmund militó seis años en los democristianos antes de desembarcar en la extrema derecha. Su gabinete estará formado únicamente por hombres",
 "a": [],
 "l": []
-},
-{
-"t": "Siria, dos años después de al-Assad: una reconstrucción que no termina de llegar",
-"u": "https://www.france24.com/es/medio-oriente/20261208-siria-dos-a%C3%B1os-despu%C3%A9s-de-al-assad-una-reconstrucci%C3%B3n-que-no-termina-de-llegar",
-"m": "France 24",
-"f": "2026-12-08T16:59:49Z",
-"r": "Dos años después de la caída de Bashar al-Assad, Siria se enfrenta a múltiples crisis, desde tensiones sectarias hasta incursiones israelíes, infraestructuras en ruinas y una economía en deterioro a pesar del levantamiento de las sanciones occidentales. El…",
-"a": [
-"siria"
-],
-"l": [
-"siria"
-]
 },
 {
 "t": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
@@ -85,98 +483,13 @@
 "l": []
 },
 {
-"t": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
-"u": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+"t": "Diez candidatos para la Casa Blanca: posibles contendientes en 2028",
+"u": "https://elpais.com/us/2026-11-08/once-candidatos-para-la-casa-blanca-posibles-contendientes-en-2028.html",
 "m": "El País",
-"f": "2026-12-08T16:20:36Z",
-"r": "El canciller Friedrich Merz califica de “profundo punto de inflexión para Alemania” la llegada al poder de la extrema derecha",
+"f": "2026-12-08T14:36:38Z",
+"r": "Tras las elecciones de mitad de mandato los posibles aspirantes a la presidencia de EE UU empiezan a mover ficha",
 "a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "¿La pequeña Moscú de Brasil?: el auge de la inmigración rusa y las alertas de seguridad",
-"u": "https://www.france24.com/es/programas/en-foco/20261208-la-peque%C3%B1a-mosc%C3%BA-de-brasil-el-auge-de-la-inmigraci%C3%B3n-rusa-y-las-alertas-de-seguridad",
-"m": "France 24",
-"f": "2026-12-08T16:20:13Z",
-"r": "Florianópolis, en el sur de Brasil, se ha convertido en uno de los principales destinos de la diáspora rusa en América Latina. La llegada de inmigrantes se ha intensificado desde el inicio de la guerra en Ucrania, atraídos por el estilo de vida brasileño y…",
-"a": [
-"rusia",
-"ucrania",
-"brasil"
-],
-"l": []
-},
-{
-"t": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
-"u": "https://www.france24.com/es/francia/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
-"m": "France 24",
-"f": "2026-12-08T15:55:30Z",
-"r": "El primer ministro francés, Sébastien Lecornu, impuso el martes en el parlamento el proyecto de ley de seguridad social sin someterlo a votación. La oposición anunció que presentarán mociones de censura, lo que daría lugar a una votación sobre la…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "De la Espriella celebra el fracaso de un \"atentado terrorista\" de las FARC en el suroeste de Colombia",
-"u": "https://www.europapress.es/internacional/noticia-espriella-celebra-fracaso-atentado-terrorista-farc-sureste-colombia-20261208163432.html",
-"m": "Europa Press",
-"f": "2026-12-08T15:34:32Z",
-"r": "El presidente de Colombia, Abelardo de la Espriella, ha destacado este martes el éxito de una operación de las fuerzas de seguridad contra las disidencias de las extintas FARC al frustrar un nuevo \"atentando terrorista\" contra una comisaría en el municipio de…",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "Trump amenaza con retirar tropas y cortar la ayuda a Ucrania si no se aprueba el presupuesto",
-"u": "https://www.france24.com/es/europa/20261208-trump-amenaza-con-retirar-tropas-y-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
-"m": "France 24",
-"f": "2026-12-08T15:33:09Z",
-"r": "",
-"a": [
-"eeuu",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Erdogan se arma solo: ¿autonomía militar turca o choque regional?",
-"u": "https://www.france24.com/es/programas/el-debate/20261208-erdogan-se-arma-solo-autonom%C3%ADa-militar-turca-o-choque-regional",
-"m": "France 24",
-"f": "2026-12-08T15:20:46Z",
-"r": "Turquía se ha consolidado como uno de los grandes exportadores de armas del mundo. Con drones, misiles y tecnología de defensa propia, busca depender menos de sus proveedores occidentales, aunque sigue en la OTAN. Esa industria amplía su influencia y redefine…",
-"a": [
-"turquia",
-"iran",
-"otan"
-],
-"l": []
-},
-{
-"t": "Las autoridades de Gaza elevan a trece los muertos por \"repercusiones directas e indirectas\" de las tormentas",
-"u": "https://www.europapress.es/internacional/noticia-autoridades-gaza-elevan-trece-muertos-repercusiones-directas-indirectas-tormentas-20261208153439.html",
-"m": "Europa Press",
-"f": "2026-12-08T14:34:39Z",
-"r": "Las autoridades de la Franja de Gaza, controladas por el Movimiento de Resistencia Islámica (Hamás), han cifrado este martes en trece el número de fallecidos por las \"repercusiones directas e indirectas\" de las últimas tormentas, incluidos diez muertos a…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "India niega que alguno de sus drones violara el espacio aéreo de Bangladesh y apunta a \"pájaros\"",
-"u": "https://www.europapress.es/internacional/noticia-india-niega-alguno-drones-violara-espacio-aereo-bangladesh-apunta-pajaros-20261208152046.html",
-"m": "Europa Press",
-"f": "2026-12-08T14:20:46Z",
-"r": "El Gobierno de India ha rechazado este martes las acusaciones de Bangladesh sobre intrusiones de drones indios en su espacio aéreo y ha apuntado a la posibilidad de que se tratara de \"bandadas de pájaros\", tras afirmar que ninguno de sus aparatos sobrevoló la…",
-"a": [
-"india",
-"bangladesh"
+"eeuu"
 ],
 "l": []
 },
@@ -203,54 +516,7 @@
 "l": []
 },
 {
-"t": "El brote de ébola en RDC deja ya cerca de 12.800 casos y más de 6.300 muertos en menos de siete meses",
-"u": "https://www.europapress.es/internacional/noticia-brote-ebola-deja-ya-cerca-12800-casos-mas-6300-muertos-menos-siete-meses-20261208145617.html",
-"m": "Europa Press",
-"f": "2026-12-08T13:56:17Z",
-"r": "El brote de ébola declarado hace cerca de siete meses en República Democrática del Congo (RDC) roza ya el umbral de los 12.800 casos, con más de 6.300 muertos, según han confirmado las autoridades, en medio de los problemas para contener la expansión de la…",
-"a": [
-"rd_congo"
-],
-"l": [
-"kivu"
-]
-},
-{
-"t": "En directo: Miles de personas se manifiestan ante la llegada al poder de la formación de extrema derecha AfD",
-"u": "https://www.france24.com/es/europa/20261208-en-directo-miles-de-personas-se-manifiestan-ante-la-llegada-al-poder-de-la-formaci%C3%B3n-de-extrema-derecha-afd",
-"m": "France 24",
-"f": "2026-12-08T13:54:34Z",
-"r": "Miles de manifestantes llenaron la plaza frente al parlamento de Sajonia-Anhalt en Magdeburgo el martes mientras los legisladores entregaban la victoria del partido de extrema derecha AfD en la votación para primer ministro estatal, lo que le permitió formar…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Alemania: victoria de Siegmund abre la puerta al primer Gobierno regional de la AfD desde 1945",
-"u": "https://www.france24.com/es/video/20261208-alemania-victoria-de-siegmund-abre-la-puerta-al-primer-gobierno-regional-de-la-afd-desde-1945",
-"m": "France 24",
-"f": "2026-12-08T13:35:02Z",
-"r": "Ulrich Siegmund ha propuesto durante su campaña eliminar las subvenciones a las energías renovables y suprimir el derecho de asilo. Su elección permitiría a la AfD encabezar su primer Gobierno regional y supondría la llegada de la extrema derecha al poder en…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Turk denuncia que la crisis económica y la persecución en Irán sigue aumentando a un año de las protestas masivas",
-"u": "https://www.europapress.es/internacional/noticia-turk-denuncia-crisis-economica-persecucion-iran-sigue-aumentando-ano-protestas-masivas-20261208142202.html",
-"m": "Europa Press",
-"f": "2026-12-08T13:22:02Z",
-"r": "El Alto Comisionado de Naciones Unidas para los Derechos Humanos, Volker Turk, ha manifestado este martes su \"profunda consternación\" por el \"sufrimiento\" cada vez mayor del pueblo iraní en medio de las \"prolongadas y atroces restricciones\" a sus derechos y…",
-"a": [
-"iran",
-"onu"
-],
-"l": []
-},
-{
-"t": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+"t": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
 "u": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-08T12:51:34Z",
@@ -294,37 +560,12 @@
 "l": []
 },
 {
-"t": "En directo: una coalición europea promete más de 100 millones de euros para la protección civil de Ucrania",
-"u": "https://www.france24.com/es/europa/20261208-en-directo-una-coalici%C3%B3n-europea-promete-m%C3%A1s-de-100-millones-de-euros-para-la-protecci%C3%B3n-civil-de-ucrania",
-"m": "France 24",
-"f": "2026-12-08T12:07:44Z",
-"r": "Una coalición de países europeos y organizaciones internacionales prometió refugios móviles y más de 100 millones de euros para reforzar la protección civil de Ucrania, anunció este martes el primer ministro finlandés, Petteri Orpo, en Helsinki. Entretanto,…",
-"a": [
-"eeuu",
-"ue",
-"ucrania",
-"finlandia"
-],
-"l": []
-},
-{
 "t": "Una psiquiatra belga en prisión por el asesinato de su esposo huye tras cambiarse de ropa con su hija menor",
 "u": "https://elpais.com/internacional/2026-12-08/una-psiquiatra-belga-en-prision-por-el-asesinato-de-su-esposo-huye-tras-cambiarse-de-ropa-con-su-hija-menor.html",
 "m": "El País",
 "f": "2026-12-08T10:42:32Z",
 "r": "La adolescente, de 15 años, se quedó encarcelada mientras la madre huía con su actual pareja",
 "a": [],
-"l": []
-},
-{
-"t": "Reino Unido se suma a los países que prohíben las redes sociales a menores de 16 años",
-"u": "https://www.france24.com/es/europa/20261208-reino-unido-se-suma-a-los-pa%C3%ADses-que-proh%C3%ADben-las-redes-sociales-a-menores-de-16-a%C3%B1os",
-"m": "France 24",
-"f": "2026-12-08T10:05:22Z",
-"r": "Reino Unido prohibirá el acceso de los menores de 16 años a redes sociales como TikTok, Instagram y YouTube a partir del 26 de mayo de 2027, anunció el Gobierno británico. La normativa exigirá controles de edad y contempla multas de hasta el 10 % de la…",
-"a": [
-"reino_unido"
-],
 "l": []
 },
 {
@@ -367,54 +608,6 @@
 "l": []
 },
 {
-"t": "Trump afirma que hay \"bastantes posibilidades\" de cambios políticos en Cuba \"en los próximos dos años\"",
-"u": "https://www.europapress.es/internacional/noticia-trump-afirma-hay-bastantes-posibilidades-cambios-politicos-cuba-proximos-dos-anos-20261208084847.html",
-"m": "Europa Press",
-"f": "2026-12-08T07:48:47Z",
-"r": "El presidente de Estados Unidos, Donald Trump, ha afirmado que considera que hay \"bastantes posibilidades\" de que haya cambios a nivel político en Cuba \"en los próximos dos años\", en referencia al periodo de tiempo que aún le queda de mandato en la Casa…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Gobierno y oposición pactan que el Banco Central de Venezuela disponga del oro retenido en Inglaterra",
-"u": "https://www.europapress.es/internacional/noticia-gobierno-oposicion-pactan-banco-central-venezuela-disponga-oro-retenido-inglaterra-20261208082556.html",
-"m": "Europa Press",
-"f": "2026-12-08T07:25:56Z",
-"r": "La mesa de diálogo en Venezuela entre el Gobierno y un sector de la oposición ha alcanzado un acuerdo para reconocer al Banco Central venezolano como \"única autoridad legítima\" para disponer del oro retenido en el Banco de Inglaterra, tras una reunión con el…",
-"a": [
-"reino_unido",
-"venezuela"
-],
-"l": []
-},
-{
-"t": "Departamento de Estado de EE.UU. confirma violación de ciberseguridad",
-"u": "https://www.dw.com/es/departamento-de-estado-de-ee-uu-confirma-violación-de-ciberseguridad/a-80163846?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-08T05:05:00Z",
-"r": "La vulneración de ciberseguridad es la más reciente reportada en sistemas informáticos del gobierno de Estados Unidos.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Hegseth prepara la suspensión de toda actividad de EEUU en apoyo de Ucrania en caso de cierre del Gobierno federal",
-"u": "https://www.europapress.es/internacional/noticia-hegseth-prepara-suspension-toda-actividad-eeuu-apoyo-ucrania-caso-cierre-gobierno-federal-20261208055304.html",
-"m": "Europa Press",
-"f": "2026-12-08T04:53:04Z",
-"r": "El secretario de Defensa de Estados Unidos, Pete Hegseth, ha preparado un memorando que suspendería todas las actividades del Pentágono en apoyo a Ucrania si el país norteamericano se ve abocado este viernes a un cierre del Gobierno federal, después de que el…",
-"a": [
-"eeuu",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
 "t": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
 "u": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -447,29 +640,6 @@
 "a": [
 "brasil",
 "bolivia"
-],
-"l": []
-},
-{
-"t": "Trump amenaza con reducción de tropas y de ayuda a Ucrania",
-"u": "https://www.dw.com/es/trump-amenaza-con-reducción-de-tropas-y-de-ayuda-a-ucrania/a-80163365?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-07T20:50:00Z",
-"r": "Los congresistas mantienen intensas negociaciones sobre la financiación del gobierno federal antes de la fecha límite del viernes.",
-"a": [
-"eeuu",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-"u": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-"m": "El País",
-"f": "2026-12-07T18:18:09Z",
-"r": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
-"a": [
-"alemania"
 ],
 "l": []
 },
@@ -507,20 +677,6 @@
 "l": []
 },
 {
-"t": "HRW acusa a EAU de entrenar a colombianos para la guerra en Sudán",
-"u": "https://www.dw.com/es/hrw-acusa-a-eau-de-entrenar-a-colombianos-para-la-guerra-en-sudán/a-80162331?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-07T17:35:00Z",
-"r": "Según un informe de la ONG, colombianos y sudaneses recibieron entrenamiento militar en bases de los Emiratos Árabes Unidos por parte de personal militar emiratí.",
-"a": [
-"emiratos",
-"sudan"
-],
-"l": [
-"sudan"
-]
-},
-{
 "t": "Alemania: voluntariado juvenil en riesgo ante el servicio militar",
 "u": "https://www.dw.com/es/alemania-voluntariado-juvenil-en-riesgo-ante-el-servicio-militar/a-80161648?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -528,52 +684,6 @@
 "r": "Decenas de miles de jóvenes realizan servicios de voluntariado en Alemania. Podrían ser muchos más si las condiciones fueran mejores. Sin embargo, los planes de reforma del Gobierno suscitan escepticismo.",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "Malasia vuelve a buscar los restos del vuelo MH370, el mayor misterio de la aviación comercial",
-"u": "https://elpais.com/internacional/2026-12-07/malasia-vuelve-a-buscar-los-restos-del-vuelo-mh370-el-mayor-misterio-de-la-aviacion-comercial.html",
-"m": "El País",
-"f": "2026-12-07T16:00:21Z",
-"r": "Ocean Infinity retoma la búsqueda del avión de Malaysia Airlines desaparecido hace 12 años, después de que su anterior misión terminara sin resultados en enero",
-"a": [
-"malasia"
-],
-"l": []
-},
-{
-"t": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
-"u": "https://www.bbc.com/mundo/articles/ckg5rgvyj9ljo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-07T11:25:57Z",
-"r": "La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate.",
-"a": [
-"japon",
-"reino_unido",
-"italia"
-],
-"l": []
-},
-{
-"t": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
-"u": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html",
-"m": "El País",
-"f": "2026-12-06T22:07:39Z",
-"r": "El primer ministro en funciones de Israel exhorta a varios diputados del bloque opuesto a cambiar de bando y votar contra la investidura",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
-"u": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-06T20:15:44Z",
-"r": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado.",
-"a": [
-"israel"
 ],
 "l": []
 },
@@ -635,17 +745,6 @@
 "l": []
 },
 {
-"t": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-"u": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-05T20:44:07Z",
-"r": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Las dudas persisten sobre la misión de El Salvador en Haití: ¿golpe de imagen de Bukele o progreso real?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-las-dudas-persisten-sobre-la-misi%C3%B3n-de-el-salvador-en-hait%C3%AD-golpe-de-imagen-de-bukele-o-progreso-real",
 "m": "France 24",
@@ -658,13 +757,14 @@
 "l": []
 },
 {
-"t": "El caso de Nvidia abre grietas entre los republicanos y Trump",
-"u": "https://elpais.com/us/2026-12-05/el-caso-de-nvidia-abre-grietas-entre-los-republicanos-y-trump.html",
+"t": "México eleva sus expectativas de crecimiento económico para 2027 de la mano de un acuerdo comercial provisional con Estados Unidos",
+"u": "https://elpais.com/mexico/economia/2026-12-05/mexico-eleva-sus-expectativas-de-crecimiento-economico-para-2027-de-la-mano-de-un-acuerdo-comercial-provisional-con-estados-unidos.html",
 "m": "El País",
 "f": "2026-12-05T09:30:00Z",
-"r": "El presidente de EE UU mantiene su apoyo a Jensen Huang, pero lo matiza ante el riesgo de verse arrastrado por las críticas a su aliado tecnológico y consejero delegado del gigante de los semiconductores",
+"r": "La mayoría de los pronósticos de las multilaterales y organismos financieros se han ajustado al alza ante un mayor dinamismo en el comercio exterior y de la inversión",
 "a": [
-"eeuu"
+"eeuu",
+"mexico"
 ],
 "l": []
 },
@@ -753,74 +853,6 @@
 "mexico",
 "costa_rica",
 "onu"
-],
-"l": []
-},
-{
-"t": "El independentismo avanza en Taiwán",
-"u": "https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html",
-"m": "El País",
-"f": "2026-12-04T04:45:01Z",
-"r": "La mejora del partido gobernante en las municipales despeja a Lai Ching-te el camino hacia la reelección en 2028",
-"a": [
-"taiwan"
-],
-"l": []
-},
-{
-"t": "Operación Enjambre: el dispositivo de seguridad que ha dejado cuatro alcaldes detenidos en México",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-operaci%C3%B3n-enjambre-el-dispositivo-de-seguridad-que-ha-dejado-cuatro-alcaldes-detenidos-en-m%C3%A9xico",
-"m": "France 24",
-"f": "2026-12-04T02:46:13Z",
-"r": "Diseñada con el objetivo de desarticular los vínculos entre el poder político y organizaciones criminales, la operación llevó este 3 de diciembre a la captura de 13 funcionarios y exfuncionarios municipales, entre ellos la alcaldesa de Valle de Bravo Michelle…",
-"a": [
-"mexico"
-],
-"l": []
-},
-{
-"t": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
-"m": "France 24",
-"f": "2026-12-04T02:34:20Z",
-"r": "El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de Nicolás Maduro.",
-"a": [
-"venezuela",
-"espana"
-],
-"l": []
-},
-{
-"t": "Trump continúa su racha de perdones y firma 63 nuevos indultos",
-"u": "https://elpais.com/us/2026-12-03/trump-continua-su-racha-de-perdones-y-firma-63-nuevos-indultos.html",
-"m": "El País",
-"f": "2026-12-03T22:44:00Z",
-"r": "Entre los perdonados hay personas condenadas por tráfico de drogas y por delitos contra el medioambiente",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Brasil frente a la crisis del sobreendeudamiento",
-"u": "https://www.france24.com/es/programas/en-foco/20261203-brasil-frente-a-la-crisis-del-sobreendeudamiento",
-"m": "France 24",
-"f": "2026-12-03T20:43:55Z",
-"r": "Con cerca de 75 millones de consumidores en mora, Brasil enfrenta una crisis de sobreendeudamiento que amenaza la estabilidad económica y familiar de millones de personas. En un escenario marcado por el desempleo, la inflación y la dependencia del crédito…",
-"a": [
-"brasil"
-],
-"l": []
-},
-{
-"t": "Engañados para luchar por Rusia: los latinoamericanos en Ucrania",
-"u": "https://www.france24.com/es/programas/aqu%C3%AD-am%C3%A9rica/20261203-enga%C3%B1ados-para-luchar-por-rusia-los-latinoamericanos-en-ucrania",
-"m": "France 24",
-"f": "2026-12-03T19:45:01Z",
-"r": "Organizaciones internacionales, ONG y familiares alzan la voz ante el creciente número de latinoamericanos que combaten en la guerra de Ucrania. Algunos se alistan sabiendo que van al frente. Otros llegan engañados, con falsas promesas de empleo, y descubren…",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 }
