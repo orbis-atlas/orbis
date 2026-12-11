@@ -1,5 +1,5 @@
 {
-"act": "2026-12-11T05:59:32Z",
+"act": "2026-12-11T23:45:26Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,13 +9,567 @@
 ],
 "n": [
 {
-"t": "El primer ministro de Australia anuncia nuevas leyes ante ciberataques",
-"u": "https://www.dw.com/es/el-primer-ministro-de-australia-anuncia-nuevas-leyes-ante-ciberataques/a-80196029?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-11T05:24:00Z",
-"r": "En medio de una oleada de ataques informáticos contra compañías e instituciones australianas, el gobernante Anthony Albanese reconoció que las amenazas son cada vez más frecuentes y sofisticadas.",
+"t": "Un tribunal de España frena la extinción de la Fundación Francisco Franco",
+"u": "https://www.france24.com/es/europa/20261211-un-tribunal-de-espa%C3%B1a-frena-la-extinci%C3%B3n-de-la-fundaci%C3%B3n-francisco-franco",
+"m": "France 24",
+"f": "2026-12-11T23:31:41Z",
+"r": "Un tribunal de España decidió suspender de forma cautelar el proceso de extinción de la Fundación Francisco Franco, la cual reivindica al dictador que gobernó el país durante casi cuatro décadas, entre 1939 y 1975. Este caso había sido solicitado formalmente…",
 "a": [
-"australia"
+"espana"
+],
+"l": []
+},
+{
+"t": "¿Es el final político de Netanyahu? Los momentos clave de la carrera del polémico \"rey Bibi\"",
+"u": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-11T21:47:10Z",
+"r": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Ataques israelíes dejan al menos diez muertos en Gaza",
+"u": "https://www.dw.com/es/ataques-israelíes-dejan-al-menos-diez-muertos-en-gaza/a-80206038?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T21:40:00Z",
+"r": "La Defensa Civil de Gaza reportó entre las víctimas a una niña de seis años, un jugador de baloncesto palestino y varias personas desplazadas.",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "¿Cuán fuerte es Hamás en Gaza tras más de tres años de guerra?",
+"u": "https://www.dw.com/es/¿cuán-fuerte-es-hamás-en-gaza-tras-más-de-tres-años-de-guerra/a-80205541?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T20:50:00Z",
+"r": "Más de tres años después de los ataques del 7 de octubre a Israel, Hamás ha perdido a gran parte de su cúpula militar y ha sufrido numerosas bajas. Sin embargo, el grupo sigue armado y controla partes de Gaza.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+"u": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+"m": "El País",
+"f": "2026-12-11T20:22:33Z",
+"r": "Moscú y Kiev confirman el alto el fuego, que se extendería del 31 de diciembre al 2 de enero, y del 6 al 8 de enero",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "La batalla política española pone en riesgo el levantamiento de las sanciones de la UE a Delcy Rodríguez",
+"u": "https://elpais.com/internacional/2026-12-11/la-batalla-politica-espanola-pone-en-riesgo-el-levantamiento-de-las-sanciones-de-la-ue-a-delcy-rodriguez.html",
+"m": "El País",
+"f": "2026-12-11T19:15:36Z",
+"r": "El líder del PP, Núñez Feijóo, reclama al Gobierno en funciones que se oponga a la decisión",
+"a": [
+"ue",
+"espana"
+],
+"l": []
+},
+{
+"t": "¿Qué tan efectiva ha sido la lucha contra el narcotráfico en México?",
+"u": "https://www.france24.com/es/video/20261211-qu%C3%A9-tan-efectiva-ha-sido-la-lucha-contra-el-narcotr%C3%A1fico-en-m%C3%A9xico",
+"m": "France 24",
+"f": "2026-12-11T19:01:36Z",
+"r": "A 20 años del inicio de la lucha contra el narcotráfico en México, France 24 revisa las cifras que deja esta estrategia. Jorelvy Calixto Peña, especialista en terrorismo y crimen organizado, sostiene que el enfoque centrado en capturar a los líderes de las…",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "Trump: Putin aceptó treguas e intercambio de prisioneros con Ucrania",
+"u": "https://www.dw.com/es/trump-putin-aceptó-treguas-e-intercambio-de-prisioneros-con-ucrania/a-80205351?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T19:00:00Z",
+"r": "\"Nuestro objetivo es traer a casa a todos los prisioneros y, lo que es más importante, poner fin a esta guerra absurda y ensangrentada lo antes posible\", manifestó el mandatario estadounidense.",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "A 20 años de la 'guerra contra el narco' en México, las estrategias cambian pero la violencia persiste",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261211-a-20-a%C3%B1os-de-la-guerra-contra-el-narco-en-m%C3%A9xico-las-estrategias-cambian-pero-la-violencia-persiste",
+"m": "France 24",
+"f": "2026-12-11T18:55:05Z",
+"r": "El 11 de diciembre de 2006, el presidente mexicano Felipe Calderón lanzó el Operativo Conjunto Michoacán, que dio inicio a la denominada \"guerra contra el narcotráfico\", una ofensiva respaldada por Estados Unidos que consolidó la participación de las Fuerzas…",
+"a": [
+"eeuu",
+"mexico"
+],
+"l": []
+},
+{
+"t": "Malestar en la UE por la petición de España de aplazar el debate sobre las sanciones a Delcy Rodríguez",
+"u": "https://www.europapress.es/internacional/noticia-malestar-ue-peticion-espana-aplazar-debate-sanciones-delcy-rodriguez-20261211194852.html",
+"m": "Europa Press",
+"f": "2026-12-11T18:48:52Z",
+"r": "La petición del Gobierno en funciones de Pedro Sánchez de aplazar la decisión prevista para este lunes sobre el levantamiento de las sanciones europeas contra la presidenta interina de Venezuela, Delcy Rodríguez, ha suscitado desconcierto y malestar entre…",
+"a": [
+"ue",
+"venezuela",
+"espana"
+],
+"l": []
+},
+{
+"t": "De Selena y Gloria Estefan a Bad Bunny: las raíces que explican el reinado del pop en español",
+"u": "https://www.france24.com/es/programas/escala-en-par%C3%ADs/20261211-de-selena-y-gloria-estefan-a-bad-bunny-las-ra%C3%ADces-que-explican-el-reinado-del-pop-en-espa%C3%B1ol",
+"m": "France 24",
+"f": "2026-12-11T18:47:32Z",
+"r": "Con una explosiva mezcla de reguetón, dembow y raíces puertorriqueñas cantadas íntegramente en español, Bad Bunny se ha consolidado en la cima del pop global. Sin embargo, antes de coronarse por quinta vez -y tercera consecutiva- como el artista más escuchado…",
+"a": [
+"eeuu",
+"francia",
+"espana"
+],
+"l": []
+},
+{
+"t": "La cumbre del G20 en Miami es una provocación para Friedrich Merz",
+"u": "https://www.dw.com/es/la-cumbre-del-g20-en-miami-es-una-provocación-para-friedrich-merz/a-80204845?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T18:42:00Z",
+"r": "La lista de invitados y el orden del día de la reunión del G20 en Florida no son del agrado del canciller alemán. Y a esto se suman los elogios de Donald Trump al partido de ultraderecha AfD.",
+"a": [
+"eeuu",
+"alemania"
+],
+"l": []
+},
+{
+"t": "UE aprueba un nuevo paquete de sanciones contra Rusia",
+"u": "https://www.dw.com/es/ue-aprueba-un-nuevo-paquete-de-sanciones-contra-rusia/a-80205272?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T18:38:00Z",
+"r": "La UE endurece las sanciones contra Rusia en energía, finanzas y viajes. También restringe símbolos rusos en el deporte y apunta a la flota fantasma para frenar el financiamiento de la guerra.",
+"a": [
+"rusia",
+"ue"
+],
+"l": []
+},
+{
+"t": "Lecornu supera dos mociones de censura gracias al apoyo de Le Pen y encarrila la aprobación del Presupuesto",
+"u": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html",
+"m": "El País",
+"f": "2026-12-11T18:29:57Z",
+"r": "El primer ministro francés logra el visto bueno a la primera parte de las cuentas públicas y anuncia que recurrirá a otro decreto para que el resto vea la luz",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Cuba niega una \"supuesta disposición\" de sus líderes a abandonar el país ante un ataque de EEUU",
+"u": "https://www.europapress.es/internacional/noticia-cuba-niega-supuesta-disposicion-lideres-abandonar-pais-ataque-eeuu-20261211192012.html",
+"m": "Europa Press",
+"f": "2026-12-11T18:20:12Z",
+"r": "La Habana sale al paso de las publicaciones del 'New York Times' sobre un presunto acuerdo con EEUU y apunta a un intento del diario para \"congraciarse\" con Trump",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Francia: la gran incertidumbre ante las elecciones presidenciales de 2027",
+"u": "https://www.france24.com/es/programas/francia-en-foco/20261211-francia-la-gran-incertidumbre-ante-las-elecciones-presidenciales-de-2027",
+"m": "France 24",
+"f": "2026-12-11T18:19:44Z",
+"r": "La próxima primavera, Francia acudirá a las urnas para elegir a un nuevo presidente de la República. Actualmente, hay 38 candidatos en carrera, que tienen plazo hasta el 12 de marzo para reunir los 500 avales necesarios para oficializar sus candidaturas. Por…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Trump presiona a la cúpula cubana a elegir entre el exilio o una invasión, según 'The New York Times'",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261211-trump-habr%C3%ADa-ofrecido-a-los-l%C3%ADderes-cubanos-exiliarse-en-turqu%C3%ADa-seg%C3%BAn-el-nyt-la-habana-lo-califica-de-f%C3%A1bula",
+"m": "France 24",
+"f": "2026-12-11T18:10:06Z",
+"r": "Una semana después de que Donald Trump asegurara que Cuba pronto “será libre”, el diario 'The New York Times' afirmó este viernes 11 de diciembre que la Administración de Estados Unidos está intensificando su campaña en contra de la isla y presionando a sus…",
+"a": [
+"eeuu",
+"turquia",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
+"u": "https://elpais.com/internacional/2026-12-11/varios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un-acto-terrorista.html",
+"m": "El País",
+"f": "2026-12-11T17:57:49Z",
+"r": "Un ataque ruso a un minibús de transporte público en Zaporiyia causa la muerte de 20 personas. Moscú bombardea con misiles balísticos y drones una docena de regiones de Ucrania",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Uruguay y el desafío de regular el mercado de armas en medio del avance del crimen organizado",
+"u": "https://www.france24.com/es/programas/enlace/20261211-uruguay-y-el-desaf%C3%ADo-de-regular-el-mercado-de-armas-en-medio-del-avance-del-crimen-organizado",
+"m": "France 24",
+"f": "2026-12-11T17:51:59Z",
+"r": "Con una tasa estimada de casi 35 armas cada cien habitantes -una de las más altas de América Latina-, Uruguay endureció por primera vez los controles sobre el mercado legal de municiones en un intento por frenar el crimen organizado y los homicidios. Un nuevo…",
+"a": [
+"uruguay"
+],
+"l": []
+},
+{
+"t": "Una brecha digital en seis países expone los pasaportes de líderes mundiales, realezas europeas y empresarios de EE UU",
+"u": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html",
+"m": "El País",
+"f": "2026-12-11T17:40:47Z",
+"r": "Un joven accede a las solicitudes de visados en Nigeria, Etiopía, Ghana, Zambia, Fiyi y Sri Lanka para denunciar los fallos del sistema. Entre los datos publicados están los de Macron, Modi, Gates y los duques de Sussex",
+"a": [
+"eeuu",
+"india",
+"francia",
+"nigeria",
+"etiopia"
+],
+"l": []
+},
+{
+"t": "Trump y Putin acuerdan una tregua en Ucrania por Año Nuevo y la Navidad ortodoxa",
+"u": "https://www.france24.com/es/europa/20261211-en-directo-la-explosi%C3%B3n-de-un-coche-en-el-centro-de-kiev-deja-4-muertos-rusia-ataca-varias-regiones-ucranianas",
+"m": "France 24",
+"f": "2026-12-11T17:33:03Z",
+"r": "",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump acuerda con Putin un alto el fuego navideño en Ucrania con el respaldo de Zelenski",
+"u": "https://www.europapress.es/internacional/noticia-trump-acuerda-putin-alto-fuego-navideno-ucrania-20261211182156.html",
+"m": "Europa Press",
+"f": "2026-12-11T17:21:56Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha anunciado este viernes que ha acordado con su homólogo ruso, Vladimir Putin, un alto el fuego navideño en Ucrania en dos etapas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero, todos ellos un minuto…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+"u": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html",
+"m": "El País",
+"f": "2026-12-11T17:16:50Z",
+"r": "El nuevo ministro de Defensa apunta a una política de “continuidad” en Gaza respecto a la ‘era Netanyahu’. Los bombardeos en la Franja causan ocho muertos durante la jornada",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Netanyahu dejará el poder en Israel: la incógnita sobre sus próximos pasos",
+"u": "https://www.france24.com/es/video/20261211-netanyahu-dejar%C3%A1-el-poder-en-israel-la-inc%C3%B3gnita-sobre-sus-pr%C3%B3ximos-pasos",
+"m": "France 24",
+"f": "2026-12-11T17:09:28Z",
+"r": "Aunque aún no está claro cuáles serán sus próximos pasos, Benjamin Netanyahu se perfila como líder de la oposición al Gobierno de Gadi Eisenkot. Desde allí podría aprovechar las diferencias dentro de la nueva coalición para intentar regresar al poder,…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Carrefour bajo asedio: familias huyen por tierra y mar ante la violencia de las pandillas",
+"u": "https://www.france24.com/es/video/20261211-carrefour-bajo-asedio-familias-huyen-por-tierra-y-mar-ante-la-violencia-de-las-pandillas",
+"m": "France 24",
+"f": "2026-12-11T16:54:40Z",
+"r": "Cientos de personas abandonan la comuna haitiana de Carrefour, en el área metropolitana de Puerto Príncipe, por carretera y por mar, en medio de una ofensiva contra la expansión de las pandillas que controlan la zona. Quienes intentan salir afirman que…",
+"a": [
+"haiti"
+],
+"l": []
+},
+{
+"t": "Eisenkot avisa a los \"enemigos\" de Israel de que \"no habrá vacío de poder, ni un periodo de gracia\"",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-avisa-enemigos-israel-no-habra-vacio-poder-periodo-gracia-20261211175349.html",
+"m": "Europa Press",
+"f": "2026-12-11T16:53:49Z",
+"r": "El primer ministro de Israel, Gadi Eisenkot, ha recalcado este viernes, en su primer día al frente del Ejecutivo, que los \"enemigos\" del país deben saber que \"no habrá vacío de poder, ni un periodo de gracia\", por lo que los intereses de seguridad de Israel…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Fracasan las mociones de censura contra el primer ministro francés Sébastien Lecornu",
+"u": "https://www.france24.com/es/video/20261211-fracasan-las-mociones-de-censura-contra-el-primer-ministro-franc%C3%A9s-s%C3%A9bastien-lecornu",
+"m": "France 24",
+"f": "2026-12-11T16:47:47Z",
+"r": "Las mociones de censura presentadas por la izquierda contra el Gobierno francés fracasaron el viernes en la Asamblea Nacional. Tras su rechazo, el primer ministro, Sébastien Lecornu, volvió a recurrir al artículo 49.3 para sacar adelante sin votación los…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Ucrania: 25 civiles mueren en ataques a autobuses en Zaporiyia",
+"u": "https://www.dw.com/es/ucrania-25-civiles-mueren-en-ataques-a-autobuses-en-zaporiyia/a-80204639?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T16:47:00Z",
+"r": "Rusia atacó autobuses y zonas residenciales de Zaporiyia, causando víctimas civiles. Zelenski condenó los ataques, mientras la ciudad sigue sufriendo ataques frecuentes por su proximidad al frente.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Prensa en alemán: Cuba revive el fantasma de Bahía de Cochinos",
+"u": "https://www.dw.com/es/prensa-en-alemán-cuba-revive-el-fantasma-de-bahía-de-cochinos/a-80203573?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T16:39:00Z",
+"r": "La prensa en alemán analiza el temor en Cuba a una nueva escalada con Estados Unidos y retrata una isla golpeada por la crisis, los apagones y el desplome del turismo.",
+"a": [
+"eeuu",
+"alemania",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Rusia vuelve a exportar diésel, aunque no a EE. UU. ¿Un nuevo 'boom'?",
+"u": "https://www.dw.com/es/rusia-vuelve-a-exportar-diésel-aunque-no-a-ee-uu-¿un-nuevo-boom/a-80203487?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T16:30:00Z",
+"r": "En verano, Moscú levantó la prohibición a la exportación. Ahora está vendiendo el combustible nuevamente en el mercado mundial, pero esto tiene poco que ver con el alivio de las sanciones estadounidenses contra Rusia.",
+"a": [
+"rusia"
+],
+"l": []
+},
+{
+"t": "La UE acuerda su 22º paquete de sanciones contra Rusia con nuevas restricciones a soldados, atletas y bancos",
+"u": "https://www.europapress.es/internacional/noticia-ue-acuerda-22-paquete-sanciones-contra-rusia-nuevas-restricciones-soldados-atletas-bancos-20261211172206.html",
+"m": "Europa Press",
+"f": "2026-12-11T16:22:06Z",
+"r": "Los Estados miembro de la Unión Europea han alcanzado este viernes un acuerdo sobre el 22º paquete de sanciones contra Rusia por la invasión de Ucrania, que contempla la activación de la prohibición de visados a combatientes y excombatientes rusos, nuevas…",
+"a": [
+"rusia",
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Israel: quién es quién en el Gobierno de cinco partidos de Eisenkot",
+"u": "https://www.dw.com/es/israel-quién-es-quién-en-el-gobierno-de-cinco-partidos-de-eisenkot/a-80202662?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T16:20:00Z",
+"r": "El Parlamento israelí ha dado su voto de confianza al Gobierno de Gadi Eisenkot, al frente de una inusual coalición que reúne a partidos de izquierda y formaciones ultraortodoxas.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Marine Le Pen se convierte en el salvavidas de Lecornu para superar dos mociones de censura en Francia",
+"u": "https://www.france24.com/es/francia/20261211-marine-le-pen-se-convierte-en-el-salvavidas-de-lecornu-para-superar-dos-mociones-de-censura-en-francia",
+"m": "France 24",
+"f": "2026-12-11T15:57:38Z",
+"r": "La Asamblea Nacional rechazó dos mociones de censura impulsadas por la izquierda contra el primer ministro francés Sébastien Lecornu, que contó con el apoyo de la ultraderechista Marine Le Pen. Esto le permite al Gobierno francés sacar adelante la primera…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Europa celebra la salida de Netanyahu y aspira a relanzar sus relaciones con Israel",
+"u": "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html",
+"m": "El País",
+"f": "2026-12-11T15:48:04Z",
+"r": "Washington reafirma su alianza con el nuevo Gobierno, mientras la Autoridad Palestina reclama avances y Hamás sostiene que el cambio no altera la naturaleza “colonialista y terrorista” de la “ocupación”",
+"a": [
+"eeuu",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Un coche bomba en Kyiv mata a 3 altos mandos militares ucranianos",
+"u": "https://www.bbc.com/mundo/articles/cm1dvyvdxk4xo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-11T15:40:32Z",
+"r": "El atentado es el incidente más mortífero que involucra a altos mandos militares en Ucrania en varios años.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump dice ya \"era hora\" de que Netanyahu abandonara el poder tras arruinar la reputación de Israel",
+"u": "https://www.europapress.es/internacional/noticia-trump-dice-ya-era-hora-netanyahu-abandonara-poder-dejar-reputacion-israel-minimos-20261211163332.html",
+"m": "Europa Press",
+"f": "2026-12-11T15:33:32Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha considerado que lo mejor para el ya ex primer ministro de Israel, Benjamin Netanyahu, era que dejara el poder habida cuenta de lo mermada que ha quedado la \"reputación\" del país, ahora mismo \"bajo mínimos\",…",
+"a": [
+"eeuu",
+"israel"
+],
+"l": []
+},
+{
+"t": "Eisenkot promete abrir una nueva etapa en Israel, pero enfrenta un Gobierno frágil y profundas divisiones",
+"u": "https://www.france24.com/es/medio-oriente/20261211-eisenkot-promete-abrir-una-nueva-etapa-en-israel-pero-enfrenta-un-gobierno-fr%C3%A1gil-y-profundas-divisiones",
+"m": "France 24",
+"f": "2026-12-11T15:10:24Z",
+"r": "El nuevo primer ministro israelí, Gadi Eisenkot, prometió abrir una nueva etapa política tras desplazar a Benjamín Netanyahu, con llamados a la unidad nacional y el compromiso de investigar los fallos de seguridad del 7 de octubre de 2023. Sin embargo, su…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+"u": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-11T14:49:35Z",
+"r": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México.",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "Tres de los muertos en atentado de Kiev son militares, según medios",
+"u": "https://www.dw.com/es/tres-de-los-muertos-en-atentado-de-kiev-son-militares-según-medios/a-80202155?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-11T14:03:00Z",
+"r": "Según medios ucranianos, un conocido brigadier general, Sergui Sirchenko, y otros dos oficiales ucranianos murieron en la explosión de un automóvil en el centro de Kiev.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "En directo: Trump afirma que Putin aceptó dos treguas y un canje de prisioneros con Ucrania",
+"u": "https://www.france24.com/es/europa/20261211-en-directo-la-explosi%C3%B3n-de-un-coche-en-el-centro-de-kiev-deja-4-muertos-rusia-ataca-varias-regiones-ucranianas",
+"m": "France 24",
+"f": "2026-12-11T13:27:28Z",
+"r": "Donald Trump afirmó este viernes 11 de diciembre que Vladimir Putin había acordado dos ceses del fuego en Ucrania. El mandatario estadounidense, que hablo también con Volodímir Zelenski, agregó en su plataforma Truth Social que Rusia y Ucrania acordaron…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Netanyahu promete \"seguir combatiendo al régimen criminal\" de Irán tras su salida del Gobierno de Israel",
+"u": "https://www.europapress.es/internacional/noticia-netanyahu-promete-seguir-combatiendo-regimen-criminal-iran-salida-gobierno-israel-20261211132528.html",
+"m": "Europa Press",
+"f": "2026-12-11T12:25:28Z",
+"r": "El ya ex primer ministro de Israel Benjamin Netanyahu ha prometido este viernes \"seguir combatiendo al régimen criminal\" de Irán y ha prometido a la población del país asiático que \"será liberada\", horas después de ceder el testigo a Gadi Eisenkot a raíz de…",
+"a": [
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Ascienden a 25 los muertos por dos ataques rusos contra el transporte público de la ciudad de Zaporiyia",
+"u": "https://www.europapress.es/internacional/noticia-mueren-cinco-personas-ataque-ruso-contra-transporte-publico-ciudad-ucraniana-zaporiyia-20261211124809.html",
+"m": "Europa Press",
+"f": "2026-12-11T11:48:09Z",
+"r": "MADRID, 11 (EUROPA PRESS) Las autoridades ucranianas han denunciado este viernes la muerte de al menos 25 personas como consecuencia de dos ataques contra el servicio de transporte público de la ciudad de Zaporiyia.",
+"a": [],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a las advertencias de Rusia y China",
+"u": "https://elpais.com/internacional/2026-12-11/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-las-advertencias-de-rusia-y-china.html",
+"m": "El País",
+"f": "2026-12-11T11:21:33Z",
+"r": "Moscú y Pekín consideran que Tokio se está extralimitando en sus capacidades con un despliegue militar “inadmisible”",
+"a": [
+"china",
+"rusia",
+"japon"
+],
+"l": []
+},
+{
+"t": "Al menos cuatro muertos por la explosión de un coche en el centro de Kiev",
+"u": "https://www.europapress.es/internacional/noticia-menos-cuatro-muertos-explosion-coche-centro-kiev-20261211115020.html",
+"m": "Europa Press",
+"f": "2026-12-11T10:50:20Z",
+"r": "Las autoridades de Ucrania han informado este viernes de la muerte de cuatro personas por la explosión de un coche en la capital del país, Kiev, cuya identidad, según avanza la prensa local, corresponde a la de cuatro altos cargos del Ejército.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Vídeo | ‘Influencers’ y política: ¿nuevo campo de batalla electoral?",
+"u": "https://elpais.com/internacional/2026-12-11/video-influencers-y-politica-nuevo-campo-de-batalla-electoral.html",
+"m": "El País",
+"f": "2026-12-11T10:15:46Z",
+"r": "Los creadores de contenido irrumpen en la política, informan, hacen campaña y hasta aspiran a ocupar cargos públicos",
+"a": [],
+"l": []
+},
+{
+"t": "Michoacán y la guerra de los 20 años en México",
+"u": "https://elpais.com/mexico/2026-12-11/michoacan-y-la-guerra-de-los-20-anos-en-mexico.html",
+"m": "El País",
+"f": "2026-12-11T09:30:00Z",
+"r": "A veinte años del inicio de la guerra, la boyante y desigual industria del aguacate y el flujo de armas a esta región de México alimentan un ciclo interminable de violencia, extorsiones y revueltas, reflejo de un mal latente en muchas regiones del país",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "El movimiento de estudiantes que venció a Vucic tropieza con la disputa para elegir al primer ministro",
+"u": "https://elpais.com/internacional/2026-12-11/el-movimiento-de-estudiantes-que-vencio-a-vucic-tropieza-con-la-disputa-para-elegir-al-primer-ministro.html",
+"m": "El País",
+"f": "2026-12-11T07:53:39Z",
+"r": "Diputados de la Lista Estudiantil rechazan como jefe de Gobierno a un médico serbokosovar que encarna al sector más nacionalista de la formación surgida de las protestas",
+"a": [
+"serbia"
 ],
 "l": []
 },
@@ -27,40 +581,6 @@
 "r": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
 "a": [
 "israel"
-],
-"l": []
-},
-{
-"t": "La reforma del Código de Familia para las marroquíes se estanca dos años después de haber sido avalada por Mohamed VI",
-"u": "https://elpais.com/internacional/2026-12-11/la-reforma-del-codigo-de-familia-para-las-marroquies-se-estanca-dos-anos-despues-de-haber-sido-avalada-por-mohamed-vi.html",
-"m": "El País",
-"f": "2026-12-11T04:40:00Z",
-"r": "Bajo el lema “Mudawana, te espero” las mujeres aguardan el reconocimiento de derechos tras el nombramiento de la primera jefa de Gobierno en Marruecos",
-"a": [
-"marruecos"
-],
-"l": []
-},
-{
-"t": "Cuatro detenidos por el intento de atentado con dron contra el presidente De la Espriella en Colombia",
-"u": "https://www.europapress.es/internacional/noticia-cuatro-detenidos-intento-atentado-dron-contra-presidente-espriella-colombia-20261211051110.html",
-"m": "Europa Press",
-"f": "2026-12-11T04:11:10Z",
-"r": "Las autoridades de Colombia han detenido a cuatro personas por su presunta implicación en el intento de atentado perpetrado este miércoles contra el presidente colombiano, Abelardo de la Espriella, en la ciudad de Pasto, en el sur del país, un ataque que se…",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "China tomará \"medidas\" si EE.UU. restringe exportación de chips",
-"u": "https://www.dw.com/es/china-tomará-medidas-si-ee-uu-restringe-exportación-de-chips/a-80196009?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-11T03:56:00Z",
-"r": "El gobierno de Pekín calificó de \"sumamente nociva\" la naturaleza de un paquete legislativo pendiente de aprobación en Washington.",
-"a": [
-"eeuu",
-"china"
 ],
 "l": []
 },
@@ -79,99 +599,6 @@
 ]
 },
 {
-"t": "La trayectoria de Netanyahu, el primer ministro más longevo de Israel",
-"u": "https://www.france24.com/es/video/20261211-la-trayectoria-de-netanyahu-el-primer-ministro-m%C3%A1s-longevo-de-israel",
-"m": "France 24",
-"f": "2026-12-11T02:39:20Z",
-"r": "Benjamin Netanyahu ha sido una de las figuras más influyentes de la política israelí. Primer ministro durante más tiempo que cualquier otro líder del país, su trayectoria ha estado marcada por una firme política de seguridad, el fortalecimiento de los…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Gadi Eizenkot inquieta a los colonos en Israel: incertidumbre por el futuro de los asentamientos",
-"u": "https://www.france24.com/es/video/20261211-gadi-eizenkot-inquieta-a-los-colonos-en-israel-incertidumbre-por-el-futuro-de-los-asentamientos",
-"m": "France 24",
-"f": "2026-12-11T02:37:34Z",
-"r": "La llegada de Gadi Eizenkot al cargo de primer ministro genera inquietud entre sectores del movimiento de colonos israelíes en la Cisjordania ocupada. Mientras algunos temen que el nuevo gobierno frene la expansión de los asentamientos y revierta políticas…",
-"a": [
-"israel",
-"onu"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Guerras, división y presión política: ¿qué le espera a Eisenkot tras derrotar a Netanyahu?",
-"u": "https://www.france24.com/es/medio-oriente/20261211-guerras-divisi%C3%B3n-y-presi%C3%B3n-pol%C3%ADtica-qu%C3%A9-le-espera-a-eisenkot-tras-derrotar-a-netanyahu",
-"m": "France 24",
-"f": "2026-12-11T02:36:02Z",
-"r": "Gadi Eisenkot se apresta a gobernar en minoría, en medio de un ambiente de crispación por los varios conflictos en los que Israel está involucrado y con respecto a los cuales él no auspicia mayores cambios en la postura belicista de su antecesor. La declarada…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "¿Qué tan distinto será el mandato de Gadi Eisenkot al de Benjamin Netanyahu?",
-"u": "https://www.france24.com/es/video/20261211-qu%C3%A9-tan-distinto-ser%C3%A1-el-mandato-de-gadi-eisenkot-al-de-benjamin-netanyahu",
-"m": "France 24",
-"f": "2026-12-11T02:34:38Z",
-"r": "La llegada de Gadi Eisenkot al poder abre interrogantes sobre cuánto cambiará realmente la política israelí tras la salida de Benjamin Netanyahu. El nuevo gobierno podría marcar diferencias en asuntos internos, especialmente a través del Ministerio de…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Eisenkot reúne a su gabinete \"en un momento muy difícil\" para Israel",
-"u": "https://www.dw.com/es/eisenkot-reúne-a-su-gabinete-en-un-momento-muy-difícil-para-israel/a-80195807?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-11T02:27:00Z",
-"r": "Tel Aviv celebra la caída de Benjamín Netanyahu, mientras el mundo reacciona ante el nuevo primer ministro de Israel.",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Suman 20 los muertos en bombardeo a disidentes de las FARC en Colombia",
-"u": "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-11T02:15:00Z",
-"r": "El ejército lanzó su operación aérea # 12, dirigida contra elementos del Clan del Golfo y las disidencias al mando de \"Calarcá\".",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "De la Espriella asegura que podría haber \"muchos más\" de 20 muertos en un bombardeo contra disidencias de las FARC",
-"u": "https://www.europapress.es/internacional/noticia-espriella-asegura-podria-haber-muchos-mas-20-muertos-bombardeo-contra-disidencias-farc-20261211031041.html",
-"m": "Europa Press",
-"f": "2026-12-11T02:10:41Z",
-"r": "El presidente de Colombia, Abelardo de la Espriella, ha asegurado que podría haber \"muchos más\" de 20 fallecidos a raíz de un bombardeo aéreo ejecutado el pasado miércoles por las fuerzas de seguridad colombianas contra las disidencias de las Fuerzas Armadas…",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "Sin daños de magnitud tras un seísmo de 4,6 en el norte de Venezuela percibido en Caracas",
-"u": "https://www.europapress.es/internacional/noticia-danos-magnitud-seismo-46-norte-venezuela-percibido-caracas-20261211020946.html",
-"m": "Europa Press",
-"f": "2026-12-11T01:09:46Z",
-"r": "El movimiento sísmico se produce después de los dos fuertes terremotos de magnitud 7,5 y 7,2 que sacudieron el país el pasado junio, causando más de 4.800 muertos",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
 "t": "Netanyahu promete una \"lucha diaria\" para derribar al nuevo gobierno de Eisenkot en Israel",
 "u": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -179,18 +606,6 @@
 "r": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\".",
 "a": [
 "israel"
-],
-"l": []
-},
-{
-"t": "Zelenski dice que Rusia atacó Kiev y Dnipró con 16 misiles balísticos",
-"u": "https://www.dw.com/es/zelenski-dice-que-rusia-atacó-kiev-y-dnipró-con-16-misiles-balísticos/a-80195660?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-11T00:47:00Z",
-"r": "El alcalde de Kiev, Vitali Klitschko, confirmó que los rusos golpearon el puente Sur, uno de los principales de la capital ucraniana, en un ataque que continuaba el jueves en la noche.",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -217,18 +632,6 @@
 "l": []
 },
 {
-"t": "Irán avisa a Eisenkot de que correrá la misma suerte que Netanyahu si comete las mismas \"atrocidades\"",
-"u": "https://www.europapress.es/internacional/noticia-iran-avisa-eisenkot-correra-misma-suerte-netanyahu-si-comete-mismas-atrocidades-20261211000102.html",
-"m": "Europa Press",
-"f": "2026-12-10T23:01:02Z",
-"r": "El secretario del Consejo Supremo de Seguridad de Irán, Mohsen Rezaei, ha reaccionado este jueves al nombramiento de Gadi Eisenkot como nuevo primer ministro de Israel, avisando de que quienes incurran en las \"atrocidades\" del ya exjefe del Ejecutivo Benjamin…",
-"a": [
-"iran",
-"israel"
-],
-"l": []
-},
-{
 "t": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
 "u": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -238,81 +641,6 @@
 "argentina"
 ],
 "l": []
-},
-{
-"t": "Putin asegura que Rusia está acelerando su avance militar en Ucrania",
-"u": "https://www.france24.com/es/video/20261210-putin-asegura-que-rusia-est%C3%A1-acelerando-su-avance-militar-en-ucrania",
-"m": "France 24",
-"f": "2026-12-10T22:36:24Z",
-"r": "Durante su rueda de prensa anual, Vladimir Putin aseguró que las fuerzas rusas continúan avanzando en los territorios ucranianos que Moscú reclama, especialmente en Donetsk y Zaporiyia. El mandatario también prometió reforzar las defensas del enclave ruso de…",
-"a": [
-"rusia",
-"ue",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Trump felicita a Eisenkot y ambos se comprometen a fortalecer la relación bilateral tras la toma de posesión",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-felicita-eisenkot-vista-puesta-mantener-agenda-comun-israel-iran-gaza-20261210233421.html",
-"m": "Europa Press",
-"f": "2026-12-10T22:34:21Z",
-"r": "El nuevo primer ministro de Israel, Gadi Eisenkot, y el presidente de Estados Unidos, Donald Trump, han mantenido su primera conversación telefónica tras la toma de posesión del dirigente israelí, una llamada en la que ambos han destacado la \"profunda…",
-"a": [
-"eeuu",
-"israel"
-],
-"l": []
-},
-{
-"t": "Eisenkot asume como primer ministro de Israel: los desafíos de una coalición sin mayoría",
-"u": "https://www.france24.com/es/video/20261210-eisenkot-asume-como-primer-ministro-de-israel-los-desaf%C3%ADos-de-una-coalici%C3%B3n-sin-mayor%C3%ADa",
-"m": "France 24",
-"f": "2026-12-10T21:55:27Z",
-"r": "La investidura de Gadi Eisenkot como primer ministro abre una etapa inédita en Israel. Su gobierno, aprobado por 58 votos frente a 50 en la Knéset, deberá sostener una compleja coalición de partidos con agendas muy distintas. Mientras Benjamin Netanyahu…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Hamás insta a los mediadores a presionar al flamante Gobierno de Eisenkot para que respete el alto el fuego en Gaza",
-"u": "https://www.europapress.es/internacional/noticia-hamas-insta-mediadores-presionar-flamante-gobierno-eisenkot-respete-alto-fuego-gaza-20261210225304.html",
-"m": "Europa Press",
-"f": "2026-12-10T21:53:04Z",
-"r": "El Movimiento de Resistencia Islámica recibe al nuevo primer ministro con absoluta indiferencia: \"No altera una naturaleza colonialista\"",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "La UE felicita a Eisenkot como nuevo primer ministro israelí y aboga por \"relanzar\" las relaciones bilaterales",
-"u": "https://www.europapress.es/internacional/noticia-ue-felicita-eisenkot-nuevo-primer-ministro-israeli-aboga-relanzar-relaciones-bilaterales-20261210221129.html",
-"m": "Europa Press",
-"f": "2026-12-10T21:11:29Z",
-"r": "La presidenta de la Comisión Europea, Ursula von der Leyen, ha felicitado al flamante primer ministro israelí, Gadi Eisenkot, con quien espera \"relanzar\" las relaciones bilaterales tras los años de tensiones con su predecesor, Benjamin Netanyahu.",
-"a": [
-"ue",
-"israel"
-],
-"l": []
-},
-{
-"t": "Eisenkot cierra el tercer capítulo de Netanyahu gracias a un gobierno en minoría con apoyo árabe",
-"u": "https://www.europapress.es/internacional/noticia-eisenkot-cierra-tercer-capitulo-netanyahu-gracias-gobierno-minoria-apoyo-arabe-20261210220832.html",
-"m": "Europa Press",
-"f": "2026-12-10T21:08:32Z",
-"r": "Netanyahu se despide del mandato más largo de la historia del país, marcado por la guerra de Gaza, Irán y el extremismo ultranacionalista",
-"a": [
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
@@ -339,166 +667,11 @@
 ]
 },
 {
-"t": "Gadi Eisenkot es elegido primer ministro de Israel por el Parlamento",
-"u": "https://www.dw.com/es/gadi-eisenkot-es-elegido-primer-ministro-de-israel-por-el-parlamento/a-80195337?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-10T20:24:00Z",
-"r": "Es el primer gobierno que comienza en minoría en la historia de Israel, después de que cuatro diputados de la coalición de Eisenkot se opusieran a su gobierno.",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel",
-"u": "https://www.europapress.es/internacional/noticia-gadi-eisenkot-gana-voto-confianza-parlamento-convierte-nuevo-primer-ministro-israel-20261210212225.html",
-"m": "Europa Press",
-"f": "2026-12-10T20:22:25Z",
-"r": "El exjefe del Estado Mayor Gadi Eisenkot se ha convertido este jueves en nuevo primer ministro de Israel tras ganar el voto de confianza del Parlamento, la Knesset, y así despoja del poder a Benjamin Netanyahu gracias a un gobierno en minoría con el respaldo,…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Gadi Eisenkot, un general pragmático para reconducir Israel",
 "u": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
 "m": "El País",
 "f": "2026-12-10T20:20:07Z",
 "r": "El exjefe del Estado Mayor llega al poder con mucho más bagaje militar que político y con la intención de “sanar” el país gracias a su imagen de temple y diálogo",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Gadi Eisenkot es elegido primer ministro de Israel y acaba con la era Netanyahu",
-"u": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
-"m": "France 24",
-"f": "2026-12-10T20:19:39Z",
-"r": "La era del primer ministro con más años en el poder llegó a su fin, luego de que el Parlamento votara este jueves 10 de diciembre a favor de la propuesta de Gabinete presentada por el líder opositor Gadi Eisenkot, que tendrá que gobernar en minoría. Fue…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Gadi Eisenkot es elegido primer ministro de Israel y pone fin a la era Netanyahu",
-"u": "https://www.france24.com/es/medio-oriente/20261210-en-directo-el-parlamento-israel%C3%AD-decide-si-eisenkot-sustituye-a-netanyahu-como-primer-ministro",
-"m": "France 24",
-"f": "2026-12-10T20:18:20Z",
-"r": "",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Gaza: colapso de un edificio tras un fuerte temporal que agrava la crisis humanitaria",
-"u": "https://www.france24.com/es/video/20261210-gaza-colapso-de-un-edificio-tras-un-fuerte-temporal-que-agrava-la-crisis-humanitaria",
-"m": "France 24",
-"f": "2026-12-10T19:55:29Z",
-"r": "La llegada del invierno agrava la crisis humanitaria en Gaza. Una fuerte tormenta provocó el derrumbe de un edificio residencial en la ciudad de Gaza, donde murieron al menos tres personas y decenas quedaron afectadas. Más de 120.000 tiendas de campaña han…",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Navi Pillay recibe el Nobel de la Paz y hace un llamado a defender el derecho internacional",
-"u": "https://www.france24.com/es/video/20261210-navi-pillay-recibe-el-nobel-de-la-paz-y-hace-un-llamado-a-defender-el-derecho-internacional",
-"m": "France 24",
-"f": "2026-12-10T19:53:52Z",
-"r": "La jurista sudafricana Navi Pillay, reconocida por décadas de trabajo en defensa de los derechos humanos y la justicia internacional, recibió el Premio Nobel de la Paz con un mensaje contundente: no puede haber paz duradera sin justicia. En su discurso, la…",
-"a": [
-"onu"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Australia, un año después del veto a menores en redes sociales: ¿ha funcionado la medida?",
-"u": "https://www.france24.com/es/video/20261210-australia-un-a%C3%B1o-despu%C3%A9s-del-veto-a-menores-en-redes-sociales-ha-funcionado-la-medida",
-"m": "France 24",
-"f": "2026-12-10T19:27:51Z",
-"r": "Hace un año, las plataformas digitales en Australia anunciaron la suspensión de millones de cuentas de usuarios menores de 16 años. El Gobierno asegura que la medida ha tenido un impacto real, aunque admite que estos primeros años son de transición y que los…",
-"a": [
-"australia"
-],
-"l": []
-},
-{
-"t": "Guerra sin fecha de cierre y desafío a la OTAN: claves de la rueda de prensa anual de Putin en Rusia",
-"u": "https://www.france24.com/es/europa/20261210-guerra-sin-fecha-de-cierre-y-desaf%C3%ADo-a-la-otan-claves-de-la-rueda-de-prensa-anual-de-putin-en-rusia",
-"m": "France 24",
-"f": "2026-12-10T18:59:57Z",
-"r": "En su presentación televisada a nivel nacional, el presidente ruso Vladimir Putin defendió sus objetivos en el conflicto en Ucrania y, pese a la insistencia de las preguntas planteadas por ciudadanos rusos, se negó a poner un plazo de fin de la guerra. Por el…",
-"a": [
-"rusia",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Así estaría conformado el Gobierno de Gadi Eisenkot en Israel",
-"u": "https://www.france24.com/es/video/20261210-as%C3%AD-estar%C3%ADa-conformado-el-gobierno-de-gadi-eisenkot-en-israel",
-"m": "France 24",
-"f": "2026-12-10T18:45:31Z",
-"r": "A pocas horas de la votación en la Knéset, Gadi Eisenkot reveló la composición de su eventual Gobierno. Avigdor Liberman, líder del partido nacionalista Israel Beitenu, asumiría la cartera de Defensa y sería, además, primer ministro alterno. El exprimer…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "De la cúpula militar a las puertas del poder en Israel: el ascenso de Gadi Eisenkot",
-"u": "https://www.france24.com/es/video/20261210-de-la-c%C3%BApula-militar-a-las-puertas-del-poder-en-israel-el-ascenso-de-gadi-eisenkot",
-"m": "France 24",
-"f": "2026-12-10T18:42:42Z",
-"r": "Antes de incursionar en la política, Gadi Eisenkot desarrolló una carrera militar de cuatro décadas. Se alistó en 1978 y ascendió en el escalafón hasta convertirse en jefe del Estado Mayor del Ejército israelí en 2015. En 2022 entró en la política junto a…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Israel: Eisenkot presenta su plan en la Knesset y Netanyahu promete combatir su gobierno",
-"u": "https://www.france24.com/es/video/20261210-israel-eisenkot-presenta-su-plan-en-la-knesset-y-netanyahu-promete-combatir-su-gobierno",
-"m": "France 24",
-"f": "2026-12-10T18:41:05Z",
-"r": "La Knesset debatió la investidura del gobierno de Gadi Eisenkot, líder de Yashar. En su discurso, Eisenkot presentó su plan, recordó el ataque de Hamás del 7 de octubre de 2023, dijo que Israel no ha alcanzado los objetivos de las guerras en Gaza y contra…",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "\"Nuestro objetivo es garantizar la existencia de Israel\": discurso de Eisenkot ante la Knesset",
-"u": "https://www.france24.com/es/video/20261210-nuestro-objetivo-es-garantizar-la-existencia-de-israel-discurso-de-eisenkot-ante-la-knesset",
-"m": "France 24",
-"f": "2026-12-10T18:40:44Z",
-"r": "Al iniciar la sesión de la Knesset para votar la investidura de su gobierno, el líder del partido Yashar, Gadi Eisenkot, pronunció un discurso en el que presentó su plan para gobernar, habló sobre el ataque de Hamás del 7 de octubre de 2023, afirmó que Israel…",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Netanyahu promete una \"batalla diaria\" contra posible Gobierno de Eisenkot en Israel",
-"u": "https://www.france24.com/es/video/20261210-netanyahu-promete-una-batalla-diaria-contra-posible-gobierno-de-eisenkot-en-israel",
-"m": "France 24",
-"f": "2026-12-10T18:36:27Z",
-"r": "Tras casi 30 minutos, el primer ministro en funciones de Israel, Benjamin Netanyahu, concluyó su discurso en la Knesset con un duro ataque contra el posible nuevo gobierno de Gadi Eisenkot. Netanyahu aseguró que será una \"batalla diaria\" contra el \"gobierno…",
 "a": [
 "israel"
 ],
@@ -512,66 +685,6 @@
 "r": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
 "a": [
 "mexico"
-],
-"l": []
-},
-{
-"t": "Benjamin Netanyahu, el inagotable cacique de Israel que se niega a dejar la batalla",
-"u": "https://www.france24.com/es/medio-oriente/20261210-benjamin-netanyahu-el-inagotable-cacique-de-israel-que-se-niega-a-dar-su-%C3%BAltima-batalla",
-"m": "France 24",
-"f": "2026-12-10T17:55:52Z",
-"r": "Cultor de un liderazgo personalista y casi sin límites en la búsqueda de construir y retener poder, el primer ministro saliente ha marcado las últimas tres décadas de la vida política de Israel. Su figura sobrevivió a la catástrofe de seguridad del 7-O y a…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
-"u": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-10T17:38:37Z",
-"r": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Muere un recién nacido de hipotermia por las lluvias torrenciales en Gaza",
-"u": "https://elpais.com/internacional/2026-12-10/muere-un-recien-nacido-de-hipotermia-por-las-lluvias-torrenciales-en-gaza.html",
-"m": "El País",
-"f": "2026-12-10T16:38:21Z",
-"r": "Cinco personas han fallecido en la Franja por las condiciones precarias en las que viven los desplazados palestinos",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Putin agita la retórica nuclear y presume de tener más armas “que todos los países de la OTAN juntos”",
-"u": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
-"m": "El País",
-"f": "2026-12-10T15:52:19Z",
-"r": "El presidente ruso recurre al bulo de la supuesta charla entre Macron y Burnham para acusar a Europa de querer distraer sus fuerzas de la invasión de Ucrania",
-"a": [
-"rusia",
-"francia",
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Navi Pillay, al recibir el Nobel de la Paz: “Somos testigos de crímenes de guerra y genocidios cometidos con impunidad”",
-"u": "https://elpais.com/internacional/2026-12-10/navi-pillay-al-recibir-el-nobel-de-la-paz-somos-testigos-de-crimenes-de-guerra-y-genocidios-cometidos-con-impunidad.html",
-"m": "El País",
-"f": "2026-12-10T14:59:21Z",
-"r": "La jurista sudafricana alza la voz contra los ataques de Trump a la justicia internacional y reivindica a las víctimas de los conflictos en la ceremonia de entrega del reconocimiento en Oslo",
-"a": [
-"eeuu",
-"noruega"
 ],
 "l": []
 },
@@ -611,48 +724,6 @@
 "l": []
 },
 {
-"t": "Valle de Bravo, un pueblo mágico sitiado por las fuerzas del orden donde aún reina el miedo: “La Familia Michoacana sigue aquí”",
-"u": "https://elpais.com/mexico/2026-12-10/valle-de-bravo-un-pueblo-magico-sitiado-por-las-fuerzas-del-orden-donde-aun-reina-el-miedo-la-familia-michoacana-sigue-aqui.html",
-"m": "El País",
-"f": "2026-12-10T09:30:00Z",
-"r": "A una semana de la detención de la edil Michelle Núñez, acusada de vínculos con el crimen organizado, la ciudad mexiquense está blindada con el despliegue de 286 elementos estatales y federales para resguardar la seguridad",
-"a": [],
-"l": []
-},
-{
-"t": "Nariño, de laboratorio de paz territorial a foco del conflicto armado",
-"u": "https://elpais.com/america-colombia/2026-12-10/narino-de-laboratorio-de-paz-territorial-a-foco-del-conflicto-armado.html",
-"m": "El País",
-"f": "2026-12-10T09:30:00Z",
-"r": "El departamento, fronterizo con Ecuador, es el escenario del fallido atentado contra el presidente Abelardo de la Espriella",
-"a": [
-"ecuador"
-],
-"l": []
-},
-{
-"t": "Se agota el tiempo para evitar un cierre parcial del Gobierno de EE UU: ¿qué pasa ahora en el Congreso?",
-"u": "https://elpais.com/us/2026-12-10/se-agota-el-tiempo-para-evitar-un-cierre-del-gobierno-de-ee-uu-que-pasa-ahora-en-el-congreso.html",
-"m": "El País",
-"f": "2026-12-10T09:30:00Z",
-"r": "La Cámara baja aprobó el miércoles un plan de financiación para extender el presupuesto hasta marzo, pero el Senado aún no ha alcanzado un acuerdo",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
-"u": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
-"m": "El País",
-"f": "2026-12-10T08:43:14Z",
-"r": "La pequeña formación ha sido crucial para abrir las puertas del poder a AfD en Sajonia-Anhalt, el primer Gobierno de extrema derecha en el país desde 1945",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "He cubierto la guerra en Ucrania desde el principio y este fue el momento más aterrador",
 "u": "https://www.bbc.com/mundo/articles/cmglrpn4yp1do?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -665,17 +736,6 @@
 "l": []
 },
 {
-"t": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot",
-"u": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html",
-"m": "El País",
-"f": "2026-12-10T04:30:01Z",
-"r": "El acuerdo de coalición no incluye referencia alguna a un futuro diálogo de paz con los palestinos y apenas menciona Gaza",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
 "u": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html",
 "m": "El País",
@@ -685,40 +745,15 @@
 "l": []
 },
 {
-"t": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
-"u": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+"t": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot",
+"u": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html",
 "m": "El País",
 "f": "2026-12-10T04:30:01Z",
-"r": "Los precedentes indican que los votos que permitieron el primer Gobierno de AfD procedieron de las filas de la CDU",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Kaliningrado, la fortaleza rusa en el centro de la trama de Putin contra Europa",
-"u": "https://elpais.com/internacional/2026-12-10/kaliningrado-la-fortaleza-rusa-en-el-centro-de-la-trama-de-putin-contra-europa.html",
-"m": "El País",
-"f": "2026-12-10T04:30:01Z",
-"r": "Las autoridades rusas insisten en el bulo de la conversación de los líderes de Francia y Reino Unido sobre el exclave para apartar al Viejo Continente de las negociaciones con EE UU",
-"a": [
-"eeuu",
-"rusia",
-"francia",
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "Milei inicia el último año de su mandato con una desaprobación social cercana al 60%",
-"u": "https://elpais.com/argentina/2026-12-10/milei-inicia-el-ultimo-ano-de-su-mandato-con-una-desaprobacion-social-cercana-al-60.html",
-"m": "El País",
-"f": "2026-12-10T04:30:00Z",
-"r": "Las encuestas de opinión advierten una caída de imagen del presidente ultra de Argentina por los resultados económicos, pero señalan que aun así tiene posibilidades de ser reelegido en 2027",
-"a": [
-"argentina"
-],
-"l": []
+"r": "El acuerdo de coalición no incluye referencia alguna a un futuro diálogo de paz con los palestinos y apenas menciona Gaza",
+"a": [],
+"l": [
+"gaza"
+]
 },
 {
 "t": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
@@ -773,28 +808,6 @@
 "r": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
 "a": [
 "iran"
-],
-"l": []
-},
-{
-"t": "¿Qué consecuencias puede tener para América Latina que el próximo secretario general de la ONU no sea de la región?",
-"u": "https://www.bbc.com/mundo/articles/cmy492n4j80do?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-09T11:56:32Z",
-"r": "La región aspira a que el próximo secretario general de las Naciones Unidas sea latinoamericano, respetando un criterio de rotación. Pero algunos obstáculos complican esa posibilidad.",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Por qué los españoles se besan tanto en público",
-"u": "https://www.bbc.com/mundo/articles/cqm262mvk44zo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-09T10:37:02Z",
-"r": "En España, besarse en público es algo habitual. Sin embargo, la naturalidad con la que se vive el afecto en público en este país revela una sorprendente historia de represión y rebeldía.",
-"a": [
-"espana"
 ],
 "l": []
 },
@@ -879,17 +892,6 @@
 "l": []
 },
 {
-"t": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
-"u": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-08T04:51:40Z",
-"r": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí.",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Más de 30 hombres armados asaltan una clínica en Bolivia para intentar liberar a un capo brasileño",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-m%C3%A1s-de-30-hombres-armados-asaltan-una-cl%C3%ADnica-en-bolivia-para-intentar-liberar-a-un-capo-brasile%C3%B1o",
 "m": "France 24",
@@ -898,17 +900,6 @@
 "a": [
 "brasil",
 "bolivia"
-],
-"l": []
-},
-{
-"t": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
-"u": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
-"m": "El País",
-"f": "2026-12-06T17:02:50Z",
-"r": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
-"a": [
-"eeuu"
 ],
 "l": []
 }
