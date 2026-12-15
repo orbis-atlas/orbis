@@ -1,5 +1,5 @@
 {
-"act": "2026-12-14T14:33:52Z",
+"act": "2026-12-15T12:50:55Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,35 +9,523 @@
 ],
 "n": [
 {
-"t": "UE sanciona a Irán por ciberataques a frigoríficos de supermercados",
-"u": "https://www.dw.com/es/ue-sanciona-a-irán-por-ciberataques-a-frigoríficos-de-supermercados/a-80220843?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T14:20:00Z",
-"r": "La Unión Europea anunció sanciones a tres personas y una entidad de Irán tras una oleada de ciberataques contra los sistemas de refrigeración de supermercados de varios países europeos, principalmente en Francia.",
+"t": "El Kremlin tacha de \"previsibles\" las críticas de líderes europeos en el G20 por la guerra en Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-kremlin-tacha-previsibles-criticas-lideres-europeos-g20-guerra-ucrania-20261215132355.html",
+"m": "Europa Press",
+"f": "2026-12-15T12:23:55Z",
+"r": "El portavoz del Kremlin, Dimitri Peskov, ha tachado este martes de \"previsibles\" las críticas lanzadas por numerosos líderes europeos en la cumbre del G20 celebrada en Miami contra Rusia por la guerra en Ucrania, unas denuncias que el presidente ruso,…",
 "a": [
+"rusia",
 "ue",
-"francia",
-"iran"
+"ucrania"
 ],
 "l": []
 },
 {
-"t": "Cómo Trump convirtió a Miami en el centro de la política mundial",
-"u": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-14T14:13:25Z",
-"r": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
+"t": "Israel y la UE escenifican el deshielo con la visita de Kallas, vetada por Netanyahu",
+"u": "https://elpais.com/internacional/2026-12-15/israel-y-la-ue-escenifican-el-deshielo-con-la-visita-de-kallas-vetada-por-netanyahu.html",
+"m": "El País",
+"f": "2026-12-15T11:58:04Z",
+"r": "La jefa de la diplomacia comunitaria define el nuevo Gobierno de Eisenkot como una “oportunidad” para restablecer las relaciones. Es la primera dirigente internacional que visita el país desde el cambio, hace cinco días",
+"a": [
+"ue",
+"israel"
+],
+"l": []
+},
+{
+"t": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+"u": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+"m": "El País",
+"f": "2026-12-15T11:04:20Z",
+"r": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
+"a": [
+"rusia",
+"ucrania",
+"bielorrusia"
+],
+"l": []
+},
+{
+"t": "Heridas cerca de 30 personas, incluidas dos en estado grave, por un incendio en un rascacielos en Jerusalén",
+"u": "https://www.europapress.es/internacional/noticia-heridas-cerca-30-personas-incluidas-dos-estado-grave-incendio-rascacielos-jerusalen-20261215112726.html",
+"m": "Europa Press",
+"f": "2026-12-15T10:27:26Z",
+"r": "Al menos 28 personas han resultado heridas a causa de un incendio registrado a última hora del lunes en un rascacielos en la ciudad de Jerusalén, según han confirmado los servicios de emergencia, que han agregado que entre ellos hay dos en estado grave a…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Muere un palestino en una operación del Ejército de Israel en un campamento de refugiados en Cisjordania",
+"u": "https://www.europapress.es/internacional/noticia-muere-palestino-operacion-ejercito-israel-campamento-refugiados-cisjordania-20261215111430.html",
+"m": "Europa Press",
+"f": "2026-12-15T10:14:30Z",
+"r": "Un palestino ha muerto este martes a manos del Ejército de Israel en el marco de una nueva operación militar en el campamento de refugiados de Balata, situado en los alrededores de la ciudad cisjordana de Nablús, según han denunciado las autoridades…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Bielorrusia se prepara para el mayor intercambio de prisioneros entre Kiev y Moscú desde el inicio de la guerra",
+"u": "https://www.europapress.es/internacional/noticia-bielorrusia-prepara-mayor-intercambio-prisioneros-kiev-moscu-inicio-guerra-20261215110653.html",
+"m": "Europa Press",
+"f": "2026-12-15T10:06:53Z",
+"r": "La frontera entre Bielorrusia y Ucrania será el escenario del intercambio masivo de prisioneros de guerra acordado entre Moscú y Kiev durante este martes y miércoles, el mayor celebrado durante la ofensiva a gran escala lanzada por Rusia en el que se espera…",
+"a": [
+"rusia",
+"ucrania",
+"bielorrusia"
+],
+"l": []
+},
+{
+"t": "Noche de abrazos en las plazas de Caracas tras la liberación de presos políticos: “Dicen que me dan un perdón, pero yo no cometí ningún delito”",
+"u": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html",
+"m": "El País",
+"f": "2026-12-15T10:01:28Z",
+"r": "Los primeros excarcelados por el indulto masivo en Venezuela fueron trasladados en autobuses desde las prisiones a las calles de distintas ciudades. El abogado de María Corina Machado y varios militares están entre los beneficiados",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Israel y la UE escenifican el deshielo diplomático tras la salida de Netanyahu: \"Los amigos también discrepan\"",
+"u": "https://www.europapress.es/internacional/noticia-israel-ue-escenifican-deshielo-diplomatico-salida-netanyahu-amigos-tambien-discrepan-20261215105554.html",
+"m": "Europa Press",
+"f": "2026-12-15T09:55:54Z",
+"r": "Israel y la Unión Europea han escenificado este martes el deshielo de sus relaciones diplomáticas tras meses de tensiones bajo el mandato de Benjamin Netanyahu con una reunión en Jerusalén entre la Alta Representante de la UE para Política Exterior, Kaja…",
+"a": [
+"ue",
+"israel"
+],
+"l": []
+},
+{
+"t": "Una muerte, denuncias de corrupción y acusaciones internas sacuden al Gobierno de Milei",
+"u": "https://elpais.com/argentina/2026-12-15/una-muerte-denuncias-de-corrupcion-y-acusaciones-internas-sacuden-al-gobierno-de-milei.html",
+"m": "El País",
+"f": "2026-12-15T09:30:00Z",
+"r": "Un alto funcionario investigado por presuntas irregularidades en el servicio de salud para jubilados aparece muerto en el sur de Argentina y desata una tormenta dentro de la ultraderecha",
+"a": [
+"argentina"
+],
+"l": []
+},
+{
+"t": "Ecuador declara la emergencia por las lluvias, el dengue y los daños en infraestructura producidos por El Niño",
+"u": "https://elpais.com/america/2026-12-15/ecuador-declara-la-emergencia-por-las-lluvias-el-dengue-y-los-danos-en-infraestructura-producidos-por-el-nino.html",
+"m": "El País",
+"f": "2026-12-15T09:30:00Z",
+"r": "Las inundaciones y deslaves han dejado 63 muertos y más de 237.000 personas afectadas",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
+"t": "Corea del Norte revisará su estrategia nuclear ante lo que considera amenazas de EE. UU. y sus aliados",
+"u": "https://www.france24.com/es/asia-pac%C3%ADfico/20261215-corea-del-norte-revisar%C3%A1-su-estrategia-nuclear-ante-lo-que-considera-amenazas-de-ee-uu-y-sus-aliados",
+"m": "France 24",
+"f": "2026-12-15T09:08:36Z",
+"r": "Corea del Norte afirmó este martes que reformulará su estrategia de defensa nuclear en respuesta a la creciente cooperación militar entre Estados Unidos, Corea del Sur y Japón. Pyongyang anunció planes para acelerar su programa de armamento en medio del…",
+"a": [
+"eeuu",
+"japon",
+"corea_n",
+"corea_s"
+],
+"l": []
+},
+{
+"t": "Colombia: dos ataques con 20 muertos en medio de la ofensiva contra los grupos armados",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-ataques-armados-suman-20-muertos-en-colombia-en-un-violento-fin-de-semana",
+"m": "France 24",
+"f": "2026-12-15T08:49:33Z",
+"r": "La masacre en Padilla, Cauca, y el ataque con drones contra soldados en Norte de Santander dejaron al menos 20 muertos entre el domingo y el lunes. Ambos hechos se suman a los ataques registrados desde que el presidente colombiano, Abelardo de la Espriella,…",
+"a": [
+"eeuu",
+"colombia"
+],
+"l": []
+},
+{
+"t": "Gobierno de Eisenkot deroga ley que limitaba a la Fiscalía General",
+"u": "https://www.dw.com/es/gobierno-de-eisenkot-deroga-ley-que-limitaba-a-la-fiscalía-general/a-80226428?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T08:37:00Z",
+"r": "El Parlamento israelí (la Knéset) derogó una ley de la polémica reforma judicial del ex primer ministro Netanyahu, que debilitaba las competencias de la Fiscalía General frente al Gobierno y sus ministros.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Bielorrusia anuncia el mayor canje de prisioneros rusos y ucranianos",
+"u": "https://www.dw.com/es/bielorrusia-anuncia-el-mayor-canje-de-prisioneros-rusos-y-ucranianos/a-80226429?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T08:21:00Z",
+"r": "El mayor canje de prisioneros de guerra entre Rusia y Ucrania ―más de 3.400 entre ambos bandos― desde el comienzo del conflicto bélico, hace casi cinco años, se completará este 15 y 16 de diciembre, anunció Bielorrusia.",
+"a": [
+"rusia",
+"ucrania",
+"bielorrusia"
+],
+"l": []
+},
+{
+"t": "En directo: el G20 entra en su última jornada con la IA y el encuentro entre Trump y Xi como temas centrales",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20",
+"m": "France 24",
+"f": "2026-12-15T08:05:22Z",
+"r": "Los riesgos de la inteligencia artificial y las diferencias sobre su regulación marcan la jornada de cierre del G20 cerca de Miami. Este martes, Donald Trump defenderá un enfoque flexible frente a los llamados de varios líderes a establecer mayores…",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Corea del Norte anuncia un nuevo refuerzo de su capacidad nuclear ante las “políticas militares hostiles” de Estados Unidos, Seúl y Japón",
+"u": "https://elpais.com/internacional/2026-12-15/corea-del-norte-anuncia-un-nuevo-refuerzo-de-su-capacidad-nuclear-ante-las-politicas-militares-hostiles-de-estados-unidos-seul-y-japon.html",
+"m": "El País",
+"f": "2026-12-15T08:04:55Z",
+"r": "“Nuestros enemigos serán testigos de un cambio radical inimaginable”, advierte el régimen de Kim Jong-un",
+"a": [
+"eeuu",
+"japon",
+"corea_n",
+"corea_s"
+],
+"l": []
+},
+{
+"t": "Heridas de levedad tres personas tras colisionar dos aviones en el aeropuerto JFK de Nueva York, en EEUU",
+"u": "https://www.europapress.es/internacional/noticia-heridas-levedad-tres-personas-colisionar-dos-aviones-aeropuerto-jfk-nueva-york-eeuu-20261215085403.html",
+"m": "Europa Press",
+"f": "2026-12-15T07:54:03Z",
+"r": "Al menos tres personas han resultado heridas de levedad tras colisionar dos aviones en una pista de rodaje del Aeropuerto Internacional John F. Kennedy de la ciudad estadounidense de Nueva York, según han confirmado los bomberos y la Autoridad Portuaria de…",
 "a": [
 "eeuu"
 ],
 "l": []
 },
 {
-"t": "Rusia confirma varios altos el fuego en Ucrania durante las fechas de Navidad, Año Nuevo y Navidad Ortodoxa",
-"u": "https://www.europapress.es/internacional/noticia-rusia-confirma-varios-altos-fuego-ucrania-fechas-navidad-ano-nuevo-navidad-ortodoxa-20261214144622.html",
+"t": "Japón defiende su despliegue de misiles de largo alcance ante amenazas",
+"u": "https://www.dw.com/es/japón-defiende-su-despliegue-de-misiles-de-largo-alcance-ante-amenazas/a-80226188?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T06:44:00Z",
+"r": "Tokio afirmó que seguirá desarrollando sus capacidades de defensa, después de que Pyongyang nombrara al territorio nipón como objetivo.",
+"a": [
+"japon",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Cena de gala del G20 marcada por la ausencia de Lula da Silva",
+"u": "https://www.dw.com/es/cena-de-gala-del-g20-marcada-por-la-ausencia-de-lula-da-silva/a-80225853?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T05:15:00Z",
+"r": "La cena, dedicada a los mandatarios y sus parejas, cerró la primera jornada de la cumbre del G20.",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+"u": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-15T04:52:15Z",
+"r": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Colas de hasta 50 kilómetros y cinco días de espera: los camioneros turcos alertan del caos y riesgos de suministros por las reglas de la UE",
+"u": "https://elpais.com/internacional/2026-12-15/colas-de-hasta-50-kilometros-y-cinco-dias-de-espera-los-camioneros-turcos-alertan-del-caos-y-riesgos-de-suministros-por-las-reglas-de-la-ue.html",
+"m": "El País",
+"f": "2026-12-15T04:30:01Z",
+"r": "El endurecimiento de la regulación sobre visados provoca retrasos y cancelaciones de envíos, y se suma a la escasez de conductores en la UE",
+"a": [
+"ue"
+],
+"l": []
+},
+{
+"t": "El director de la fábrica que explotó en Serbia denunció la falta de espacio para almacenar explosivos",
+"u": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html",
+"m": "El País",
+"f": "2026-12-15T04:30:01Z",
+"r": "Expertos militares aseguran que la producción de sustancias bélicas continuó a pesar de que la exportación estaba paralizada por presiones de Rusia. La instalación era estratégica para el suministro de munición a Ucrania",
+"a": [
+"rusia",
+"ucrania",
+"serbia"
+],
+"l": []
+},
+{
+"t": "Marruecos desplegará militares en Gaza en respuesta al apoyo de EE UU e Israel",
+"u": "https://elpais.com/internacional/2026-12-15/marruecos-desplegara-militares-en-gaza-en-respuesta-al-apoyo-de-ee-uu-e-israel.html",
+"m": "El País",
+"f": "2026-12-15T04:30:01Z",
+"r": "Rabat se ha comprometido a enviar a partir de enero un contingente y un hospital de campaña a la fuerza multinacional lanzada por Trump con el fin de desarmar la Franja",
+"a": [
+"eeuu",
+"israel",
+"marruecos"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Marco Rubio califica de \"paso importante\" el indulto en Venezuela",
+"u": "https://www.dw.com/es/marco-rubio-califica-de-paso-importante-el-indulto-en-venezuela/a-80225821?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T04:30:00Z",
+"r": "El jefe de la diplomacia estadounidense dijo que la decisión del Gobierno venezolano es un “paso importante hacia una paz duradera y la reconciliación”.",
+"a": [
+"eeuu",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
+"u": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-15T04:29:32Z",
+"r": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+"u": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-15T04:12:33Z",
+"r": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+"a": [
+"colombia",
+"cuba",
+"nicaragua"
+],
+"l": []
+},
+{
+"t": "EEUU aplaude el indulto anunciado por Delcy Rodríguez como un \"paso importante\" hacia la reconciliación en Venezuela",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-aplaude-indulto-anunciado-delcy-rodriguez-paso-importante-reconciliacion-venezuela-20261215044758.html",
 "m": "Europa Press",
-"f": "2026-12-14T13:46:22Z",
-"r": "El Gobierno de Rusia ha confirmado este lunes que declarará un alto el fuego en el este de Ucrania con motivo de las festividades de Navidad, Año Nuevo y Navidad Ortodoxa, tras el anuncio en este sentido realizado el viernes por el presidente de Estados…",
+"f": "2026-12-15T03:47:58Z",
+"r": "El secretario de Estado de Estados Unidos, Marco Rubio, ha aplaudido este martes el decreto de indulto presidencial firmado por la presidenta encargada de Venezuela, Delcy Rodríguez, calificándolo como un \"paso importante\" hacia una paz duradera y la…",
+"a": [
+"eeuu",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Israel anuncia ataque a sitios de Hezbolá en el este de Líbano",
+"u": "https://www.dw.com/es/israel-anuncia-ataque-a-sitios-de-hezbolá-en-el-este-de-líbano/a-80225639?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-15T03:37:00Z",
+"r": "Las autoridades militares de Israel indicaron que el ataque buscaba impedir \"la rehabilitación de la capacidad de producir armas de la organización\".",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "La oposición venezolana celebra las primeras excarcelaciones y exige la \"libertad plena\" de todos los presos",
+"u": "https://www.europapress.es/internacional/noticia-oposicion-venezolana-celebra-primeras-excarcelaciones-exige-libertad-plena-todos-presos-20261215043147.html",
+"m": "Europa Press",
+"f": "2026-12-15T03:31:47Z",
+"r": "María Corina Machado califica cada salida de prisión como \"una victoria infinita\" y agradece a Estados Unidos sus esfuerzos \"para hacer posible este día\"",
+"a": [
+"eeuu",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "ONU alerta: ataques rusos contra civiles en Ucrania alcanzan su nivel más letal desde 2022",
+"u": "https://www.france24.com/es/video/20261215-onu-alerta-ataques-rusos-contra-civiles-en-ucrania-alcanzan-su-nivel-m%C3%A1s-letal-desde-2022",
+"m": "France 24",
+"f": "2026-12-15T02:56:40Z",
+"r": "La ONU alerta sobre el creciente impacto de los ataques rusos contra la población civil en Ucrania. Entre junio y noviembre, más de 2.000 civiles murieron y miles resultaron heridos, según el organismo. Los bombardeos contra viviendas, sistemas de calefacción…",
+"a": [
+"rusia",
+"ue",
+"ucrania",
+"onu"
+],
+"l": []
+},
+{
+"t": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+"u": "https://www.france24.com/es/video/20261215-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energ%C3%A9tico",
+"m": "France 24",
+"f": "2026-12-15T02:53:52Z",
+"r": "Reino Unido acusa a los servicios de inteligencia rusos de estar detrás de un ciberataque contra su sector energético y anuncia sanciones contra una unidad de seguridad rusa. Aunque Londres asegura que el impacto fue limitado, advierte sobre el aumento de las…",
+"a": [
+"rusia",
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "Informe desde Quito: Ecuador declara emergencia nacional tras meses de lluvias intensas",
+"u": "https://www.france24.com/es/video/20261215-informe-desde-quito-ecuador-declara-emergencia-nacional-tras-meses-de-lluvias-intensas",
+"m": "France 24",
+"f": "2026-12-15T02:52:16Z",
+"r": "Ecuador declara la emergencia nacional tras más de tres meses de intensas lluvias que han dejado 63 muertos y cerca de 235.000 afectados. Las inundaciones y los deslizamientos han golpeado especialmente a las provincias costeras, mientras el país enfrenta un…",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
+"t": "Gobierno de Eisenkot aprueba comisión que investigará las decisiones relacionadas con el 7-O",
+"u": "https://www.france24.com/es/video/20261215-gobierno-de-eisenkot-aprueba-comisi%C3%B3n-que-investigar%C3%A1-las-decisiones-relacionadas-con-el-7-o",
+"m": "France 24",
+"f": "2026-12-15T02:50:16Z",
+"r": "La creación de una comisión estatal para investigar los fallos de seguridad del 7 de octubre de 2023 divide a Israel. Mientras algunos familiares de las víctimas esperan que la investigación permita esclarecer lo ocurrido, otros cuestionan su independencia y…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+"m": "France 24",
+"f": "2026-12-15T02:22:37Z",
+"r": "Abelardo de la Espriella anunció este lunes 14 de diciembre la ruptura formal de las relaciones diplomáticas con Cuba y Nicaragua y dio un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
+"a": [
+"colombia",
+"cuba",
+"nicaragua"
+],
+"l": []
+},
+{
+"t": "Comienzan las primeras excarcelaciones en Venezuela tras el indulto presidencial anunciado por Delcy Rodríguez",
+"u": "https://www.europapress.es/internacional/noticia-comienzan-primeras-excarcelaciones-venezuela-indulto-presidencial-anunciado-delcy-rodriguez-20261215030248.html",
+"m": "Europa Press",
+"f": "2026-12-15T02:02:48Z",
+"r": "Las autoridades penitenciarias de Venezuela han iniciado las primeras excarcelaciones tras la firma por parte de la presidenta encargada, Delcy Rodríguez, de un decreto de indulto presidencial que beneficia a más de un millar de personas procesadas o…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Guerra híbrida: ¿qué es, cómo funciona y dónde se está desarrollando?",
+"u": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261215-guerra-h%C3%ADbrida-qu%C3%A9-es-c%C3%B3mo-funciona-y-d%C3%B3nde-se-est%C3%A1-desarrollando",
+"m": "France 24",
+"f": "2026-12-15T01:49:23Z",
+"r": "Los conflictos internacionales ya no se limitan al campo de batalla. Ciberataques, campañas de desinformación, drones, presión económica e inteligencia artificial forman parte de esta nueva forma de confrontación. Ucrania, Europa -con denuncias de sabotajes…",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+"u": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+"m": "El País",
+"f": "2026-12-15T01:07:07Z",
+"r": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "António Guterres deja cargo en la ONU “apesadumbrado” por conflictos",
+"u": "https://www.dw.com/es/antónio-guterres-deja-cargo-en-la-onu-apesadumbrado-por-conflictos/a-80225201?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-14T23:59:00Z",
+"r": "\"Dejo el cargo sin hacerme ilusiones sobre el estado del mundo y me voy con el corazón apesadumbrado\", expresó ante la Asamblea General.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Delcy Rodríguez firma indulto presidencial para más de 1.000 procesados o condenados por violencia política en Venezuela",
+"u": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
+"m": "Europa Press",
+"f": "2026-12-14T23:51:01Z",
+"r": "Destaca que se trata del \"indulto más grande de la historia\" y admite que durante años la justicia \"no actuó con la misma balanza para todos\"",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Australia recuerda a las 16 víctimas del ataque antisemita en Bondi Beach un año después",
+"u": "https://www.france24.com/es/video/20261214-australia-recuerda-a-las-16-v%C3%ADctimas-del-ataque-antisemita-en-bondi-beach-un-a%C3%B1o-despu%C3%A9s",
+"m": "France 24",
+"f": "2026-12-14T23:10:14Z",
+"r": "Australia conmemora el primer aniversario del tiroteo en Bondi Beach, Sídney, que dejó 16 muertos durante una celebración judía de Janucá. Familiares, sobrevivientes y socorristas se reunieron para recordar a las víctimas de un ataque que conmocionó al país.…",
+"a": [
+"australia"
+],
+"l": []
+},
+{
+"t": "Informe desde París: Lecornu supera mociones de censura en medio de la disputa por el presupuesto",
+"u": "https://www.france24.com/es/video/20261214-informe-desde-par%C3%ADs-lecornu-supera-mociones-de-censura-en-medio-de-la-disputa-por-el-presupuesto",
+"m": "France 24",
+"f": "2026-12-14T23:06:15Z",
+"r": "El primer ministro francés, Sébastien Lecornu, superó cuatro mociones de censura en medio de las tensiones por la aprobación de los presupuestos de Francia. Las concesiones del Gobierno a la extrema derecha, especialmente en materia de pensiones, han…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Informe desde Bogotá: la escalada de violencia pone a prueba la estrategia de De la Espriella",
+"u": "https://www.france24.com/es/video/20261214-informe-desde-bogot%C3%A1-la-escalada-de-violencia-pone-a-prueba-la-estrategia-de-de-la-espriella",
+"m": "France 24",
+"f": "2026-12-14T23:02:25Z",
+"r": "Colombia atraviesa una escalada de violencia marcada por ataques contra militares, denuncias de amenazas al presidente Abelardo de la Espriella y un aumento de las masacres. Pese a la estrategia de mano dura del Gobierno contra los grupos armados, la…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "¿A qué factores obedece el aumento de los ataques armados en Colombia?",
+"u": "https://www.france24.com/es/video/20261214-a-qu%C3%A9-factores-obedece-el-aumento-de-los-ataques-armados-en-colombia",
+"m": "France 24",
+"f": "2026-12-14T22:32:47Z",
+"r": "El aumento de los ataques con drones por parte de grupos armados en Colombia plantea nuevos desafíos para la seguridad del país. ¿Estaban preparadas las Fuerzas Armadas para enfrentar esta amenaza? Laura Bonilla, politóloga, defensora de derechos humanos y…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+"u": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-14T22:15:43Z",
+"r": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.",
 "a": [
 "eeuu",
 "rusia",
@@ -46,15 +534,101 @@
 "l": []
 },
 {
-"t": "Trump convierte el G20 en Florida en un escaparate de su diplomacia y deja fuera a Zelenski",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-trump-convierte-el-g20-en-florida-en-un-escaparate-de-su-diplomacia-y-deja-fuera-a-zelenski",
+"t": "Marruecos nombra a Zineb Bentahila como su primera embajadora en Israel; Eisenkot celebra la medida",
+"u": "https://www.france24.com/es/medio-oriente/20261214-marruecos-nombra-a-zineb-bentahila-como-su-primera-embajadora-en-israel-eisenkot-celebra-la-medida",
 "m": "France 24",
-"f": "2026-12-14T13:25:27Z",
-"r": "El presidente estadounidense, Donald Trump, recibe este lunes a los líderes del G20 en su complejo de golf de Doral, Florida, para dos jornadas de reuniones centradas en el comercio y las relaciones internacionales. El encuentro estará marcado por su…",
+"f": "2026-12-14T22:03:49Z",
+"r": "El rey Mohammed VI de Marruecos nombró el lunes a Zineb Bentahila como la primera embajadora del país en Israel, según informó el palacio real. La medida supone un paso más hacia el estrechamiento de los lazos entre ambos países, pocos días después de que…",
+"a": [
+"israel",
+"marruecos"
+],
+"l": []
+},
+{
+"t": "La guerra en Ucrania y las críticas al proteccionismo marcan el inicio de la cumbre del G20 en EE. UU.",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu",
+"m": "France 24",
+"f": "2026-12-14T21:06:04Z",
+"r": "Los líderes mundiales del G20 y una quincena de invitados se reunieron este lunes 14 de diciembre en un lujoso club de golf del presidente Donald Trump, en Miami, para la inauguración de una cumbre de dos días. El inicio estuvo marcado por temas como el…",
 "a": [
 "eeuu",
+"china",
+"rusia",
+"ue",
+"ucrania",
+"brasil"
+],
+"l": []
+},
+{
+"t": "Rusia promete extender la tregua navideña al 24 y 25 de diciembre",
+"u": "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html",
+"m": "El País",
+"f": "2026-12-14T19:10:59Z",
+"r": "Ucrania trasladó la celebración de la Navidad al calendario juliano tras romper con la Iglesia Ortodoxa Rusa, cuyo festivo cae el 7 de enero",
+"a": [
 "rusia",
 "ucrania"
+],
+"l": []
+},
+{
+"t": "Guerra en Ucrania: Rusia decreta varias treguas durante las fiestas de fin de año",
+"u": "https://www.france24.com/es/europa/20261214-guerra-en-ucrania-rusia-decreta-varias-treguas-durante-las-fiestas-de-fin-de-a%C3%B1o",
+"m": "France 24",
+"f": "2026-12-14T18:56:38Z",
+"r": "Moscú anunció el lunes 14 de diciembre tres ceses al fuego en Ucrania durante las fiestas de Navidad, Año Nuevo y la Navidad ortodoxa rusa. Estas treguas de nueve días en total se dan en un contexto de intensificación de los ataques rusos en Ucrania, en…",
+"a": [
+"rusia",
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Muere el cacique brasileño Raoni Metuktire, referente mundial de la defensa de los pueblos indígenas",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-muere-el-cacique-brasile%C3%B1o-raoni-metuktire-referente-mundial-de-la-defensa-de-los-pueblos-ind%C3%ADgenas",
+"m": "France 24",
+"f": "2026-12-14T18:25:12Z",
+"r": "El líder indígena brasileño Raoni Metuktire, una de las principales voces internacionales en la defensa de los pueblos originarios y la protección de la Amazonía, murió este lunes a los 94 años en el estado de Mato Grosso. Su fallecimiento fue informado por…",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
+"u": "https://www.bbc.com/mundo/articles/cw5y1mednv51o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-14T18:19:26Z",
+"r": "Es la primera vez que Israel investigará los errores de las autoridades que no lograron impedir el mortal ataque liderado por Hamás.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Colombia: al menos 13 muertos en un ataque armado contra una fiesta en el convulso departamento del Cauca",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-colombia-al-menos-13-muertos-en-un-ataque-armado-contra-una-fiesta-en-el-departamento-del-cauca",
+"m": "France 24",
+"f": "2026-12-14T15:36:10Z",
+"r": "Al menos 13 personas murieron y otras siete resultaron heridas en un ataque armado perpetrado durante la madrugada del lunes en la vereda de Yarumales, en el municipio de Padilla, departamento del Cauca, en el suroeste de Colombia.",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Cumbre del G-20: cómo Trump convirtió a Miami en el centro de la política mundial",
+"u": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-14T14:13:25Z",
+"r": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -72,7 +646,7 @@
 ]
 },
 {
-"t": "Los gráficos que muestran cómo el número de argentinos viviendo en Brasil se duplicó durante el gobierno de Javier Milei",
+"t": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
 "u": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-14T12:28:23Z",
@@ -84,20 +658,7 @@
 "l": []
 },
 {
-"t": "Israel anuncia la muerte en Gaza de tres \"terroristas de Hamás\" que participaron en los ataques del 7-O",
-"u": "https://www.europapress.es/internacional/noticia-israel-anuncia-muerte-gaza-tres-terroristas-hamas-participaron-ataques-20261214132756.html",
-"m": "Europa Press",
-"f": "2026-12-14T12:27:56Z",
-"r": "El Ejército de Israel ha anunciado este lunes la muerte de tres \"terroristas de Hamás\" que participaron en los ataques del 7 de octubre de 2023, en el marco de varios bombardeos perpetrados durante el fin de semana contra la Franja de Gaza, a pesar del…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza y anuncia una investigación sobre los fallos de seguridad en los ataques del 7 de octubre",
+"t": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel reconoce la \"tragedia humana\" en Gaza",
 "u": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-14T12:27:08Z",
@@ -108,78 +669,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "La UE aprueba sanciones contra Irán por los ciberataques contra supermercados europeos de noviembre",
-"u": "https://www.europapress.es/internacional/noticia-ue-aprueba-sanciones-contra-iran-ciberataques-contra-supermercados-europeos-noviembre-20261214125624.html",
-"m": "Europa Press",
-"f": "2026-12-14T11:56:24Z",
-"r": "El bloque atribuye a una unidad cibernética de Teherán el sabotaje de los sistemas de refrigeración de 700 supermercados en Francia",
-"a": [
-"ue",
-"francia",
-"iran"
-],
-"l": []
-},
-{
-"t": "El presidente de Asamblea serbia avisa de larga reconstrucción en Baric y no descarta causas de explosión",
-"u": "https://www.europapress.es/internacional/noticia-presidente-asamblea-serbia-avisa-larga-reconstruccion-baric-no-descarta-ninguna-causa-explosion-20261214124931.html",
-"m": "Europa Press",
-"f": "2026-12-14T11:49:31Z",
-"r": "MADRID, 14 (EUROPA PRESS) El presidente de la Asamblea Nacional de Serbia, Aleksandar Cupic, ha avisado de una largo periodo de reconstrucción tras la explosión de una fábrica de armamento de la localidad de Baric, sin descartar ninguna causa de la explosión.",
-"a": [
-"serbia"
-],
-"l": []
-},
-{
-"t": "Al menos siete personas murieron en ataques israelíes en Gaza",
-"u": "https://www.dw.com/es/al-menos-siete-personas-murieron-en-ataques-israelíes-en-gaza/a-80217256?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T11:46:00Z",
-"r": "Al menos siete palestinos murieron el domingo en una serie de ataques israelíes en distintos puntos de la Franja de Gaza, entre ellos un comandante del brazo armado de Hamás en Deir al Balah, según fuentes locales.",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Kuwait condena ataque iraní con drones y amenaza con respuesta",
-"u": "https://www.dw.com/es/kuwait-condena-ataque-iraní-con-drones-y-amenaza-con-respuesta/a-80215515?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T11:15:00Z",
-"r": "Kuwait condenó los \"repetidos y criminales ataques iraníes\" contra su territorio, incluido el de este lunes con drones, y advirtió que se reserva el derecho a tomar todas las medidas necesarias en legítima defensa.",
-"a": [
-"iran"
-],
-"l": []
-},
-{
-"t": "Amplio respaldo entre los Veintisiete a abrir una nueva etapa en las relaciones de la UE con Israel",
-"u": "https://www.europapress.es/internacional/noticia-amplio-respaldo-veintisiete-abrir-nueva-etapa-relaciones-ue-israel-20261214114305.html",
-"m": "Europa Press",
-"f": "2026-12-14T10:43:05Z",
-"r": "Los ministros de Asuntos Exteriores de la Unión Europea han expresado este lunes un amplio respaldo a la apertura de una nueva etapa en las relaciones del bloque comunitario con Israel tras la formación del Gobierno encabezado por Gadi Eisenkot, si bien…",
-"a": [
-"ue",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Reino Unido sanciona al FSB ruso por ciberataque a sector energético",
-"u": "https://www.dw.com/es/reino-unido-sanciona-al-fsb-ruso-por-ciberataque-a-sector-energético/a-80216027?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T10:35:00Z",
-"r": "El Gobierno británico impuso sanciones a una división del Servicio Federal de Seguridad de Rusia (FSB) por un ciberataque contra el sector energético británico en junio, que aseguró que tuvo un impacto limitado.",
-"a": [
-"rusia",
-"reino_unido"
-],
-"l": []
 },
 {
 "t": "Un terremoto golpea China y deja al menos 62 muertos",
@@ -193,111 +682,6 @@
 "l": []
 },
 {
-"t": "Eisenkot crea comisión para investigar los ataques del 7 de octubre",
-"u": "https://www.dw.com/es/eisenkot-crea-comisión-para-investigar-los-ataques-del-7-de-octubre/a-80216011?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T09:47:00Z",
-"r": "El primer ministro israelí anunció la creación de una comisión estatal de investigación del ataque de Hamás del 7 de octubre de 2023, que examinará también su período como jefe del Estado Mayor del Ejército (2015-2019).",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "El Gobierno de Eisenkot aprueba la comisión de investigación de los ataques del 7-O",
-"u": "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
-"m": "Europa Press",
-"f": "2026-12-14T09:32:59Z",
-"r": "El Gobierno del nuevo primer ministro de Israel, Gadi Eisenkot, ha aprobado este lunes la creación de la comisión de investigación estatal sobre los ataques del 7 de octubre de 2023 perpetrados por el Movimiento de Resistencia Islámica (Hamás) en territorio…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Andy Burnham acusa a Rusia de haber perpetrado un ciberataque en junio contra el sector energético británico",
-"u": "https://elpais.com/internacional/2026-12-14/andy-burnham-acusa-a-rusia-de-haber-perpetrado-un-ciberataque-en-junio-contra-el-sector-energetico-britanico.html",
-"m": "El País",
-"f": "2026-12-14T08:54:02Z",
-"r": "El primer ministro británico considera “casi segura” la autoría rusa en esa agresión, la primera de ese tipo registrada contra el país, y Moscú la niega",
-"a": [
-"rusia",
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "UE espera por España para levantar sanciones a Delcy Rodríguez",
-"u": "https://www.dw.com/es/ue-espera-por-españa-para-levantar-sanciones-a-delcy-rodríguez/a-80215733?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T08:52:00Z",
-"r": "La jefa de la diplomacia de la UE considera que el bloque debe levantar las sanciones contra la presidenta encargada de Venezuela, pero atiende a la petición de España de aplazar la decisión por su cambio de gobierno.",
-"a": [
-"ue",
-"venezuela",
-"espana"
-],
-"l": []
-},
-{
-"t": "España fuerza el aplazamiento del debate sobre Venezuela en la UE y frena la decisión sobre las sanciones a Rodríguez",
-"u": "https://www.europapress.es/internacional/noticia-espana-fuerza-aplazamiento-debate-venezuela-frena-decision-sanciones-rodriguez-20261214081610.html",
-"m": "Europa Press",
-"f": "2026-12-14T07:16:10Z",
-"r": "Kallas espera que se aborde \"pronto\" la decisión sobre si se levantan las medidas restrictivas que pesan sobre la presidenta de Venezuela",
-"a": [
-"ue",
-"venezuela",
-"espana"
-],
-"l": []
-},
-{
-"t": "Mueren tres palestinos en un bombardeo del Ejército de Israel en el norte de la Franja de Gaza",
-"u": "https://www.europapress.es/internacional/noticia-mueren-tres-palestinos-bombardeo-ejercito-israel-norte-franja-gaza-20261214080132.html",
-"m": "Europa Press",
-"f": "2026-12-14T07:01:32Z",
-"r": "Al menos tres palestinos han muerto y varios más han resultado heridos como consecuencia de un bombardeo perpetrado por las Fuerzas de Defensa de Israel (FDI) contra el campamento de refugiados de Yabalia, situado en el norte de la Franja de Gaza.",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Trump espera un trato \"respetuoso\" hacia Putin en la cumbre del G20",
-"u": "https://www.dw.com/es/trump-espera-un-trato-respetuoso-hacia-putin-en-la-cumbre-del-g20/a-80215101?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T06:28:00Z",
-"r": "El gobernante estadounidense aludió al tema después de que el primer ministro británico, Andy Burnham, dijo que cuestionaría públicamente a Putin por la guerra en Ucrania.",
-"a": [
-"eeuu",
-"rusia",
-"reino_unido",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Merz insta a Xi a usar influencia ante Rusia en relación con Ucrania",
-"u": "https://www.dw.com/es/merz-insta-a-xi-a-usar-influencia-ante-rusia-en-relación-con-ucrania/a-80214879?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-14T05:28:00Z",
-"r": "El canciller alemán señaló al mandatario de China la “inutilidad” de la guerra desatada tras la invasión de Moscú en suelo ucraniano a inicios de 2022.",
-"a": [
-"china",
-"rusia",
-"alemania",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Serbia afronta una de sus peores tragedias con un Gobierno en funciones y sin credibilidad",
 "u": "https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html",
 "m": "El País",
@@ -305,52 +689,6 @@
 "r": "Las sucesivas explosiones de Baric culminan una cadena de catástrofes mortales en el país que llevaron a la derrota del Ejecutivo de Alexandar Vucic frente a la Lista Estudiantil",
 "a": [
 "serbia"
-],
-"l": []
-},
-{
-"t": "El campo de exterminio nazi de Treblinka, epicentro de la guerra por la memoria del Holocausto en Polonia",
-"u": "https://elpais.com/internacional/2026-12-14/el-campo-de-exterminio-nazi-de-treblinka-epicentro-de-la-guerra-por-la-memoria-del-holocausto-en-polonia.html",
-"m": "El País",
-"f": "2026-12-14T04:30:01Z",
-"r": "Acusaciones de blanqueamiento, cristianización, negacionismo y falta de ética empañan el complejo conmemorativo donde los alemanes asesinaron a 900.000 judíos",
-"a": [
-"polonia"
-],
-"l": []
-},
-{
-"t": "Los tres días de 2001 que propiciaron un cambio de época",
-"u": "https://elpais.com/internacional/2026-12-14/los-tres-dias-de-2001-que-propiciaron-un-cambio-de-epoca.html",
-"m": "El País",
-"f": "2026-12-14T04:30:01Z",
-"r": "Se cumple un cuarto de siglo de la entrada de China en la OMC, el estallido del escándalo de Enron y la salida de EE UU del tratado sobre misiles antibalísticos, una tríada que marcó el inicio de tendencias decisivas",
-"a": [
-"eeuu",
-"china"
-],
-"l": []
-},
-{
-"t": "Irán reivindica un ataque con misiles y drones contra una base con presencia estadounidense en Kuwait",
-"u": "https://www.europapress.es/internacional/noticia-defensas-aereas-kuwait-repelen-nuevo-ataque-drones-hostiles-20261214041211.html",
-"m": "Europa Press",
-"f": "2026-12-14T03:12:11Z",
-"r": "La Guardia Revolucionaria Islámica de Irán ha reivindicado un ataque con misiles y drones contra la base aérea de Ali al Salem, en Kuwait, asegurando haber destruido un centro de comunicaciones de control por radio empleado para dirigir drones…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
-"t": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y 121 heridos en el norte de China",
-"u": "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html",
-"m": "Europa Press",
-"f": "2026-12-14T01:57:33Z",
-"r": "Al menos 61 personas han muerto y 121 han resultado heridas en el norte de China, principalmente en la provincia de Gansu, tras haberse registrado en la madrugada de este lunes un terremoto de magnitud 5,8 en la escala Richter y a una profundidad de diez…",
-"a": [
-"china"
 ],
 "l": []
 },
@@ -367,30 +705,6 @@
 "l": []
 },
 {
-"t": "Eisenkot anuncia una comisión estatal para investigar los ataques del 7 de octubre en Israel",
-"u": "https://www.france24.com/es/video/20261214-eisenkot-anuncia-una-comisi%C3%B3n-estatal-para-investigar-los-ataques-del-7-de-octubre-en-israel",
-"m": "France 24",
-"f": "2026-12-14T01:34:23Z",
-"r": "Tres años después del ataque de Hamás contra el festival de música Nova, el 7 de octubre de 2023, en el que fueron asesinadas cientos de personas, el nuevo primer ministro de Israel, Gadi Eisenkot, visitó el lugar y anunció que el 14 de diciembre se aprobará…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Miembros de Hezbolá heridos por las explosiones de buscapersonas de 2024 recurren al teatro",
-"u": "https://www.france24.com/es/video/20261214-miembros-de-hezbol%C3%A1-heridos-por-las-explosiones-de-buscapersonas-de-2024-recurren-al-teatro",
-"m": "France 24",
-"f": "2026-12-14T01:31:43Z",
-"r": "Miembros de Hezbolá que sobrevivieron a los ataques con buscapersonas perpetrados por Israel en 2024 comparten sus historias en un teatro de Beirut. La obra, titulada 'Regardless', combina el drama con la comedia negra y cuenta con diez actores no…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Colombia de nuevo sacudida: ataques con drones dejan muertos y heridos en Catatumbo y Bolívar",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261213-colombia-de-nuevo-sacudida-ataques-con-drones-dejan-muertos-y-heridos-en-catatumbo-y-bol%C3%ADvar",
 "m": "France 24",
@@ -402,168 +716,25 @@
 "l": []
 },
 {
-"t": "Francia: la campaña presidencial se intensifica a cuatro meses de las elecciones",
-"u": "https://www.france24.com/es/video/20261213-francia-la-campa%C3%B1a-presidencial-se-intensifica-a-cuatro-meses-de-las-elecciones",
-"m": "France 24",
-"f": "2026-12-13T22:37:01Z",
-"r": "A cuatro meses de las presidenciales, Francia vive múltiples actos de campaña. En Lyon, David Lisnard, candidato de la derecha liberal, se presentó como \"un soplo de esperanza\" frente a Marine Le Pen y Jean-Luc Mélenchon. En Mayotte, la ultraderechista Le…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "El nuevo Gobierno de Israel inicia un giro diplomático para recomponer relaciones con Europa",
-"u": "https://www.france24.com/es/video/20261213-el-nuevo-gobierno-de-israel-inicia-un-giro-diplom%C3%A1tico-para-recomponer-relaciones-con-europa",
-"m": "France 24",
-"f": "2026-12-13T22:31:10Z",
-"r": "Tras la salida de Benjamin Netanyahu, el nuevo Gobierno israelí de Gadi Eisenkot, busca recuperar la confianza de sus aliados internacionales. La presidenta de la Comisión Europea, Ursula Von de Leyen, celebró la llegada del nuevo Ejecutivo, tras años de…",
-"a": [
-"ue",
-"israel",
-"espana"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Gabriel Puricelli: \"Hay muy poca expectativa de que haya un comunicado conjunto final en el G20\"",
-"u": "https://www.france24.com/es/video/20261213-gabriel-puricelli-hay-muy-poca-expectativa-de-que-haya-un-comunicado-conjunto-final-en-el-g20",
-"m": "France 24",
-"f": "2026-12-13T21:32:44Z",
-"r": "Representantes de más de 30 países se reunirán en Miami para participar en la cumbre del G20, que empezará el 14 de diciembre. Durante dos días, está previsto que aborden temas como los conflictos globales, el avance de la inteligencia artificial y el…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"argentina"
-],
-"l": []
-},
-{
-"t": "El G20 de Trump: Putin participa por Zoom, habrá cena con Xi y Zelenski no está invitado",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261213-el-g20-de-trump-putin-participa-por-zoom-habr%C3%A1-cena-con-xi-y-zelenski-no-est%C3%A1-invitado",
-"m": "France 24",
-"f": "2026-12-13T21:26:10Z",
-"r": "Los líderes mundiales, entre ellos el presidente francés Emmanuel Macron, han comenzado a llegar este domingo 13 de diciembre a Miami para asistir a la cumbre del G-20 organizada por el presidente de Estados Unidos, Donald Trump. La agenda estará marcada por…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"francia",
-"ucrania",
-"iran"
-],
-"l": []
-},
-{
-"t": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
-"u": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+"t": "Aranceles, energía, IA y desregulación: las prioridades que marcarán el G-20 de Miami",
+"u": "https://elpais.com/internacional/2026-12-13/aranceles-energia-ia-y-desregulacion-las-prioridades-que-marcaran-el-g-20-de-miami.html",
 "m": "El País",
-"f": "2026-12-13T20:13:07Z",
-"r": "Incertidumbre, miedo a un ataque militar y deseos de que Washington intervenga confluyen en una ciudadanía a la expectativa por el destino de la isla",
+"f": "2026-12-13T19:24:50Z",
+"r": "La reunión de jefes de Estado arranca este lunes con bajas expectativas. Estados Unidos busca compromisos para acelerar el crecimiento económico y consolidar su influencia como primera potencia mundial",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Un Trump debilitado trata de sacar músculo internacional en el G-20 de Florida",
+"u": "https://elpais.com/internacional/2026-12-13/un-trump-mas-debil-en-ee-uu-trata-de-sacar-musculo-internacional-en-un-g-20-en-casa.html",
+"m": "El País",
+"f": "2026-12-13T19:24:28Z",
+"r": "El presidente estadounidense se reunirá en la cumbre en su club de golf en Doral con Xi Jinping para abordar el futuro de la relación bilateral, en pleno escándalo de Nvidia",
 "a": [
 "eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "El nuevo Gobierno de Israel reinstaura relaciones con España e Irlanda y apunta a arrestar a colonos",
-"u": "https://www.france24.com/es/video/20261213-el-nuevo-gobierno-de-israel-reinstaura-relaciones-con-espa%C3%B1a-e-irlanda-y-apunta-a-arrestar-a-colonos",
-"m": "France 24",
-"f": "2026-12-13T19:18:44Z",
-"r": "El nuevo Gobierno israelí de Gadi Eisenkot anuncia cambios en su política exterior, incluida la restitución de relaciones diplomáticas con España e Irlanda. Además, busca crear una comisión para investigar los ataques de Hamás del 7 de octubre y recuperar las…",
-"a": [
-"israel",
-"espana"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Trump prepara el G20 en Miami con Xi Jinping como invitado destacado",
-"u": "https://www.france24.com/es/video/20261213-trump-prepara-el-g20-en-miami-con-xi-jinping-como-invitado-destacado",
-"m": "France 24",
-"f": "2026-12-13T19:03:18Z",
-"r": "Miami refuerza su seguridad para recibir la cumbre del G20, que reunirá a líderes de las principales economías del mundo para debatir sobre comercio, aranceles e inteligencia artificial. El encuentro, organizado por Estados Unidos, tendrá como invitado…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Serbia de luto tras devastadoras explosiones en una fábrica militar: no se descarta sabotaje",
-"u": "https://www.france24.com/es/video/20261213-serbia-de-luto-tras-devastadoras-explosiones-en-una-f%C3%A1brica-militar-no-se-descarta-sabotaje",
-"m": "France 24",
-"f": "2026-12-13T18:53:09Z",
-"r": "Serbia declaró luto nacional tras las explosiones en una fábrica de explosivos militares en Baric, que dejaron miles de heridos y obligaron a evacuar a cerca de 6.000 habitantes. Mientras cientos de personas acudieron a donar sangre en Belgrado, las…",
-"a": [
-"serbia"
-],
-"l": []
-},
-{
-"t": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-"u": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-"m": "El País",
-"f": "2026-12-13T18:47:27Z",
-"r": "El ministro de Exteriores asegura que el Ejecutivo de Sánchez dijo “mentiras” y frases “indignantes”, pero insiste en “enfrentar los conflictos” desde la diplomacia. También reabrirá la legación en Irlanda",
-"a": [
-"israel",
-"espana"
-],
-"l": []
-},
-{
-"t": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
-"u": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
-"m": "El País",
-"f": "2026-12-13T18:37:55Z",
-"r": "Los damnificados lamentan la destrucción de sus viviendas mientras las autoridades improvisan albergues de emergencia",
-"a": [
-"serbia"
-],
-"l": []
-},
-{
-"t": "Eisenkot traza sus líneas en Israel: investigar el 7-O, reimpulsar la diplomacia y condenar el \"terrorismo\" colono",
-"u": "https://www.france24.com/es/medio-oriente/20261213-eisenkot-traza-sus-l%C3%ADneas-en-israel-investigar-el-7-o-reimpulsar-la-diplomacia-y-condenar-el-terrorismo-colono",
-"m": "France 24",
-"f": "2026-12-13T17:44:03Z",
-"r": "Tras su primera reunión de su gabinete, el nuevo premier israelí Gadi Eisenkot marcó un cambio de tono. Su Ejecutivo anunció que el lunes aprobará la creación de una comisión de investigación sobre los ataques del 7 de octubre, a la que se negaba Benjamin…",
-"a": [
-"israel",
-"espana"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Los Ecologistas formalizan su apoyo a Mélenchon y retiran a su candidata presidencial en Francia",
-"u": "https://www.france24.com/es/francia/20261213-los-ecologistas-formalizan-su-apoyo-a-m%C3%A9lenchon-y-retiran-a-su-candidata-presidencial-en-francia",
-"m": "France 24",
-"f": "2026-12-13T16:18:28Z",
-"r": "Los partidarios de Los Ecologistas votaron este domingo 13 de diciembre a favor de respaldar la candidatura del izquierdista Jean-Luc Mélenchon para las elecciones presidenciales del próximo año en Francia. La consulta interna del partido verde alcanzó una…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Serbia suma dos nuevas víctimas y atraviesa el luto nacional tras la mortífera explosión en Baric",
-"u": "https://www.france24.com/es/europa/20261213-serbia-suma-dos-nuevas-v%C3%ADctimas-y-atraviesa-el-luto-nacional-tras-la-mort%C3%ADfera-explosi%C3%B3n-en-baric",
-"m": "France 24",
-"f": "2026-12-13T15:03:34Z",
-"r": "La explosión del sábado en una fábrica de explosivos militares en la localidad de Baric acumula al menos 13 muertos, luego de que este domingo 13 de diciembre fueran hallados dos cadáveres más entre los escombros. Los heridos superan los 1.800 y continúan las…",
-"a": [
-"serbia"
+"china"
 ],
 "l": []
 },
@@ -591,20 +762,6 @@
 "l": []
 },
 {
-"t": "Corea del Norte designa “objetivos principales” de sus armas estratégicas las bases japonesas de misiles de largo alcance",
-"u": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html",
-"m": "El País",
-"f": "2026-12-13T08:45:05Z",
-"r": "Pyongyang se une a las críticas de Moscú y Pekín tras el despliegue el viernes de un sistema defensivo en la isla de Hokkaido y advierte a Tokio de que está rozando una “línea roja”",
-"a": [
-"china",
-"rusia",
-"japon",
-"corea_n"
-],
-"l": []
-},
-{
 "t": "La esperanza se abre paso en Israel",
 "u": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html",
 "m": "El País",
@@ -616,53 +773,6 @@
 "l": []
 },
 {
-"t": "Lisnard, el Milei francés que amenaza a Le Pen",
-"u": "https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html",
-"m": "El País",
-"f": "2026-12-13T04:30:01Z",
-"r": "El alcalde ultraliberal de Cannes, que propone desmantelar el Estado del bienestar, está disparado en las encuestas y parece ahora mismo el único capaz de disputarle una segunda vuelta a la líder de la extrema derecha",
-"a": [
-"francia",
-"argentina"
-],
-"l": []
-},
-{
-"t": "Netanyahu batalla para que Eisenkot sea un breve paréntesis en su reinado",
-"u": "https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html",
-"m": "El País",
-"f": "2026-12-13T04:30:01Z",
-"r": "El veterano líder del Likud moviliza a la calle y deslegitima al nuevo Ejecutivo. Tres días después de perder el poder, ya se define como “próximo primer ministro de Israel”",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
-"u": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html",
-"m": "El País",
-"f": "2026-12-13T04:30:01Z",
-"r": "El nuevo Ejecutivo de AfD en Sajonia-Anhalt pone en la diana la igualdad de género, la educación cívica y la política migratoria",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Los bebés y las personas mayores sucumben al invierno en Gaza: “Me dijeron que mi hijo había muerto, que su cuerpo se había congelado”",
-"u": "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
-"m": "El País",
-"f": "2026-12-13T04:30:00Z",
-"r": "Desde noviembre, al menos 18 palestinos han muerto en la Franja por las condiciones precarias en las que viven los desplazados. 14 meses después del inicio del alto el fuego, Israel sigue bloqueando la reconstrucción de un territorio donde el 65% de la…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "¿Está \"muy grave\" Daniel Ortega?: medios independientes afirman que está hospitalizado",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
 "m": "France 24",
@@ -670,17 +780,6 @@
 "r": "De acuerdo con medios independientes, como 'Nicaragua Investiga\", la situación médica de Daniel Ortega es tan compleja que dentro de su círculo familiar muchos afirman que \"no sobreviva a este año\".",
 "a": [
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "\"Él piensa que su misión en la vida es ser primer ministro de Israel\": derrocado y en la oposición, Netanyahu ya trama su regreso",
-"u": "https://www.bbc.com/mundo/articles/cmjeqgeyx5l7o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-12T04:44:06Z",
-"r": "Después de décadas en la política, el lema \"no renunciamos, luchamos\" sigue definiendo su espíritu de la época, escribe el corresponsal jefe internacional de la BBC.",
-"a": [
-"israel"
 ],
 "l": []
 },
@@ -730,17 +829,6 @@
 "l": []
 },
 {
-"t": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-"u": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-11T04:52:08Z",
-"r": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
 "u": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -780,60 +868,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo",
-"u": "https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html",
-"m": "El País",
-"f": "2026-12-10T04:30:01Z",
-"r": "La llegada de Hitler al poder se ha convertido en una obsesión de los historiadores por sus paralelismos con el presente",
-"a": [],
-"l": []
-},
-{
-"t": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
-"m": "France 24",
-"f": "2026-12-09T20:57:30Z",
-"r": "El presidente de Colombia, Abelardo De La Espriella, dijo el miércoles 9 de diciembre que el ataque en el departamento de Nariño, en el que murió una persona, iba dirigido, al parecer, contra él.",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "Marco Rubio espera una “recalibración” de las relaciones de EE UU con España tras las elecciones",
-"u": "https://elpais.com/internacional/2026-12-09/marco-rubio-espera-una-recalibracion-de-las-relaciones-de-ee-uu-con-espana-tras-las-elecciones.html",
-"m": "El País",
-"f": "2026-12-09T19:53:47Z",
-"r": "El secretario de Estado ha considerado que el previsible reseteo será algo “positivo”",
-"a": [
-"eeuu",
-"espana"
-],
-"l": []
-},
-{
-"t": "Paraguay declara un mes de emergencia nacional por temporal que deja al menos 11 muertos",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al-menos-11-muertos",
-"m": "France 24",
-"f": "2026-12-09T17:53:34Z",
-"r": "Una fuerte tormenta con ráfagas de viento de más de 100 kilómetros por hora derivó en la muerte de al menos 11 personas en Asunción y otros puntos del centro del país, según informó este miércoles el Cuerpo de Bomberos Voluntarios. El presidente Pedro Alliana…",
-"a": [
-"paraguay"
-],
-"l": []
-},
-{
-"t": "35 muertes, 474 detenciones y Latam como la región más peligrosa para periodistas en 2026, según RSF",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf",
-"m": "France 24",
-"f": "2026-12-09T17:36:05Z",
-"r": "América Latina se posiciona como la región más letal del mundo para ejercer el periodismo, con 18 reporteros asesinados el último año, más de la mitad de las víctimas registradas en todo el mundo, según el balance anual de Reporteros sin Fronteras (RSF),…",
-"a": [
-"mexico"
 ],
 "l": []
 }
