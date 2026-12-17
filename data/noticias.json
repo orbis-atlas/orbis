@@ -1,5 +1,5 @@
 {
-"act": "2026-12-17T08:37:38Z",
+"act": "2026-12-17T16:43:28Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,6 +9,329 @@
 ],
 "n": [
 {
+"t": "Zelenski celebra el \"paso importante\" de abrir todos los capítulos de las negociaciones para entrar en la UE",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-celebra-paso-importante-abrir-todos-capitulos-negociaciones-entrar-ue-20261217171248.html",
+"m": "Europa Press",
+"f": "2026-12-17T16:12:48Z",
+"r": "El presidente de Ucrania, Volodimir Zelenski, ha celebrado este jueves que los Estados miembros de la Unión Europea hayan acordado abrir todos los grupos de capítulos restantes en las negociaciones para entrar en el bloque comunitario.",
+"a": [
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
+"u": "https://www.europapress.es/internacional/noticia-camara-representantes-anula-veto-trump-deja-manos-senado-nueva-desclasificacion-epstein-20261217170953.html",
+"m": "Europa Press",
+"f": "2026-12-17T16:09:53Z",
+"r": "La Cámara de Representantes de Estados Unidos ha votado por abrumadora mayoría a favor de anular el veto del presidente de Estados Unidos, Donald Trump, a un proyecto legislativo que facilitaría la desclasificación de nuevos documentos del fallecido…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Putin asegura que el aumento del Ejército ruso responde a la expansión de la OTAN y no a planes de agresión",
+"u": "https://www.europapress.es/internacional/noticia-putin-asegura-aumento-ejercito-ruso-responde-expansion-otan-no-planes-agresion-20261217164544.html",
+"m": "Europa Press",
+"f": "2026-12-17T15:45:44Z",
+"r": "El presidente ruso, Vladimir Putin, ha asegurado este jueves que el aumento del Ejército ruso responde a la expansión de la OTAN y no a que Moscú tenga planes respecto a una agresión militar.",
+"a": [
+"rusia",
+"otan"
+],
+"l": []
+},
+{
+"t": "Rutte celebra los altos el fuego navideños previstos en Ucrania tras reunirse con Zelenski en la OTAN",
+"u": "https://www.europapress.es/internacional/noticia-rutte-celebra-altos-fuego-navidenos-previstos-ucrania-reunirse-zelenski-otan-20261217154845.html",
+"m": "Europa Press",
+"f": "2026-12-17T14:48:45Z",
+"r": "El secretario general de la OTAN, Mark Rutte, ha celebrado este jueves los altos el fuego previstos en Ucrania con motivo de las fiestas navideñas tras reunirse con el presidente ucraniano, Volodimir Zelenski, en la sede de la Alianza Atlántica en Bruselas,…",
+"a": [
+"ue",
+"ucrania",
+"otan"
+],
+"l": []
+},
+{
+"t": "Israel suministrará misiles a Alemania por 5.000 millones de dólares",
+"u": "https://www.dw.com/es/israel-suministrará-misiles-a-alemania-por-5-000-millones-de-dólares/a-80255452?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-17T14:43:00Z",
+"r": "Israel y Alemania firmaron un acuerdo millonario para la adquisición de misiles de precisión y de entrenamiento por el Ejército alemán, anunció Israel.",
+"a": [
+"alemania",
+"israel"
+],
+"l": []
+},
+{
+"t": "El secretario de Comercio de Estados Unidos anuncia que Alice Huang, la amante del jefe de Nvidia, “será imputada muy pronto”",
+"u": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
+"m": "El País",
+"f": "2026-12-17T14:41:47Z",
+"r": "Howard Lutnick testifica en el comité bancario del Senado sobre el escándalo de la gigante de chips",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "El Kremlin matiza que la tregua navideña sí incluye el mar Negro siempre que Ucrania no ataque primero",
+"u": "https://www.europapress.es/internacional/noticia-kremlin-matiza-tregua-navidena-si-incluye-mar-negro-siempre-ucrania-no-ataque-primero-20261217151848.html",
+"m": "Europa Press",
+"f": "2026-12-17T14:18:48Z",
+"r": "El Kremlin ha matizado este jueves que la tregua navideña pactada para los próximos días --repartida en tres fechas-- sí incluye el mar Negro siempre y cuando Ucrania no lance el primer ataque.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+"u": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+"m": "El País",
+"f": "2026-12-17T14:17:45Z",
+"r": "La Cámara de Representantes votará este jueves para intentar anular la decisión",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Finlandia acusa a Rusia de intentar secuestrar cuentas de Signal de sus funcionarios",
+"u": "https://elpais.com/internacional/2026-12-17/finlandia-acusa-a-rusia-de-intentar-secuestrar-cuentas-de-signal-de-sus-funcionarios.html",
+"m": "El País",
+"f": "2026-12-17T14:12:51Z",
+"r": "Los objetivos del ataque en la red de mensajería trabajan en el área de política exterior y seguridad",
+"a": [
+"rusia",
+"finlandia"
+],
+"l": []
+},
+{
+"t": "Burnham plantea la sustitución de la Cámara de los Lores por un Senado votado por la ciudadanía",
+"u": "https://www.europapress.es/internacional/noticia-burnham-plantea-sustitucion-camara-lores-senado-votado-ciudadania-20261217141611.html",
+"m": "Europa Press",
+"f": "2026-12-17T13:16:11Z",
+"r": "El primer ministro de Reino Unido, Andy Burnham, ha presentado este jueves su plan para modernizar el país la próxima década con el compromiso de \"reorganizar el país de arriba abajo\", con propuestas como reemplazar la Cámara de los Lores por un Senado más…",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+"u": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-17T12:57:07Z",
+"r": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años.",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "La CPI publica sus primeras órdenes de arresto contra militares venezolanos por crímenes de lesa humanidad",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad",
+"m": "France 24",
+"f": "2026-12-17T12:50:48Z",
+"r": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el Gobierno de Nicolás Maduro. Las órdenes, emitidas en secreto…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+"u": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+"m": "El País",
+"f": "2026-12-17T12:40:10Z",
+"r": "La mayoría de sus integrantes son nombrados con carácter vitalicio por el primer ministro y también tienen asiento los obispos",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "El Ejército de Ucrania reivindica ataques contra una refinería en la región rusa de Riazán",
+"u": "https://www.europapress.es/internacional/noticia-ejercito-ucrania-reivindica-ataques-contra-refineria-region-rusa-riazan-20261217134010.html",
+"m": "Europa Press",
+"f": "2026-12-17T12:40:10Z",
+"r": "El Ejército de Ucrania ha confirmado este jueves ataques contra una importante refinería en la región rusa de Riazán, causando \"daños e incendios en dos unidades de refinado de petróleo\".",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
+"u": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
+"m": "El País",
+"f": "2026-12-17T12:28:10Z",
+"r": "La hija del expresidente Rodrigo Duterte está acusada de enriquecimiento ilícito y fraude. Era la favorita para suceder en la presidencia a Ferdinand Marcos Júnior, hijo a su vez del dictador Ferdinand Marcos",
+"a": [
+"filipinas"
+],
+"l": [
+"mcm"
+]
+},
+{
+"t": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
+"u": "https://www.bbc.com/mundo/articles/cqdr18rvx8veo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-17T12:15:28Z",
+"r": "Washington repite ante La Habana varios pasos que dio antes de capturar al presidente venezolano Nicolás Maduro. ¿Lanzará también una operación militar en la isla?",
+"a": [
+"eeuu",
+"venezuela",
+"cuba"
+],
+"l": []
+},
+{
+"t": "El TPI ordena el arresto de dos altos mandos militares de Venezuela por crímenes de lesa humanidad",
+"u": "https://www.europapress.es/internacional/noticia-tpi-ordena-arresto-dos-altos-mandos-militares-venezuela-crimenes-lesa-humanidad-20261217131440.html",
+"m": "Europa Press",
+"f": "2026-12-17T12:14:40Z",
+"r": "El Tribunal Penal Internacional (TPI) ha ordenado el arresto de Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala, dos altos mandos militares ligados al aparato de Contrainteligencia del Gobierno de Venezuela por delitos de lesa humanidad…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "El Reino Unido limitará el precio de los trenes como parte de un plan para bajar el coste de la vida",
+"u": "https://elpais.com/internacional/2026-12-17/el-reino-unido-limitara-el-precio-de-los-trenes-como-parte-de-un-plan-para-bajar-el-coste-de-la-vida.html",
+"m": "El País",
+"f": "2026-12-17T11:36:15Z",
+"r": "La medida supondrá un ahorro de más de 100 euros en algunos trayectos",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "La UE da luz verde definitiva a nuevas sanciones contra Rusia que afectan a soldados, deportistas y bancos",
+"u": "https://www.europapress.es/internacional/noticia-ue-da-luz-verde-definitiva-nuevas-sanciones-contra-rusia-afectan-soldados-deportistas-bancos-20261217121125.html",
+"m": "Europa Press",
+"f": "2026-12-17T11:11:25Z",
+"r": "Los Estados miembro de la Unión Europea han adoptado definitivamente este jueves el 22º paquete de sanciones contra Rusia por la invasión de Ucrania, que activa la prohibición de entrada en territorio comunitario a combatientes y excombatientes rusos, veta la…",
+"a": [
+"rusia",
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
+"u": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+"m": "El País",
+"f": "2026-12-17T11:01:29Z",
+"r": "La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”",
+"a": [],
+"l": []
+},
+{
+"t": "Al menos 33 muertos y 30 desaparecidos en una mina de carbón en la India",
+"u": "https://elpais.com/internacional/2026-12-17/decenas-de-muertos-y-desaparecidos-en-una-mina-de-carbon-en-la-india.html",
+"m": "El País",
+"f": "2026-12-17T10:56:51Z",
+"r": "Los equipos de rescate batallan entre los escombros y los gases tóxicos para encontrar supervivientes tras la explosión en el subsuelo",
+"a": [
+"india"
+],
+"l": []
+},
+{
+"t": "El Senado filipino destituye a Sara Duterte como vicepresidenta y la inhabilita para cargos públicos",
+"u": "https://www.europapress.es/internacional/noticia-senado-filipinas-destituye-sara-duterte-vicepresidenta-inhabilita-ejercer-cargos-publicos-20261217114944.html",
+"m": "Europa Press",
+"f": "2026-12-17T10:49:44Z",
+"r": "MADRID, 17 (EUROPA PRESS) El Senado de Filipinas ha votado este jueves a favor de destituir a la vicepresidenta del país, Sara Duterte, e inhabilitarla permanentemente para ocupar cargos públicos, por lo que no podrá presentarse a las elecciones…",
+"a": [
+"filipinas"
+],
+"l": [
+"mcm"
+]
+},
+{
+"t": "Colonos israelíes atacan una mezquita en Cisjordania y escriben en sus paredes la palabra “venganza”",
+"u": "https://elpais.com/internacional/2026-12-17/colonos-israelies-atacan-una-mezquita-en-cisjordania-y-escriben-en-sus-paredes-la-palabra-venganza.html",
+"m": "El País",
+"f": "2026-12-17T10:45:52Z",
+"r": "El mismo templo musulmán fue incendiado hace casi un año. El nuevo Gobierno de Eisenkot ha prometido “mano dura” contra este tipo de incidentes",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Argentina cambia las reglas electorales para las presidenciales de 2027",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
+"m": "France 24",
+"f": "2026-12-17T10:35:40Z",
+"r": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos…",
+"a": [
+"argentina"
+],
+"l": []
+},
+{
+"t": "Knéset deroga ley que ampliaba control político sobre medios en Israel",
+"u": "https://www.dw.com/es/knéset-deroga-ley-que-ampliaba-control-político-sobre-medios-en-israel/a-80247448?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-17T10:25:00Z",
+"r": "La Knéset derogó la Ley de Comunicaciones, aprobada en julio por el pasado Gobierno de Benjamín Netanyahu y paralizada por el Supremo, que ampliaba el control político sobre los medios de comunicación en Israel.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Una supuesta operación de sabotaje contra Rusia desata una crisis entre el Kremlin y el Gobierno de Países Bajos",
+"u": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
+"m": "El País",
+"f": "2026-12-17T10:05:36Z",
+"r": "El Ejecutivo neerlandés afirma que no se dejará “intimidar”, después de que Moscú amenazara con “peligrosas consecuencias” apoyándose en una información periodística que apunta a otros cinco países",
+"a": [
+"rusia",
+"paises_bajos"
+],
+"l": []
+},
+{
+"t": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
+"u": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-17T09:21:36Z",
+"r": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Al menos diez detenidos tras protesta \"racista\" en el norte de Israel",
+"u": "https://www.dw.com/es/al-menos-diez-detenidos-tras-protesta-racista-en-el-norte-de-israel/a-80247450?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-17T09:04:00Z",
+"r": "El ministro de Seguridad de Israel, Yair Golán, acusó a Netanyahu y sus seguidores de incitación a una violencia que calificó de \"terrorismo judío dentro del Estado de Israel que amenaza los cimientos de la democracia\".",
+"a": [
+"israel"
+],
+"l": []
+},
+{
 "t": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
 "m": "France 24",
@@ -17,85 +340,6 @@
 "a": [
 "eeuu",
 "venezuela"
-],
-"l": []
-},
-{
-"t": "En directo: ataques rusos golpean Járkiv y Zaporizhia; Moscú reporta un ataque contra un buque en el mar Negro",
-"u": "https://www.france24.com/es/europa/20261217-en-directo-ataques-rusos-golpean-j%C3%A1rkiv-y-zaporizhia-mosc%C3%BA-reporta-un-ataque-contra-un-buque-en-el-mar-negro",
-"m": "France 24",
-"f": "2026-12-17T08:06:07Z",
-"r": "Ataques rusos dejaron al menos cinco muertos y 59 heridos en Járkiv y Zaporizhia, según las autoridades ucranianas. Moscú afirmó, por su parte, haber atacado un buque con cargamento militar en el mar Negro y dos puentes en Zaporizhia. En territorio ruso, el…",
-"a": [
-"rusia"
-],
-"l": []
-},
-{
-"t": "Canadá vincula a Irán con los tiroteos contra sinagogas y el Consulado de EEUU en Toronto",
-"u": "https://www.europapress.es/internacional/noticia-canada-vincula-iran-tiroteos-contra-sinagogas-consulado-eeuu-toronto-20261217085753.html",
-"m": "Europa Press",
-"f": "2026-12-17T07:57:53Z",
-"r": "Los servicios de Inteligencia de Canadá han afirmado que los recientes tiroteos contra el Consulado de Estados Unidos en Toronto y contra sinagogas y negocios propiedad de judíos \"presenta las huellas de Irán\", que ha rechazado las acusaciones previas contra…",
-"a": [
-"eeuu",
-"iran",
-"canada"
-],
-"l": []
-},
-{
-"t": "Trump veta el proyecto de ley sobre los archivos de Epstein minutos antes de que venciera el plazo",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo",
-"m": "France 24",
-"f": "2026-12-17T07:28:20Z",
-"r": "La Ley de Transparencia de los Archivos de Epstein II iba a convertirse automáticamente en ley en la madrugada del jueves, pero el presidente de Estados Unidos, Donald Trump, vetó el proyecto, aprobado por una abrumadora mayoría en el Congreso. El texto exige…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Demócratas y republicanos aprueban en la Cámara de Representantes de EEUU prorrogar una ley de espionaje de extranjeros",
-"u": "https://www.europapress.es/internacional/noticia-democratas-republicanos-aprueban-camara-representantes-eeuu-prorrogar-ley-espionaje-extranjeros-20261217080937.html",
-"m": "Europa Press",
-"f": "2026-12-17T07:09:37Z",
-"r": "La Cámara de Representantes de Estados Unidos ha aprobado con una holgada mayoría bipartidista --333 votos a favor frente a 88 en contra-- tras un acuerdo entre los líderes republicano, Mike Johnson, y demócrata, Hakeem Jeffries, una extensión por seis meses…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-"u": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
-"m": "El País",
-"f": "2026-12-17T06:54:48Z",
-"r": "La Cámara de Representantes votará este jueves para intentar anular la decisión",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "La Cámara de Representantes de EEUU rechaza por tercera vez la Ley de Autorización de Defensa",
-"u": "https://www.europapress.es/internacional/noticia-camara-representantes-eeuu-rechaza-tercera-vez-ley-autorizacion-defensa-20261217070319.html",
-"m": "Europa Press",
-"f": "2026-12-17T06:03:19Z",
-"r": "La Cámara de Representantes de Estados Unidos ha vuelto a rechazar la Ley de Autorización de Defensa Nacional (NDAA, por sus siglas en inglés), un proyecto de 1,15 billones de dólares (1,07 billones de euros), convirtiéndose en la tercera vez que el texto no…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Trump veta la nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
-"u": "https://www.europapress.es/internacional/noticia-trump-veta-nueva-ley-desclasificar-mas-archivos-epstein-falta-minutos-vigor-20261217062406.html",
-"m": "Europa Press",
-"f": "2026-12-17T05:24:06Z",
-"r": "El mandatario tacha la norma de \"inconstitucional\" y asegura que ya se han publicado todos los documentos permisibles sobre Epstein",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -119,18 +363,6 @@
 "f": "2026-12-17T04:40:00Z",
 "r": "El político suizo reclama en una entrevista que la política migratoria se sitúe claramente en el marco del Convenio Europeo de Derechos Humanos",
 "a": [],
-"l": []
-},
-{
-"t": "Un ataque hutí contra una central eléctrica en Yizán, Arabia Saudí, afecta al suministro eléctrico sin dejar víctimas",
-"u": "https://www.europapress.es/internacional/noticia-ataque-huti-contra-central-electrica-jazan-arabia-saudi-afecta-suministro-electrico-dejar-victimas-20261217051727.html",
-"m": "Europa Press",
-"f": "2026-12-17T04:17:27Z",
-"r": "El Ministerio de Energía de Arabia Saudí ha informado de que una central eléctrica situada en la región de Yizán, en el suroeste del país, ha sido objetivo este miércoles de un ataque con un \"proyectil aéreo hostil\" que no ha dejado víctimas, aunque ha…",
-"a": [
-"arabia",
-"yemen"
-],
 "l": []
 },
 {
@@ -159,145 +391,6 @@
 "l": []
 },
 {
-"t": "La UE arropa a Ucrania e insta a Rusia a poder negociar la paz en G20",
-"u": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-17T01:33:00Z",
-"r": "El presidente del Consejo Europeo, António Costa, reivindicó hoy que \"la voz de Ucrania estuvo presente\" en la cumbre del G20.",
-"a": [
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Informe desde Buenos Aires: Milei logra aprobar su reforma electoral",
-"u": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
-"m": "France 24",
-"f": "2026-12-17T01:13:06Z",
-"r": "El Congreso de Argentina aprobó una reforma electoral impulsada por el Gobierno de Javier Milei que suspende las elecciones primarias (PASO) para 2027 e introduce cambios en las candidaturas, la propaganda electoral y los debates presidenciales. La decisión…",
-"a": [
-"argentina"
-],
-"l": []
-},
-{
-"t": "¿La guerra híbrida afecta también a América Latina?",
-"u": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
-"m": "France 24",
-"f": "2026-12-17T01:12:00Z",
-"r": "La guerra híbrida está transformando las estrategias del crimen organizado en América Latina. En países como Colombia, México y Ecuador, los grupos armados combinan violencia, tecnología, corrupción y redes internacionales para ampliar su influencia. ¿Cómo…",
-"a": [
-"mexico",
-"colombia",
-"ecuador",
-"uruguay",
-"onu"
-],
-"l": []
-},
-{
-"t": "Ataque israelí en Siria deja cuatro cascos azules de la ONU muertos",
-"u": "https://www.france24.com/es/video/20261217-ataque-israel%C3%AD-en-siria-deja-cuatro-cascos-azules-de-la-onu-muertos",
-"m": "France 24",
-"f": "2026-12-17T01:09:22Z",
-"r": "Un ataque de artillería israelí contra una posición de la ONU en el sur de Siria dejó cuatro cascos azules nepalíes muertos y al menos 12 heridos. Israel atribuyó el incidente a un error y anunció una investigación, mientras que Damasco denunció una violación…",
-"a": [
-"israel",
-"siria",
-"onu"
-],
-"l": [
-"siria"
-]
-},
-{
-"t": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves",
-"u": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
-"m": "France 24",
-"f": "2026-12-17T01:06:51Z",
-"r": "Abelardo de la Espriella anunció este miércoles 16 de diciembre que suscribió un acuerdo comercial con Estados Unidos que establece \"cero arancel recíproco\" para varios productos colombianos como las flores y el café, entre otros. El pacto, confirmado por la…",
-"a": [
-"eeuu",
-"colombia"
-],
-"l": []
-},
-{
-"t": "El Gobierno de Eisenkot aprueba 3.000 nuevas viviendas en asentamientos israelíes en Cisjordania",
-"u": "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-3000-nuevas-viviendas-asentamientos-israelies-cisjordania-20261217020503.html",
-"m": "Europa Press",
-"f": "2026-12-17T01:05:03Z",
-"r": "El nuevo Gobierno de Israel dirigido por Gadi Eisenkot ha impulsado este miércoles la construcción de más de 3.000 viviendas en asentamientos israelíes en Cisjordania, en lo que constituye el primer proyecto en este ámbito de un nuevo Ejecutivo al que tanto…",
-"a": [
-"ue",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Corte de Casación de Francia rechaza recurso judicial de Marine Le Pen",
-"u": "https://www.dw.com/es/corte-de-casación-de-francia-rechaza-recurso-judicial-de-marine-le-pen/a-80246214?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-17T00:18:00Z",
-"r": "Le Pen, favorita para ganar las próximas elecciones presidenciales, fue condenada el año pasado en un caso de malversación de fondos en el Parlamento Europeo.",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Estrechar lazos sin romper con EE. UU.: el delicado equilibrio de la alianza entre Canadá, México y Brasil",
-"u": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261216-estrechar-lazos-sin-romper-con-ee-uu-el-delicado-equilibrio-de-la-alianza-entre-canad%C3%A1-m%C3%A9xico-y-brasil",
-"m": "France 24",
-"f": "2026-12-16T23:55:22Z",
-"r": "Mientras intentan resolver sus disputas con Estados Unidos, los líderes de México, Canadá y Brasil escenificaron en la cumbre del G20 una nueva alianza destinada a estrechar los lazos comerciales entre las tres principales economías de América, después de la…",
-"a": [
-"eeuu",
-"brasil",
-"mexico",
-"canada"
-],
-"l": []
-},
-{
-"t": "Costa convoca a los líderes europeos el 21 de enero para negociar en Bruselas el nuevo presupuesto de la UE",
-"u": "https://www.europapress.es/internacional/noticia-costa-convoca-lideres-europeos-21-enero-negociar-bruselas-nuevo-presupuesto-ue-20261217005249.html",
-"m": "Europa Press",
-"f": "2026-12-16T23:52:49Z",
-"r": "El presidente del Consejo Europeo, António Costa, ha convocado a los jefes de Estado y de Gobierno de la Unión Europea a una cumbre extraordinaria el próximo 21 de enero para negociar el nuevo presupuesto del bloque para los siguientes siete años; con el fin…",
-"a": [
-"ue",
-"espana"
-],
-"l": []
-},
-{
-"t": "El presidente de Portugal viaja en tren sin avisar para comprobar las quejas de los usuarios y sufre una hora de retraso",
-"u": "https://elpais.com/internacional/2026-12-16/el-presidente-de-portugal-viaja-en-tren-sin-avisar-para-comprobar-las-quejas-de-los-usuarios-y-sufre-una-hora-de-retraso.html",
-"m": "El País",
-"f": "2026-12-16T23:42:52Z",
-"r": "António José Seguro, que recorrió parte del trayecto en una reciente visita oficial, había prometido viajar de nuevo de incógnito en esa línea, donde los pasajeros denuncian retrasos diarios",
-"a": [],
-"l": []
-},
-{
-"t": "El Consejo Europeo despliega su apoyo total a Ucrania tras el desplante de Trump en Miami",
-"u": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
-"m": "El País",
-"f": "2026-12-16T23:36:11Z",
-"r": "Zelenski acude a Bruselas este jueves para una nueva reunión. Los líderes ofrecen una despedida cariñosa a Pedro Sánchez",
-"a": [
-"eeuu",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
 "u": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -306,91 +399,6 @@
 "a": [
 "israel",
 "onu"
-],
-"l": []
-},
-{
-"t": "Sánchez se despide de los líderes de la UE en su última cumbre en Bruselas",
-"u": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html",
-"m": "Europa Press",
-"f": "2026-12-16T23:09:21Z",
-"r": "El presidente del Gobierno en funciones, Pedro Sánchez, ha participado este miércoles en el que será su último Consejo Europeo después de ocho años acudiendo a Bruselas, y lo ha hecho en una cumbre que los líderes auguraban como una dura negociación de días…",
-"a": [
-"ue",
-"espana"
-],
-"l": []
-},
-{
-"t": "Los líderes de la UE arropan a Zelenski en una reunión exprés de apenas diez minutos en Bruselas",
-"u": "https://www.europapress.es/internacional/noticia-lideres-ue-arropan-zelenski-reunion-expres-apenas-diez-minutos-bruselas-20261217000115.html",
-"m": "Europa Press",
-"f": "2026-12-16T23:01:15Z",
-"r": "Los líderes de la Unión Europea han mantenido este miércoles en Bruselas una reunión exprés con el presidente ucraniano, Volodimir Zelenski, de apenas diez minutos, en la que le han expresado su apoyo apenas un día después de la reunión del G20 de Miami, en…",
-"a": [
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "El Consejo de Seguridad fracasa en la undécima votación para sustituir a Guterres al frente de la ONU",
-"u": "https://www.europapress.es/internacional/noticia-consejo-seguridad-fracasa-undecima-votacion-sustituir-guterres-frente-onu-20261217000047.html",
-"m": "Europa Press",
-"f": "2026-12-16T23:00:47Z",
-"r": "El Consejo de Seguridad de Naciones Unidas ha celebrado este miércoles una nueva votación informal, la undécima, para elegir a la persona que sucederá a António Guterres al frente de la Secretaría General de la ONU, sin novedades ya que ninguno de los…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Marine Le Pen conocerá el resultado de su apelación ante el Supremo francés antes de las presidenciales",
-"u": "https://www.france24.com/es/francia/20261216-marine-le-pen-conocer%C3%A1-el-resultado-de-su-apelaci%C3%B3n-ante-el-supremo-franc%C3%A9s-antes-de-las-presidenciales",
-"m": "France 24",
-"f": "2026-12-16T21:01:46Z",
-"r": "El Tribunal de Casación, máxima corte de Francia, desestimó el miércoles 16 de diciembre las impugnaciones constitucionales presentadas en un caso por malversación de fondos contra la líder de extrema derecha Marine Le Pen, allanando el camino para…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Informe desde Ciudad de México: ¿Qué busca la nueva alianza entre México, Brasil y Canadá?",
-"u": "https://www.france24.com/es/video/20261216-informe-desde-ciudad-de-m%C3%A9xico-qu%C3%A9-busca-la-nueva-alianza-entre-m%C3%A9xico-brasil-y-canad%C3%A1",
-"m": "France 24",
-"f": "2026-12-16T20:51:19Z",
-"r": "México, Brasil y Canadá buscan fortalecer su cooperación económica, comercial y de seguridad en medio de las tensiones arancelarias con Estados Unidos. La alianza contempla nuevas inversiones, cadenas de suministro de minerales críticos y medidas contra el…",
-"a": [
-"eeuu",
-"brasil",
-"mexico",
-"canada"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania realizan el mayor intercambio de prisioneros desde 2022",
-"u": "https://www.france24.com/es/video/20261216-rusia-y-ucrania-realizan-el-mayor-intercambio-de-prisioneros-desde-2022",
-"m": "France 24",
-"f": "2026-12-16T20:49:33Z",
-"r": "Rusia y Ucrania protagonizaron el mayor intercambio de prisioneros de guerra desde el inicio de la invasión rusa en 2022, con 2.000 personas liberadas bajo la mediación de Estados Unidos. ¿Cómo se negocian estos canjes, qué criterios se utilizan para…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "\"Ojalá que ocurra un milagro\": Ucrania se prepara para la Navidad",
-"u": "https://www.dw.com/es/ojalá-que-ocurra-un-milagro-ucrania-se-prepara-para-la-navidad/a-80245158?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-16T20:03:00Z",
-"r": "A pesar de los bombardeos y los apagones, los ucranianos se preparan para las fiestas de Navidad. El anuncio de una tregua temporal les da esperanza de no tener que pasarlas en los refugios aéreos.",
-"a": [
-"ucrania"
 ],
 "l": []
 },
@@ -413,42 +421,6 @@
 ]
 },
 {
-"t": "Irán lleva las armas a las aulas: niños entrenados para la guerra",
-"u": "https://www.dw.com/es/irán-lleva-las-armas-a-las-aulas-niños-entrenados-para-la-guerra/a-80244805?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-16T19:36:00Z",
-"r": "La televisión estatal iraní emite tutoriales sobre el uso de armas. Padres y docentes critican el adoctrinamiento e instrucción militar de escolares.",
-"a": [
-"iran"
-],
-"l": []
-},
-{
-"t": "India y la UE sellan \"la madre de todos los acuerdos\", un pacto que conecta el 25 % del PIB mundial",
-"u": "https://www.france24.com/es/europa/20261216-india-y-la-ue-sellan-la-madre-de-todos-los-acuerdos-un-pacto-que-conecta-el-25-del-pib-mundial",
-"m": "France 24",
-"f": "2026-12-16T18:51:19Z",
-"r": "El primer ministro indio, Narendra Modi, firma este miércoles en Bruselas un acuerdo de libre comercio alcanzado con la UE en enero de 2026, tras casi dos décadas de negociaciones. La Unión Europea se afianza así como el principal socio comercial de la Nueva…",
-"a": [
-"ue",
-"india"
-],
-"l": []
-},
-{
-"t": "Macron anuncia para enero las primeras pruebas del sistema antimisiles europeo",
-"u": "https://elpais.com/internacional/2026-12-16/macron-anuncia-para-enero-las-primeras-pruebas-del-sistema-antimisiles-europeo.html",
-"m": "El País",
-"f": "2026-12-16T18:47:53Z",
-"r": "El presidente francés, que se ha reunido con Zelenski, ha acusado a Putin de no querer la paz y asegura que el ejército ruso está “atascado en el frente”",
-"a": [
-"rusia",
-"francia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
 "u": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -458,79 +430,6 @@
 "colombia",
 "cuba",
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "India y la UE firman un megaacuerdo comercial que representa el 25% del PIB mundial",
-"u": "https://www.france24.com/es/video/20261216-india-y-la-ue-firman-un-megaacuerdo-comercial-que-representa-el-25-del-pib-mundial",
-"m": "France 24",
-"f": "2026-12-16T18:16:24Z",
-"r": "La Unión Europea e India firmaron un megaacuerdo comercial que representa el 25% del PIB mundial y abarca a 2.000 millones de ciudadanos. Tras 18 años de negociaciones, y casi un año después de que se cerrara el acuerdo, se espera que entre en vigor en 2027 y…",
-"a": [
-"ue",
-"india"
-],
-"l": []
-},
-{
-"t": "Freyja, el sistema antimisiles europeo-ucraniano, tendrá su primer ensayo a comienzos de 2027",
-"u": "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027",
-"m": "France 24",
-"f": "2026-12-16T18:15:54Z",
-"r": "En Francia, el presidente Emmanuel Macron busca acelerar el proyecto del sistema antimisiles europeo-ucraniano Freyja. Macron anunció que el primer ensayo tendrá lugar a principios de 2027 y que el proyecto estará terminado a finales de ese año. Por su parte,…",
-"a": [
-"eeuu",
-"francia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Fernando del Pozo: 'La guerra híbrida ha existido siempre, pero con la tecnología ha evolucionado'",
-"u": "https://www.france24.com/es/video/20261216-fernando-del-pozo-la-guerra-h%C3%ADbrida-ha-existido-siempre-pero-con-la-tecnolog%C3%ADa-ha-evolucionado",
-"m": "France 24",
-"f": "2026-12-16T18:15:49Z",
-"r": "Hoy, las confrontaciones entre países van mucho más allá del frente de combate. Los ciberataques, la desinformación, los drones, las presiones económicas y la inteligencia artificial son herramientas de este nuevo modo de hacer la guerra. Ucrania, Medio…",
-"a": [
-"ucrania",
-"otan"
-],
-"l": []
-},
-{
-"t": "Mueren tres soldados salvadoreños en un enfrentamiento con pandillas en Haití",
-"u": "https://www.france24.com/es/video/20261216-mueren-tres-soldados-salvadore%C3%B1os-en-un-enfrentamiento-con-pandillas-en-hait%C3%AD",
-"m": "France 24",
-"f": "2026-12-16T18:14:57Z",
-"r": "Un enfrentamiento con bandas criminales en Haití dejó varios soldados salvadoreños muertos. En noviembre, otros tres militares murieron por la detonación de explosivos que manipulaban, lo que eleva el total a seis muertos. Es el segundo incidente con muertos…",
-"a": [
-"el_salvador",
-"haiti"
-],
-"l": []
-},
-{
-"t": "Ucrania y Rusia intercambian otros 1.004 prisioneros de guerra",
-"u": "https://www.dw.com/es/ucrania-y-rusia-intercambian-otros-1-004-prisioneros-de-guerra/a-80244942?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-16T17:58:00Z",
-"r": "Se concretó la segunda parte del mayor canje de soldados en lo que va de conflicto. Esta vez la operación se llevó a cabo con la presencia de los emisarios de Estados Unidos.",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Los cubanos celebran la liberación de presos, pero piden la amnistía total: “Por fin mi hija puede disfrutar del calor de su hogar”",
-"u": "https://elpais.com/us/2026-12-16/los-cubanos-exigen-la-liberacion-de-todos-sus-presos-politicos-tras-el-indulto-a-700-detenidos.html",
-"m": "El País",
-"f": "2026-12-16T17:56:36Z",
-"r": "El Gobierno de la isla anuncia un perdón que no relaciona con las negociaciones con EE UU",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -546,66 +445,6 @@
 "l": []
 },
 {
-"t": "Guerra híbrida en Italia: más de 4.000 ciberamenazas en diez meses",
-"u": "https://www.france24.com/es/video/20261216-guerra-h%C3%ADbrida-en-italia-m%C3%A1s-de-4-000-ciberamenazas-en-diez-meses",
-"m": "France 24",
-"f": "2026-12-16T17:28:12Z",
-"r": "En el centro histórico de Roma, una escuela fue blanco de uno de los recientes ataques híbridos que han sacudido a Italia, en una mañana de noviembre en la que las clases quedaron interrumpidas. En 2026, cientos de acciones subversivas han desestabilizado…",
-"a": [
-"italia"
-],
-"l": []
-},
-{
-"t": "Trump dice creer que Zelenski no quiere un acuerdo, mientras la guerra de Ucrania eclipsa el G20",
-"u": "https://www.france24.com/es/video/20261216-trump-dice-creer-que-zelenski-no-quiere-un-acuerdo-mientras-la-guerra-de-ucrania-eclipsa-el-g20",
-"m": "France 24",
-"f": "2026-12-16T17:25:03Z",
-"r": "Tras dos días en los que la guerra de Rusia en Ucrania dominó la cumbre del G20, al final el tema ni siquiera fue mencionado en la declaración final, para el disgusto de muchos líderes europeos. Fue un resumen de las divisiones en torno a Ucrania que han…",
-"a": [
-"eeuu",
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Misiles rusos golpean una parada de autobús en Kiev y dejan varios muertos",
-"u": "https://www.france24.com/es/video/20261216-misiles-rusos-golpean-una-parada-de-autob%C3%BAs-en-kiev-y-dejan-varios-muertos",
-"m": "France 24",
-"f": "2026-12-16T17:21:58Z",
-"r": "Misiles balísticos rusos impactaron una parada de autobús en Kiev, donde varias personas perdieron la vida y una docena resultaron heridas. El alcalde de la capital ucraniana afirmó que las infraestructuras fueron afectadas y que parte de la red de…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Informe desde París: Macron anuncia que pruebas de Freyja iniciarán en 2027",
-"u": "https://www.france24.com/es/video/20261216-informe-desde-par%C3%ADs-macron-anuncia-que-pruebas-de-freyja-iniciar%C3%A1n-en-2027",
-"m": "France 24",
-"f": "2026-12-16T17:17:31Z",
-"r": "Este 16 de diciembre, el mandatario francés Emmanuel Macron informó que la primera prueba del sistema antimisiles Freyja, creado junto con Ucrania, se realizará a comienzos de 2027, y de que el desarrollo concluirá a finales de ese mismo año. Durante una…",
-"a": [
-"francia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "El Reino Unido fija una tasa universal de 180 euros al año para financiar la BBC",
-"u": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
-"m": "El País",
-"f": "2026-12-16T14:28:12Z",
-"r": "El Gobierno de Burnham reemplaza el histórico canon a los hogares con televisión para garantizar la sostenibilidad de la corporación de medios",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
 "t": "Xi y Trump, de tú a tú",
 "u": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
 "m": "El País",
@@ -617,46 +456,12 @@
 "l": []
 },
 {
-"t": "Bruselas prorroga las sanciones a Venezuela hasta el 31 de enero para dar tiempo a Feijóo",
-"u": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
-"m": "El País",
-"f": "2026-12-16T11:17:27Z",
-"r": "Se trata de una extensión técnica de tres semanas, que mantendrá las medidas punitivas contra Delcy Rodríguez",
-"a": [
-"ue",
-"venezuela"
-],
-"l": []
-},
-{
-"t": "El indulto a militares en Venezuela abre la oportunidad de reformar las Fuerzas Armadas",
-"u": "https://elpais.com/america/2026-12-16/los-indultos-a-militares-en-venezuela-avivan-la-reforma-de-su-fuerza-armada.html",
-"m": "El País",
-"f": "2026-12-16T09:30:00Z",
-"r": "Los liberados cargaban con acusaciones de golpismo y hasta intento de magnicidio",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
 "t": "El G-20 trumpista en Mar-a-Lago: horrendo retrato de una época",
 "u": "https://elpais.com/internacional/2026-12-16/el-g-20-trumpista-en-mar-a-lago-horrendo-retrato-de-una-epoca.html",
 "m": "El País",
 "f": "2026-12-16T08:06:53Z",
 "r": "Impunidad, personalización de la república, un estado que se acopla con depredadores económicos en vez de atarlos: todo pudo verse en la cumbre",
 "a": [],
-"l": []
-},
-{
-"t": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
-"u": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
-"m": "El País",
-"f": "2026-12-16T05:07:58Z",
-"r": "Solo hay otra instalación en el continente que produce TNT, la carga de proyectiles de artillería, granadas de mano o minas antipersona",
-"a": [
-"serbia"
-],
 "l": []
 },
 {
@@ -686,41 +491,6 @@
 "l": []
 },
 {
-"t": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-"u": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-16T03:08:45Z",
-"r": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial",
-"u": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
-"m": "El País",
-"f": "2026-12-16T01:39:33Z",
-"r": "El presidente de EE UU asegura estar dispuesto a imponer reglamentos si China también los acepta",
-"a": [
-"eeuu",
-"china"
-],
-"l": []
-},
-{
-"t": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-"u": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-16T01:17:25Z",
-"r": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
 "t": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
 "m": "France 24",
@@ -739,18 +509,6 @@
 "r": "Los recientes reportes sobre el delicado estado de salud del copresidente de Nicaragua, Daniel Ortega, reavivaron interrogantes sobre el futuro político del país. Aunque las reformas constitucionales de los últimos dos años abrieron paso para la continuidad…",
 "a": [
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
-"u": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-15T21:08:35Z",
-"r": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
-"a": [
-"haiti",
-"onu"
 ],
 "l": []
 },
