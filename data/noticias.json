@@ -1,5 +1,5 @@
 {
-"act": "2026-12-16T19:00:01Z",
+"act": "2026-12-17T01:28:17Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,257 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Informe desde Buenos Aires: Milei logra aprobar su reforma electoral",
+"u": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
+"m": "France 24",
+"f": "2026-12-17T01:13:06Z",
+"r": "El Congreso de Argentina aprobó una reforma electoral impulsada por el Gobierno de Javier Milei que suspende las elecciones primarias (PASO) para 2027 e introduce cambios en las candidaturas, la propaganda electoral y los debates presidenciales. La decisión…",
+"a": [
+"argentina"
+],
+"l": []
+},
+{
+"t": "¿La guerra híbrida afecta también a América Latina?",
+"u": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
+"m": "France 24",
+"f": "2026-12-17T01:12:00Z",
+"r": "La guerra híbrida está transformando las estrategias del crimen organizado en América Latina. En países como Colombia, México y Ecuador, los grupos armados combinan violencia, tecnología, corrupción y redes internacionales para ampliar su influencia. ¿Cómo…",
+"a": [
+"mexico",
+"colombia",
+"ecuador",
+"uruguay",
+"onu"
+],
+"l": []
+},
+{
+"t": "Ataque israelí en Siria deja cuatro cascos azules de la ONU muertos",
+"u": "https://www.france24.com/es/video/20261217-ataque-israel%C3%AD-en-siria-deja-cuatro-cascos-azules-de-la-onu-muertos",
+"m": "France 24",
+"f": "2026-12-17T01:09:22Z",
+"r": "Un ataque de artillería israelí contra una posición de la ONU en el sur de Siria dejó cuatro cascos azules nepalíes muertos y al menos 12 heridos. Israel atribuyó el incidente a un error y anunció una investigación, mientras que Damasco denunció una violación…",
+"a": [
+"israel",
+"siria",
+"onu"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves",
+"u": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
+"m": "France 24",
+"f": "2026-12-17T01:06:51Z",
+"r": "Abelardo de la Espriella anunció este miércoles 16 de diciembre que suscribió un acuerdo comercial con Estados Unidos que establece \"cero arancel recíproco\" para varios productos colombianos como las flores y el café, entre otros. El pacto, confirmado por la…",
+"a": [
+"eeuu",
+"colombia"
+],
+"l": []
+},
+{
+"t": "Corte de Casación de Francia rechaza recurso judicial de Marine Le Pen",
+"u": "https://www.dw.com/es/corte-de-casación-de-francia-rechaza-recurso-judicial-de-marine-le-pen/a-80246214?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-17T00:18:00Z",
+"r": "Le Pen, favorita para ganar las próximas elecciones presidenciales, fue condenada el año pasado en un caso de malversación de fondos en el Parlamento Europeo.",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Estrechar lazos sin romper con EE. UU.: el delicado equilibrio de la alianza entre Canadá, México y Brasil",
+"u": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261216-estrechar-lazos-sin-romper-con-ee-uu-el-delicado-equilibrio-de-la-alianza-entre-canad%C3%A1-m%C3%A9xico-y-brasil",
+"m": "France 24",
+"f": "2026-12-16T23:55:22Z",
+"r": "Mientras intentan resolver sus disputas con Estados Unidos, los líderes de México, Canadá y Brasil escenificaron en la cumbre del G20 una nueva alianza destinada a estrechar los lazos comerciales entre las tres principales economías de América, después de la…",
+"a": [
+"eeuu",
+"brasil",
+"mexico",
+"canada"
+],
+"l": []
+},
+{
+"t": "Costa convoca a los líderes europeos el 21 de enero para negociar en Bruselas el nuevo presupuesto de la UE",
+"u": "https://www.europapress.es/internacional/noticia-costa-convoca-lideres-europeos-21-enero-negociar-bruselas-nuevo-presupuesto-ue-20261217005249.html",
+"m": "Europa Press",
+"f": "2026-12-16T23:52:49Z",
+"r": "El presidente del Consejo Europeo, António Costa, ha convocado a los jefes de Estado y de Gobierno de la Unión Europea a una cumbre extraordinaria el próximo 21 de enero para negociar el nuevo presupuesto del bloque para los siguientes siete años; con el fin…",
+"a": [
+"ue",
+"espana"
+],
+"l": []
+},
+{
+"t": "El presidente de Portugal viaja en tren sin avisar para comprobar las quejas de los usuarios y sufre una hora de retraso",
+"u": "https://elpais.com/internacional/2026-12-16/el-presidente-de-portugal-viaja-en-tren-sin-avisar-para-comprobar-las-quejas-de-los-usuarios-y-sufre-una-hora-de-retraso.html",
+"m": "El País",
+"f": "2026-12-16T23:42:52Z",
+"r": "António José Seguro, que recorrió parte del trayecto en una reciente visita oficial, había prometido viajar de nuevo de incógnito en esa línea, donde los pasajeros denuncian retrasos diarios",
+"a": [],
+"l": []
+},
+{
+"t": "El Consejo Europeo despliega su apoyo total a Ucrania tras el desplante de Trump en Miami",
+"u": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
+"m": "El País",
+"f": "2026-12-16T23:36:11Z",
+"r": "Volodímir Zelenski acude a Bruselas para una nueva reunión de trabajo este jueves. Los líderes ofrecen una despedida cariñosa a Pedro Sánchez",
+"a": [
+"eeuu",
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
+"u": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-16T23:28:39Z",
+"r": "Los cascos azules nepalíes murieron cuando un disparo de artillería alcanzó \"involuntariamente\" una posición de la ONU en los Altos del Golán.",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Sánchez se despide de los líderes de la UE en su última cumbre en Bruselas",
+"u": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html",
+"m": "Europa Press",
+"f": "2026-12-16T23:09:21Z",
+"r": "El presidente del Gobierno en funciones, Pedro Sánchez, ha participado este miércoles en el que será su último Consejo Europeo después de ocho años acudiendo a Bruselas, y lo ha hecho en una cumbre que los líderes auguraban como una dura negociación de días…",
+"a": [
+"ue",
+"espana"
+],
+"l": []
+},
+{
+"t": "Los líderes de la UE arropan a Zelenski en una reunión exprés de apenas diez minutos en Bruselas",
+"u": "https://www.europapress.es/internacional/noticia-lideres-ue-arropan-zelenski-reunion-expres-apenas-diez-minutos-bruselas-20261217000115.html",
+"m": "Europa Press",
+"f": "2026-12-16T23:01:15Z",
+"r": "Los líderes de la Unión Europea han mantenido este miércoles en Bruselas una reunión exprés con el presidente ucraniano, Volodimir Zelenski, de apenas diez minutos, en la que le han expresado su apoyo apenas un día después de la reunión del G20 de Miami, en…",
+"a": [
+"rusia",
+"ue",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El Consejo de Seguridad fracasa en la undécima votación para sustituir a Guterres al frente de la ONU",
+"u": "https://www.europapress.es/internacional/noticia-consejo-seguridad-fracasa-undecima-votacion-sustituir-guterres-frente-onu-20261217000047.html",
+"m": "Europa Press",
+"f": "2026-12-16T23:00:47Z",
+"r": "El Consejo de Seguridad de Naciones Unidas ha celebrado este miércoles una nueva votación informal, la undécima, para elegir a la persona que sucederá a António Guterres al frente de la Secretaría General de la ONU, sin novedades ya que ninguno de los…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Los líderes de la UE completan el nombramiento de De Cos, que relevará en febrero a Lagarde al frente del BCE",
+"u": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
+"m": "Europa Press",
+"f": "2026-12-16T21:59:10Z",
+"r": "Los jefes de Estado y de Gobierno de la Unión Europea han dado este miércoles luz verde definitiva a la elección del español Pablo Hernández de Cos como relevo de la francesa Christine Lagarde al frente del Banco Central Europeo (BCE), completando así el…",
+"a": [
+"ue",
+"francia",
+"espana"
+],
+"l": []
+},
+{
+"t": "Marine Le Pen conocerá el resultado de su apelación ante el Supremo francés antes de las presidenciales",
+"u": "https://www.france24.com/es/francia/20261216-marine-le-pen-conocer%C3%A1-el-resultado-de-su-apelaci%C3%B3n-ante-el-supremo-franc%C3%A9s-antes-de-las-presidenciales",
+"m": "France 24",
+"f": "2026-12-16T21:01:46Z",
+"r": "El Tribunal de Casación, máxima corte de Francia, desestimó el miércoles 16 de diciembre las impugnaciones constitucionales presentadas en un caso por malversación de fondos contra la líder de extrema derecha Marine Le Pen, allanando el camino para…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Informe desde Ciudad de México: ¿Qué busca la nueva alianza entre México, Brasil y Canadá?",
+"u": "https://www.france24.com/es/video/20261216-informe-desde-ciudad-de-m%C3%A9xico-qu%C3%A9-busca-la-nueva-alianza-entre-m%C3%A9xico-brasil-y-canad%C3%A1",
+"m": "France 24",
+"f": "2026-12-16T20:51:19Z",
+"r": "México, Brasil y Canadá buscan fortalecer su cooperación económica, comercial y de seguridad en medio de las tensiones arancelarias con Estados Unidos. La alianza contempla nuevas inversiones, cadenas de suministro de minerales críticos y medidas contra el…",
+"a": [
+"eeuu",
+"brasil",
+"mexico",
+"canada"
+],
+"l": []
+},
+{
+"t": "Rusia y Ucrania realizan el mayor intercambio de prisioneros desde 2022",
+"u": "https://www.france24.com/es/video/20261216-rusia-y-ucrania-realizan-el-mayor-intercambio-de-prisioneros-desde-2022",
+"m": "France 24",
+"f": "2026-12-16T20:49:33Z",
+"r": "Rusia y Ucrania protagonizaron el mayor intercambio de prisioneros de guerra desde el inicio de la invasión rusa en 2022, con 2.000 personas liberadas bajo la mediación de Estados Unidos. ¿Cómo se negocian estos canjes, qué criterios se utilizan para…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "\"Ojalá que ocurra un milagro\": Ucrania se prepara para la Navidad",
+"u": "https://www.dw.com/es/ojalá-que-ocurra-un-milagro-ucrania-se-prepara-para-la-navidad/a-80245158?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-16T20:03:00Z",
+"r": "A pesar de los bombardeos y los apagones, los ucranianos se preparan para las fiestas de Navidad. El anuncio de una tregua temporal les da esperanza de no tener que pasarlas en los refugios aéreos.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
+"u": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+"m": "El País",
+"f": "2026-12-16T19:59:09Z",
+"r": "El bloqueo se mantiene por el veto de Londres a la emiratí Nusseibeh, muy polémica por el papel de su país en Sudán, y el bloqueo de Washington y Moscú a la costarricense Grynspan",
+"a": [
+"eeuu",
+"rusia",
+"reino_unido",
+"costa_rica",
+"emiratos",
+"sudan"
+],
+"l": [
+"sudan"
+]
+},
+{
+"t": "Irán lleva las armas a las aulas: niños entrenados para la guerra",
+"u": "https://www.dw.com/es/irán-lleva-las-armas-a-las-aulas-niños-entrenados-para-la-guerra/a-80244805?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-16T19:36:00Z",
+"r": "La televisión estatal iraní emite tutoriales sobre el uso de armas. Padres y docentes critican el adoctrinamiento e instrucción militar de escolares.",
+"a": [
+"iran"
+],
+"l": []
+},
 {
 "t": "India y la UE sellan \"la madre de todos los acuerdos\", un pacto que conecta el 25 % del PIB mundial",
 "u": "https://www.france24.com/es/europa/20261216-india-y-la-ue-sellan-la-madre-de-todos-los-acuerdos-un-pacto-que-conecta-el-25-del-pib-mundial",
@@ -43,17 +294,6 @@
 "colombia",
 "cuba",
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "El Parlamento de Sajonia-Anhalt aprueba la iniciativa de la ultraderecha contra la radiodifusión alemana",
-"u": "https://www.europapress.es/internacional/noticia-parlamento-sajonia-anhalt-aprueba-iniciativa-ultraderecha-contra-radiodifusion-alemana-20261216192109.html",
-"m": "Europa Press",
-"f": "2026-12-16T18:21:09Z",
-"r": "El Parlamento de Sajonia-Anhalt, en el este de Alemania, ha respaldado este miércoles la iniciativa presentada por el ultraderechista Alternativa para Alemania (AfD) para iniciar los trámites de retirada de la región de los siete tratados interestatales que…",
-"a": [
-"alemania"
 ],
 "l": []
 },
@@ -120,7 +360,18 @@
 "l": []
 },
 {
-"t": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
+"t": "Los cubanos celebran la liberación de presos, pero piden la amnistía total: “Por fin mi hija puede disfrutar del calor de su hogar”",
+"u": "https://elpais.com/us/2026-12-16/los-cubanos-exigen-la-liberacion-de-todos-sus-presos-politicos-tras-el-indulto-a-700-detenidos.html",
+"m": "El País",
+"f": "2026-12-16T17:56:36Z",
+"r": "El Gobierno de la isla anuncia un perdón que no relaciona con las negociaciones con EE UU",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
 "u": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-16T17:32:16Z",
@@ -223,8 +474,8 @@
 ]
 },
 {
-"t": "Dos muertos en ataque “por error” de Israel contra puesto de la ONU",
-"u": "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
+"t": "Cuatro muertos en ataque “por error” de Israel contra puesto de la ONU",
+"u": "https://www.dw.com/es/cuatro-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
 "f": "2026-12-16T16:48:00Z",
 "r": "Un proyectil de artillería golpeó contra instalaciones de la UNDOF, en el sur de Siria. Hay al menos doce personas heridas, algunas de ellas de gravedad.",
@@ -238,18 +489,6 @@
 ]
 },
 {
-"t": "La Inteligencia de Dinamarca alerta de la creciente amenaza de un conflicto entre Rusia y la OTAN en el mar Báltico",
-"u": "https://www.europapress.es/internacional/noticia-inteligencia-dinamarca-alerta-creciente-amenaza-conflicto-rusia-otan-mar-baltico-20261216174403.html",
-"m": "Europa Press",
-"f": "2026-12-16T16:44:03Z",
-"r": "El servicio de Inteligencia militar de Dinamarca ha advertido este miércoles del creciente riesgo de que se produzca una escalada militar entre Rusia y la OTAN en la región del mar Báltico, donde ha acusado a Moscú de mostrar un \"comportamiento amenazante\".",
-"a": [
-"rusia",
-"otan"
-],
-"l": []
-},
-{
 "t": "La isla sueca de Gotland, en guardia ante las amenazas híbridas",
 "u": "https://www.france24.com/es/europa/20261216-la-isla-sueca-de-gotland-en-guardia-ante-las-amenazas-h%C3%ADbridas",
 "m": "France 24",
@@ -258,20 +497,6 @@
 "a": [
 "rusia",
 "suecia"
-],
-"l": []
-},
-{
-"t": "Witkoff y Kushner señalan que el intercambio masivo entre Ucrania y Rusia debe allanar el final de la guerra",
-"u": "https://www.europapress.es/internacional/noticia-witkoff-kushner-senalan-intercambio-masivo-ucrania-rusia-debe-allanar-final-guerra-20261216164159.html",
-"m": "Europa Press",
-"f": "2026-12-16T15:41:59Z",
-"r": "Los enviados de Estados Unidos Steve Witkoff y Jared Kushner han señalado este miércoles desde Bielorrusia donde han presenciado el intercambio masivo de prisioneros de guerra, el mayor desde el inicio de la guerra, que este hito debe allanar el camino hacia…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania",
-"bielorrusia"
 ],
 "l": []
 },
@@ -289,41 +514,11 @@
 ]
 },
 {
-"t": "El Ejército israelí atacó \"por error\" un puesto de la ONU en el sur de Siria; se reportan al menos dos muertos y varios heridos",
-"u": "https://www.france24.com/es/medio-oriente/20261216-el-ej%C3%A9rcito-israel%C3%AD-atac%C3%B3-por-error-un-puesto-de-la-onu-en-el-sur-de-siria-se-reportan-al-menos-dos-muertos-y-varios-heridos",
-"m": "France 24",
-"f": "2026-12-16T15:21:55Z",
-"r": "",
-"a": [
-"israel",
-"siria",
-"onu"
-],
-"l": [
-"siria"
-]
-},
-{
-"t": "El Ejército israelí atacó \"por error\" un puesto de la ONU en Siria: hay al menos dos muertos y varios heridos",
-"u": "https://www.france24.com/es/medio-oriente/20261216-el-ej%C3%A9rcito-israel%C3%AD-atac%C3%B3-por-error-un-puesto-de-la-onu-en-el-sur-de-siria-se-reportan-al-menos-dos-muertos-y-varios-heridos",
-"m": "France 24",
-"f": "2026-12-16T15:13:33Z",
-"r": "El Ejército israelí informó este miércoles que un proyectil de artillería disparado por las tropas que ocupan la \"zona de seguridad\" del sur de Siria impactó \"accidentalmente\" una instalación de la ONU. Su secretario general, António Guterres, confirmó la…",
-"a": [
-"israel",
-"siria",
-"onu"
-],
-"l": [
-"siria"
-]
-},
-{
-"t": "Un bombardeo israelí a las fuerzas de la ONU en Siria mata a tres militares nepalíes y hiere a otros once",
+"t": "Un bombardeo israelí a las fuerzas de la ONU en Siria mata a cuatro militares nepalíes",
 "u": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
 "m": "Europa Press",
 "f": "2026-12-16T15:03:26Z",
-"r": "El Ejército de Israel ha confirmado este miércoles que ha bombardeado \"por accidente\" a las fuerzas de Naciones Unidas en Siria; un incidente \"grave\" que ha dejado, según han confirmado posteriormente el Ministerio de Exteriores sirio y fuentes militares…",
+"r": "El Ejército de Israel ha confirmado este miércoles que ha bombardeado \"por accidente\" a las fuerzas de Naciones Unidas en Siria; un incidente \"grave\" que ha dejado, según fuentes militares israelíes a múltiples medios nacionales e internacionales, al menos…",
 "a": [
 "israel",
 "siria",
@@ -332,31 +527,6 @@
 "l": [
 "siria"
 ]
-},
-{
-"t": "Trump, 2026: ¿inicio del fin del trumpismo?",
-"u": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261216-trump-2026-inicio-del-fin-del-trumpismo",
-"m": "France 24",
-"f": "2026-12-16T14:39:08Z",
-"r": "Donald Trump perdió el Congreso en 2026. Los demócratas ganaron la Cámara de Representantes y el Senado, y con ellos el poder de investigarle y de frenar su agenda. La inflación, la gasolina encarecida por la guerra con Irán y las promesas incumplidas han…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
-"t": "Macron anuncia que el sistema antimisiles Freyja se ensayará a comienzos de 2027",
-"u": "https://www.france24.com/es/video/20261216-macron-anuncia-que-el-sistema-antimisiles-freyja-se-ensayar%C3%A1-a-comienzos-de-2027",
-"m": "France 24",
-"f": "2026-12-16T14:34:24Z",
-"r": "El presidente francés, Emmanuel Macron, anunció este 16 de diciembre que el primer ensayo del sistema antimisiles Freyja tendrá lugar a comienzos de 2027 y pidió a los países que dispongan de interceptores que aceleren las entregas a Ucrania. Freyja se está…",
-"a": [
-"rusia",
-"francia",
-"ucrania"
-],
-"l": []
 },
 {
 "t": "El Reino Unido fija una tasa universal de 180 euros al año para financiar la BBC",
@@ -392,20 +562,6 @@
 "l": []
 },
 {
-"t": "En directo: Macron respalda a Zelenski y afirma que Ucrania, y no Rusia, busca la paz",
-"u": "https://www.france24.com/es/europa/20261216-en-directo-el-primer-interceptor-antibal%C3%ADstico-ucraniano-europeo-ser%C3%A1-probado-a-principios-de-2027-seg%C3%BAn-macron",
-"m": "France 24",
-"f": "2026-12-16T13:17:43Z",
-"r": "El presidente francés, Emmanuel Macron, respaldó este miércoles a su homólogo ucraniano, Volodímir Zelenski, y sostuvo que Kiev es la parte que busca poner fin a la guerra, en una aparente respuesta a las declaraciones de Donald Trump, quien un día antes…",
-"a": [
-"eeuu",
-"rusia",
-"francia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
 "u": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
 "m": "El País",
@@ -413,19 +569,6 @@
 "r": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
 "a": [
 "israel"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania confirman el intercambio de 500 combatientes en nueva fase del mayor canje de prisioneros",
-"u": "https://www.europapress.es/internacional/noticia-rusia-confirma-mil-hombres-regresan-miercoles-nueva-fase-intercambio-ucrania-20261216125626.html",
-"m": "Europa Press",
-"f": "2026-12-16T11:56:26Z",
-"r": "Rusia y Ucrania han confirmado que otros 500 de sus militares han participado este miércoles en una nueva fase del mayor intercambio de prisioneros desde el inicio de la guerra, tras confirmarse en la víspera un canje similar, siendo de los pocos acuerdos…",
-"a": [
-"rusia",
-"ucrania",
-"emiratos"
 ],
 "l": []
 },
@@ -467,26 +610,13 @@
 "l": []
 },
 {
-"t": "Israel: Eisenkot condena ataques \"racistas\" contra ciudadanos árabes",
-"u": "https://www.dw.com/es/israel-eisenkot-condena-ataques-racistas-contra-ciudadanos-árabes/a-80236248?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-16T09:50:00Z",
-"r": "Cientos de personas participaron en protestas contra el Gobierno de Eisenkot, que derivaron en disturbios y ataques a ciudadanos árabes, y obligaron a intervenir a la Policía en Jerusalén el martes y Tel Aviv el sábado.",
+"t": "El indulto a militares en Venezuela abre la oportunidad de reformar las Fuerzas Armadas",
+"u": "https://elpais.com/america/2026-12-16/los-indultos-a-militares-en-venezuela-avivan-la-reforma-de-su-fuerza-armada.html",
+"m": "El País",
+"f": "2026-12-16T09:30:00Z",
+"r": "Los liberados cargaban con acusaciones de golpismo y hasta intento de magnicidio",
 "a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "Corea del Norte lanza proyectil tras G20 y antes de cumbre Lee-Trump",
-"u": "https://www.dw.com/es/corea-del-norte-lanza-proyectil-tras-g20-y-antes-de-cumbre-lee-trump/a-80236441?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-16T09:41:00Z",
-"r": "Corea del Norte lanzó un proyectil no identificado hacia el mar Amarillo, informó el Ejército surcoreano, tras la finalización de la cumbre del G20 en Miami.",
-"a": [
-"eeuu",
-"corea_n",
-"corea_s"
+"venezuela"
 ],
 "l": []
 },
@@ -511,29 +641,6 @@
 "l": []
 },
 {
-"t": "Mueren cuatro personas por ataques de Rusia contra las provincias ucranianas de Kirovogrado y Dnipropetrovsk",
-"u": "https://www.europapress.es/internacional/noticia-mueren-cuatro-personas-ataques-rusia-contra-provincias-ucranianas-kirovogrado-dnipropetrovsk-20261216085206.html",
-"m": "Europa Press",
-"f": "2026-12-16T07:52:06Z",
-"r": "Los servicios de emergencia elevan a siete los muertos y once los heridos a causa del ataque ejecutado el martes por Rusia contra Kiev",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
-"u": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
-"m": "El País",
-"f": "2026-12-16T05:09:25Z",
-"r": "Cada vez más voces expertas claman por negociar con los sectores más moderados de los grupos armados, pero los regímenes de la región rechazan por ahora las conversaciones",
-"a": [],
-"l": [
-"sahel"
-]
-},
-{
 "t": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
 "u": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
 "m": "El País",
@@ -554,18 +661,6 @@
 "reino_unido",
 "emiratos",
 "onu"
-],
-"l": []
-},
-{
-"t": "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
-"u": "https://elpais.com/internacional/2026-12-16/la-izquierda-italiana-cae-de-nuevo-en-la-tentacion-del-haraquiri-a-pocos-meses-de-las-elecciones.html",
-"m": "El País",
-"f": "2026-12-16T04:40:00Z",
-"r": "La posición sobre la guerra de Ucrania bloquea el acuerdo para una gran coalición entre Schlein y Conte, pese a encabezar los sondeos, en medio de un pulso por elegir quién será el candidato",
-"a": [
-"ucrania",
-"italia"
 ],
 "l": []
 },
@@ -604,22 +699,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Informe desde Miami: Trump cierra la cumbre entre tensiones comerciales y desafíos diplomáticos",
-"u": "https://www.france24.com/es/video/20261216-informe-desde-miami-trump-cierra-la-cumbre-entre-tensiones-comerciales-y-desaf%C3%ADos-diplom%C3%A1ticos",
-"m": "France 24",
-"f": "2026-12-16T02:19:27Z",
-"r": "En su discurso de cierre del G20, Donald Trump defendió su relación con Vladimir Putin, pidió elecciones en Ucrania y responsabilizó a la Reserva Federal de las caídas en Wall Street. La cumbre también estuvo marcada por un acercamiento entre México, Canadá y…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania",
-"brasil",
-"mexico",
-"canada"
 ],
 "l": []
 },
@@ -669,17 +748,6 @@
 "l": []
 },
 {
-"t": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
-"u": "https://www.bbc.com/mundo/articles/cqwy4r3w0z8xo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-15T21:22:29Z",
-"r": "Se espera que el presidente de Estados Unidos realice una declaración bajo juramento a partir del 19 de enero.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
 "u": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -703,17 +771,6 @@
 "l": []
 },
 {
-"t": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
-"u": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
-"m": "El País",
-"f": "2026-12-15T14:41:15Z",
-"r": "La oposición avisa que la pérdida de población extranjera lastrará la economía y los ingresos del ‘land’",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "El pueblo kayapó brinda el último adiós al cacique Raoni Metuktire en Brasil",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-pueblo-kayap%C3%B3-brinda-el-%C3%BAltimo-adi%C3%B3s-al-cacique-raoni-metuktire-en-brasil",
 "m": "France 24",
@@ -721,17 +778,6 @@
 "r": "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la preservación de la selva. El presidente Lula da Silva…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Noche de abrazos en las plazas de Caracas tras la liberación de presos políticos: “Dicen que me dan un perdón, pero yo no cometí ningún delito”",
-"u": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html",
-"m": "El País",
-"f": "2026-12-15T10:01:28Z",
-"r": "Los primeros excarcelados por el indulto masivo en Venezuela fueron trasladados en autobuses desde las prisiones a las calles de distintas ciudades. El abogado de María Corina Machado y varios militares están entre los beneficiados",
-"a": [
-"venezuela"
 ],
 "l": []
 },
@@ -784,17 +830,6 @@
 "colombia",
 "cuba",
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
-"u": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
-"m": "El País",
-"f": "2026-12-15T01:07:07Z",
-"r": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
-"a": [
-"venezuela"
 ],
 "l": []
 },
