@@ -1,5 +1,5 @@
 {
-"act": "2026-12-17T22:16:54Z",
+"act": "2026-12-18T01:34:12Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,30 @@
 "France 24"
 ],
 "n": [
+{
+"t": "¿Qué significa la orden de la CPI de capturar a dos ex altos cargos militares venezolanos?",
+"u": "https://www.france24.com/es/video/20261218-qu%C3%A9-significa-la-orden-de-la-cpi-de-capturar-a-dos-ex-altos-cargos-militares-venezolanos",
+"m": "France 24",
+"f": "2026-12-18T01:16:53Z",
+"r": "La Corte Penal Internacional ordenó la detención del general Iván Rafael Hernández Dala y del coronel Alexander Granko Arteaga, señalados de cometer crímenes de lesa humanidad entre 2017 y 2021. La institución aseguró que las órdenes fueron emitidas en…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Human Rights Watch denuncia muerte de niños en la 'línea amarilla' israelí en Gaza",
+"u": "https://www.france24.com/es/video/20261218-human-rights-watch-denuncia-muerte-de-ni%C3%B1os-en-la-l%C3%ADnea-amarilla-de-israel%C3%AD-en-gaza",
+"m": "France 24",
+"f": "2026-12-18T00:54:05Z",
+"r": "La ONG internacional Human Rights Watch aseguró que las fuerzas militares israelíes \"matan y hieren\" a los niños en la denominada 'línea amarilla', el límite difuso que Israel ha establecido y expandido bajo el cese al fuego para delimitar los casi dos…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
 {
 "t": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
 "u": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
@@ -29,6 +53,17 @@
 "eeuu",
 "rusia",
 "ucrania"
+],
+"l": []
+},
+{
+"t": "Informe desde Nueva York: termina quinta audiencia de Maduro y Flores, primera con jueza Torres",
+"u": "https://www.france24.com/es/video/20261217-informe-desde-nueva-york-termina-quinta-audiencia-de-maduro-y-flores-primera-con-jueza-torres",
+"m": "France 24",
+"f": "2026-12-17T21:55:36Z",
+"r": "Analisa Torres terminó su primera audiencia a Nicolás Maduro y Cilia Flores luego de tomar el caso tras el fallecimiento del juez federal Alvin Hellerstein el pasado octubre. La jueza fue contundente con ambos detenidos, recordándoles todos los cargos a los…",
+"a": [
+"venezuela"
 ],
 "l": []
 },
@@ -242,18 +277,6 @@
 "l": []
 },
 {
-"t": "Sánchez cae ante Feijóo y Abascal: ¿cómo se explica?",
-"u": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261217-s%C3%A1nchez-cae-ante-feij%C3%B3o-y-abascal-c%C3%B3mo-se-explica",
-"m": "France 24",
-"f": "2026-12-17T15:08:39Z",
-"r": "España cierra 2026 y una etapa política. Tras ocho años en el poder, el socialista Pedro Sánchez no logró revalidar su Gobierno en unas elecciones anticipadas que abren la puerta a la entrada de la extrema derecha en el Ejecutivo nacional por primera vez…",
-"a": [
-"ue",
-"espana"
-],
-"l": []
-},
-{
 "t": "Rutte celebra los altos el fuego navideños previstos en Ucrania tras reunirse con Zelenski en la OTAN",
 "u": "https://www.europapress.es/internacional/noticia-rutte-celebra-altos-fuego-navidenos-previstos-ucrania-reunirse-zelenski-otan-20261217154845.html",
 "m": "Europa Press",
@@ -334,17 +357,6 @@
 "a": [
 "rusia",
 "finlandia"
-],
-"l": []
-},
-{
-"t": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
-"u": "https://www.france24.com/es/europa/20261217-el-primer-ministro-brit%C3%A1nico-propone-reemplazar-la-c%C3%A1mara-de-los-lores-por-un-senado-electo",
-"m": "France 24",
-"f": "2026-12-17T13:48:19Z",
-"r": "El primer ministro británico, Andy Burnham, presentó este jueves un plan a diez años para transformar el país que incluye una reforma profunda del Parlamento: suprimir la actual Cámara de los Lores, cuyos integrantes son designados, y sustituirla por un…",
-"a": [
-"reino_unido"
 ],
 "l": []
 },
@@ -688,17 +700,6 @@
 "r": "El presidente estadounidense celebra la cumbre de líderes mundiales en su club de golf de Doral, donde sus empresas se benefician por los servicios derivados de la reunión",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "Alemania: AfD anuncia oficina de \"remigración\" en Sajonia-Anhalt",
-"u": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-15T14:48:00Z",
-"r": "El ultraderechista Ulrich Siegmund, jefe de Gobierno del primer Ejecutivo regional del partido Alternativa para Alemania (AfD), anunció la creación de una oficina de coordinación para la \"remigración\" en Sajonia-Anhalt.",
-"a": [
-"alemania"
 ],
 "l": []
 },
