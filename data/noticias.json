@@ -1,5 +1,5 @@
 {
-"act": "2026-12-18T01:34:12Z",
+"act": "2026-12-18T08:29:39Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,6 +9,191 @@
 ],
 "n": [
 {
+"t": "Irán asegura que tres buques, incluidos dos petroleros, chocaron con minas navales en el estrecho de Ormuz",
+"u": "https://www.europapress.es/internacional/noticia-iran-asegura-tres-buques-incluidos-dos-petroleros-chocaron-minas-navales-estrecho-ormuz-20261218090346.html",
+"m": "Europa Press",
+"f": "2026-12-18T08:03:46Z",
+"r": "La Guardia Revolucionaria de Irán ha afirmado que otros tres buques, incluidos dos petroleros, han sufrido \"explosiones e incendios\" tras chocar con minas navales cuando intentaban atravesar el estrecho de Ormuz \"a través de rutas no autorizadas\", sin que por…",
+"a": [
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Ascienden a 42 los muertos por la explosión en una mina de carbón en el noreste de India",
+"u": "https://www.europapress.es/internacional/noticia-ascienden-42-muertos-explosion-mina-carbon-noreste-india-20261218073942.html",
+"m": "Europa Press",
+"f": "2026-12-18T06:39:42Z",
+"r": "El balance de fallecidos a causa de la explosión registrada el pasado domingo en la mina mina de carbón en la ciudad india de Ansasol, en el noreste de India, ha ascendido a 42 tras el hallazgo de otros nueve cadáveres en el interior del yacimiento, según ha…",
+"a": [
+"india"
+],
+"l": []
+},
+{
+"t": "Tres muertos en nuevo ataque de EE.UU. contra una lancha en el Caribe",
+"u": "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-18T05:49:00Z",
+"r": "El Comando Sur identificó a los fallecidos como \"narcoterroristas\" y dijo que la embarcación navegaba por rutas establecidas del narcotráfico en la región.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Congreso de EE.UU. aprueba prohibición para importar carros chinos",
+"u": "https://www.dw.com/es/congreso-de-ee-uu-aprueba-prohibición-para-importar-carros-chinos/a-80260461?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-18T04:54:00Z",
+"r": "La medida abarcaría al menos 15 años; el Gobierno chino instó a Estados Unidos a “respetar los principios de la economía de mercado\".",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Macron siembra la discordia en Francia tras su posición en el voto de la ONU",
+"u": "https://elpais.com/internacional/2026-12-18/macron-siembra-la-discordia-en-francia-tras-su-posicion-en-el-voto-de-la-onu.html",
+"m": "El País",
+"f": "2026-12-18T04:30:01Z",
+"r": "La decisión de abstenerse en la votación a la emiratí Lana Nusseibeh, distinta a la que había dibujado su ministerio de Exteriores inicialmente, apunta a motivos tácticos",
+"a": [
+"francia",
+"emiratos",
+"onu"
+],
+"l": []
+},
+{
+"t": "¿Por qué la ONU no logra elegir a su nuevo secretario o secretaria general?",
+"u": "https://elpais.com/internacional/2026-12-18/por-que-la-onu-no-logra-elegir-a-su-nuevo-secretario-o-secretaria-general.html",
+"m": "El País",
+"f": "2026-12-18T04:30:01Z",
+"r": "El bloqueo de los países con derecho a veto abre la puerta a que el próximo 1 de enero António Guterres no tenga sustituto",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "La familia exige reabrir el caso del periodista turco-armenio Hrant Dink, el asesinato que conmocionó a Turquía",
+"u": "https://elpais.com/internacional/2026-12-18/la-familia-exige-reabrir-el-caso-del-periodista-turco-armenio-hrant-dink-el-asesinato-que-conmociono-a-turquia.html",
+"m": "El País",
+"f": "2026-12-18T04:30:01Z",
+"r": "Casi 20 años después del crimen, nuevos informes forenses indican que el condenado por el asesinato no pudo actuar solo y apuntan a la posibilidad de un segundo tirador",
+"a": [
+"turquia"
+],
+"l": []
+},
+{
+"t": "Al menos tres muertos en un nuevo ataque de EEUU contra una supuesta narcolancha en el mar Caribe",
+"u": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-nuevo-ataque-eeuu-contra-supuesta-narcolancha-mar-caribe-20261218050633.html",
+"m": "Europa Press",
+"f": "2026-12-18T04:06:33Z",
+"r": "El Mando Sur del Ejército de Estados Unidos (SOUTHCOM) ha anunciado la muerte de tres personas en un ataque ejecutado contra una embarcación rápida que navegaba en aguas del mar Caribe, en el marco de la campaña contra el narcotráfico defendida por la…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Ascienden a 19 los muertos y 15 los desaparecidos tras un deslizamiento de tierra en Huancavelica, Perú",
+"u": "https://www.europapress.es/internacional/noticia-ascienden-19-muertos-15-desaparecidos-deslizamiento-tierra-huancavelica-peru-20261218041158.html",
+"m": "Europa Press",
+"f": "2026-12-18T03:11:58Z",
+"r": "Al menos 19 personas han fallecido y alrededor de 15 permanecen desaparecidas a causa del deslizamiento de lodo y rocas registrado la tarde de este miércoles en el distrito peruano de Ascensión, en la provincia y departamento de Huancavelica.",
+"a": [
+"peru"
+],
+"l": []
+},
+{
+"t": "Descartan fallo de inteligencia en atentado antisemita en Australia",
+"u": "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-18T02:37:00Z",
+"r": "El primer ministro australiano, Anthony Albanese, afirmó que el informe muestra \"magnitud del antisemitismo\" en el país y prometió adoptar sus recomendaciones.",
+"a": [
+"australia"
+],
+"l": []
+},
+{
+"t": "Día Internacional del Migrante: la era de las expulsiones y los retornos sin red",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-d%C3%ADa-internacional-del-migrante-la-era-de-las-expulsiones-y-los-retornos-sin-red",
+"m": "France 24",
+"f": "2026-12-18T02:01:05Z",
+"r": "Con casi un millón de deportados desde Estados Unidos, centros de “retorno” impulsados por Europa en África y fallos judiciales que avalan devoluciones en frontera, el Día Internacional del Migrante, que se celebra este viernes 18 de diciembre, encuentra a…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Jefe de ONU condena ataque israelí que mató a cascos azules en Siria",
+"u": "https://www.dw.com/es/jefe-de-onu-condena-ataque-israelí-que-mató-a-cascos-azules-en-siria/a-80260378?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-18T01:54:00Z",
+"r": "\"Nadie debería tener que morir jamás al servicio de la causa de la paz\", afirmó Stéphane Dujarric, portavoz del secretario general António Guterres, en un comunicado.",
+"a": [
+"israel",
+"siria",
+"onu"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "Cientos de manifestantes salen a las calles de Israel para protestar contra Eisenkot",
+"u": "https://www.france24.com/es/video/20261218-cientos-de-manifestantes-salen-a-las-calles-de-israel-para-protestar-contra-eisenkot",
+"m": "France 24",
+"f": "2026-12-18T01:52:21Z",
+"r": "Simpatizantes de Benjamin Netanyahu y opositores salieron a las calles de Israel para expresar su rechazo al gobierno de Gadi Eisenkot, a quien acusan de fraude. Los manifestantes protagonizaron bloqueos en las vías y agresiones racistas, asegurando que \"el…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "CPI publica órdenes de captura contra dos ex altos mandos militares venezolanos",
+"u": "https://www.france24.com/es/video/20261218-cpi-publica-%C3%B3rdenes-de-captura-contra-dos-ex-altos-mandos-militares-venezolanos",
+"m": "France 24",
+"f": "2026-12-18T01:50:01Z",
+"r": "La Corte Penal Internacional hizo públicas sus primeras órdenes de arresto contra funcionarios venezolanos por presuntos crímenes de lesa humanidad, entre ellos tortura, violación y persecución durante el Gobierno del expresidente Nicolás Maduro. Dos altos…",
+"a": [
+"venezuela"
+],
+"l": []
+},
+{
+"t": "¿Qué expone el respaldo de republicano a la anulación del veto de Trump a ley sobre el caso Epstein?",
+"u": "https://www.france24.com/es/video/20261218-qu%C3%A9-expone-el-respaldo-de-republicano-a-la-anulaci%C3%B3n-del-veto-de-trump-a-ley-sobre-el-caso-epstein",
+"m": "France 24",
+"f": "2026-12-18T01:37:52Z",
+"r": "El Congreso, controlado por los republicanos, votó abrumadoramente este jueves 17 de diciembre para anular el veto del presidente Donald Trump a la legislación que obligaría a su Administración a publicar más archivos relacionados con el fallecido delincuente…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Informe desde París: último día de juicio contra Vincent Bolloré por presunta corrupción",
+"u": "https://www.france24.com/es/video/20261218-informe-desde-par%C3%ADs-%C3%BAltimo-d%C3%ADa-de-juicio-contra-vincent-bollor%C3%A9-por-presunta-corrupci%C3%B3n",
+"m": "France 24",
+"f": "2026-12-18T01:35:13Z",
+"r": "La Fiscalía de Francia pidió cuatro años de prisión para el empresario francés, Vincent Bolloré, por presuntos actos de corrupción en Togo y Guinea a cambio de ventajas en concesiones portuarias para sus empresas en ambos países. Nuestra periodista Erika…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
 "t": "¿Qué significa la orden de la CPI de capturar a dos ex altos cargos militares venezolanos?",
 "u": "https://www.france24.com/es/video/20261218-qu%C3%A9-significa-la-orden-de-la-cpi-de-capturar-a-dos-ex-altos-cargos-militares-venezolanos",
 "m": "France 24",
@@ -16,6 +201,29 @@
 "r": "La Corte Penal Internacional ordenó la detención del general Iván Rafael Hernández Dala y del coronel Alexander Granko Arteaga, señalados de cometer crímenes de lesa humanidad entre 2017 y 2021. La institución aseguró que las órdenes fueron emitidas en…",
 "a": [
 "venezuela"
+],
+"l": []
+},
+{
+"t": "Teherán ensalza al primer militar de EEUU que logra la baja honorable como objetor de conciencia de la guerra de Irán",
+"u": "https://www.europapress.es/internacional/noticia-teheran-ensalza-primer-militar-eeuu-logra-baja-honorable-objetor-conciencia-guerra-iran-20261218020801.html",
+"m": "Europa Press",
+"f": "2026-12-18T01:08:01Z",
+"r": "La baja del piloto llega con la Armada también bajo la lupa: al menos 14 uniformados se han suicidado desde el inicio de la guerra y 124 lo han intentado",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "El Bundestag aprueba una ley que impone ejercicios militares obligatorios a los reservistas alemanes",
+"u": "https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html",
+"m": "Europa Press",
+"f": "2026-12-18T01:04:19Z",
+"r": "El Parlamento de Alemania (Bundestag) ha aprobado una legislación destinada a reforzar la reserva de las Fuerzas Armadas en medio de las crecientes preocupaciones en materia de seguridad, introduciendo ejercicios de entrenamiento militar obligatorios para los…",
+"a": [
+"alemania"
 ],
 "l": []
 },
@@ -137,6 +345,17 @@
 "l": []
 },
 {
+"t": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+"u": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+"m": "El País",
+"f": "2026-12-17T18:53:22Z",
+"r": "Los legisladores cargan contra el presidente republicano por dificultar la divulgación de documentos sobre la red de abusos sexuales del financiero",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
 "t": "UE y Ucrania estrechan lazos en defensa y preparan un nuevo paso en la adhesión",
 "u": "https://www.france24.com/es/video/20261217-ue-y-ucrania-estrechan-lazos-en-defensa-y-preparan-un-nuevo-paso-en-la-adhesi%C3%B3n",
 "m": "France 24",
@@ -197,18 +416,6 @@
 "l": []
 },
 {
-"t": "UE ratifica su respaldo a Ucrania y avanza hacia la apertura de capítulos pendientes de adhesión",
-"u": "https://www.france24.com/es/video/20261217-ue-ratifica-su-respaldo-a-ucrania-y-avanza-hacia-la-apertura-de-cap%C3%ADtulos-pendientes-de-adhesi%C3%B3n",
-"m": "France 24",
-"f": "2026-12-17T17:48:49Z",
-"r": "El presidente de Ucrania, Volodímir Zelenski, se reunió con los líderes de la Unión Europea en una cumbre en la que el bloque ratificó su apoyo a Ucrania, luego de que este no fuera invitado al G20. Se espera que, a finales de 2026, se abran todos los…",
-"a": [
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
 "u": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
 "m": "El País",
@@ -231,29 +438,6 @@
 "l": []
 },
 {
-"t": "El Congreso de EE. UU. desafía a Trump y anula su veto a la ley de transparencia sobre el caso Epstein",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump",
-"m": "France 24",
-"f": "2026-12-17T16:34:54Z",
-"r": "Republicanos y demócratas del Senado y la Cámara de Representantes se unieron este jueves 17 de diciembre para revocar el veto del presidente Donald Trump a un proyecto de ley que permitiría la publicación de más archivos relacionados con el fallecido…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Zelenski celebra el \"paso importante\" de abrir todos los capítulos de las negociaciones para entrar en la UE",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-celebra-paso-importante-abrir-todos-capitulos-negociaciones-entrar-ue-20261217171248.html",
-"m": "Europa Press",
-"f": "2026-12-17T16:12:48Z",
-"r": "El presidente de Ucrania, Volodimir Zelenski, ha celebrado este jueves que los Estados miembros de la Unión Europea hayan acordado abrir todos los grupos de capítulos restantes en las negociaciones para entrar en el bloque comunitario.",
-"a": [
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Macron carga contra el odio y el antisemitismo del partido de Le Pen en el homenaje a una superviviente del Holocausto",
 "u": "https://elpais.com/internacional/2026-12-17/macron-carga-contra-el-odio-y-el-antisemitismo-del-partido-de-le-pen-en-el-homenaje-a-una-superviviente-del-holocausto.html",
 "m": "El País",
@@ -272,19 +456,6 @@
 "r": "El presidente ruso, Vladimir Putin, ha asegurado este jueves que el aumento del Ejército ruso responde a la expansión de la OTAN y no a que Moscú tenga planes respecto a una agresión militar.",
 "a": [
 "rusia",
-"otan"
-],
-"l": []
-},
-{
-"t": "Rutte celebra los altos el fuego navideños previstos en Ucrania tras reunirse con Zelenski en la OTAN",
-"u": "https://www.europapress.es/internacional/noticia-rutte-celebra-altos-fuego-navidenos-previstos-ucrania-reunirse-zelenski-otan-20261217154845.html",
-"m": "Europa Press",
-"f": "2026-12-17T14:48:45Z",
-"r": "El secretario general de la OTAN, Mark Rutte, ha celebrado este jueves los altos el fuego previstos en Ucrania con motivo de las fiestas navideñas tras reunirse con el presidente ucraniano, Volodimir Zelenski, en la sede de la Alianza Atlántica en Bruselas,…",
-"a": [
-"ue",
-"ucrania",
 "otan"
 ],
 "l": []
@@ -336,19 +507,6 @@
 "l": []
 },
 {
-"t": "Lukashenko pide mantener los canales abiertos ante las tensiones en Kaliningrado",
-"u": "https://www.europapress.es/internacional/noticia-lukashenko-pide-mantener-canales-abiertos-tensiones-kaliningrado-20261217151456.html",
-"m": "Europa Press",
-"f": "2026-12-17T14:14:56Z",
-"r": "El presidente de Bielorrusia, Alexander Lukashenko, ha pedido este jueves mantener los canales abiertos en el continente europeo, ante las tensiones en el exclave ruso de Kaliningrado, que tiene frontera con Polonia y Lituania.",
-"a": [
-"rusia",
-"polonia",
-"bielorrusia"
-],
-"l": []
-},
-{
 "t": "Finlandia acusa a Rusia de intentar secuestrar cuentas de Signal de sus funcionarios",
 "u": "https://elpais.com/internacional/2026-12-17/finlandia-acusa-a-rusia-de-intentar-secuestrar-cuentas-de-signal-de-sus-funcionarios.html",
 "m": "El País",
@@ -357,17 +515,6 @@
 "a": [
 "rusia",
 "finlandia"
-],
-"l": []
-},
-{
-"t": "Burnham plantea la sustitución de la Cámara de los Lores por un Senado votado por la ciudadanía",
-"u": "https://www.europapress.es/internacional/noticia-burnham-plantea-sustitucion-camara-lores-senado-votado-ciudadania-20261217141611.html",
-"m": "Europa Press",
-"f": "2026-12-17T13:16:11Z",
-"r": "El primer ministro de Reino Unido, Andy Burnham, ha presentado este jueves su plan para modernizar el país la próxima década con el compromiso de \"reorganizar el país de arriba abajo\", con propuestas como reemplazar la Cámara de los Lores por un Senado más…",
-"a": [
-"reino_unido"
 ],
 "l": []
 },
@@ -390,18 +537,6 @@
 "r": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el Gobierno de Nicolás Maduro. Las órdenes, emitidas en secreto…",
 "a": [
 "venezuela"
-],
-"l": []
-},
-{
-"t": "El Ejército de Ucrania reivindica ataques contra una refinería en la región rusa de Riazán",
-"u": "https://www.europapress.es/internacional/noticia-ejercito-ucrania-reivindica-ataques-contra-refineria-region-rusa-riazan-20261217134010.html",
-"m": "Europa Press",
-"f": "2026-12-17T12:40:10Z",
-"r": "El Ejército de Ucrania ha confirmado este jueves ataques contra una importante refinería en la región rusa de Riazán, causando \"daños e incendios en dos unidades de refinado de petróleo\".",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -443,47 +578,12 @@
 "l": []
 },
 {
-"t": "El Reino Unido limitará el precio de los trenes como parte de un plan para bajar el coste de la vida",
-"u": "https://elpais.com/internacional/2026-12-17/el-reino-unido-limitara-el-precio-de-los-trenes-como-parte-de-un-plan-para-bajar-el-coste-de-la-vida.html",
-"m": "El País",
-"f": "2026-12-17T11:36:15Z",
-"r": "La medida supondrá un ahorro de más de 100 euros en algunos trayectos",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "La UE da luz verde definitiva a nuevas sanciones contra Rusia que afectan a soldados, deportistas y bancos",
-"u": "https://www.europapress.es/internacional/noticia-ue-da-luz-verde-definitiva-nuevas-sanciones-contra-rusia-afectan-soldados-deportistas-bancos-20261217121125.html",
-"m": "Europa Press",
-"f": "2026-12-17T11:11:25Z",
-"r": "Los Estados miembro de la Unión Europea han adoptado definitivamente este jueves el 22º paquete de sanciones contra Rusia por la invasión de Ucrania, que activa la prohibición de entrada en territorio comunitario a combatientes y excombatientes rusos, veta la…",
-"a": [
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
 "u": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
 "m": "El País",
 "f": "2026-12-17T11:01:29Z",
 "r": "La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”",
 "a": [],
-"l": []
-},
-{
-"t": "Al menos 33 muertos y 30 desaparecidos en una mina de carbón en la India",
-"u": "https://elpais.com/internacional/2026-12-17/decenas-de-muertos-y-desaparecidos-en-una-mina-de-carbon-en-la-india.html",
-"m": "El País",
-"f": "2026-12-17T10:56:51Z",
-"r": "Los equipos de rescate batallan entre los escombros y los gases tóxicos para encontrar supervivientes tras la explosión en el subsuelo",
-"a": [
-"india"
-],
 "l": []
 },
 {
@@ -509,18 +609,6 @@
 "l": []
 },
 {
-"t": "Una supuesta operación de sabotaje contra Rusia desata una crisis entre el Kremlin y el Gobierno de Países Bajos",
-"u": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
-"m": "El País",
-"f": "2026-12-17T10:05:36Z",
-"r": "El Ejecutivo neerlandés afirma que no se dejará “intimidar”, después de que Moscú amenazara con “peligrosas consecuencias” apoyándose en una información periodística que apunta a otros cinco países",
-"a": [
-"rusia",
-"paises_bajos"
-],
-"l": []
-},
-{
 "t": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
 "m": "France 24",
@@ -542,17 +630,6 @@
 "rusia",
 "ucrania",
 "serbia"
-],
-"l": []
-},
-{
-"t": "La herida de Auschwitz torpedea el blanqueamiento ultra en Francia",
-"u": "https://elpais.com/internacional/2026-12-17/la-herida-de-auschwitz-torpedea-el-blanqueamiento-ultra-en-francia.html",
-"m": "El País",
-"f": "2026-12-17T04:04:00Z",
-"r": "Marine Le Pen insiste en acudir a los homenajes de Estado a víctimas de atentados racistas o antisemistas y a supervivientes del Holocausto, pese al rechazo de sus allegados",
-"a": [
-"francia"
 ],
 "l": []
 },
@@ -742,18 +819,6 @@
 "l": []
 },
 {
-"t": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
-"u": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-15T04:29:32Z",
-"r": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
 "m": "France 24",
@@ -842,17 +907,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "La esperanza se abre paso en Israel",
-"u": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html",
-"m": "El País",
-"f": "2026-12-13T04:30:01Z",
-"r": "La retórica agresiva y expansionista de Netanyahu no ha sido sustituida por una de signo contrario, sino por cambios sutiles aunque significativos",
-"a": [
-"israel"
 ],
 "l": []
 }
