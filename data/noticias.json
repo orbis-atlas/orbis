@@ -1,5 +1,5 @@
 {
-"act": "2026-12-19T08:09:13Z",
+"act": "2026-12-19T14:22:49Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,165 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Hamás acusa a Eisenkot de “desprecio flagrante” de los acuerdos",
+"u": "https://www.dw.com/es/hamás-acusa-a-eisenkot-de-desprecio-flagrante-de-los-acuerdos/a-80266425?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T13:52:00Z",
+"r": "Basem Naim aseguró que el nuevo primer ministro de Israel no cumple los compromisos de la hoja de ruta fijada por la Junta de Paz.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
+"m": "France 24",
+"f": "2026-12-19T13:46:02Z",
+"r": "El presidente de Estados Unidos, Donald Trump, aseguró que en Cuba ocurrirá algo \"muy dramático y positivo\" en los próximos dos años, en un contexto de creciente presión económica y energética sobre La Habana. Al mismo tiempo, la cadena CNN informó que el…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Mueren siete militares en un incendio en el hospital castrense de Volgogrado (Rusia)",
+"u": "https://www.europapress.es/internacional/noticia-mueren-siete-militares-incendio-hospital-castrense-volgogrado-rusia-20261219142841.html",
+"m": "Europa Press",
+"f": "2026-12-19T13:28:41Z",
+"r": "Al menos siete militares han fallecido este sábado en un incendio registrado en un hospital militar de Volgogrado, según ha informado el servicio de prensa del Distrito Militar del Sur de Rusia.",
+"a": [
+"rusia"
+],
+"l": []
+},
+{
+"t": "Dos presos protagonizan una fuga de película en Bélgica serrando barrotes y usando sábanas para huir",
+"u": "https://elpais.com/internacional/2026-12-19/dos-presos-protagonizan-una-fuga-de-pelicula-en-belgica-serrando-barrotes-y-usando-sabanas-para-huir.html",
+"m": "El País",
+"f": "2026-12-19T13:11:11Z",
+"r": "La evasión se produce días despues de que otra presa, condenada por asesinato, escapara de una cárcel del país haciéndose pasar por su hija",
+"a": [],
+"l": []
+},
+{
+"t": "Pyongyang rechaza la resolución de la ONU sobre DHH y acusa a Guterres de alentar la hostilidad contra Corea del Norte",
+"u": "https://www.europapress.es/internacional/noticia-pyongyang-rechaza-resolucion-onu-dhh-acusa-guterres-alentar-hostilidad-contra-corea-norte-20261219132931.html",
+"m": "Europa Press",
+"f": "2026-12-19T12:29:31Z",
+"r": "El Gobierno de Corea del Norte ha condenado una nueva resolución sobre la situación de los Derechos Humanos en el país durante el 81º período de sesiones de la Asamblea General de la ONU, al considerar que \"distorsiona y fabrica maliciosamente\" la realidad, y…",
+"a": [
+"eeuu",
+"corea_n",
+"onu"
+],
+"l": []
+},
+{
+"t": "Rumania acusa a Rusia de atacar tres buques en el mar Negro con drones lanzados desde Crimea",
+"u": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
+"m": "El País",
+"f": "2026-12-19T11:45:36Z",
+"r": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
+"a": [
+"rusia",
+"turquia",
+"panama",
+"rumania"
+],
+"l": []
+},
+{
+"t": "Al menos tres muertos y varios heridos en nuevos bombardeos israelíes en la Franja de Gaza pese al alto el fuego",
+"u": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-varios-heridos-nuevos-bombardeos-israelies-franja-gaza-pese-alto-fuego-20261219122938.html",
+"m": "Europa Press",
+"f": "2026-12-19T11:29:38Z",
+"r": "Al menos tres civiles palestinos han muerto y un número aún por determinar han resultado heridos este sábado por la mañana como consecuencia de distintos ataques del Ejército israelí contra el centro y el norte de la Franja de Gaza, a pesar del alto el fuego…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Cuatro heridos en un incendio en la planta de una multinacional tecnológica francesa en Alsacia",
+"u": "https://www.europapress.es/internacional/noticia-cuatro-heridos-incendio-planta-multinacional-tecnologica-francesa-alsacia-20261219120849.html",
+"m": "Europa Press",
+"f": "2026-12-19T11:08:49Z",
+"r": "La prefectura de Bajo Rin ha notificado que el incendio declarado a primera hora de este sábado en las instalaciones industriales de la multinacional Safran en Molsheim, Alsacia, ha quedado controlado y que el foco principal está extinguido, y ha confirmado…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
+"u": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+"m": "El País",
+"f": "2026-12-19T10:12:12Z",
+"r": "La decisión se produce un día después de que el exmandatario Nicolás Maduro solicitara esta misma condición para no ser juzgado en Nueva York",
+"a": [
+"eeuu",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
+"u": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T10:07:00Z",
+"r": "El presidente de Estados Unidos dijo que tiene una “muy buena relación” con el líder norcoreano. Las declaraciones las hizo durante un encuentro con el mandatario surcoreano Lee Jae-myung.",
+"a": [
+"eeuu",
+"corea_n",
+"corea_s"
+],
+"l": []
+},
+{
+"t": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+"u": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+"m": "El País",
+"f": "2026-12-19T08:53:42Z",
+"r": "El mandatario estadounidense también presionó de nuevo a su homólogo surcoreano para que aumente su gasto en Defensa o retirará sus tropas",
+"a": [
+"eeuu",
+"corea_n",
+"corea_s"
+],
+"l": []
+},
+{
+"t": "Un ataque ruso deja un muerto y tres heridos, entre ellos una niña de cinco años, en Zaporiyia (Ucrania)",
+"u": "https://www.europapress.es/internacional/noticia-ataque-ruso-deja-muerto-tres-heridos-ellos-nina-cinco-anos-zaporiyia-ucrania-20261219061904.html",
+"m": "Europa Press",
+"f": "2026-12-19T05:19:04Z",
+"r": "Al menos un hombre ha muerto y otras tres personas --entre ellas una niña de cinco años-- han resultado heridas este sábado en un ataque ruso contra la ciudad ucraniana de Zaporiyia, según han informado las autoridades locales.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
+"u": "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html",
+"m": "Europa Press",
+"f": "2026-12-19T04:42:37Z",
+"r": "El Gobierno ecuatoriano ha confirmado este viernes la muerte de al menos siete personas y otras 14 desaparecidas en la provincia de Manabí --en el centro oeste, dentro de la región litoral de Ecuador-- por las intensas lluvias que han sacudido al país durante…",
+"a": [
+"ecuador"
+],
+"l": []
+},
 {
 "t": "Se busca banco europeo para salvar a tribunal internacional en riesgo",
 "u": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html",
@@ -31,6 +190,17 @@
 "l": []
 },
 {
+"t": "Japón advierte sobre un importante riesgo de seísmo tras el terremoto de magnitud 7,4 que ha sacudido su costa",
+"u": "https://www.europapress.es/internacional/noticia-japon-advierte-importante-riesgo-seismo-terremoto-magnitud-74-sacudido-costa-20261219044938.html",
+"m": "Europa Press",
+"f": "2026-12-19T03:49:38Z",
+"r": "La Agencia Meteorológica de Japón ha advertido este sábado sobre un riesgo importante tras un fuerte temblor en la región como consecuencia del terremoto de magnitud 7,4 que ha sacudido su costa norte este viernes y ha pedido a la población mantener una…",
+"a": [
+"japon"
+],
+"l": []
+},
+{
 "t": "¿Prohibir a AfD victimizaría al partido de extrema derecha alemán?",
 "u": "https://www.france24.com/es/video/20261219-prohibir-a-afd-victimizar%C3%ADa-al-partido-de-extrema-derecha-alem%C3%A1n",
 "m": "France 24",
@@ -38,6 +208,17 @@
 "r": "La Cámara Alta alemana respaldó una moción no vinculante de diez estados federados para crear, junto al Gobierno federal, un grupo de expertos que analice si es viable ilegalizar al partido de extrema derecha Alternativa para Alemania (AfD). La votación dejó…",
 "a": [
 "alemania"
+],
+"l": []
+},
+{
+"t": "EEUU cancela estatus de refugiado a unos 4.440 somalíes y prepara su deportación por motivos de seguridad",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-ordena-expulsar-miles-somalies-acogidos-refugiados-motivos-seguridad-nacional-20261219032211.html",
+"m": "Europa Press",
+"f": "2026-12-19T02:22:11Z",
+"r": "El Gobierno de Estados Unidos ha anunciado este viernes que el Departamento de Seguridad Nacional (DHS) podrá iniciar los procedimientos para la expulsión de mas de 4.440 ciudadanos somalíes que entraron en el país como refugiados y no han obtenido la…",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -106,7 +287,7 @@
 "u": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html",
 "m": "El País",
 "f": "2026-12-18T23:33:06Z",
-"r": "Las medidas citan una orden ejecutiva de Trump contra los “responsables de la represión en Cuba y de amenazas a la seguridad nacional”",
+"r": "Las medidas se lanzan en medio del ruido sobre una posible intervención de Washington en la isla. Trump: “Probablemente algo sucederá con Cuba en un futuro no muy lejano”",
 "a": [
 "eeuu",
 "cuba"
@@ -136,15 +317,12 @@
 "l": []
 },
 {
-"t": "La ONU aprueba la retirada gradual de sus cascos azules de Líbano",
-"u": "https://elpais.com/internacional/2026-12-18/la-onu-aprueba-la-retirada-de-sus-cascos-azules-del-libano.html",
+"t": "Un juez federal prohíbe retener a inmigrantes en Guantánamo mientras esperan ser deportados",
+"u": "https://elpais.com/us/2026-12-18/un-juez-federal-prohibe-retener-a-inmigrantes-en-guantanamo-mientras-esperan-ser-deportados.html",
 "m": "El País",
-"f": "2026-12-18T22:20:29Z",
-"r": "El acuerdo, impulsado por Francia, mantiene el 31 de diciembre como fecha de expiración del mandato de la misión, pero permitirá que sus efectivos realicen algunas tareas a lo largo de 2027.",
-"a": [
-"francia",
-"onu"
-],
+"f": "2026-12-18T21:48:40Z",
+"r": "El fallo judicial recuerda que el Departamento de Seguridad Nacional no puede utilizar instalaciones en el extranjero para sus detenciones",
+"a": [],
 "l": []
 },
 {
@@ -219,17 +397,6 @@
 "m": "France 24",
 "f": "2026-12-18T20:36:41Z",
 "r": "El Gobierno del primer ministro francés, Sébastien Lecornu, sobrevivió a un total de 14 mociones de censura, incluidas cuatro este mismo viernes 18 de diciembre. Con ello superó el último obstáculo para la aprobación del presupuesto de 2027.",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
-"u": "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html",
-"m": "El País",
-"f": "2026-12-18T20:26:04Z",
-"r": "El primer ministro, Sebastien Lecornu, saca adelante las cuentas de 2027 por decreto, sin apoyo parlamentario, tras superar más de una decena de mociones de censura",
 "a": [
 "francia"
 ],
@@ -328,18 +495,6 @@
 "l": []
 },
 {
-"t": "El Consejo de Seguridad aprueba la propuesta de Francia para la retirada gradual de la FINUL en Líbano",
-"u": "https://www.europapress.es/internacional/noticia-consejo-seguridad-aprueba-propuesta-francia-retirada-gradual-finul-libano-20261218184534.html",
-"m": "Europa Press",
-"f": "2026-12-18T17:45:34Z",
-"r": "El Consejo de Seguridad de Naciones Unidas ha aprobado este viernes la propuesta francesa sobre el plan de retirada de las fuerzas de paz de la ONU en Líbano a partir del 31 de diciembre; un modelo gradual concebido por París para evitar un vacío de seguridad…",
-"a": [
-"francia",
-"onu"
-],
-"l": []
-},
-{
 "t": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
 "u": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -375,43 +530,6 @@
 ]
 },
 {
-"t": "Zelenski señala que la tregua por Navidad incluye el mar Negro: \"El alto el fuego es completo\"",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-senala-tregua-navidad-incluye-mar-negro-alto-fuego-completo-20261218175502.html",
-"m": "Europa Press",
-"f": "2026-12-18T16:55:02Z",
-"r": "El presidente de Ucrania, Volodimir Zelenski, ha señalado este viernes que las treguas navideñas acordadas con Rusia cubren también el mar Negro, insistiendo en que el pacto se refiere a un alto el fuego total en tres ventanas durante las fechas navideñas.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Eisenkot prevé un despliegue \"por mucho tiempo\" en Gaza: \"El objetivo de desmantelar a Hamás no se ha logrado\"",
-"u": "https://www.europapress.es/internacional/noticia-eisenkot-preve-despliegue-mucho-tiempo-gaza-objetivo-desmantelar-hamas-no-logrado-20261218172208.html",
-"m": "Europa Press",
-"f": "2026-12-18T16:22:08Z",
-"r": "El primer ministro de Israel, Gadi Eisenkot, ha señalado este viernes que prevé un despliegue militar \"por mucho tiempo\" en Gaza, aludiendo que el objetivo de desmantelar a Hamás, prioridad principal de la guerra en la Franja, \"no se ha logrado\".",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Alemania amplía las competencias de sus servicios de inteligencia",
-"u": "https://elpais.com/internacional/2026-12-18/alemania-amplia-las-competencias-de-sus-servicios-de-inteligencia.html",
-"m": "El País",
-"f": "2026-12-18T16:10:10Z",
-"r": "El Bundesrat ha aprobado la reforma para hacer frente a los ataques híbridos de países como Rusia, el espionaje, el terrorismo y el sabotaje",
-"a": [
-"rusia",
-"alemania"
-],
-"l": []
-},
-{
 "t": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
 "u": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
 "m": "El País",
@@ -419,19 +537,6 @@
 "r": "Carlos III pide detalles y garantías sobre esa hipotética reforma constitucional y la oposición acusa al primer ministro de arrastrar al rey a una disputa",
 "a": [
 "reino_unido"
-],
-"l": []
-},
-{
-"t": "Japón eleva el gasto en defensa y abre la puerta a adquirir submarinos de propulsión nuclear",
-"u": "https://elpais.com/internacional/2026-12-18/japon-eleva-el-gasto-en-defensa-y-abre-la-puerta-a-adquirir-submarinos-de-propulsion-nuclear.html",
-"m": "El País",
-"f": "2026-12-18T13:36:09Z",
-"r": "El Gobierno nipón realiza una modificación clave de sus políticas de defensa pese a las advertencias de Pekín y Pyongyang",
-"a": [
-"china",
-"japon",
-"corea_n"
 ],
 "l": []
 },
@@ -447,18 +552,6 @@
 "l": []
 },
 {
-"t": "Ucrania y Moldavia despejan su camino a la adhesión a la UE abriendo todos los capítulos de negociación",
-"u": "https://www.europapress.es/internacional/noticia-ucrania-moldavia-despejan-camino-adhesion-ue-abriendo-todos-capitulos-negociacion-20261218131201.html",
-"m": "Europa Press",
-"f": "2026-12-18T12:12:01Z",
-"r": "La Unión Europea ha abierto este viernes los dos últimos grupos de capítulos de las negociaciones de adhesión de Ucrania y Moldavia al bloque comunitario en sendas conferencias intergubernamentales celebradas en Bruselas, un paso tras el que ambos países…",
-"a": [
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
 "u": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
 "m": "El País",
@@ -466,30 +559,6 @@
 "r": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "Mueren 14 migrantes, entre ellos seis niños, tras chocar una barca con unas rocas cerca de Lampedusa",
-"u": "https://www.europapress.es/internacional/noticia-mueren-14-migrantes-ellos-seis-ninos-chocar-barca-hinchable-rocas-cerca-lampedusa-italia-20261218111901.html",
-"m": "Europa Press",
-"f": "2026-12-18T10:19:01Z",
-"r": "Al menos catorce migrantes, entre ellos seis niños, han muerto este viernes después de que la barca hinchable en la que viajaban chocara contra unas rocas cerca de la costa de la isla italiana de Lampedusa, en el mar Mediterráneo, un suceso que se ha saldado…",
-"a": [
-"italia"
-],
-"l": []
-},
-{
-"t": "La fragata española 'Santa María' aborda un petrolero de la 'flota fantasma' rusa en el golfo de Adén",
-"u": "https://www.europapress.es/seguridad-y-defensa/noticia-fragata-espanola-santa-maria-aborda-petrolero-flota-fantasma-rusa-golfo-aden-20261218110658.html",
-"m": "Europa Press",
-"f": "2026-12-18T10:06:58Z",
-"r": "La fragata española 'Santa María', en el marco de la misión naval de la Unión Europea de lucha contra la piratería 'Atalanta', ha abordado en aguas del golfo de Adén un petrolero sospechoso de formar parte de la 'flota fantasma' rusa e incluido en la lista de…",
-"a": [
-"rusia",
-"ue",
-"espana"
 ],
 "l": []
 },
@@ -506,58 +575,11 @@
 "l": []
 },
 {
-"t": "Documentos del FBI y el contenido de entrevistas clave: los secretos que todavía esconden los papeles de Epstein",
-"u": "https://elpais.com/us/2026-12-18/documentos-del-fbi-y-el-contenido-de-entrevistas-clave-los-secretos-que-todavia-esconden-los-papeles-de-epstein.html",
-"m": "El País",
-"f": "2026-12-18T09:30:00Z",
-"r": "Unas 200.000 páginas sobre el caso del pederasta continúan censuradas o permanecen clasificadas. Trump intentó sin éxito vetar una nueva ley que exige la divulgación de los documentos",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Irán asegura que tres buques, incluidos dos petroleros, chocaron con minas navales en el estrecho de Ormuz",
-"u": "https://www.europapress.es/internacional/noticia-iran-asegura-tres-buques-incluidos-dos-petroleros-chocaron-minas-navales-estrecho-ormuz-20261218090346.html",
-"m": "Europa Press",
-"f": "2026-12-18T08:03:46Z",
-"r": "La Guardia Revolucionaria de Irán ha afirmado que otros tres buques, incluidos dos petroleros, han sufrido \"explosiones e incendios\" tras chocar con minas navales cuando intentaban atravesar el estrecho de Ormuz \"a través de rutas no autorizadas\", sin que por…",
-"a": [
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico en la infraestructura",
-"u": "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html",
-"m": "Europa Press",
-"f": "2026-12-18T07:58:00Z",
-"r": "Las autoridades de Rusia han denunciado este viernes un nuevo ataque por parte del Ejército de Ucrania contra el puente de Crimea, que conecta la península --anexionada por Moscú en 2014-- con la Rusia continental, y han afirmado que el tráfico ha sido…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Día Internacional del Migrante: la era de las expulsiones y los retornos sin red",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-d%C3%ADa-internacional-del-migrante-la-era-de-las-expulsiones-y-los-retornos-sin-red",
 "m": "France 24",
 "f": "2026-12-18T02:01:05Z",
 "r": "Con casi un millón de deportados desde Estados Unidos, centros de “retorno” impulsados por Europa en África y fallos judiciales que avalan devoluciones en frontera, el Día Internacional del Migrante, que se celebra este viernes 18 de diciembre, encuentra a…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-"u": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-17T19:29:06Z",
-"r": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
 "a": [
 "eeuu"
 ],
@@ -605,17 +627,6 @@
 "a": [
 "alemania",
 "israel"
-],
-"l": []
-},
-{
-"t": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
-"u": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-17T12:57:07Z",
-"r": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años.",
-"a": [
-"venezuela"
 ],
 "l": []
 },
