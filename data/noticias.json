@@ -1,5 +1,5 @@
 {
-"act": "2026-12-19T14:22:49Z",
+"act": "2026-12-19T18:39:47Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,233 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Un inusual encuentro con Vadim Novinski, el oligarca más buscado por Ucrania",
+"u": "https://elpais.com/internacional/2026-12-19/un-inusual-encuentro-con-vadim-novinski-el-oligarca-mas-buscado-por-ucrania.html",
+"m": "El País",
+"f": "2026-12-19T18:31:36Z",
+"r": "El multimillonario, acusado de traición por Kiev, inicia una campaña de relaciones públicas para dar su versión de los hechos",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Más de 70.000 personas se manifiestan en toda Francia en una jornada que se salda con casi 400 detenciones",
+"u": "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
+"m": "Europa Press",
+"f": "2026-12-19T18:21:54Z",
+"r": "Unas 73.000 personas se han manifestado este sábado en el marco de las movilizaciones contra el alto coste de la vida y la falta de futuro para la juventud convocadas en toda Francia, que se han saldado con al menos 370 detenciones por altercados, ha…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Rumania derriba dron que violó su espacio aéreo sobre el mar Negro",
+"u": "https://www.dw.com/es/rumania-derriba-dron-que-violó-su-espacio-aéreo-sobre-el-mar-negro/a-80266988?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T18:19:00Z",
+"r": "F-16 rumanos y turcos fueron movilizados para neutralizar amenazas de aeronaves no tripuladas cerca de la frontera con Ucrania.",
+"a": [
+"ucrania",
+"rumania"
+],
+"l": []
+},
+{
+"t": "Reino Unido: el rey Carlos III se pronuncia en el debate sobre la Cámara de los Lores",
+"u": "https://www.france24.com/es/video/20261219-reino-unido-el-rey-carlos-iii-se-pronuncia-en-el-debate-sobre-la-c%C3%A1mara-de-los-lores",
+"m": "France 24",
+"f": "2026-12-19T18:09:07Z",
+"r": "El primer ministro británico, Andy Burnham, propone abolir la histórica Cámara de los Lores y sustituirla por un Senado electo que represente a las naciones y regiones del Reino Unido. La reforma, incluida en su plan de gobierno a diez años, enfrenta una…",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
+"u": "https://www.europapress.es/internacional/noticia-detenidas-otras-tres-personas-relacion-explosion-mina-noreste-india-20261219185849.html",
+"m": "Europa Press",
+"f": "2026-12-19T17:58:49Z",
+"r": "Tres personas se han entregado este sábado ante el tribunal de Asansol, en relación con la explosión en una mina de carbón en Chinakuri, en el noreste de India, elevando a seis el número total de detenidos por el caso, en un incidente en el que han muerto 42…",
+"a": [
+"india"
+],
+"l": []
+},
+{
+"t": "Alemania, frente al dilema de frenar a la extrema derecha de AfD, que ya está en el poder",
+"u": "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html",
+"m": "El País",
+"f": "2026-12-19T17:36:47Z",
+"r": "El cordón sanitario al partido ultra, que ya lidera un gobierno regional, ha fracasado. Ahora se intenta declararlo inconstitucional",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Rumania acusa a Rusia de ataques a tres buques en el mar Negro",
+"u": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T17:30:00Z",
+"r": "Las autoridades rumanas determinaron la responsabilidad rusa en los recientes incidentes después de analizar la trayectoria de las aeronaves no tripuladas que golpearon a los navíos.",
+"a": [
+"rusia",
+"rumania"
+],
+"l": []
+},
+{
+"t": "El jefe del Ejército de Irán avisa a EEUU de \"un riesgo mayor\" si inicia una nueva guerra",
+"u": "https://www.europapress.es/internacional/noticia-jefe-ejercito-iran-avisa-eeuu-riesgo-mayor-si-inicia-nueva-guerra-20261219182354.html",
+"m": "Europa Press",
+"f": "2026-12-19T17:23:54Z",
+"r": "El jefe del Estado Mayor de las Fuerzas Armadas de Irán, Ali Abdolahi, ha advertido este sábado a Estados Unidos de que corre un \"riesgo mayor\" si inicia una nueva guerra contra la República Islámica, ya que cuenta con unas reservas mermadas y unos aliados…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
+"u": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania",
+"m": "France 24",
+"f": "2026-12-19T16:53:44Z",
+"r": "Un grupo de mujeres latinoamericanas se prepara para combatir en las filas del Ejército ucraniano. Entre ellas hay colombianas que llegaron al país por motivos económicos o con la intención de apoyar a Ucrania frente a la invasión rusa. Las reclutas reciben…",
+"a": [
+"rusia",
+"ucrania",
+"colombia"
+],
+"l": []
+},
+{
+"t": "Haití: despiden a dos soldados salvadoreños mientras continúan los combates en Puerto Príncipe",
+"u": "https://www.france24.com/es/video/20261219-hait%C3%AD-despiden-a-dos-soldados-salvadore%C3%B1os-mientras-contin%C3%BAan-los-combates-en-puerto-pr%C3%ADncipe",
+"m": "France 24",
+"f": "2026-12-19T16:51:56Z",
+"r": "El Salvador continúa su ofensiva contra las pandillas en Carrefour, al suroeste de Puerto Príncipe, Haití. Mientras las familias despiden a los soldados fallecidos durante los combates, miles de civiles huyen de la violencia. El presidente Nayib Bukele…",
+"a": [
+"el_salvador",
+"haiti",
+"onu"
+],
+"l": []
+},
+{
+"t": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
+"u": "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
+"m": "Europa Press",
+"f": "2026-12-19T16:31:56Z",
+"r": "La Policía de Berlín ha detenido este sábado a un joven de 23 años al que mantenía vigilado por ser del entorno islamista, precisamente cuando el país conmemora el décimo aniversario del atentado contra un mercadillo navideño en Berlín que se saldó con 12…",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "La ONU extiende un año más la misión de paz en RDC",
+"u": "https://www.dw.com/es/la-onu-extiende-un-año-más-la-misión-de-paz-en-rdc/a-80266779?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T16:28:00Z",
+"r": "La situación humanitaria en el país africano es muy frágil debido al conflicto entre el Ejército y grupos armados, a lo que se suma la epidemia de ébola desatada este año.",
+"a": [
+"rd_congo",
+"onu"
+],
+"l": []
+},
+{
+"t": "La UE denuncia los ataques contra buques en el mar Negro: \"Rusia no piensa parar la guerra\"",
+"u": "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
+"m": "Europa Press",
+"f": "2026-12-19T15:56:43Z",
+"r": "Francia y Alemania denuncia que Moscú \"sigue optando por la escalada\" y piden respeto al alto el fuego que entrará en vigor en unos días",
+"a": [
+"rusia",
+"ue",
+"alemania",
+"francia"
+],
+"l": []
+},
+{
+"t": "China advierte a Japón sobre las líneas rojas en Taiwán",
+"u": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T15:18:00Z",
+"r": "Desde noviembre de 2025 China y Japón mantienen una disputa diplomática luego de que la primera ministra nipona, Sanae Takaichi, advirtiera sobre los peligros que implicaría un ataque chino contra Taiwán.",
+"a": [
+"china",
+"japon",
+"taiwan"
+],
+"l": []
+},
+{
+"t": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
+"m": "France 24",
+"f": "2026-12-19T14:49:32Z",
+"r": "La restricción de las extracciones bancarias impuesta el 1 de diciembre de 2001 dejó a miles de argentinos sin acceso a sus ahorros y marcó uno de los episodios más traumáticos de la historia económica reciente del país. Un cuarto de siglo después, la…",
+"a": [
+"argentina"
+],
+"l": []
+},
+{
+"t": "Francia: la Justicia mantiene la agravante de racismo en el asesinato de Thomas Perotto",
+"u": "https://www.france24.com/es/video/20261219-francia-la-justicia-mantiene-la-agravante-de-racismo-en-el-asesinato-de-thomas-perotto",
+"m": "France 24",
+"f": "2026-12-19T14:47:40Z",
+"r": "El asesinato de Thomas Perotto, de 16 años, sigue generando controversia en Francia. Un tribunal de apelación confirmó que la agravante de racismo se mantendrá en el proceso judicial, pese a las objeciones de la defensa. El caso, ocurrido durante una fiesta…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.",
+"u": "https://www.france24.com/es/video/20261219-cuba-ciudadanos-buscan-alternativas-ante-los-apagones-y-las-restricciones-petroleras-de-ee-uu",
+"m": "France 24",
+"f": "2026-12-19T14:39:31Z",
+"r": "Cuba enfrenta una profunda crisis energética y económica, agravada por las restricciones petroleras de Estados Unidos. La escasez de combustible, los apagones y la falta de productos básicos afectan a la población, mientras algunos cubanos recurren a paneles…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Siria y Nepal: ONU debe investigar ataque israelí que dejó 4 muertos",
+"u": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-19T14:37:00Z",
+"r": "Un bombardeo con artillería alcanzó a un puesto de los cascos azules en el sur del territorio sirio el pasado miércoles, causando la muerte de cuatro soldados nepalíes.",
+"a": [
+"israel",
+"siria",
+"onu"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "Alemania abre el debate sobre una posible prohibición del partido ultraderechista AfD",
+"u": "https://www.france24.com/es/video/20261219-alemania-abre-el-debate-sobre-una-posible-prohibici%C3%B3n-del-partido-ultraderechista-afd",
+"m": "France 24",
+"f": "2026-12-19T14:34:39Z",
+"r": "Alemania abre el debate sobre una posible prohibición del partido de ultraderecha Alternativa para Alemania (AfD). El Bundesrat, la Cámara Alta del Parlamento, respaldó una moción no vinculante para examinar su eventual ilegalización. La iniciativa genera…",
+"a": [
+"alemania"
+],
+"l": []
+},
 {
 "t": "Hamás acusa a Eisenkot de “desprecio flagrante” de los acuerdos",
 "u": "https://www.dw.com/es/hamás-acusa-a-eisenkot-de-desprecio-flagrante-de-los-acuerdos/a-80266425?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -94,17 +321,6 @@
 ]
 },
 {
-"t": "Cuatro heridos en un incendio en la planta de una multinacional tecnológica francesa en Alsacia",
-"u": "https://www.europapress.es/internacional/noticia-cuatro-heridos-incendio-planta-multinacional-tecnologica-francesa-alsacia-20261219120849.html",
-"m": "Europa Press",
-"f": "2026-12-19T11:08:49Z",
-"r": "La prefectura de Bajo Rin ha notificado que el incendio declarado a primera hora de este sábado en las instalaciones industriales de la multinacional Safran en Molsheim, Alsacia, ha quedado controlado y que el foco principal está extinguido, y ha confirmado…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
 "t": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
 "u": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
 "m": "El País",
@@ -143,31 +359,6 @@
 "l": []
 },
 {
-"t": "Un ataque ruso deja un muerto y tres heridos, entre ellos una niña de cinco años, en Zaporiyia (Ucrania)",
-"u": "https://www.europapress.es/internacional/noticia-ataque-ruso-deja-muerto-tres-heridos-ellos-nina-cinco-anos-zaporiyia-ucrania-20261219061904.html",
-"m": "Europa Press",
-"f": "2026-12-19T05:19:04Z",
-"r": "Al menos un hombre ha muerto y otras tres personas --entre ellas una niña de cinco años-- han resultado heridas este sábado en un ataque ruso contra la ciudad ucraniana de Zaporiyia, según han informado las autoridades locales.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
-"u": "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html",
-"m": "Europa Press",
-"f": "2026-12-19T04:42:37Z",
-"r": "El Gobierno ecuatoriano ha confirmado este viernes la muerte de al menos siete personas y otras 14 desaparecidas en la provincia de Manabí --en el centro oeste, dentro de la región litoral de Ecuador-- por las intensas lluvias que han sacudido al país durante…",
-"a": [
-"ecuador"
-],
-"l": []
-},
-{
 "t": "Se busca banco europeo para salvar a tribunal internacional en riesgo",
 "u": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html",
 "m": "El País",
@@ -190,17 +381,6 @@
 "l": []
 },
 {
-"t": "Japón advierte sobre un importante riesgo de seísmo tras el terremoto de magnitud 7,4 que ha sacudido su costa",
-"u": "https://www.europapress.es/internacional/noticia-japon-advierte-importante-riesgo-seismo-terremoto-magnitud-74-sacudido-costa-20261219044938.html",
-"m": "Europa Press",
-"f": "2026-12-19T03:49:38Z",
-"r": "La Agencia Meteorológica de Japón ha advertido este sábado sobre un riesgo importante tras un fuerte temblor en la región como consecuencia del terremoto de magnitud 7,4 que ha sacudido su costa norte este viernes y ha pedido a la población mantener una…",
-"a": [
-"japon"
-],
-"l": []
-},
-{
 "t": "¿Prohibir a AfD victimizaría al partido de extrema derecha alemán?",
 "u": "https://www.france24.com/es/video/20261219-prohibir-a-afd-victimizar%C3%ADa-al-partido-de-extrema-derecha-alem%C3%A1n",
 "m": "France 24",
@@ -216,7 +396,7 @@
 "u": "https://www.europapress.es/internacional/noticia-eeuu-ordena-expulsar-miles-somalies-acogidos-refugiados-motivos-seguridad-nacional-20261219032211.html",
 "m": "Europa Press",
 "f": "2026-12-19T02:22:11Z",
-"r": "El Gobierno de Estados Unidos ha anunciado este viernes que el Departamento de Seguridad Nacional (DHS) podrá iniciar los procedimientos para la expulsión de mas de 4.440 ciudadanos somalíes que entraron en el país como refugiados y no han obtenido la…",
+"r": "El Gobierno de Estados Unidos ha anunciado que el Departamento de Seguridad Nacional (DHS) podrá iniciar los procedimientos para la expulsión de mas de 4.440 ciudadanos somalíes que entraron en el país como refugiados y no han obtenido la residencia…",
 "a": [
 "eeuu"
 ],
@@ -306,13 +486,14 @@
 "l": []
 },
 {
-"t": "Francia: Lecornu consigue aprobación de presupuesto para 2027",
-"u": "https://www.dw.com/es/francia-lecornu-consigue-aprobación-de-presupuesto-para-2027/a-80265356?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T22:44:00Z",
-"r": "El primer ministro francés incluyó grandes recortes dentro de las partidas presupuestarias para lograr reducir al 5 % el déficit público.",
+"t": "La ONU aprueba la retirada gradual de sus cascos azules de Líbano",
+"u": "https://elpais.com/internacional/2026-12-18/la-onu-aprueba-la-retirada-de-sus-cascos-azules-del-libano.html",
+"m": "El País",
+"f": "2026-12-18T22:20:29Z",
+"r": "El acuerdo, impulsado por Francia, mantiene el 31 de diciembre como fecha de expiración del mandato de la misión, pero permitirá que sus efectivos realicen algunas tareas a lo largo de 2027.",
 "a": [
-"francia"
+"francia",
+"onu"
 ],
 "l": []
 },
@@ -323,17 +504,6 @@
 "f": "2026-12-18T21:48:40Z",
 "r": "El fallo judicial recuerda que el Departamento de Seguridad Nacional no puede utilizar instalaciones en el extranjero para sus detenciones",
 "a": [],
-"l": []
-},
-{
-"t": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
-"u": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-"m": "Europa Press",
-"f": "2026-12-18T21:29:13Z",
-"r": "Un tribunal federal de Estados Unidos ha condenado este viernes a 35 años y cuatro meses de cárcel a Luigi Mangione por el asesinato en 2024 del CEO de la aseguradora UnitedHealthCare Brian Thompson.",
-"a": [
-"eeuu"
-],
 "l": []
 },
 {
@@ -381,92 +551,11 @@
 "l": []
 },
 {
-"t": "Rumania confirma que dron impactó un petrolero en sus aguas",
-"u": "https://www.dw.com/es/rumania-confirma-que-dron-impactó-un-petrolero-en-sus-aguas/a-80265123?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T20:39:00Z",
-"r": "Hasta el momento se desconoce a quién pertenece la aeronave no tripulada que atacó al navío en el mar Negro.",
-"a": [
-"rumania"
-],
-"l": []
-},
-{
-"t": "Francia: Lecornu logra la aprobación presupuestaria tras superar las últimas cuatro mociones de censura",
-"u": "https://www.france24.com/es/francia/20261218-francia-lecornu-logra-la-aprobaci%C3%B3n-presupuestaria-tras-superar-las-%C3%BAltimas-cuatro-mociones-de-censura",
-"m": "France 24",
-"f": "2026-12-18T20:36:41Z",
-"r": "El Gobierno del primer ministro francés, Sébastien Lecornu, sobrevivió a un total de 14 mociones de censura, incluidas cuatro este mismo viernes 18 de diciembre. Con ello superó el último obstáculo para la aprobación del presupuesto de 2027.",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "La Cámara Alta alemana aprueba estudiar la prohibición del partido ultraderechista AfD",
-"u": "https://www.france24.com/es/europa/20261218-la-c%C3%A1mara-alta-alemana-aprueba-estudiar-la-prohibici%C3%B3n-del-partido-ultraderechista-afd",
-"m": "France 24",
-"f": "2026-12-18T20:04:33Z",
-"r": "La Cámara Alta alemana (Bundesrat) respaldó una moción no vinculante de diez estados federados para crear, junto al Gobierno federal, un grupo de expertos que analice si es viable ilegalizar al partido de extrema derecha Alternativa para Alemania (AfD). La…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Cuba y Venezuela: ¿qué hay detrás de la liberación de presos?",
-"u": "https://www.dw.com/es/cuba-y-venezuela-¿qué-hay-detrás-de-la-liberación-de-presos/a-80264872?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T20:04:00Z",
-"r": "¿Señales de apertura política o estrategias para mantenerse en el poder? Cuatro expertos consultados por DW analizan las motivaciones de ambos gobiernos y el papel clave de Estados Unidos.",
-"a": [
-"eeuu",
-"venezuela",
-"cuba"
-],
-"l": []
-},
-{
-"t": "La ONU aprueba retirada de cascos azules del Líbano",
-"u": "https://www.dw.com/es/la-onu-aprueba-retirada-de-cascos-azules-del-líbano/a-80265113?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T19:57:00Z",
-"r": "La misión de ayuda y apoyo del organismo internacional se encuentra presente en el país árabe desde 1978.",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Eisenkot ratifica que Israel seguirá ocupando Gaza y no descarta desarmar \"a la fuerza\" a Hamás",
-"u": "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
-"m": "France 24",
-"f": "2026-12-18T18:59:07Z",
-"r": "",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
 "u": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-18T18:38:29Z",
 "r": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "EE. UU. podría sufrir una caída histórica de su población por la políticas migratorias de Trump",
-"u": "https://www.france24.com/es/video/20261218-ee-uu-podr%C3%ADa-sufrir-una-ca%C3%ADda-hist%C3%B3rica-de-su-poblaci%C3%B3n-por-la-pol%C3%ADticas-migratorias-de-trump",
-"m": "France 24",
-"f": "2026-12-18T18:04:06Z",
-"r": "🇺🇸 Estados Unidos podría sufrir una caída histórica de su población debido a las políticas migratorias del presidente Donald Trump. En 2023 Estados Unidos ganó 3,6 millones de habitantes gracias a la inmigración, pero en 2026 podrían marcharse hasta 890.000…",
 "a": [
 "eeuu"
 ],
@@ -484,17 +573,6 @@
 "l": []
 },
 {
-"t": "Quince muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa",
-"u": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
-"m": "El País",
-"f": "2026-12-18T17:47:32Z",
-"r": "Las ONG denuncian que en 2026 han fallecido 1.180 personas en el Mediterráneo, la tasa más alta de los últimos cinco años, en medio de una política de acoso del Gobierno italiano a las naves de rescate",
-"a": [
-"italia"
-],
-"l": []
-},
-{
 "t": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
 "u": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -506,41 +584,6 @@
 "l": []
 },
 {
-"t": "Ernesto Castañeda: “Hay menos migrantes de los que necesita el mercado laboral de EE. UU.”",
-"u": "https://www.france24.com/es/video/20261218-ernesto-casta%C3%B1eda-hay-menos-migrantes-de-los-que-necesita-el-mercado-laboral-de-ee-uu",
-"m": "France 24",
-"f": "2026-12-18T17:26:10Z",
-"r": "En el marco del Día Internacional del Migrante, el endurecimiento de las políticas migratorias marca el panorama mundial. Estados Unidos asegura haber batido récords de arrestos y deportaciones en 2026, mientras registra más salidas que entradas de migrantes.…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Sudán, anatomía de una guerra olvidada",
-"u": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261218-sud%C3%A1n-anatom%C3%ADa-de-una-guerra-olvidada",
-"m": "France 24",
-"f": "2026-12-18T17:16:43Z",
-"r": "Es poco probable que Sudán aparezca entre los hechos más relevantes de 2026, aun cuando la guerra en su territorio ha provocado la mayor crisis humanitaria del mundo. A punto de cumplirse cuatro años del conflicto, repasamos qué ha pasado sobre el terreno,…",
-"a": [
-"sudan"
-],
-"l": [
-"sudan"
-]
-},
-{
-"t": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
-"u": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
-"m": "El País",
-"f": "2026-12-18T14:15:16Z",
-"r": "Carlos III pide detalles y garantías sobre esa hipotética reforma constitucional y la oposición acusa al primer ministro de arrastrar al rey a una disputa",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
 "t": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra",
 "u": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -548,17 +591,6 @@
 "r": "Según cifras oficales, la economía iraní se ve fuertemente lastrada por la caída del 31,2 % en la extracción de petróleo y gas natural, en medio de la guerra, el bloqueo naval y las sanciones estadounidenses.",
 "a": [
 "iran"
-],
-"l": []
-},
-{
-"t": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-"u": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-"m": "El País",
-"f": "2026-12-18T11:37:31Z",
-"r": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-"a": [
-"alemania"
 ],
 "l": []
 },
@@ -627,6 +659,17 @@
 "a": [
 "alemania",
 "israel"
+],
+"l": []
+},
+{
+"t": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+"u": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+"m": "El País",
+"f": "2026-12-17T14:17:45Z",
+"r": "La Cámara de Representantes votará este jueves para intentar anular la decisión",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -828,39 +871,6 @@
 "colombia",
 "cuba",
 "nicaragua"
-],
-"l": []
-},
-{
-"t": "Muere el cacique brasileño Raoni Metuktire, referente mundial de la defensa de los pueblos indígenas",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-muere-el-cacique-brasile%C3%B1o-raoni-metuktire-referente-mundial-de-la-defensa-de-los-pueblos-ind%C3%ADgenas",
-"m": "France 24",
-"f": "2026-12-14T18:25:12Z",
-"r": "El líder indígena brasileño Raoni Metuktire, una de las principales voces internacionales en la defensa de los pueblos originarios y la protección de la Amazonía, murió este lunes a los 94 años en el estado de Mato Grosso. Su fallecimiento fue informado por…",
-"a": [
-"brasil"
-],
-"l": []
-},
-{
-"t": "La cumbre de líderes del G-20 en Florida, en imágenes",
-"u": "https://elpais.com/us/2026-12-14/la-cumbre-de-lideres-del-g-20-en-florida-en-imagenes.html",
-"m": "El País",
-"f": "2026-12-14T17:03:03Z",
-"r": "Los mandatarios de las principales potencias económicas sostienen un primer encuentro en el club de golf de Donald Trump en Doral",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Colombia: al menos 13 muertos en un ataque armado contra una fiesta en el convulso departamento del Cauca",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-colombia-al-menos-13-muertos-en-un-ataque-armado-contra-una-fiesta-en-el-departamento-del-cauca",
-"m": "France 24",
-"f": "2026-12-14T15:36:10Z",
-"r": "Al menos 13 personas murieron y otras siete resultaron heridas en un ataque armado perpetrado durante la madrugada del lunes en la vereda de Yarumales, en el municipio de Padilla, departamento del Cauca, en el suroeste de Colombia.",
-"a": [
-"colombia"
 ],
 "l": []
 }
