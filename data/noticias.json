@@ -1,5 +1,5 @@
 {
-"act": "2026-12-20T05:21:15Z",
+"act": "2026-12-20T12:40:00Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,24 +9,150 @@
 ],
 "n": [
 {
-"t": "Una ONU debilitada en un mundo que la necesita más que nunca",
-"u": "https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "La crisis por el liderazgo de Naciones Unidas ahonda los problemas del único foro del mundo que sienta en la misma mesa a enemigos irreconciliables",
+"t": "Rusia anuncia la toma de otra localidad en la provincia ucraniana de Járkov",
+"u": "https://www.europapress.es/internacional/noticia-rusia-anuncia-toma-otra-localidad-region-ucraniana-jarkov-20261220123608.html",
+"m": "Europa Press",
+"f": "2026-12-20T11:36:08Z",
+"r": "Las Fuerzas Armadas de Rusia han tomado el control de la localidad de Bereznoe, situada en la provincia ucraniana de Járkov, según ha anunciado este domingo el Ministerio de Defensa ruso, que atribuye el avance a las operaciones ofensivas del grupo de tropas…",
 "a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "La ONU denuncia decenas de civiles muertos y cientos de heridos en ataques con drones en Darfur Sur (Sudán)",
+"u": "https://www.europapress.es/internacional/noticia-onu-denuncia-decenas-civiles-muertos-cientos-heridos-ataques-drones-darfur-sur-sudan-20261220113837.html",
+"m": "Europa Press",
+"f": "2026-12-20T10:38:37Z",
+"r": "La Oficina de Coordinación de Asuntos Humanitarios de Naciones Unidas (OCHA) ha manifestado este domingo su \"profunda preocupación\" por una serie de ataques con drones perpetrados la víspera en Nyala, capital del estado sudanés de Darfur Sur, que \"causaron la…",
+"a": [
+"sudan",
 "onu"
+],
+"l": [
+"sudan"
+]
+},
+{
+"t": "Cómo Viktor Orbán logró crear una red de vigilancia estatal en Hungría",
+"u": "https://www.dw.com/es/cómo-viktor-orbán-logró-crear-una-red-de-vigilancia-estatal-en-hungría/a-80267116?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-20T10:07:00Z",
+"r": "Según un informe de seguridad nacional desclasificado, el servicio de inteligencia de Hungría llevó a cabo una vigilancia ilegal sobre la oposición y sobre Peter Magyar, que se convirtió en primer ministro.",
+"a": [
+"hungria"
 ],
 "l": []
 },
 {
-"t": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
-"u": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
+"t": "Una ONG árabe-israelí exige investigar las agresiones racistas contra palestinos durante una protesta en Tel Aviv",
+"u": "https://www.europapress.es/internacional/noticia-ong-arabe-israeli-exige-investigar-agresiones-racistas-contra-palestinos-protesta-tel-aviv-20261220110137.html",
+"m": "Europa Press",
+"f": "2026-12-20T10:01:37Z",
+"r": "La organización Adalah, dedicada a la defensa de los derechos de la minoría árabe en Israel, ha reclamado este domingo una investigación penal exhaustiva por los ataques violentos y la incitación racista contra cuidadnos palestinos durante una protesta…",
 "a": [
-"onu"
+"israel"
+],
+"l": []
+},
+{
+"t": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+"u": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-20T09:51:40Z",
+"r": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Jordania ejecuta a los tres autores del ataque mortal contra una iglesia el pasado octubre",
+"u": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
+"m": "El País",
+"f": "2026-12-20T09:27:30Z",
+"r": "El país ha aplicado la pena de muerte en la horca contra nueve convictos este domingo, algo sin precedentes desde 2017",
+"a": [
+"jordania"
+],
+"l": []
+},
+{
+"t": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-detenidos-crimea-dos-hombres-acusados-traficar-explosivos-servicio-seguridad-ucrania-20261220100824.html",
+"m": "Europa Press",
+"f": "2026-12-20T09:08:24Z",
+"r": "Dos hombres residentes en Crimea --península anexionada por Rusia en 2014-- han sido arrestados por su presunta implicación en el tráfico ilegal de explosivos en la península, una actividad que, según las autoridades rusas, desarrollaban por encargo del…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
+"u": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-20T07:59:00Z",
+"r": "Según las autoridades rusas impuestas en la península ilegalmente anexionada de Crimea, el tráfico de ferrocarriles debió ser nuevamente suspendido.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Mueren al menos dos palestinos en un bombardeo israelí en el centro de Gaza pese al alto el fuego",
+"u": "https://www.europapress.es/internacional/noticia-mueren-menos-dos-palestinos-bombardeo-israeli-centro-gaza-pese-alto-fuego-20261220083358.html",
+"m": "Europa Press",
+"f": "2026-12-20T07:33:58Z",
+"r": "Al menos dos palestinos han muerto y varios más han resultado heridos este domingo como consecuencia de un ataque aéreo israelí contra el centro de Deir al Balá, en el centro de la Franja de Gaza, a pesar del alto el fuego alcanzado en octubre de 2025.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Al menos tres muertos y 20 heridos tras varios ataques aéreos rusos contra la ciudad ucraniana de Zaporiyia",
+"u": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-20-heridos-varios-ataques-aereos-rusos-contra-ciudad-ucraniana-zaporiyia-20261220072830.html",
+"m": "Europa Press",
+"f": "2026-12-20T06:28:30Z",
+"r": "Al menos tres personas han muerto y otras 20 han resultado heridas este domingo en varios ataques aéreos rusos contra la ciudad de Zaporiyia, en el sureste de Ucrania, según ha informado el Ministerio de Interior ucraniano, que ha precisado que el balance de…",
+"a": [
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Rubio hace un balance positivo de la agenda exterior de Trump y defiende su papel en Ucrania, Ormuz y Cuba",
+"u": "https://www.europapress.es/internacional/noticia-rubio-hace-balance-positivo-agenda-exterior-trump-defiende-papel-ucrania-ormuz-cuba-20261220065733.html",
+"m": "Europa Press",
+"f": "2026-12-20T05:57:33Z",
+"r": "El secretario de Estado de Estados Unidos, Marco Rubio, ha hecho este sábado un balance positivo de los distintos frentes abiertos en política exterior por la Administración Trump, al asegurar que Washington apuesta por la paz en Líbano y Ucrania y destaca…",
+"a": [
+"eeuu",
+"ucrania",
+"venezuela",
+"cuba"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "El Gobierno australiano vuelve a sufrir una serie de ciberataques y se eleva a \"grave\" la alerta por amenaza cibernética",
+"u": "https://www.europapress.es/internacional/noticia-gobierno-australiano-vuelve-sufrir-serie-ciberataques-eleva-grave-alerta-amenaza-cibernetica-20261220063503.html",
+"m": "Europa Press",
+"f": "2026-12-20T05:35:03Z",
+"r": "El Ministerio del Interior de Australia ha anunciado este domingo que está respondiendo a un \"incidente cibernético\" que, según informa en su página web oficial, afecta a un número reducido de servicios en línea no esenciales, en el último de una serie de…",
+"a": [
+"australia"
 ],
 "l": []
 },
@@ -42,7 +168,40 @@
 ]
 },
 {
-"t": "Los rohinyás ganan en La Haya, pero siguen perdiendo en su tierra natal: “No se puede devolver a las víctimas de un genocidio a sus perpretadores”",
+"t": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
+"u": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Una ONU debilitada en un mundo que la necesita más que nunca",
+"u": "https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "La crisis por el liderazgo de Naciones Unidas ahonda los problemas del único foro del mundo que sienta en la misma mesa a enemigos irreconciliables",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Delirio trumpista en Doral, naufragio en Washington",
+"u": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Los rohinyás ganan en La Haya, pero siguen perdiendo en su tierra natal: “No se puede devolver a las víctimas de un genocidio a los perpretadores”",
 "u": "https://elpais.com/internacional/2026-12-20/los-rohinyas-ganan-en-la-haya-pero-siguen-perdiendo-en-su-tierra-natal-no-se-puede-devolver-a-las-victimas-de-un-genocidio-a-sus-perpretadores.html",
 "m": "El País",
 "f": "2026-12-20T04:30:01Z",
@@ -175,11 +334,11 @@
 "l": []
 },
 {
-"t": "Melania Trump denuncia \"mentiras\" sobre su supuesta vinculación con los archivos de Epstein",
-"u": "https://www.europapress.es/internacional/noticia-melania-trump-denuncia-mentiras-supuesta-vinculacion-archivos-epstein-20261219234450.html",
-"m": "Europa Press",
-"f": "2026-12-19T22:44:50Z",
-"r": "Melania Trump, esposa del presidente de Estados Unidos, Donald Trump, ha denunciado las \"mentiras\" sobre una vinculación con el fallecido delincuente sexual Jeffrey Epstein, después de que el congresista repúblicano Thomas Massie insinuara que el veto…",
+"t": "Abucheos al vicepresidente estadounidense JD Vance en una conferencia conservadora",
+"u": "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
+"m": "El País",
+"f": "2026-12-19T22:34:51Z",
+"r": "El político conservador desestima las críticas de “unos mocosos” en medio de la frustración por la debacle republicana en las elecciones de medio mandato",
 "a": [
 "eeuu"
 ],
@@ -196,31 +355,6 @@
 "cuba"
 ],
 "l": []
-},
-{
-"t": "Vance pide a jóvenes conservadores \"luchar a su lado\" para \"salvar\" EEUU",
-"u": "https://www.europapress.es/internacional/noticia-vance-pide-jovenes-conservadores-luchar-lado-salvar-eeuu-20261219225915.html",
-"m": "Europa Press",
-"f": "2026-12-19T21:59:15Z",
-"r": "El vicepresidente de Estados Unidos, JD Vance, ha lanzado este sábado desde una convención conservadora un mensaje a los jóvenes estadounidenses para \"luchar a su lado\" para \"salvar el país\", en un discurso que se lee en clave electoral cuando es visto como…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "El Consejo de Cooperación del Golfo condena el ataque de los hutíes contra una estación eléctrica saudí",
-"u": "https://www.europapress.es/internacional/noticia-consejo-cooperacion-golfo-condena-ataque-huties-contra-estacion-electrica-saudi-20261219222249.html",
-"m": "Europa Press",
-"f": "2026-12-19T21:22:49Z",
-"r": "El secretario general del Consejo de Cooperación del Golfo (CCG), Jasem Mohamed Albudaiwi, ha condenado este sábado el ataque \"traicionero y cobarde\" de este viernes contra una estación de distribución de carga eléctrica en Jizán, en Arabia Saudí, atribuido a…",
-"a": [
-"arabia",
-"yemen"
-],
-"l": [
-"mar_rojo"
-]
 },
 {
 "t": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
@@ -270,18 +404,6 @@
 "l": []
 },
 {
-"t": "Serbia pide ayuda a Europa y EEUU para investigar la explosión de la fábrica de armamento de Baric",
-"u": "https://www.europapress.es/internacional/noticia-serbia-pide-ayuda-europa-eeuu-investigar-explosion-fabrica-armamento-baric-20261219211050.html",
-"m": "Europa Press",
-"f": "2026-12-19T20:10:50Z",
-"r": "La Fiscalía General de Serbia ha solicitado asistencia internacional para investigar la explosión ocurrida en la fábrica de armas de Baric, a las afueras de Belgrado que dejó 16 muertos y más de 1.700 heridos, apuntando tanto a Eurojust como a la Oficina…",
-"a": [
-"eeuu",
-"serbia"
-],
-"l": []
-},
-{
 "t": "¿Un mundo en guerra? El año del enfrentamiento global",
 "u": "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261219-un-mundo-en-guerra-el-a%C3%B1o-del-enfrentamiento-global",
 "m": "France 24",
@@ -306,17 +428,6 @@
 "eeuu",
 "rusia",
 "serbia"
-],
-"l": []
-},
-{
-"t": "Un inusual encuentro con Vadim Novinski, el oligarca más buscado por Ucrania",
-"u": "https://elpais.com/internacional/2026-12-19/un-inusual-encuentro-con-vadim-novinski-el-oligarca-mas-buscado-por-ucrania.html",
-"m": "El País",
-"f": "2026-12-19T18:31:36Z",
-"r": "El multimillonario, acusado de traición por Kiev, inicia una campaña de relaciones públicas para dar su versión de los hechos",
-"a": [
-"ucrania"
 ],
 "l": []
 },
@@ -378,18 +489,6 @@
 "l": []
 },
 {
-"t": "El jefe del Ejército de Irán avisa a EEUU de \"un riesgo mayor\" si inicia una nueva guerra",
-"u": "https://www.europapress.es/internacional/noticia-jefe-ejercito-iran-avisa-eeuu-riesgo-mayor-si-inicia-nueva-guerra-20261219182354.html",
-"m": "Europa Press",
-"f": "2026-12-19T17:23:54Z",
-"r": "El jefe del Estado Mayor de las Fuerzas Armadas de Irán, Ali Abdolahi, ha advertido este sábado a Estados Unidos de que corre un \"riesgo mayor\" si inicia una nueva guerra contra la República Islámica, ya que cuenta con unas reservas mermadas y unos aliados…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
 "t": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
 "u": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania",
 "m": "France 24",
@@ -416,41 +515,6 @@
 "l": []
 },
 {
-"t": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
-"u": "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
-"m": "Europa Press",
-"f": "2026-12-19T16:31:56Z",
-"r": "La Policía de Berlín ha detenido este sábado a un joven de 23 años al que mantenía vigilado por ser del entorno islamista, precisamente cuando el país conmemora el décimo aniversario del atentado contra un mercadillo navideño en Berlín que se saldó con 12…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "La ONU extiende un año más la misión de paz en RDC",
-"u": "https://www.dw.com/es/la-onu-extiende-un-año-más-la-misión-de-paz-en-rdc/a-80266779?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-19T16:28:00Z",
-"r": "La situación humanitaria en el país africano es muy frágil debido al conflicto entre el Ejército y grupos armados, a lo que se suma la epidemia de ébola desatada este año.",
-"a": [
-"rd_congo",
-"onu"
-],
-"l": []
-},
-{
-"t": "La UE denuncia los ataques contra buques en el mar Negro: \"Rusia no piensa parar la guerra\"",
-"u": "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
-"m": "Europa Press",
-"f": "2026-12-19T15:56:43Z",
-"r": "Los Estados miembros de la Unión Europea, así como las instituciones comunitarias, han denunciado este sábado los ataques rusos contra buques mercantes en el mar Negro, en aguas rumanas, como una prueba de que el Kremlin \"no tiene intención de poner fin a su…",
-"a": [
-"rusia",
-"ue"
-],
-"l": []
-},
-{
 "t": "La Administración Trump alega que miles de refugiados somalíes son una amenaza para EE UU y ordena la deportación",
 "u": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
 "m": "El País",
@@ -458,19 +522,6 @@
 "r": "La medida, que puede afectar a casi 5000 personas, supone una nueva pieza en la política de expulsión de la Casa Blanca",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "China advierte a Japón sobre las líneas rojas en Taiwán",
-"u": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-19T15:18:00Z",
-"r": "Desde noviembre de 2025 China y Japón mantienen una disputa diplomática luego de que la primera ministra nipona, Sanae Takaichi, advirtiera sobre los peligros que implicaría un ataque chino contra Taiwán.",
-"a": [
-"china",
-"japon",
-"taiwan"
 ],
 "l": []
 },
@@ -486,32 +537,6 @@
 "l": []
 },
 {
-"t": "Francia: la Justicia mantiene la agravante de racismo en el asesinato de Thomas Perotto",
-"u": "https://www.france24.com/es/video/20261219-francia-la-justicia-mantiene-la-agravante-de-racismo-en-el-asesinato-de-thomas-perotto",
-"m": "France 24",
-"f": "2026-12-19T14:47:40Z",
-"r": "El asesinato de Thomas Perotto, de 16 años, sigue generando controversia en Francia. Un tribunal de apelación confirmó que la agravante de racismo se mantendrá en el proceso judicial, pese a las objeciones de la defensa. El caso, ocurrido durante una fiesta…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Siria y Nepal: ONU debe investigar ataque israelí que dejó 4 muertos",
-"u": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-19T14:37:00Z",
-"r": "Un bombardeo con artillería alcanzó a un puesto de los cascos azules en el sur del territorio sirio el pasado miércoles, causando la muerte de cuatro soldados nepalíes.",
-"a": [
-"israel",
-"siria",
-"onu"
-],
-"l": [
-"siria"
-]
-},
-{
 "t": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
 "m": "France 24",
@@ -520,20 +545,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Rumania acusa a Rusia de atacar tres buques en el mar Negro con drones lanzados desde Crimea",
-"u": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
-"m": "El País",
-"f": "2026-12-19T11:45:36Z",
-"r": "Los barcos, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos",
-"a": [
-"rusia",
-"turquia",
-"panama",
-"rumania"
 ],
 "l": []
 },
@@ -572,17 +583,6 @@
 "l": []
 },
 {
-"t": "EEUU cancela estatus de refugiado a unos 4.440 somalíes y prepara su deportación por motivos de seguridad",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-ordena-expulsar-miles-somalies-acogidos-refugiados-motivos-seguridad-nacional-20261219032211.html",
-"m": "Europa Press",
-"f": "2026-12-19T02:22:11Z",
-"r": "El Gobierno de Estados Unidos ha anunciado que el Departamento de Seguridad Nacional (DHS) podrá iniciar los procedimientos para la expulsión de mas de 4.440 ciudadanos somalíes que entraron en el país como refugiados y no han obtenido la residencia…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
 "m": "France 24",
@@ -607,17 +607,6 @@
 "l": []
 },
 {
-"t": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
-"u": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-18T20:57:40Z",
-"r": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "¿Qué supone para Asia una tregua comercial entre Trump y Xi?",
 "u": "https://www.dw.com/es/¿qué-supone-para-asia-una-tregua-comercial-entre-trump-y-xi/a-80265208?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -631,17 +620,6 @@
 "l": []
 },
 {
-"t": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-"u": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-18T18:38:29Z",
-"r": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Espacios de resistencia en Sajonia-Anhalt ante el giro a la derecha",
 "u": "https://www.dw.com/es/espacios-de-resistencia-en-sajonia-anhalt-ante-el-giro-a-la-derecha/a-80263815?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -649,17 +627,6 @@
 "r": "Un partido de extrema derecha asume por primera vez el gobierno de un estado federado alemán. ¿Cómo pueden los medios de comunicación libres, las iglesias y las iniciativas hacer frente a una política autoritaria?",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
-"u": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-18T17:38:08Z",
-"r": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro.",
-"a": [
-"venezuela"
 ],
 "l": []
 },
@@ -876,18 +843,6 @@
 "r": "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la preservación de la selva. El presidente Lula da Silva…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Colombia: dos ataques con 20 muertos en medio de la ofensiva contra los grupos armados",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-ataques-armados-suman-20-muertos-en-colombia-en-un-violento-fin-de-semana",
-"m": "France 24",
-"f": "2026-12-15T08:49:33Z",
-"r": "La masacre en Padilla, Cauca, y el ataque con drones contra soldados en Norte de Santander dejaron al menos 20 muertos entre el domingo y el lunes. Ambos hechos se suman a los ataques registrados desde que el presidente colombiano, Abelardo de la Espriella,…",
-"a": [
-"eeuu",
-"colombia"
 ],
 "l": []
 }
