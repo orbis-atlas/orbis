@@ -1,5 +1,5 @@
 {
-"act": "2026-12-19T23:12:29Z",
+"act": "2026-12-20T05:21:15Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,135 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Una ONU debilitada en un mundo que la necesita más que nunca",
+"u": "https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "La crisis por el liderazgo de Naciones Unidas ahonda los problemas del único foro del mundo que sienta en la misma mesa a enemigos irreconciliables",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
+"u": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Los palestinos cristianos viven su Navidad más amarga",
+"u": "https://elpais.com/internacional/2026-12-20/los-palestinos-cristianos-viven-su-navidad-mas-amarga.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "El ataque de colonos israelíes radicales contra dos iglesias y un monasterio de Cisjordania genera inquietud entre la minoría, después de tres años difíciles en los que decenas de familias han migrado a otros países",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Los rohinyás ganan en La Haya, pero siguen perdiendo en su tierra natal: “No se puede devolver a las víctimas de un genocidio a sus perpretadores”",
+"u": "https://elpais.com/internacional/2026-12-20/los-rohinyas-ganan-en-la-haya-pero-siguen-perdiendo-en-su-tierra-natal-no-se-puede-devolver-a-las-victimas-de-un-genocidio-a-sus-perpretadores.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "La histórica sentencia apenas ha alterado la situación de una minoría que sigue sufriendo persecución tanto del Ejército birmano como de la guerrilla que ahora controla buena parte de su territorio",
+"a": [
+"paises_bajos",
+"myanmar"
+],
+"l": []
+},
+{
+"t": "Nueve personas ejecutadas en Jordania por cargos de terrorismo",
+"u": "https://www.dw.com/es/nueve-personas-ejecutadas-en-jordania-por-cargos-de-terrorismo/a-80267285?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-20T04:13:00Z",
+"r": "Se trata de la mayor ejecución masiva en Jordania desde marzo de 2017, cuando el reino ejecutó a 15 \"terroristas y delincuentes\".",
+"a": [
+"jordania"
+],
+"l": []
+},
+{
+"t": "Entre cánticos racistas, Netanyahu amenaza con más protestas en Israel, hasta tumbar a Eisenkot",
+"u": "https://www.france24.com/es/video/20261220-entre-c%C3%A1nticos-racistas-netanyahu-amenaza-con-m%C3%A1s-protestas-en-israel-hasta-tumbar-a-eisenkot",
+"m": "France 24",
+"f": "2026-12-20T01:23:41Z",
+"r": "Cientos de personas atendieron al llamado del ex primer ministro y ahora líder de la oposición, Benjamin Netanyahu. Con consignas racistas y algunos actos violentos, seguidores de la derecha, la extrema derecha y colonos israelíes de Cisjordania ocupada…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
+"u": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
+"m": "France 24",
+"f": "2026-12-20T01:22:44Z",
+"r": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó una resolución que pone fin a las operaciones de los cascos azules en Líbano desde el 31 de diciembre, pero con permisos para seguir cumpliendo algunas de sus funciones durante 2027 mientras se…",
+"a": [
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Netanyahu pide derrocar a Eisenkot, mientras siguen los ataques israelíes en Gaza",
+"u": "https://www.france24.com/es/medio-oriente/20261220-netanyahu-pide-derrocar-a-eisenkot-mientras-siguen-los-ataques-israel%C3%ADes-en-gaza",
+"m": "France 24",
+"f": "2026-12-20T01:17:07Z",
+"r": "Miles de personas protestaron este sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a la que ha calificado de \"partidaria del terrorismo\". En Gaza,…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Enfrentamientos en marcha pro-Netanyahu dejan 29 policías heridos",
+"u": "https://www.dw.com/es/enfrentamientos-en-marcha-pro-netanyahu-dejan-29-policías-heridos/a-80267211?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-20T00:58:00Z",
+"r": "El ex primer ministro israelí advirtió que seguirá luchando \"en la Knéset (Parlamento), en las calles y en todas partes\".",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "¿Qué se sabe sobre el ataque estadounidense contra una lancha en el Pacífico que dejó tres sobrevivientes?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-qu%C3%A9-se-sabe-sobre-el-ataque-estadounidense-contra-una-lancha-en-el-pac%C3%ADfico-que-dej%C3%B3-tres-sobrevivientes",
+"m": "France 24",
+"f": "2026-12-20T00:36:46Z",
+"r": "En septiembre de 2025, un polémico bombardeo de fuerzas del Comando Sur incluyó un ataque secundario contra una supuesta narcolancha en el Caribe, el cual acabó con la vida de hombres que se aferraban a los restos del naufragio. Quince meses después, la…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Gaza: nuevos ataques israelíes evidencian continuidad de la estrategia militar en Gobierno Eisenkot",
+"u": "https://www.france24.com/es/video/20261219-gaza-nuevos-ataques-israel%C3%ADes-evidencian-continuidad-de-la-estrategia-militar-en-gobierno-eisenkot",
+"m": "France 24",
+"f": "2026-12-19T23:37:50Z",
+"r": "Nuevos bombardeos israelíes en la Franja de Gaza dejan varias víctimas mortales, entre ellas menores de edad. En Deir al-Balah, una familia despide a su hija de 15 años, que soñaba con ser médica. Mientras aumentan las denuncias de violaciones de la tregua,…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
 {
 "t": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-el-ni%C3%B1o-deja-casi-un-centenar-de-muertos-y-miles-de-damnificados-en-ecuador-y-paraguay",
@@ -42,6 +171,17 @@
 "ucrania",
 "rumania",
 "otan"
+],
+"l": []
+},
+{
+"t": "Melania Trump denuncia \"mentiras\" sobre su supuesta vinculación con los archivos de Epstein",
+"u": "https://www.europapress.es/internacional/noticia-melania-trump-denuncia-mentiras-supuesta-vinculacion-archivos-epstein-20261219234450.html",
+"m": "Europa Press",
+"f": "2026-12-19T22:44:50Z",
+"r": "Melania Trump, esposa del presidente de Estados Unidos, Donald Trump, ha denunciado las \"mentiras\" sobre una vinculación con el fallecido delincuente sexual Jeffrey Epstein, después de que el congresista repúblicano Thomas Massie insinuara que el veto…",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -94,11 +234,11 @@
 "l": []
 },
 {
-"t": "Al menos seis agentes heridos en altercados durante las manifestaciones contra Eisenkot alentadas por Netanyahu",
+"t": "Casi una treintena de agentes heridos en una nueva ola de protestas ultraconservadoras contra el Gobierno de Eisenkot",
 "u": "https://www.europapress.es/internacional/noticia-menos-seis-agentes-heridos-altercados-manifestaciones-contra-eisenkot-alentadas-netanyahu-20261219221736.html",
 "m": "Europa Press",
 "f": "2026-12-19T21:17:36Z",
-"r": "Al menos seis agentes de Polícia de Israel han resultado heridos en altercados durante las manifestaciones contra el Gobierno de Gadi Eisenkot alentadas por la oposición de derechas, liderada por Benjamin Netanyahu.",
+"r": "Al menos 29 agentes de la Policía de Israel han resultado heridos durante las manifestaciones contra el Gobierno de Gadi Eisenkot alentadas por la oposición de derechas, liderada por Benjamin Netanyahu, en un nuevo choque entre la sociedad israelí que a su…",
 "a": [
 "israel"
 ],
@@ -134,7 +274,7 @@
 "u": "https://www.europapress.es/internacional/noticia-serbia-pide-ayuda-europa-eeuu-investigar-explosion-fabrica-armamento-baric-20261219211050.html",
 "m": "Europa Press",
 "f": "2026-12-19T20:10:50Z",
-"r": "MADRID 19 Dic. (EUROPA PRESS) - La Fiscalía General de Serbia ha solicitado asistencia internacional para investigar la explosión ocurrida en la fábrica de armas de Baric, a las afueras de Belgrado que dejó 16 muertos y más de 1.700 heridos, apuntando tanto a…",
+"r": "La Fiscalía General de Serbia ha solicitado asistencia internacional para investigar la explosión ocurrida en la fábrica de armas de Baric, a las afueras de Belgrado que dejó 16 muertos y más de 1.700 heridos, apuntando tanto a Eurojust como a la Oficina…",
 "a": [
 "eeuu",
 "serbia"
@@ -153,17 +293,6 @@
 "iran",
 "israel",
 "venezuela"
-],
-"l": []
-},
-{
-"t": "El hallazgo de otros cuatro cuerpos, entre ellos los de dos niños, eleva a 19 la cifra de muertos en el naufragio de Lampedusa",
-"u": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html",
-"m": "El País",
-"f": "2026-12-19T19:09:35Z",
-"r": "El Gobierno italiano defiende que su política migratoria “va por buen camino” mientras ONG y asociaciones piden vías de migración seguras y legales",
-"a": [
-"italia"
 ],
 "l": []
 },
@@ -215,18 +344,6 @@
 "l": []
 },
 {
-"t": "La Casa Blanca agita la idea de una intervención militar en Cuba y afirma que los cubanos estarían “mejor”",
-"u": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
-"m": "El País",
-"f": "2026-12-19T18:17:42Z",
-"r": "El nuevo secretario de prensa de Trump afirma cualquier medida en la isla cumple la ley estadounidense",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Reino Unido: el rey Carlos III se pronuncia en el debate sobre la Cámara de los Lores",
 "u": "https://www.france24.com/es/video/20261219-reino-unido-el-rey-carlos-iii-se-pronuncia-en-el-debate-sobre-la-c%C3%A1mara-de-los-lores",
 "m": "France 24",
@@ -234,17 +351,6 @@
 "r": "El primer ministro británico, Andy Burnham, propone abolir la histórica Cámara de los Lores y sustituirla por un Senado electo que represente a las naciones y regiones del Reino Unido. La reforma, incluida en su plan de gobierno a diez años, enfrenta una…",
 "a": [
 "reino_unido"
-],
-"l": []
-},
-{
-"t": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
-"u": "https://www.europapress.es/internacional/noticia-detenidas-otras-tres-personas-relacion-explosion-mina-noreste-india-20261219185849.html",
-"m": "Europa Press",
-"f": "2026-12-19T17:58:49Z",
-"r": "Tres personas se han entregado este sábado ante el tribunal de Asansol, en relación con la explosión en una mina de carbón en Chinakuri, en el noreste de India, elevando a seis el número total de detenidos por el caso, en un incidente en el que han muerto 42…",
-"a": [
-"india"
 ],
 "l": []
 },
@@ -337,12 +443,10 @@
 "u": "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
 "m": "Europa Press",
 "f": "2026-12-19T15:56:43Z",
-"r": "Francia y Alemania denuncia que Moscú \"sigue optando por la escalada\" y piden respeto al alto el fuego que entrará en vigor en unos días",
+"r": "Los Estados miembros de la Unión Europea, así como las instituciones comunitarias, han denunciado este sábado los ataques rusos contra buques mercantes en el mar Negro, en aguas rumanas, como una prueba de que el Kremlin \"no tiene intención de poner fin a su…",
 "a": [
 "rusia",
-"ue",
-"alemania",
-"francia"
+"ue"
 ],
 "l": []
 },
@@ -393,18 +497,6 @@
 "l": []
 },
 {
-"t": "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.",
-"u": "https://www.france24.com/es/video/20261219-cuba-ciudadanos-buscan-alternativas-ante-los-apagones-y-las-restricciones-petroleras-de-ee-uu",
-"m": "France 24",
-"f": "2026-12-19T14:39:31Z",
-"r": "Cuba enfrenta una profunda crisis energética y económica, agravada por las restricciones petroleras de Estados Unidos. La escasez de combustible, los apagones y la falta de productos básicos afectan a la población, mientras algunos cubanos recurren a paneles…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Siria y Nepal: ONU debe investigar ataque israelí que dejó 4 muertos",
 "u": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -420,30 +512,6 @@
 ]
 },
 {
-"t": "Alemania abre el debate sobre una posible prohibición del partido ultraderechista AfD",
-"u": "https://www.france24.com/es/video/20261219-alemania-abre-el-debate-sobre-una-posible-prohibici%C3%B3n-del-partido-ultraderechista-afd",
-"m": "France 24",
-"f": "2026-12-19T14:34:39Z",
-"r": "Alemania abre el debate sobre una posible prohibición del partido de ultraderecha Alternativa para Alemania (AfD). El Bundesrat, la Cámara Alta del Parlamento, respaldó una moción no vinculante para examinar su eventual ilegalización. La iniciativa genera…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Hamás acusa a Eisenkot de “desprecio flagrante” de los acuerdos",
-"u": "https://www.dw.com/es/hamás-acusa-a-eisenkot-de-desprecio-flagrante-de-los-acuerdos/a-80266425?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-19T13:52:00Z",
-"r": "Basem Naim aseguró que el nuevo primer ministro de Israel no cumple los compromisos de la hoja de ruta fijada por la Junta de Paz.",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
 "m": "France 24",
@@ -453,15 +521,6 @@
 "eeuu",
 "cuba"
 ],
-"l": []
-},
-{
-"t": "Dos presos protagonizan una fuga de película en Bélgica serrando barrotes y usando sábanas para huir",
-"u": "https://elpais.com/internacional/2026-12-19/dos-presos-protagonizan-una-fuga-de-pelicula-en-belgica-serrando-barrotes-y-usando-sabanas-para-huir.html",
-"m": "El País",
-"f": "2026-12-19T13:11:11Z",
-"r": "La evasión se produce días despues de que otra presa, condenada por asesinato, escapara de una cárcel del país haciéndose pasar por su hija",
-"a": [],
 "l": []
 },
 {
@@ -487,32 +546,6 @@
 "a": [
 "eeuu",
 "venezuela"
-],
-"l": []
-},
-{
-"t": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
-"u": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-19T10:07:00Z",
-"r": "El presidente de Estados Unidos dijo que tiene una “muy buena relación” con el líder norcoreano. Las declaraciones las hizo durante un encuentro con el mandatario surcoreano Lee Jae-myung.",
-"a": [
-"eeuu",
-"corea_n",
-"corea_s"
-],
-"l": []
-},
-{
-"t": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
-"u": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
-"m": "El País",
-"f": "2026-12-19T08:53:42Z",
-"r": "El mandatario estadounidense también presionó de nuevo a su homólogo surcoreano para que aumente su gasto en Defensa o retirará sus tropas",
-"a": [
-"eeuu",
-"corea_n",
-"corea_s"
 ],
 "l": []
 },
@@ -671,29 +704,6 @@
 "r": "El número de fallecidos por el deslizamiento de lodo y piedras ocurrido el miércoles en el distrito de Ascensión, en el sur de Perú, subió a 21, mientras que otras 13 personas permanecen desaparecidas. Las autoridades reportan además 190 damnificados y 40…",
 "a": [
 "peru"
-],
-"l": []
-},
-{
-"t": "A un año de la firma, el acuerdo UE-Mercosur empieza a dar frutos",
-"u": "https://www.dw.com/es/a-un-año-de-la-firma-el-acuerdo-ue-mercosur-empieza-a-dar-frutos/a-80255477?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-17T16:47:00Z",
-"r": "El acuerdo de libre comercio entre la UE y Mercosur se firmó hace un año. Sudamérica hace un balance positivo, pero también insta a ambos bloques a hacer sus deberes.",
-"a": [
-"ue"
-],
-"l": []
-},
-{
-"t": "Israel suministrará misiles a Alemania por 5.000 millones de dólares",
-"u": "https://www.dw.com/es/israel-suministrará-misiles-a-alemania-por-5-000-millones-de-dólares/a-80255452?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-17T14:43:00Z",
-"r": "Israel y Alemania firmaron un acuerdo millonario para la adquisición de misiles de precisión y de entrenamiento por el Ejército alemán, anunció Israel.",
-"a": [
-"alemania",
-"israel"
 ],
 "l": []
 },
@@ -878,19 +888,6 @@
 "a": [
 "eeuu",
 "colombia"
-],
-"l": []
-},
-{
-"t": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
-"m": "France 24",
-"f": "2026-12-15T02:22:37Z",
-"r": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la…",
-"a": [
-"colombia",
-"cuba",
-"nicaragua"
 ],
 "l": []
 }
