@@ -1,5 +1,5 @@
 {
-"act": "2026-12-20T23:42:44Z",
+"act": "2026-12-21T05:55:35Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,110 @@
 "France 24"
 ],
 "n": [
+{
+"t": "La ‘madrasización’ de Afganistán: cómo los talibanes adoctrinan a la infancia en su ideología radical",
+"u": "https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html",
+"m": "El País",
+"f": "2026-12-21T04:30:01Z",
+"r": "Los fundamentalistas han decidido unificar el programa educativo de las escuelas primarias públicas y las coránicas, cuyo número se ha practicamente quintuplicado",
+"a": [
+"afganistan"
+],
+"l": []
+},
+{
+"t": "Irán se busca las vueltas para burlar el bloqueo económico estadounidense",
+"u": "https://elpais.com/internacional/2026-12-21/iran-se-busca-las-vueltas-para-burlar-el-bloqueo-economico-estadounidense.html",
+"m": "El País",
+"f": "2026-12-21T04:30:01Z",
+"r": "Pese a la sequía de sus petroleros en Ormuz, la República Islámica ha encontrado pequeñas vías de escape para sus combustibles y compensa la merma con peajes",
+"a": [
+"eeuu",
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Kaliningrado, el enclave desde el que Rusia siembra incertidumbre y presiona a la OTAN",
+"u": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
+"m": "El País",
+"f": "2026-12-21T04:30:01Z",
+"r": "El Kremlin combina un aumento de vuelos militares, planes de traslado de tropas y amenazas nucleares para intimidar a los aliados",
+"a": [
+"rusia",
+"otan"
+],
+"l": []
+},
+{
+"t": "Tras la pista del vuelo MH370, el persistente enigma de la aviación civil",
+"u": "https://elpais.com/internacional/2026-12-21/tras-la-pista-del-vuelo-mh370-el-persistente-enigma-de-la-aviacion-civil.html",
+"m": "El País",
+"f": "2026-12-21T04:30:01Z",
+"r": "El avión de Malaysian Airlines desapareció en 2014 con 239 personas a bordo. Una nueva misión busca respuestas. Otra vez",
+"a": [],
+"l": []
+},
+{
+"t": "Ley seca en Navidad para los jubilados de La Courneuve",
+"u": "https://elpais.com/internacional/2026-12-21/ley-seca-en-navidad-para-los-jubilados-de-la-courneuve.html",
+"m": "El País",
+"f": "2026-12-21T04:30:00Z",
+"r": "El alcalde de este municipio parisino causa controversia al eliminar el alcohol de las celebraciones oficiales y de las cestas navideñas que el Ayuntamiento regala a los mayores",
+"a": [],
+"l": []
+},
+{
+"t": "Dos buques se incendian tras ataques en el estrecho de Ormuz",
+"u": "https://www.dw.com/es/dos-buques-se-incendian-tras-ataques-en-el-estrecho-de-ormuz/a-80268690?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-21T03:10:00Z",
+"r": "La agencia británica UKMTO, encargada de emitir alertas a barcos mercantes, urgió a otras naves en la zona a extremar las precauciones.",
+"a": [
+"reino_unido"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "¿Milicias apoyadas por Israel en Gaza? Operaciones contra Hamás y denuncias de asesinatos",
+"u": "https://www.france24.com/es/video/20261221-milicias-apoyadas-por-israel-en-gaza-operaciones-contra-ham%C3%A1s-y-denuncias-de-asesinatos",
+"m": "France 24",
+"f": "2026-12-21T02:04:56Z",
+"r": "Una investigación de Reuters revela que cerca de 1.000 combatientes de milicias palestinas estarían colaborando con el Ejército israelí en operaciones contra Hamás en la Franja de Gaza. Estos grupos participarían en acciones militares, controlarían puestos de…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "¿Qué tan probable es una intervención militar estadounidense en Cuba?",
+"u": "https://www.france24.com/es/video/20261221-qu%C3%A9-tan-probable-es-una-intervenci%C3%B3n-militar-estadounidense-en-cuba",
+"m": "France 24",
+"f": "2026-12-21T02:01:17Z",
+"r": "Las especulaciones sobre una posible intervención militar de Estados Unidos en Cuba aumentan tras las declaraciones de Donald Trump y las advertencias de Washington sobre la necesidad de un cambio político en la isla.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Arie Kacowicz: \"El problema esencial es que Netanyahu no acepta la legitimidad del Gobierno\"",
+"u": "https://www.france24.com/es/video/20261221-arie-kacowicz-el-problema-esencial-es-que-netanyahu-no-acepta-la-legitimidad-del-gobierno",
+"m": "France 24",
+"f": "2026-12-21T01:05:05Z",
+"r": "Las protestas contra el Gobierno de Gadi Eisenkot en Israel generan preocupación por el aumento de la violencia y las tensiones entre las comunidades judía y árabe. Arie Kacowicz, politólogo y profesor titular de Relaciones Internacionales de la Universidad…",
+"a": [
+"israel"
+],
+"l": []
+},
 {
 "t": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
@@ -330,17 +434,6 @@
 "l": []
 },
 {
-"t": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
-"u": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
-"m": "El País",
-"f": "2026-12-20T12:43:44Z",
-"r": "El presidente de EE UU, cuyo partido republicano sufrió una debacle en los comicios de medio mandato, dice que aún no se difundirá el documento",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "La ONU denuncia decenas de civiles muertos y cientos de heridos en ataques con drones en Darfur Sur",
 "u": "https://www.europapress.es/internacional/noticia-onu-denuncia-decenas-civiles-muertos-cientos-heridos-ataques-drones-darfur-sur-sudan-20261220113837.html",
 "m": "Europa Press",
@@ -355,17 +448,6 @@
 ]
 },
 {
-"t": "Cómo Viktor Orbán logró crear una red de vigilancia estatal en Hungría",
-"u": "https://www.dw.com/es/cómo-viktor-orbán-logró-crear-una-red-de-vigilancia-estatal-en-hungría/a-80267116?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-20T10:07:00Z",
-"r": "Según un informe de seguridad nacional desclasificado, el servicio de inteligencia de Hungría llevó a cabo una vigilancia ilegal sobre la oposición y sobre Peter Magyar, que se convirtió en primer ministro.",
-"a": [
-"hungria"
-],
-"l": []
-},
-{
 "t": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
 "u": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -373,17 +455,6 @@
 "r": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.",
 "a": [
 "israel"
-],
-"l": []
-},
-{
-"t": "Jordania ejecuta a los tres autores del ataque mortal contra una iglesia el pasado octubre",
-"u": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
-"m": "El País",
-"f": "2026-12-20T09:27:30Z",
-"r": "El país ha aplicado la pena de muerte en la horca contra nueve convictos este domingo, algo sin precedentes desde 2017",
-"a": [
-"jordania"
 ],
 "l": []
 },
@@ -400,17 +471,6 @@
 "l": []
 },
 {
-"t": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
-"u": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-20T07:59:00Z",
-"r": "Según las autoridades rusas impuestas en la península ilegalmente anexionada de Crimea, el tráfico de ferrocarriles debió ser nuevamente suspendido.",
-"a": [
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Al menos tres muertos y 20 heridos tras varios ataques aéreos rusos contra la ciudad ucraniana de Zaporiyia",
 "u": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-20-heridos-varios-ataques-aereos-rusos-contra-ciudad-ucraniana-zaporiyia-20261220072830.html",
 "m": "Europa Press",
@@ -422,6 +482,17 @@
 "l": [
 "donbas"
 ]
+},
+{
+"t": "Delirio trumpista en Doral, naufragio en Washington",
+"u": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
+"m": "El País",
+"f": "2026-12-20T04:30:01Z",
+"r": "Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas",
+"a": [
+"eeuu"
+],
+"l": []
 },
 {
 "t": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
@@ -457,59 +528,11 @@
 "l": []
 },
 {
-"t": "Delirio trumpista en Doral, naufragio en Washington",
-"u": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Los rohinyás ganan en La Haya, pero siguen perdiendo en su tierra natal: “No se puede devolver a las víctimas de un genocidio a los perpretadores”",
-"u": "https://elpais.com/internacional/2026-12-20/los-rohinyas-ganan-en-la-haya-pero-siguen-perdiendo-en-su-tierra-natal-no-se-puede-devolver-a-las-victimas-de-un-genocidio-a-sus-perpretadores.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "La histórica sentencia apenas ha alterado la situación de una minoría que sigue sufriendo persecución tanto del Ejército birmano como de la guerrilla que ahora controla buena parte de su territorio",
-"a": [
-"paises_bajos",
-"myanmar"
-],
-"l": []
-},
-{
 "t": "Entre cánticos racistas, Netanyahu amenaza con más protestas en Israel, hasta tumbar a Eisenkot",
 "u": "https://www.france24.com/es/video/20261220-entre-c%C3%A1nticos-racistas-netanyahu-amenaza-con-m%C3%A1s-protestas-en-israel-hasta-tumbar-a-eisenkot",
 "m": "France 24",
 "f": "2026-12-20T01:23:41Z",
 "r": "Cientos de personas atendieron al llamado del ex primer ministro y ahora líder de la oposición, Benjamin Netanyahu. Con consignas racistas y algunos actos violentos, seguidores de la derecha, la extrema derecha y colonos israelíes de Cisjordania ocupada…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
-"u": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
-"m": "France 24",
-"f": "2026-12-20T01:22:44Z",
-"r": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó una resolución que pone fin a las operaciones de los cascos azules en Líbano desde el 31 de diciembre, pero con permisos para seguir cumpliendo algunas de sus funciones durante 2027 mientras se…",
-"a": [
-"israel",
-"onu"
-],
-"l": []
-},
-{
-"t": "Netanyahu pide derrocar a Eisenkot, mientras siguen los ataques israelíes en Gaza",
-"u": "https://www.france24.com/es/medio-oriente/20261220-netanyahu-pide-derrocar-a-eisenkot-mientras-siguen-los-ataques-israel%C3%ADes-en-gaza",
-"m": "France 24",
-"f": "2026-12-20T01:17:07Z",
-"r": "Miles de personas protestaron el sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a la que ha calificado de \"partidaria del terrorismo\". En Gaza,…",
 "a": [
 "israel"
 ],
@@ -527,19 +550,6 @@
 "eeuu"
 ],
 "l": []
-},
-{
-"t": "Gaza: nuevos ataques israelíes evidencian continuidad de la estrategia militar en Gobierno Eisenkot",
-"u": "https://www.france24.com/es/video/20261219-gaza-nuevos-ataques-israel%C3%ADes-evidencian-continuidad-de-la-estrategia-militar-en-gobierno-eisenkot",
-"m": "France 24",
-"f": "2026-12-19T23:37:50Z",
-"r": "Nuevos bombardeos israelíes en la Franja de Gaza dejan varias víctimas mortales, entre ellas menores de edad. En Deir al-Balah, una familia despide a su hija de 15 años, que soñaba con ser médica. Mientras aumentan las denuncias de violaciones de la tregua,…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay",
@@ -568,17 +578,6 @@
 "l": []
 },
 {
-"t": "Abucheos al vicepresidente estadounidense JD Vance en una conferencia conservadora",
-"u": "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
-"m": "El País",
-"f": "2026-12-19T22:34:51Z",
-"r": "El político conservador desestima las críticas de “unos mocosos” en medio de la frustración por la debacle republicana en las elecciones de medio mandato",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
 "u": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
 "m": "El País",
@@ -597,17 +596,6 @@
 "r": "El ex primer ministro llama “fascista” a Yair Golán, el ministro que ha sucedido a Ben Gvir, en una protesta que deja 11 arrestados y 10 policías heridos",
 "a": [
 "israel"
-],
-"l": []
-},
-{
-"t": "Alemania, frente al dilema de frenar a la extrema derecha de AfD, que ya está en el poder",
-"u": "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html",
-"m": "El País",
-"f": "2026-12-19T17:36:47Z",
-"r": "El cordón sanitario al partido ultra, que ya lidera un gobierno regional, ha fracasado. Ahora se intenta declararlo inconstitucional",
-"a": [
-"alemania"
 ],
 "l": []
 },
@@ -676,41 +664,6 @@
 "a": [
 "eeuu",
 "colombia"
-],
-"l": []
-},
-{
-"t": "¿Qué supone para Asia una tregua comercial entre Trump y Xi?",
-"u": "https://www.dw.com/es/¿qué-supone-para-asia-una-tregua-comercial-entre-trump-y-xi/a-80265208?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T20:40:00Z",
-"r": "El conflicto comercial entre EE. UU. y China ha abierto nuevas oportunidades para India y el sudeste asiático. Un acuerdo entre Trump y Xi podría reducir los incentivos para trasladar más producción a estas regiones.",
-"a": [
-"eeuu",
-"china",
-"india"
-],
-"l": []
-},
-{
-"t": "Espacios de resistencia en Sajonia-Anhalt ante el giro a la derecha",
-"u": "https://www.dw.com/es/espacios-de-resistencia-en-sajonia-anhalt-ante-el-giro-a-la-derecha/a-80263815?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T17:52:00Z",
-"r": "Un partido de extrema derecha asume por primera vez el gobierno de un estado federado alemán. ¿Cómo pueden los medios de comunicación libres, las iglesias y las iniciativas hacer frente a una política autoritaria?",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra",
-"u": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-18T12:34:00Z",
-"r": "Según cifras oficales, la economía iraní se ve fuertemente lastrada por la caída del 31,2 % en la extracción de petróleo y gas natural, en medio de la guerra, el bloqueo naval y las sanciones estadounidenses.",
-"a": [
-"iran"
 ],
 "l": []
 },
@@ -837,42 +790,6 @@
 "f": "2026-12-16T08:06:53Z",
 "r": "Impunidad, personalización de la república, un estado que se acopla con depredadores económicos en vez de atarlos: todo pudo verse en la cumbre",
 "a": [],
-"l": []
-},
-{
-"t": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
-"m": "France 24",
-"f": "2026-12-16T03:14:13Z",
-"r": "No tiene que dispararse una sola bala. O tal vez sí, como las que acabaron con las vidas de Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El concepto de hostilidad ha evolucionado en los últimos años en América Latina, donde el último…",
-"a": [
-"colombia",
-"peru",
-"ecuador"
-],
-"l": []
-},
-{
-"t": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
-"u": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
-"m": "El País",
-"f": "2026-12-16T01:36:00Z",
-"r": "El Gobierno de la isla anuncia la medida de gracia por Navidad, sin aclarar si entre los beneficiados se incluyen los prisioneros políticos",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
-"m": "France 24",
-"f": "2026-12-15T23:56:35Z",
-"r": "Cientos de reclusos han muerto en las cárceles de El Salvador durante la cruenta guerra antipandillas del presidente Nayib Bukele. La agencia AFP reveló en un reportaje, con base en documentos y testimonios, que algunos fueron arrojados a fosas comunes o sus…",
-"a": [
-"el_salvador"
-],
 "l": []
 }
 ]
