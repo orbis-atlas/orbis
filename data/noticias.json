@@ -1,5 +1,5 @@
 {
-"act": "2026-12-22T06:51:24Z",
+"act": "2026-12-22T15:58:33Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,330 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política) en Chile",
+"u": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-22T15:55:09Z",
+"r": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
+"a": [
+"reino_unido",
+"chile"
+],
+"l": []
+},
+{
+"t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+"u": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-22T15:34:55Z",
+"r": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Francia cierra 2026 con un repunte de ciberataques",
+"u": "https://www.france24.com/es/video/20261222-francia-cierra-2026-con-un-repunte-de-ciberataques",
+"m": "France 24",
+"f": "2026-12-22T14:51:04Z",
+"r": "Los datos personales de varios miles de franceses se han visto comprometidos en ciberataques que han afectado especialmente a grandes cadenas comerciales. Ante el aumento de los ataques contra los bancos, un funcionario del Banco Central Europeo recomendó a…",
+"a": [
+"ue",
+"francia"
+],
+"l": []
+},
+{
+"t": "Zelenski asume que China \"no estará del lado\" de Ucrania y valora su \"distancia\" respecto a Rusia",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-asume-china-no-estara-lado-ucrania-valora-distancia-respecto-rusia-20261222154343.html",
+"m": "Europa Press",
+"f": "2026-12-22T14:43:43Z",
+"r": "El presidente ucraniano, Volodimir Zelenski, ha asumido este martes que China \"no estará del lado\" de Kiev en la guerra, si bien ha valorado positivamente que se mantenga al margen de las negociaciones de paz antes que alinearse por completo con Rusia.",
+"a": [
+"china",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump y Eisenkot se ven por primera vez; con estilos distintos, pero la vista puesta en Gaza e Irán",
+"u": "https://www.france24.com/es/video/20261222-trump-y-eisenkot-se-ven-por-primera-vez-con-estilos-distintos-pero-la-vista-puesta-en-gaza-e-ir%C3%A1n",
+"m": "France 24",
+"f": "2026-12-22T14:43:21Z",
+"r": "Gadi Eisenkot se reunirá este martes por primera vez con Donald Trump desde que asumió el cargo. El encuentro en Mar-a-Lago será \"muy breve y conciso\", según el líder israelí, y llega tras las tensiones entre ambos países por las guerras en Gaza e Irán.…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Chile sancionará a Anglo American por un vertido contaminante en un afluente del río Mapocho",
+"u": "https://www.france24.com/es/video/20261222-chile-sancionar%C3%A1-a-anglo-american-por-un-vertido-contaminante-en-un-afluente-del-r%C3%ADo-mapocho",
+"m": "France 24",
+"f": "2026-12-22T14:42:27Z",
+"r": "El Gobierno de Chile impondrá sanciones contra el gigante mundial de la minería de cobre Anglo American por un reciente vertido contaminante en un afluente del río Mapocho, clave para el abastecimiento de agua en la capital y la agricultura en el centro del…",
+"a": [
+"chile"
+],
+"l": []
+},
+{
+"t": "Las prioridades de Gadi Eisenkot en su primera visita a Estados Unidos",
+"u": "https://www.france24.com/es/video/20261222-las-prioridades-de-gadi-eisenkot-en-su-primera-visita-a-estados-unidos",
+"m": "France 24",
+"f": "2026-12-22T14:38:36Z",
+"r": "Durante su primera visita a Estados Unidos, Eisenkot se propone restablecer el apoyo bipartidista estadounidense del que Israel gozaba desde hace poco, establecer una buena relación de trabajo con Trump y sacar a Israel del aislamiento internacional tras las…",
+"a": [
+"eeuu",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
+"u": "https://www.dw.com/es/merz-rechaza-impulsar-un-proceso-para-ilegalizar-el-partido-afd/a-80279558?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-22T14:20:00Z",
+"r": "El canciller alemán descarta crear una comisión para evaluar la prohibición del partido de ultraderecha AfD, pese al respaldo de 12 de los 16 estados federados. Advierte de que el debate podría beneficiar a AfD.",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+"u": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+"m": "El País",
+"f": "2026-12-22T13:52:46Z",
+"r": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "En directo: Macron anuncia que hablará con Eisenkot sobre la retirada de las tropas israelíes de Líbano",
+"u": "https://www.france24.com/es/medio-oriente/20261222-en-directo-macron-se-re%C3%BAne-con-aoun-en-l%C3%ADbano-en-medio-de-las-tensiones-por-el-desarme-de-hezbol%C3%A1",
+"m": "France 24",
+"f": "2026-12-22T13:44:12Z",
+"r": "El presidente francés, Emmanuel Macron, pidió este martes la retirada gradual de las tropas israelíes de Líbano y anunció que abordará el tema con el primer ministro israelí, Gadi Eisenkot, tras reunirse en Beirut con su homólogo libanés, Joseph Aoun. En…",
+"a": [
+"eeuu",
+"francia",
+"iran",
+"israel",
+"irak",
+"yemen"
+],
+"l": [
+"mar_rojo",
+"natanz"
+]
+},
+{
+"t": "¿Socava la ocupación israelí del sur de Siria la seguridad de Israel?",
+"u": "https://www.dw.com/es/¿socava-la-ocupación-israelí-del-sur-de-siria-la-seguridad-de-israel/a-80271807?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-22T13:42:00Z",
+"r": "La muerte de cascos azules de la ONU a manos de tropas israelíes subraya la necesidad de un acuerdo de seguridad entre Israel y Siria. ¿Ocupará el tema un lugar prioritario para el nuevo Gobierno israelí?",
+"a": [
+"israel",
+"siria",
+"onu"
+],
+"l": [
+"siria"
+]
+},
+{
+"t": "Alemania frustra un ataque contra una empresa de drones para Ucrania",
+"u": "https://www.dw.com/es/alemania-frustra-un-ataque-contra-una-empresa-de-drones-para-ucrania/a-80277777?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-22T13:27:00Z",
+"r": "Han sido detenidos dos sospechosos de nacionalidad letona. Habían escondido materiales para fabricar cócteles molotov cerca de una compañía que suministra piezas para drones utilizados en Ucrania.",
+"a": [
+"alemania",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+"u": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+"m": "El País",
+"f": "2026-12-22T13:15:06Z",
+"r": "Pekín acusa a Washington de “coaccionar” a terceros países para que acepten una legislación “arbitraria”, mientras los republicanos avisan: “No permitiremos que China robe nuestra tecnología”",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Ascienden a 20 los muertos por la grave explosión en una fábrica de armas de Serbia",
+"u": "https://www.europapress.es/internacional/noticia-ascienden-20-muertos-grave-explosion-fabrica-armas-serbia-20261222135415.html",
+"m": "Europa Press",
+"f": "2026-12-22T12:54:15Z",
+"r": "El balance de víctimas mortales por la grave explosión registrada la semana pasada en la fábrica de armas de Baric, a las afueras de la capital de Serbia, Belgrado, ha subido hasta los 20 fallecidos, según han confirmado las autoridades del país balcánico.",
+"a": [
+"serbia"
+],
+"l": []
+},
+{
+"t": "La UE ve amenazada su soberanía económica con la ley estadounidense que restringe las exportaciones a China",
+"u": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html",
+"m": "El País",
+"f": "2026-12-22T12:28:34Z",
+"r": "Países Bajos advierte del impacto sobre ASML, la tecnológica europea más valiosa",
+"a": [
+"eeuu",
+"china",
+"ue",
+"paises_bajos"
+],
+"l": []
+},
+{
+"t": "Merz se opone a crear un grupo que analice la ilegalización de AfD",
+"u": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html",
+"m": "El País",
+"f": "2026-12-22T12:23:31Z",
+"r": "El canciller no considera que su Gobierno tenga la responsabilidad de iniciar el proceso contra el partido ultra y lo deja en manos de los Estados",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Corea del Norte adopta “medidas adicionales” para reforzar su capacidad nuclear",
+"u": "https://elpais.com/internacional/2026-12-22/corea-del-norte-adopta-medidas-adicionales-para-reforzar-su-capacidad-nuclear.html",
+"m": "El País",
+"f": "2026-12-22T11:39:23Z",
+"r": "El líder norcoreano, Kim Jong-un, evita señalar a Estados Unidos o Japón pese a las recientes amenazas de Pyongyang tras el rearme nipón",
+"a": [
+"eeuu",
+"japon",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "Irán cierra oficinas, colegios y universidades por tercera vez este mes para ahorrar energía",
+"u": "https://elpais.com/internacional/2026-12-22/iran-cierra-oficinas-colegios-y-universidades-por-tercera-vez-en-un-mes-para-ahorrar-energia.html",
+"m": "El País",
+"f": "2026-12-22T10:45:04Z",
+"r": "La escasez de combustible, agravada por las sanciones internacionales y la guerra, causa apagones de varias horas a diario en distintas zonas del país",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "Rusia anuncia la toma de otras dos localidades en las provincias ucranianas Járkov y Dnipropetrovsk",
+"u": "https://www.europapress.es/internacional/noticia-rusia-anuncia-toma-otras-dos-localidades-provincias-ucranianas-jarkov-dnipropetrovsk-20261222104445.html",
+"m": "Europa Press",
+"f": "2026-12-22T09:44:45Z",
+"r": "El Gobierno de Rusia ha anunciado este martes la toma de otras dos localidades en las provincias ucranianas Járkov y Dnipropetrovsk, en el marco de sus avances territoriales desde el inicio de la invasión de Ucrania, desatada en febrero de 2022 por orden del…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Irán acusa a EEUU del ataque \"terrorista\" a un vehículo en Irak que mató a cuatro personas, incluidos tres iraníes",
+"u": "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
+"m": "Europa Press",
+"f": "2026-12-22T09:19:15Z",
+"r": "El Gobierno de Irán ha acusado este martes a Estados Unidos del ataque \"terrorista\" ejecutado el lunes contra un vehículo en el sur de Irak, un suceso que se saldó con al menos cuatro muertos, entre ellos tres ciudadanos iraníes, todos ellos miembros de la…",
+"a": [
+"eeuu",
+"iran",
+"irak"
+],
+"l": []
+},
+{
+"t": "EEUU aprueba una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-aprueba-posible-venta-arabia-saudi-sistema-alerta-misiles-balisticos-20261222100053.html",
+"m": "Europa Press",
+"f": "2026-12-22T09:00:53Z",
+"r": "El Gobierno de Estados Unidos ha aprobado una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos y comunicaciones por satélite por valor de 12.000 millones de dólares (cerca de 11.200 millones de euros), en medio de la…",
+"a": [
+"eeuu",
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Eisenkot niega que Netanyahu le informara de nuevos planes para atacar Irán y pide una investigación",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-niega-netanyahu-le-informara-nuevos-planes-atacar-iran-pide-investigacion-20261222094728.html",
+"m": "Europa Press",
+"f": "2026-12-22T08:47:28Z",
+"r": "El primer ministro de Israel, Gadi Eisenkot, ha negado este martes que su predecesor en el cargo, Benjamin Netanyahu, le informara de planes para lanzar un nuevo ataque contra Irán durante el traspaso de poderes, después de que el ahora opositor le acusara de…",
+"a": [
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Irán promete \"una dolorosa venganza\" por los \"precipitados asesinatos\" en Irak",
+"u": "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html",
+"m": "Europa Press",
+"f": "2026-12-22T08:12:28Z",
+"r": "Las autoridades de Irán han advertido este martes de que habrá \"una dolorosa venganza\" contra los responsables de \"precipitados asesinatos\", tras la muerte de cuatro personas, incluidos tres iraníes, en un bombardeo ejecutado el lunes contra un vehículo en el…",
+"a": [
+"iran",
+"irak"
+],
+"l": []
+},
+{
+"t": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
+"u": "https://www.europapress.es/internacional/noticia-fuerzas-armadas-iranies-anuncian-tres-petroleros-incendiados-chocar-minas-navales-estrecho-ormuz-20261222064227.html",
+"m": "Europa Press",
+"f": "2026-12-22T05:42:27Z",
+"r": "La Fuerza Naval de Guardia Revolucionaria Islámica de Irán ha afirmado en la madrugada de este martes que \"dos buques petroleros infractores\" de sus directrices para el tráfico marítimo en el estrecho de Ormuz \"han sufrido explosiones e incendios tras chocar…",
+"a": [
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Eisenkot viaja a EEUU para reunirse con Trump, a quien define como \"el mayor amigo del Estado de Israel\"",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-viaja-eeuu-reunirse-trump-quien-define-mayor-amigo-estado-israel-20261222061735.html",
+"m": "Europa Press",
+"f": "2026-12-22T05:17:35Z",
+"r": "El primer ministro de Israel, Gadi Eisenkot, ha partido en la madrugada de este martes con destino a Estados Unidos, donde tiene prevista una reunión con quien ha definido como \"el mayor amigo del Estado de Israel: el presidente (Donald) Trump\", en el que…",
+"a": [
+"eeuu",
+"israel"
+],
+"l": []
+},
 {
 "t": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
 "u": "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -59,18 +383,6 @@
 "l": []
 },
 {
-"t": "La UE insta a EEUU a dialogar antes de que entre en vigor la Ley MATCH de control de exportaciones de hardware",
-"u": "https://www.europapress.es/internacional/noticia-ue-insta-eeuu-dialogar-antes-vigor-ley-match-control-exportaciones-hardware-20261222035053.html",
-"m": "Europa Press",
-"f": "2026-12-22T02:50:53Z",
-"r": "La Unión Europea (UE) ha lamentado la aprobación este lunes en el Congreso de Estados unidos de la Ley de Alineación Multilateral de Controles Tecnológicos sobre Hardware (MATCH, por sus siglas en inglés) y ha instado a Washington a dialogar con los…",
-"a": [
-"eeuu",
-"ue"
-],
-"l": []
-},
-{
 "t": "Corea del Norte: Kim Jong-un promete reforzar su arsenal nuclear",
 "u": "https://www.dw.com/es/corea-del-norte-kim-jong-un-promete-reforzar-su-arsenal-nuclear/a-80273336?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -78,18 +390,6 @@
 "r": "La declaración, según expertos, sugiere que Pyongyang no tiene la intención de renunciar a sus armas nucleares.",
 "a": [
 "corea_n"
-],
-"l": []
-},
-{
-"t": "La Cámara de Representantes de EEUU envía a la Casa Blanca un paquete de restricciones al acceso de China a chips de IA",
-"u": "https://www.europapress.es/internacional/noticia-camara-representantes-eeuu-envia-casa-blanca-paquete-restricciones-acceso-china-chips-ia-20261222023302.html",
-"m": "Europa Press",
-"f": "2026-12-22T01:33:02Z",
-"r": "La Cámara de Representantes de Estados Unidos ha aprobado por unanimidad este lunes el paquete de medidas impulsado en la víspera desde el Senado para restringir la venta de chips avanzados de inteligencia artificial (IA) a China, llevando el conjunto de…",
-"a": [
-"eeuu",
-"china"
 ],
 "l": []
 },
@@ -115,17 +415,6 @@
 "eeuu",
 "venezuela",
 "emiratos"
-],
-"l": []
-},
-{
-"t": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
-"u": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-22T01:10:40Z",
-"r": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
-"a": [
-"reino_unido"
 ],
 "l": []
 },
@@ -248,28 +537,6 @@
 "l": []
 },
 {
-"t": "El Consejo de Seguridad recomienda a Catherine Pollard como secretaria general interina de la ONU",
-"u": "https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html",
-"m": "Europa Press",
-"f": "2026-12-21T21:44:35Z",
-"r": "El Consejo de Seguridad de la ONU ha aprobado este lunes una resolución en la que recomienda el nombramiento de la guyanesa Catherine Pollard como secretaria general interina de la ONU en sustitución de António Guterres, aunque la decisión final dependerá la…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Propuesta Catherine Pollard como secretaria general interina de la ONU",
-"u": "https://www.dw.com/es/propuesta-catherine-pollard-como-secretaria-general-interina-de-la-onu/a-80273221?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-21T21:40:00Z",
-"r": "El Consejo de Seguridad de Naciones Unidas recomienda a la alta funcionaria internacional guyanesa para suceder temporalmente y sin poder postularse al cargo a António Guterres, cuyo mandato termina el 31 de diciembre.",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
 "u": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n",
 "m": "France 24",
@@ -279,6 +546,18 @@
 "eeuu",
 "iran",
 "israel"
+],
+"l": []
+},
+{
+"t": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
+"u": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
+"m": "El País",
+"f": "2026-12-21T21:12:56Z",
+"r": "La guyanesa, que trabaja en Naciones Unidas desde hace 37 años, llega a la cumbre del organismo sin perfil político y con el visto bueno de Trump",
+"a": [
+"eeuu",
+"onu"
 ],
 "l": []
 },
@@ -301,18 +580,6 @@
 "r": "El Consejo de Seguridad propone una solución ‘in extremis’ a solo 10 días de que venza el mandato de Guterres. La Asamblea General tendrá ahora que votar la iniciativa",
 "a": [
 "onu"
-],
-"l": []
-},
-{
-"t": "¿Qué pasará en 2027 con el conflicto entre Irán y Estados Unidos?",
-"u": "https://www.dw.com/es/¿qué-pasará-en-2027-con-el-conflicto-entre-irán-y-estados-unidos/a-80273026?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-21T20:32:00Z",
-"r": "En el conflicto entre Irán y Estados Unidos no se vislumbra ninguna solución. El régimen iraní podría resistir. Teherán se prepara para una confrontación prolongada, advierten expertos.",
-"a": [
-"eeuu",
-"iran"
 ],
 "l": []
 },
@@ -340,50 +607,13 @@
 "l": []
 },
 {
-"t": "Regresa la circulación de trenes en el puente de Crimea; Ucrania promete reanudar los ataques",
-"u": "https://www.france24.com/es/video/20261221-regresa-la-circulaci%C3%B3n-de-trenes-en-el-puente-de-crimea-ucrania-promete-reanudar-los-ataques",
-"m": "France 24",
-"f": "2026-12-21T19:36:49Z",
-"r": "Ucrania afirmó el domingo que quiere ver el puente de Crimea \"en el fondo del mar Negro\", tras denunciar un nuevo \"ataque masivo\" contra la estructura que une la península anexionada con Rusia. Mientras los combates continúan en la región de Donetsk, el…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
-"u": "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a",
-"m": "France 24",
-"f": "2026-12-21T19:29:49Z",
-"r": "El Ejecutivo saliente de España concedió este lunes un indulto parcial al ex fiscal general Álvaro García Ortiz, pese a que la oposición de derechas y pronta a asumir el poder le había exigido que no lo hiciera. El Gobierno del socialista Pedro Sánchez, que…",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "El saldo de la guerra de Putin en Ucrania: identifican 300.000 soldados rusos muertos, pero \"son muchos más\"",
-"u": "https://www.france24.com/es/europa/20261221-el-saldo-de-la-guerra-de-putin-en-ucrania-identifican-300-000-soldados-rusos-muertos-pero-son-muchos-m%C3%A1s",
-"m": "France 24",
-"f": "2026-12-21T19:19:59Z",
-"r": "El recuento de caídos del lado ruso en la guerra en Ucrania casi se ha duplicado en el último año en medio de un estancamiento en el frente. Las estimaciones apuntan a que 2026 será el año más sangriento para el Ejército de Putin. Periodistas lograron…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "La Fiscalía antiterrorista francesa investiga a dos adolescentes que planeaban un ataque contra políticos de La Francia Insumisa",
-"u": "https://elpais.com/internacional/2026-12-21/la-fiscalia-antiterrorista-francesa-investiga-a-dos-adolescentes-que-planeaban-un-ataque-contra-politicos-de-la-francia-insumisa.html",
+"t": "Muere otro migrante mexicano en custodia del ICE",
+"u": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
 "m": "El País",
-"f": "2026-12-21T17:53:14Z",
-"r": "Los jóvenes, detenidos en noviembre y en prisión preventiva, tienen un perfil de “nihilismo ultraviolento”, una forma de radicalización que se caracteriza por una fascinación por la violencia y las matanzas",
+"f": "2026-12-21T19:04:53Z",
+"r": "La Cancillería mexicana expresa “su profunda indignación” por el fallecimiento de Ricardo Rojas-Morales, de 37 años, en un hospital. La policía migratoria cita como causa preliminar una “hemorragia intracerebral hipertensiva”",
 "a": [
-"francia"
+"mexico"
 ],
 "l": []
 },
@@ -402,95 +632,6 @@
 ]
 },
 {
-"t": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
-"u": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
-"m": "El País",
-"f": "2026-12-21T17:47:23Z",
-"r": "Los bombardeos israelíes causan más de 40 víctimas mortales desde que Eisenkot asumió el poder hace 11 días. El nuevo primer ministro afirma que el desarme de Hamás es “urgente” y “requerirá decisiones”",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Condenado a cadena perpetua en Reino Unido un hombre por drogar y violar a su mujer con desconocidos",
-"u": "https://www.europapress.es/internacional/noticia-condenado-cadena-perpetua-reino-unido-hombre-drogar-violar-mujer-desconocidos-20261221163117.html",
-"m": "Europa Press",
-"f": "2026-12-21T15:31:17Z",
-"r": "Un tribunal ha condenado este lunes a cadena perpetua con un mínimo de 24 años de cárcel al exconcejal conservador británico Philip Young por drogar y violar a su mujer, Joanne, durante 14 años, en ocasiones acompañado de desconocidos, y de publicar más de…",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "Zelenski anuncia un refuerzo de defensa antiaérea de Zaporiyia ante la situación \"extremadamente difícil\"",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-anuncia-refuerzo-defensa-antiaerea-zaporiyia-situacion-extremadamente-dificil-20261221141040.html",
-"m": "Europa Press",
-"f": "2026-12-21T13:10:40Z",
-"r": "El presidente de Ucrania, Volodimir Zelenski, ha anunciado este lunes un refuerzo de la defensa antiaérea de la ciudad de Zaporiyia, escenario de una oleada de ataques rusos, tras reconocer que la situación que atraviesa la localidad ucraniana es…",
-"a": [
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Ucrania confirma la carta de renuncia de Valeri Zaluzhni como embajador en Londres",
-"u": "https://www.europapress.es/internacional/noticia-ucrania-confirma-carta-renuncia-valeri-zaluzhni-embajador-londres-20261221135652.html",
-"m": "Europa Press",
-"f": "2026-12-21T12:56:52Z",
-"r": "El Gobierno de Ucrania ha confirmado este lunes la carta de renuncia presentada por el que fuera comandante en jefe de las Fuerzas Armadas Valeri Zaluzhni como embajador en Londres, poniendo así fin a lo que muchos consideraron un exilio dorado y preparando…",
-"a": [
-"reino_unido",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Rusia afirma que hay consenso con el OIEA sobre las medidas de seguridad para operar en la planta de Zaporiyia",
-"u": "https://www.europapress.es/internacional/noticia-rusia-afirma-hay-consenso-oiea-medidas-seguridad-operar-planta-zaporiyia-20261221132823.html",
-"m": "Europa Press",
-"f": "2026-12-21T12:28:23Z",
-"r": "Las autoridades rusas han destacado este lunes el consenso alcanzando con el Organismo Internacional para la Energía Atómica (OIEA) con respecto a las medidas de seguridad adoptadas para operar de manera segura en la central nuclear de Zaporiyia, bajo control…",
-"a": [
-"rusia"
-],
-"l": [
-"donbas",
-"natanz"
-]
-},
-{
-"t": "Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric",
-"u": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
-"m": "El País",
-"f": "2026-12-21T11:49:30Z",
-"r": "La inteligencia estadounidense ve la mano de Rusia detrás del incidente, que ha provocado la muerte de 17 personas",
-"a": [
-"eeuu",
-"rusia",
-"ue",
-"serbia"
-],
-"l": []
-},
-{
-"t": "Bruselas expresa su \"profunda preocupación\" por las informaciones que apuntan a Rusia en la explosión de Serbia",
-"u": "https://www.europapress.es/internacional/noticia-bruselas-expresa-profunda-preocupacion-informaciones-apuntan-rusia-explosion-serbia-20261221124741.html",
-"m": "Europa Press",
-"f": "2026-12-21T11:47:41Z",
-"r": "La Comisión Europea ha expresado este lunes su \"profunda preocupación\" por las informaciones de la inteligencia estadounidense que apuntan a una posible implicación de los servicios de Inteligencia militar de Rusia (GRU) en la explosión de una fábrica de…",
-"a": [
-"eeuu",
-"rusia",
-"ue",
-"serbia"
-],
-"l": []
-},
-{
 "t": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
 "u": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html",
 "m": "El País",
@@ -503,17 +644,6 @@
 "l": []
 },
 {
-"t": "Trump asegura que las elecciones en EEUU \"están amañadas\" tras el informe sobre posible fraude",
-"u": "https://www.europapress.es/internacional/noticia-trump-asegura-elecciones-eeuu-estan-amanadas-informe-posible-fraude-20261221085911.html",
-"m": "Europa Press",
-"f": "2026-12-21T07:59:11Z",
-"r": "El presidente de Estados Unidos, Donald Trump, ha asegurado este lunes que las elecciones en el país norteamericano \"están amañadas\", horas después de anunciar la presentación de un informe sobre posible fraude electoral y posible injerencia extranjera, en el…",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "La ‘madrasización’ de Afganistán: cómo los talibanes adoctrinan a la infancia en su ideología radical",
 "u": "https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html",
 "m": "El País",
@@ -522,50 +652,6 @@
 "a": [
 "afganistan"
 ],
-"l": []
-},
-{
-"t": "Kaliningrado, el enclave desde el que Rusia siembra incertidumbre y presiona a la OTAN",
-"u": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
-"m": "El País",
-"f": "2026-12-21T04:30:01Z",
-"r": "El Kremlin combina un aumento de vuelos militares, planes de traslado de tropas y amenazas nucleares para intimidar a los aliados",
-"a": [
-"rusia",
-"otan"
-],
-"l": []
-},
-{
-"t": "Irán se busca las vueltas para burlar el bloqueo económico estadounidense",
-"u": "https://elpais.com/internacional/2026-12-21/iran-se-busca-las-vueltas-para-burlar-el-bloqueo-economico-estadounidense.html",
-"m": "El País",
-"f": "2026-12-21T04:30:01Z",
-"r": "Pese a la sequía de sus petroleros en Ormuz, la República Islámica ha encontrado pequeñas vías de escape para sus combustibles y compensa la merma con peajes",
-"a": [
-"eeuu",
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Tras la pista del vuelo MH370, el persistente enigma de la aviación civil",
-"u": "https://elpais.com/internacional/2026-12-21/tras-la-pista-del-vuelo-mh370-el-persistente-enigma-de-la-aviacion-civil.html",
-"m": "El País",
-"f": "2026-12-21T04:30:01Z",
-"r": "El avión de Malaysian Airlines desapareció en 2014 con 239 personas a bordo. Una nueva misión busca respuestas. Otra vez",
-"a": [],
-"l": []
-},
-{
-"t": "Ley seca en Navidad para los jubilados de La Courneuve",
-"u": "https://elpais.com/internacional/2026-12-21/ley-seca-en-navidad-para-los-jubilados-de-la-courneuve.html",
-"m": "El País",
-"f": "2026-12-21T04:30:00Z",
-"r": "El alcalde de este municipio parisino causa controversia al eliminar el alcohol de las celebraciones oficiales y de las cestas navideñas que el Ayuntamiento regala a los mayores",
-"a": [],
 "l": []
 },
 {
@@ -650,17 +736,6 @@
 "l": []
 },
 {
-"t": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
-"u": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "¿Qué se sabe sobre el ataque estadounidense contra una lancha en el Pacífico que dejó tres sobrevivientes?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-qu%C3%A9-se-sabe-sobre-el-ataque-estadounidense-contra-una-lancha-en-el-pac%C3%ADfico-que-dej%C3%B3-tres-sobrevivientes",
 "m": "France 24",
@@ -680,6 +755,29 @@
 "a": [
 "ecuador",
 "paraguay"
+],
+"l": []
+},
+{
+"t": "Abucheos al vicepresidente estadounidense JD Vance en una conferencia conservadora",
+"u": "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
+"m": "El País",
+"f": "2026-12-19T22:34:51Z",
+"r": "El político conservador desestima las críticas de “unos mocosos” en medio de la frustración por la debacle republicana en las elecciones de medio mandato",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "La Casa Blanca agita la idea de una intervención militar en Cuba y afirma que los cubanos estarían “mejor”",
+"u": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
+"m": "El País",
+"f": "2026-12-19T18:17:42Z",
+"r": "El nuevo secretario de prensa de Trump afirma cualquier medida en la isla cumple la ley estadounidense",
+"a": [
+"eeuu",
+"cuba"
 ],
 "l": []
 },
@@ -759,51 +857,6 @@
 "r": "El número de fallecidos por el deslizamiento de lodo y piedras ocurrido el miércoles en el distrito de Ascensión, en el sur de Perú, subió a 21, mientras que otras 13 personas permanecen desaparecidas. Las autoridades reportan además 190 damnificados y 40…",
 "a": [
 "peru"
-],
-"l": []
-},
-{
-"t": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-"u": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
-"m": "El País",
-"f": "2026-12-17T14:17:45Z",
-"r": "La Cámara de Representantes votará este jueves para intentar anular la decisión",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "La CPI publica sus primeras órdenes de arresto contra militares venezolanos por crímenes de lesa humanidad",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad",
-"m": "France 24",
-"f": "2026-12-17T12:50:48Z",
-"r": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el Gobierno de Nicolás Maduro. Las órdenes, emitidas en secreto…",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
-"t": "Argentina cambia las reglas electorales para las presidenciales de 2027",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
-"m": "France 24",
-"f": "2026-12-17T10:35:40Z",
-"r": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos…",
-"a": [
-"argentina"
-],
-"l": []
-},
-{
-"t": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
-"m": "France 24",
-"f": "2026-12-17T08:21:42Z",
-"r": "Los abogados de Nicolás Maduro y Cilia Flores buscarán frenar el proceso judicial contra ambos en Estados Unidos, donde serán juzgados en junio tras su captura en enero durante una operación militar estadounidense en Caracas. La defensa de Maduro sostiene que…",
-"a": [
-"eeuu",
-"venezuela"
 ],
 "l": []
 }
