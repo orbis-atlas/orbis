@@ -1,5 +1,5 @@
 {
-"act": "2026-12-22T15:58:33Z",
+"act": "2026-12-22T21:35:01Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,19 +9,214 @@
 ],
 "n": [
 {
-"t": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política) en Chile",
+"t": "En directo: Gadi Eisenkot vive su primer cara a cara con Donald Trump; Irán será el tema central",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-en-directo-gadi-eisenkot-vive-su-primer-cara-a-cara-con-donald-trump-ir%C3%A1n-ser%C3%A1-el-tema-central",
+"m": "France 24",
+"f": "2026-12-22T21:28:42Z",
+"r": "El exjefe militar es el único primer ministro israelí diferente a Benjamin Netanyahu con el que se Trump se ha reunido a lo largo de sus dos mandatos, luego de una larga relación que ha incluido dos operaciones militares conjuntas contra Irán llevadas a cabo,…",
+"a": [
+"eeuu",
+"iran",
+"israel",
+"siria"
+],
+"l": [
+"gaza",
+"siria"
+]
+},
+{
+"t": "Informe desde Roma: aumentan las llegadas de migrantes a Italia por la ruta del Mediterráneo",
+"u": "https://www.france24.com/es/video/20261222-informe-desde-roma-aumentan-las-llegadas-de-migrantes-a-italia-por-la-ruta-del-mediterr%C3%A1neo",
+"m": "France 24",
+"f": "2026-12-22T20:38:39Z",
+"r": "Más de 900 migrantes han llegado a Italia por la ruta del Mediterráneo central desde el 17 de diciembre, según cifras oficiales. El aumento coincide con un incremento de las salidas desde Libia, donde se producen importantes movimientos políticos y militares.…",
+"a": [
+"italia",
+"libia"
+],
+"l": []
+},
+{
+"t": "Ucrania denuncia seis muertos y nueve heridos por un ataque ruso en Zaporiyia",
+"u": "https://www.europapress.es/internacional/noticia-ucrania-denuncia-seis-muertos-nueve-heridos-ataque-ruso-zaporiyia-20261222213710.html",
+"m": "Europa Press",
+"f": "2026-12-22T20:37:10Z",
+"r": "Al menos seis personas han muerto y otras nueve han resultado heridas como consecuencia de un bombardeo ruso contra la ciudad ucraniana de Zaporiyia, en el sureste del país, a orillas del río Dniéper.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Ucrania celebra la Navidad entre alertas aéreas y amenazas de ataques rusos",
+"u": "https://www.france24.com/es/video/20261222-ucrania-celebra-la-navidad-entre-alertas-a%C3%A9reas-y-amenazas-de-ataques-rusos",
+"m": "France 24",
+"f": "2026-12-22T20:24:31Z",
+"r": "Ucrania se prepara para celebrar la Navidad en medio de los ataques rusos. En Zaporiyia, un árbol navideño fue protegido con una red antidrones, mientras que en Kiev los habitantes intentan mantener las tradiciones pese a las constantes alertas aéreas. Las…",
+"a": [
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Macron visita el Líbano y reafirma su apoyo a Beirut en medio de tensiones con Israel",
+"u": "https://www.france24.com/es/video/20261222-macron-visita-el-l%C3%ADbano-y-reafirma-su-apoyo-a-beirut-en-medio-de-tensiones-con-israel",
+"m": "France 24",
+"f": "2026-12-22T20:21:58Z",
+"r": "Emmanuel Macron visitó el Líbano y se reunió con el presidente Joseph Aoun para reafirmar el apoyo de Francia al Gobierno libanés en medio de las tensiones con Israel y Hezbolá. El mandatario francés abordó el futuro de la misión de la ONU en el país,…",
+"a": [
+"francia",
+"israel",
+"onu"
+],
+"l": []
+},
+{
+"t": "Gaza: desplazados enfrentan nuevos ataques israelíes, la crisis humanitaria se agrava",
+"u": "https://www.france24.com/es/video/20261222-gaza-desplazados-enfrentan-nuevos-ataques-israel%C3%ADes-la-crisis-humanitaria-se-agrava",
+"m": "France 24",
+"f": "2026-12-22T20:06:40Z",
+"r": "Los habitantes de Gaza enfrentan nuevos ataques israelíes que han dejado muertos, heridos y refugios destruidos. En medio de los desplazamientos, cerca de dos millones de personas sobreviven en condiciones precarias, agravadas por el frío y las lluvias.…",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Zelenski consigue de Trump nuevos suministros de defensa aérea en su llamada navideña",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-consigue-trump-nuevos-suministros-defensa-aerea-llamada-navidena-20261222202942.html",
+"m": "Europa Press",
+"f": "2026-12-22T19:29:42Z",
+"r": "El presidente de Ucrania, Volodimir Zelenski, ha anunciado que espera la \"pronta\" llegada de nuevos interceptores de Estados Unidos tras la llamada navideña de felicitaciones que ha mantenido este martes con su homólogo estadounidense, Donald Trump.",
+"a": [
+"eeuu",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Tras la acusación de Netanyahu, Eisenkot niega haber cancelado un ataque de Israel en Irán",
+"u": "https://www.france24.com/es/medio-oriente/20261222-tras-la-acusaci%C3%B3n-de-netanyahu-eisenkot-niega-haber-cancelado-un-ataque-de-israel-en-ir%C3%A1n",
+"m": "France 24",
+"f": "2026-12-22T19:05:05Z",
+"r": "Antes de su primer encuentro con Donald Trump en Florida, el primer ministro israelí Gadi Eisenkot aseguró que su antecesor Benjamin Netanyahu nunca le informó durante el traspaso de mando sobre un supuesto ataque inminente de Israel en Irán. El ahora líder…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+"u": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+"m": "El País",
+"f": "2026-12-22T18:54:08Z",
+"r": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "EEUU anuncia entrenamientos militares cerca de su base de Guantánamo, en Cuba",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-anuncia-entrenamientos-militares-cerca-base-guantanamo-cuba-20261222182404.html",
+"m": "Europa Press",
+"f": "2026-12-22T17:24:04Z",
+"r": "El Ejército de Estados Unidos ha anunciado este martes que está llevando a cabo maniobras de entrenamiento cerca de su base naval de Cuba, mientras la Administración Trump especula nuevamente con una invasión militar de la isla.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Luciano Zaccara: \"Lo que tiene que hacer Eisenkot es recuperar la relación de Israel con EE. UU.\"",
+"u": "https://www.france24.com/es/video/20261222-luciano-zaccara-lo-que-tiene-que-hacer-eisenkot-es-recuperar-la-relaci%C3%B3n-de-israel-con-ee-uu",
+"m": "France 24",
+"f": "2026-12-22T16:56:54Z",
+"r": "Aunque Gadi Eisenkot no precisó si abordará la situación en Gaza durante su encuentro con Donald Trump, el tema podría figurar en la agenda. Antes de viajar a Florida, Eisenkot se reunió con miembros clave de la Junta de Paz, el organismo encargado de…",
+"a": [
+"eeuu",
+"israel",
+"egipto"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Tusk celebra el arresto de cuatro polacos a supuesto sueldo de Moscú: \"Fue como la mejor película de acción\"",
+"u": "https://www.europapress.es/internacional/noticia-tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-moscu-fue-mejor-pelicula-accion-20261222174917.html",
+"m": "Europa Press",
+"f": "2026-12-22T16:49:17Z",
+"r": "El primer ministro de Polonia, Donald Tusk, ha destacado este martes la operación policial desplegada hace un mes para detener a cuatro \"peligrosos criminales\", supuestamente reclutados por los servicios secretos rusos, para llevar a cabo un sabotaje.",
+"a": [
+"rusia",
+"polonia"
+],
+"l": []
+},
+{
+"t": "La nueva Serbia hace limpieza con la detención del alcalde de Belgrado y un ex primer ministro por fraude fiscal y corrupción",
+"u": "https://elpais.com/internacional/2026-12-22/la-nueva-serbia-hace-limpieza-con-la-detencion-del-alcalde-de-belgrado-y-un-ex-primer-ministro-por-fraude-fiscal-y-corrupcion.html",
+"m": "El País",
+"f": "2026-12-22T16:14:15Z",
+"r": "Los dos pertenecen al partido del expresidente Vucic, que fue derrotado en las urnas en octubre por la Lista Estudiantil",
+"a": [
+"serbia"
+],
+"l": []
+},
+{
+"t": "La represión de Bukele en El Salvador llega a los despachos en Europa",
+"u": "https://elpais.com/internacional/2026-12-22/la-represion-de-bukele-en-el-salvador-llega-a-los-despachos-en-europa.html",
+"m": "El País",
+"f": "2026-12-22T16:11:51Z",
+"r": "Familiares de dos abogados encarcelados, uno de ellos ya en libertad, exponen sus casos para dar a conocer el régimen de excepción impuesto por el mandatario centroamericano",
+"a": [
+"el_salvador"
+],
+"l": []
+},
+{
+"t": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
 "u": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-22T15:55:09Z",
 "r": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
 "a": [
-"reino_unido",
 "chile"
 ],
 "l": []
 },
 {
-"t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+"t": "Gadi Eisenkot llega a Florida para entrevistarse con Donald Trump",
+"u": "https://www.dw.com/es/gadi-eisenkot-llega-a-florida-para-entrevistarse-con-donald-trump/a-80280233?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-22T15:42:00Z",
+"r": "El nuevo primer ministro israelí se reunirá con el presidente estadounidense en su residencia de Mar-a-Lago con las guerras de Irán y Gaza como principales temas en la agenda.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
 "u": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-22T15:34:55Z",
@@ -41,19 +236,6 @@
 "a": [
 "ue",
 "francia"
-],
-"l": []
-},
-{
-"t": "Zelenski asume que China \"no estará del lado\" de Ucrania y valora su \"distancia\" respecto a Rusia",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-asume-china-no-estara-lado-ucrania-valora-distancia-respecto-rusia-20261222154343.html",
-"m": "Europa Press",
-"f": "2026-12-22T14:43:43Z",
-"r": "El presidente ucraniano, Volodimir Zelenski, ha asumido este martes que China \"no estará del lado\" de Kiev en la guerra, si bien ha valorado positivamente que se mantenga al margen de las negociaciones de paz antes que alinearse por completo con Rusia.",
-"a": [
-"china",
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -109,36 +291,20 @@
 "l": []
 },
 {
-"t": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-"u": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-"m": "El País",
-"f": "2026-12-22T13:52:46Z",
-"r": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "En directo: Macron anuncia que hablará con Eisenkot sobre la retirada de las tropas israelíes de Líbano",
+"t": "La ONU eleva su solicitud de fondos para Gaza y lamenta los \"obstáculos impuestos por Israel\"",
 "u": "https://www.france24.com/es/medio-oriente/20261222-en-directo-macron-se-re%C3%BAne-con-aoun-en-l%C3%ADbano-en-medio-de-las-tensiones-por-el-desarme-de-hezbol%C3%A1",
 "m": "France 24",
 "f": "2026-12-22T13:44:12Z",
-"r": "El presidente francés, Emmanuel Macron, pidió este martes la retirada gradual de las tropas israelíes de Líbano y anunció que abordará el tema con el primer ministro israelí, Gadi Eisenkot, tras reunirse en Beirut con su homólogo libanés, Joseph Aoun. En…",
+"r": "La ONU elevó a 4.600 millones de dólares su solicitud de fondos para atender las necesidades humanitarias de los territorios palestinos ocupados en 2027 y denunció los \"obstáculos impuestos por Israel\" a la entrega de ayuda en Gaza. Por otro lado, el…",
 "a": [
 "eeuu",
 "francia",
 "iran",
 "israel",
-"irak",
-"yemen"
+"onu"
 ],
 "l": [
-"mar_rojo",
+"gaza",
 "natanz"
 ]
 },
@@ -256,6 +422,18 @@
 ]
 },
 {
+"t": "Estados Unidos y Colombia dan versiones distintas sobre los supervivientes de un ataque a una supuesta narcolancha",
+"u": "https://elpais.com/us/2026-12-22/estados-unidos-y-colombia-dan-versiones-distintas-sobre-los-supervivientes-de-un-ataque-a-una-supuesta-narcolancha.html",
+"m": "El País",
+"f": "2026-12-22T09:30:00Z",
+"r": "El ejército estadounidense anunció un bombardeo que dejó a tres personas vivas, a las que tachó de narcoterroristas. La Armada colombiana asegura que son pescadores que naufragaron en el Pacífico",
+"a": [
+"eeuu",
+"colombia"
+],
+"l": []
+},
+{
 "t": "Irán acusa a EEUU del ataque \"terrorista\" a un vehículo en Irak que mató a cuatro personas, incluidos tres iraníes",
 "u": "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
 "m": "Europa Press",
@@ -265,33 +443,6 @@
 "eeuu",
 "iran",
 "irak"
-],
-"l": []
-},
-{
-"t": "EEUU aprueba una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos",
-"u": "https://www.europapress.es/internacional/noticia-eeuu-aprueba-posible-venta-arabia-saudi-sistema-alerta-misiles-balisticos-20261222100053.html",
-"m": "Europa Press",
-"f": "2026-12-22T09:00:53Z",
-"r": "El Gobierno de Estados Unidos ha aprobado una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos y comunicaciones por satélite por valor de 12.000 millones de dólares (cerca de 11.200 millones de euros), en medio de la…",
-"a": [
-"eeuu",
-"arabia",
-"yemen"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
-"t": "Eisenkot niega que Netanyahu le informara de nuevos planes para atacar Irán y pide una investigación",
-"u": "https://www.europapress.es/internacional/noticia-eisenkot-niega-netanyahu-le-informara-nuevos-planes-atacar-iran-pide-investigacion-20261222094728.html",
-"m": "Europa Press",
-"f": "2026-12-22T08:47:28Z",
-"r": "El primer ministro de Israel, Gadi Eisenkot, ha negado este martes que su predecesor en el cargo, Benjamin Netanyahu, le informara de planes para lanzar un nuevo ataque contra Irán durante el traspaso de poderes, después de que el ahora opositor le acusara de…",
-"a": [
-"iran",
-"israel"
 ],
 "l": []
 },
@@ -319,18 +470,6 @@
 "l": [
 "ormuz"
 ]
-},
-{
-"t": "Eisenkot viaja a EEUU para reunirse con Trump, a quien define como \"el mayor amigo del Estado de Israel\"",
-"u": "https://www.europapress.es/internacional/noticia-eisenkot-viaja-eeuu-reunirse-trump-quien-define-mayor-amigo-estado-israel-20261222061735.html",
-"m": "Europa Press",
-"f": "2026-12-22T05:17:35Z",
-"r": "El primer ministro de Israel, Gadi Eisenkot, ha partido en la madrugada de este martes con destino a Estados Unidos, donde tiene prevista una reunión con quien ha definido como \"el mayor amigo del Estado de Israel: el presidente (Donald) Trump\", en el que…",
-"a": [
-"eeuu",
-"israel"
-],
-"l": []
 },
 {
 "t": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
@@ -394,18 +533,6 @@
 "l": []
 },
 {
-"t": "Irán ataca base militar en Kuwait para destruir antimisiles de EE.UU.",
-"u": "https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T01:22:00Z",
-"r": "La Guardia Revolucionaria iraní reivindicó el ataque, según indicó, en respuesta a la violación de su espacio aéreo.",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
 "t": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
 "u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
 "m": "France 24",
@@ -465,91 +592,6 @@
 "l": []
 },
 {
-"t": "UE prevé reducir aranceles a importaciones no petroleras de Venezuela",
-"u": "https://www.dw.com/es/ue-prevé-reducir-aranceles-a-importaciones-no-petroleras-de-venezuela/a-80273317?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T00:03:00Z",
-"r": "El acuerdo aplicará al 66% de los bienes que Venezuela exporta a los países miembros de la UE.",
-"a": [
-"ue",
-"venezuela"
-],
-"l": []
-},
-{
-"t": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
-"u": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak",
-"m": "France 24",
-"f": "2026-12-21T23:45:31Z",
-"r": "Irak vive momentos de incertidumbre por un ataque en su territorio cuya autoría aún se desconoce. Este lunes 21 de diciembre el portal 'Axios' atribuyó a Estados Unidos la ofensiva y aseguró que se dirigió contra elementos iraníes. El primer ministro iraquí,…",
-"a": [
-"eeuu",
-"irak"
-],
-"l": []
-},
-{
-"t": "Italia registra la llegada de 800 migrantes en cinco días",
-"u": "https://www.france24.com/es/video/20261221-italia-registra-la-llegada-de-800-migrantes-en-cinco-d%C3%ADas",
-"m": "France 24",
-"f": "2026-12-21T22:51:20Z",
-"r": "Italia registra la llegada de unos 800 migrantes en cinco días, según la Organización Internacional para las Migraciones. Aunque los cruces por el Mediterráneo central han disminuido, persisten los riesgos para quienes intentan llegar a Europa. Los acuerdos…",
-"a": [
-"ue",
-"italia",
-"libia"
-],
-"l": []
-},
-{
-"t": "Cisjordania ocupada: palestinos enfrentan ataques de colonos israelíes en vísperas de Navidad",
-"u": "https://www.france24.com/es/video/20261221-cisjordania-ocupada-palestinos-enfrentan-ataques-de-colonos-israel%C3%ADes-en-v%C3%ADsperas-de-navidad",
-"m": "France 24",
-"f": "2026-12-21T22:48:07Z",
-"r": "Los ataques de colonos israelíes contra comunidades palestinas en Cisjordania ocupada continúan. Familias denuncian agresiones, incendios, daños a viviendas e intimidaciones. En la localidad cristiana de Taybeh, los residentes aseguran que los ataques contra…",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Jean-Noël Barrot pide mantener abierta la ayuda a Gaza en medio de nuevos ataques israelíes",
-"u": "https://www.france24.com/es/video/20261221-jean-no%C3%ABl-barrot-pide-mantener-abierta-la-ayuda-a-gaza-en-medio-de-nuevos-ataques-israel%C3%ADes",
-"m": "France 24",
-"f": "2026-12-21T22:45:03Z",
-"r": "El ministro de Exteriores francés, Jean-Noël Barrot, afirmó haber hecho una visita \"simbólica\" a Gaza para entregar ayuda humanitaria. Su visita ocurre mientras persisten las restricciones al ingreso de ayuda, las bajas temperaturas agravan la crisis…",
-"a": [
-"francia"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Catherine Pollard: una guyanesa recomendada como secretaria general interina por el Consejo de Seguridad de la ONU",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu",
-"m": "France 24",
-"f": "2026-12-21T22:44:33Z",
-"r": "",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
-"u": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n",
-"m": "France 24",
-"f": "2026-12-21T21:18:52Z",
-"r": "El primer ministro israelí, Gadi Eisenkot, anunció este lunes que el tema principal de su encuentro del martes 22 de diciembre con Donald Trump en Florida será Irán, e insistió en que \"no habrá concesiones\" en los esfuerzos por evitar que Teherán desarrolle…",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": []
-},
-{
 "t": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
 "u": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
 "m": "El País",
@@ -558,17 +600,6 @@
 "a": [
 "eeuu",
 "onu"
-],
-"l": []
-},
-{
-"t": "Moldavia: la lucha por el acceso al agua",
-"u": "https://www.france24.com/es/programas/en-foco/20261221-moldavia-la-lucha-por-el-acceso-al-agua",
-"m": "France 24",
-"f": "2026-12-21T21:02:55Z",
-"r": "La falta de infraestructuras y las sequías mantienen desigual el acceso al agua potable en Moldavia. En 2024, solo el 70% de las viviendas estaban conectadas a la red pública de abastecimiento. Para revertir esta situación, el Gobierno puso en marcha en 2026…",
-"a": [
-"ue"
 ],
 "l": []
 },
@@ -592,17 +623,6 @@
 "a": [
 "el_salvador",
 "haiti"
-],
-"l": []
-},
-{
-"t": "Una niña de 13 años desafía al régimen de Irán al entrar sin velo a un campo de fútbol",
-"u": "https://elpais.com/internacional/2026-12-21/una-nina-de-13-anos-desafia-al-regimen-de-iran-al-entrar-sin-velo-a-un-campo-de-futbol.html",
-"m": "El País",
-"f": "2026-12-21T19:37:42Z",
-"r": "La joven fue interceptada por agentes de seguridad tras abrazar a un jugador durante un partido de la liga iraní",
-"a": [
-"iran"
 ],
 "l": []
 },
@@ -816,17 +836,6 @@
 "l": []
 },
 {
-"t": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
-"u": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
-"m": "El País",
-"f": "2026-12-19T04:30:00Z",
-"r": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
 "m": "France 24",
@@ -846,17 +855,6 @@
 "r": "Con casi un millón de deportados desde Estados Unidos, centros de “retorno” impulsados por Europa en África y fallos judiciales que avalan devoluciones en frontera, el Día Internacional del Migrante, que se celebra este viernes 18 de diciembre, encuentra a…",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "Perú: ascienden a 21 los muertos por un deslizamiento en Huancavelica y hay 13 desaparecidos",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-al-menos-13-muertos-y-cuatro-desaparecidos-por-un-deslizamiento-de-tierra-en-per%C3%BA",
-"m": "France 24",
-"f": "2026-12-17T18:57:01Z",
-"r": "El número de fallecidos por el deslizamiento de lodo y piedras ocurrido el miércoles en el distrito de Ascensión, en el sur de Perú, subió a 21, mientras que otras 13 personas permanecen desaparecidas. Las autoridades reportan además 190 damnificados y 40…",
-"a": [
-"peru"
 ],
 "l": []
 }
