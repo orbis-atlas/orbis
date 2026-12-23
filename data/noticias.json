@@ -1,5 +1,5 @@
 {
-"act": "2026-12-22T21:35:01Z",
+"act": "2026-12-23T02:37:41Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,11 +9,115 @@
 ],
 "n": [
 {
-"t": "En directo: Gadi Eisenkot vive su primer cara a cara con Donald Trump; Irán será el tema central",
+"t": "Trump y Eisenkot sin plan inmediato de acciones militares contra Irán",
+"u": "https://www.dw.com/es/trump-y-eisenkot-sin-plan-inmediato-de-acciones-militares-contra-irán/a-80282707?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T01:35:00Z",
+"r": "Ambos sostuvieron un encuentro en Florida y Trump aseguró que Israel ya \"no espera dinero\" de Estados Unidos.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Amenaza a Hamás, respaldo a Siria, suspenso en Irán: las conclusiones de la reunión Trump-Eisenkot",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-amenaza-a-ham%C3%A1s-respaldo-a-siria-suspenso-en-ir%C3%A1n-las-conclusiones-de-la-reuni%C3%B3n-trump-eisenkot",
+"m": "France 24",
+"f": "2026-12-23T01:29:21Z",
+"r": "El presidente estadounidense y el primer ministro israelí conversaron sobre la guerra en Irán, sobre lo que no hay \"planes inmediatos\" de una reactivación, pero también sobre Gaza. Allí el líder republicano ve una \"posibilidad verdadera\" de que se concrete el…",
+"a": [
+"eeuu",
+"iran",
+"israel",
+"siria"
+],
+"l": [
+"gaza",
+"siria"
+]
+},
+{
+"t": "Rusia ataca Kiev con misiles balísticos y bombardea Zaporiyia",
+"u": "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T01:14:00Z",
+"r": "El presidente Volodímir Zelenski denunció que el Kremlin quiere destruir todos los puentes y \"dividir Zaporiyia en dos\".",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "¿La Casa Blanca acelera los planes para atacar Cuba? NYT reporta el despliegue de marines en Guantánamo",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-la-casa-blanca-acelera-los-planes-para-atacar-cuba-nyt-reporta-el-despliegue-de-marines-en-guant%C3%A1namo",
+"m": "France 24",
+"f": "2026-12-23T00:43:19Z",
+"r": "El Pentágono anuncia un despliegue de tropas en la base naval de la Bahía de Guantánamo, en el sureste de Cuba, con el objetivo de realizar ejercicios militares, al tiempo que funcionarios de la Administración Trump refuerzan los planes sobre posibles ataques…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Corea del Norte amenaza atacar Japón por su fortalecimiento militar",
+"u": "https://www.dw.com/es/corea-del-norte-amenaza-atacar-japón-por-su-fortalecimiento-militar/a-80282675?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T00:24:00Z",
+"r": "Pyongyang lanzó su advertencia días después de que Tokio anunciara que aprobó un aumento sustancial del presupuesto de defensa ante la \"fuerte sensación de crisis\".",
+"a": [
+"japon",
+"corea_n"
+],
+"l": []
+},
+{
+"t": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
+"u": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-22T23:49:28Z",
+"r": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "¿Es suficiente la \"Guerra de Todo el Pueblo\"? La estrategia de Cuba frente a un eventual ataque de EE. UU.",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-es-suficiente-la-guerra-de-todo-el-pueblo-la-estrategia-de-cuba-frente-a-un-eventual-ataque-de-ee-uu",
+"m": "France 24",
+"f": "2026-12-22T23:28:21Z",
+"r": "Ante la creciente presión de la administración de Donald Trump y la posibilidad de una operación militar para forzar un cambio político en la isla, Cuba reactiva su histórica doctrina defensiva de la “Guerra de Todo el Pueblo”. Entre ejercicios militares con…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "EEUU ataca un carguero frente a las costas de Omán en el marco de su bloqueo naval a Irán",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-ataca-carguero-frente-costas-oman-marco-bloqueo-naval-iran-20261222224538.html",
+"m": "Europa Press",
+"f": "2026-12-22T21:45:38Z",
+"r": "El Ejército estadounidense ha atacado este martes un carguero mientras navegaba frente a las costas de Omán que intentó romper el bloqueo impuesto a los puertos de Irán, desde donde zarpó.",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Trump en reunión con Eisenkot: \"No hay planes inmediatos\" para retomar acciones militares en Irán",
 "u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-en-directo-gadi-eisenkot-vive-su-primer-cara-a-cara-con-donald-trump-ir%C3%A1n-ser%C3%A1-el-tema-central",
 "m": "France 24",
 "f": "2026-12-22T21:28:42Z",
-"r": "El exjefe militar es el único primer ministro israelí diferente a Benjamin Netanyahu con el que se Trump se ha reunido a lo largo de sus dos mandatos, luego de una larga relación que ha incluido dos operaciones militares conjuntas contra Irán llevadas a cabo,…",
+"r": "La ayuda militar a Israel por 4.000 millones de dólares que Washington suspendió en vísperas de las elecciones de mitad de mandato no está cerca de reanudarse. Así quedó claro tras el primer encuentro entre el presidente Donald Trump y el primer ministro Gadi…",
 "a": [
 "eeuu",
 "iran",
@@ -129,6 +233,18 @@
 ]
 },
 {
+"t": "El Senado de EE UU cita a Hegseth para hablar sobre su gestión de la guerra de Irán",
+"u": "https://elpais.com/us/2026-12-22/el-senado-de-ee-uu-cita-a-hegseth-para-hablar-sobre-su-gestion-de-la-guerra-de-iran.html",
+"m": "El País",
+"f": "2026-12-22T17:30:24Z",
+"r": "El polémico secretario de Defensa se someterá a las preguntas de los senadores tras el fracaso del juicio político por las operaciones militares en el extranjero sin permiso del Congreso",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
 "t": "EEUU anuncia entrenamientos militares cerca de su base de Guantánamo, en Cuba",
 "u": "https://www.europapress.es/internacional/noticia-eeuu-anuncia-entrenamientos-militares-cerca-base-guantanamo-cuba-20261222182404.html",
 "m": "Europa Press",
@@ -160,7 +276,7 @@
 "u": "https://www.europapress.es/internacional/noticia-tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-moscu-fue-mejor-pelicula-accion-20261222174917.html",
 "m": "Europa Press",
 "f": "2026-12-22T16:49:17Z",
-"r": "El primer ministro de Polonia, Donald Tusk, ha destacado este martes la operación policial desplegada hace un mes para detener a cuatro \"peligrosos criminales\", supuestamente reclutados por los servicios secretos rusos, para llevar a cabo un sabotaje.",
+"r": "El primer ministro de Polonia, Donald Tusk, ha destacado este martes la operación policial desplegada hace un mes para detener a cuatro \"peligrosos criminales\", supuestamente reclutados por los servicios secretos rusos, para llevar a cabo un sabotaje. \"Fue…",
 "a": [
 "rusia",
 "polonia"
@@ -228,58 +344,6 @@
 "l": []
 },
 {
-"t": "Francia cierra 2026 con un repunte de ciberataques",
-"u": "https://www.france24.com/es/video/20261222-francia-cierra-2026-con-un-repunte-de-ciberataques",
-"m": "France 24",
-"f": "2026-12-22T14:51:04Z",
-"r": "Los datos personales de varios miles de franceses se han visto comprometidos en ciberataques que han afectado especialmente a grandes cadenas comerciales. Ante el aumento de los ataques contra los bancos, un funcionario del Banco Central Europeo recomendó a…",
-"a": [
-"ue",
-"francia"
-],
-"l": []
-},
-{
-"t": "Trump y Eisenkot se ven por primera vez; con estilos distintos, pero la vista puesta en Gaza e Irán",
-"u": "https://www.france24.com/es/video/20261222-trump-y-eisenkot-se-ven-por-primera-vez-con-estilos-distintos-pero-la-vista-puesta-en-gaza-e-ir%C3%A1n",
-"m": "France 24",
-"f": "2026-12-22T14:43:21Z",
-"r": "Gadi Eisenkot se reunirá este martes por primera vez con Donald Trump desde que asumió el cargo. El encuentro en Mar-a-Lago será \"muy breve y conciso\", según el líder israelí, y llega tras las tensiones entre ambos países por las guerras en Gaza e Irán.…",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Chile sancionará a Anglo American por un vertido contaminante en un afluente del río Mapocho",
-"u": "https://www.france24.com/es/video/20261222-chile-sancionar%C3%A1-a-anglo-american-por-un-vertido-contaminante-en-un-afluente-del-r%C3%ADo-mapocho",
-"m": "France 24",
-"f": "2026-12-22T14:42:27Z",
-"r": "El Gobierno de Chile impondrá sanciones contra el gigante mundial de la minería de cobre Anglo American por un reciente vertido contaminante en un afluente del río Mapocho, clave para el abastecimiento de agua en la capital y la agricultura en el centro del…",
-"a": [
-"chile"
-],
-"l": []
-},
-{
-"t": "Las prioridades de Gadi Eisenkot en su primera visita a Estados Unidos",
-"u": "https://www.france24.com/es/video/20261222-las-prioridades-de-gadi-eisenkot-en-su-primera-visita-a-estados-unidos",
-"m": "France 24",
-"f": "2026-12-22T14:38:36Z",
-"r": "Durante su primera visita a Estados Unidos, Eisenkot se propone restablecer el apoyo bipartidista estadounidense del que Israel gozaba desde hace poco, establecer una buena relación de trabajo con Trump y sacar a Israel del aislamiento internacional tras las…",
-"a": [
-"eeuu",
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
 "u": "https://www.dw.com/es/merz-rechaza-impulsar-un-proceso-para-ilegalizar-el-partido-afd/a-80279558?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -289,24 +353,6 @@
 "alemania"
 ],
 "l": []
-},
-{
-"t": "La ONU eleva su solicitud de fondos para Gaza y lamenta los \"obstáculos impuestos por Israel\"",
-"u": "https://www.france24.com/es/medio-oriente/20261222-en-directo-macron-se-re%C3%BAne-con-aoun-en-l%C3%ADbano-en-medio-de-las-tensiones-por-el-desarme-de-hezbol%C3%A1",
-"m": "France 24",
-"f": "2026-12-22T13:44:12Z",
-"r": "La ONU elevó a 4.600 millones de dólares su solicitud de fondos para atender las necesidades humanitarias de los territorios palestinos ocupados en 2027 y denunció los \"obstáculos impuestos por Israel\" a la entrega de ayuda en Gaza. Por otro lado, el…",
-"a": [
-"eeuu",
-"francia",
-"iran",
-"israel",
-"onu"
-],
-"l": [
-"gaza",
-"natanz"
-]
 },
 {
 "t": "¿Socava la ocupación israelí del sur de Siria la seguridad de Israel?",
@@ -434,29 +480,19 @@
 "l": []
 },
 {
-"t": "Irán acusa a EEUU del ataque \"terrorista\" a un vehículo en Irak que mató a cuatro personas, incluidos tres iraníes",
-"u": "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
+"t": "EEUU aprueba una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-aprueba-posible-venta-arabia-saudi-sistema-alerta-misiles-balisticos-20261222100053.html",
 "m": "Europa Press",
-"f": "2026-12-22T09:19:15Z",
-"r": "El Gobierno de Irán ha acusado este martes a Estados Unidos del ataque \"terrorista\" ejecutado el lunes contra un vehículo en el sur de Irak, un suceso que se saldó con al menos cuatro muertos, entre ellos tres ciudadanos iraníes, todos ellos miembros de la…",
+"f": "2026-12-22T09:00:53Z",
+"r": "El Gobierno de Estados Unidos ha aprobado una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos y comunicaciones por satélite por valor de 12.000 millones de dólares (cerca de 11.200 millones de euros), en medio de la…",
 "a": [
 "eeuu",
-"iran",
-"irak"
+"arabia",
+"yemen"
 ],
-"l": []
-},
-{
-"t": "Irán promete \"una dolorosa venganza\" por los \"precipitados asesinatos\" en Irak",
-"u": "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html",
-"m": "Europa Press",
-"f": "2026-12-22T08:12:28Z",
-"r": "Las autoridades de Irán han advertido este martes de que habrá \"una dolorosa venganza\" contra los responsables de \"precipitados asesinatos\", tras la muerte de cuatro personas, incluidos tres iraníes, en un bombardeo ejecutado el lunes contra un vehículo en el…",
-"a": [
-"iran",
-"irak"
-],
-"l": []
+"l": [
+"mar_rojo"
+]
 },
 {
 "t": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
@@ -470,19 +506,6 @@
 "l": [
 "ormuz"
 ]
-},
-{
-"t": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
-"u": "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T04:46:00Z",
-"r": "El primer ministro iraquí, Ali al Zaidi, ordenó una \"investigación inmediata\", pero Kataeb Hezbolá acusa del ataque a Estados Unidos e Israel.",
-"a": [
-"eeuu",
-"israel",
-"irak"
-],
-"l": []
 },
 {
 "t": "Rusia abre un frente contra Japón en la nueva Guerra Fría",
@@ -506,65 +529,6 @@
 "a": [
 "ue",
 "onu"
-],
-"l": []
-},
-{
-"t": "Acusan a Trump de \"conspirar\" para lanzar operación militar en Cuba",
-"u": "https://www.dw.com/es/acusan-a-trump-de-conspirar-para-lanzar-operación-militar-en-cuba/a-80273351?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T03:08:00Z",
-"r": "Gregory Meeks criticó duramente a Donald Trump, a quien acusó de \"redoblar\" una campaña de presión contra Cuba \"que lleva 65 años fracasando\".",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Corea del Norte: Kim Jong-un promete reforzar su arsenal nuclear",
-"u": "https://www.dw.com/es/corea-del-norte-kim-jong-un-promete-reforzar-su-arsenal-nuclear/a-80273336?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T02:27:00Z",
-"r": "La declaración, según expertos, sugiere que Pyongyang no tiene la intención de renunciar a sus armas nucleares.",
-"a": [
-"corea_n"
-],
-"l": []
-},
-{
-"t": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
-"m": "France 24",
-"f": "2026-12-22T01:16:08Z",
-"r": "La compañía emiratí International Resources Holding (IRH) apeló presuntamente a la Casa Blanca para acceder al proyecto minero Siembra, uno de los yacimientos de oro sin explotar más grandes de Venezuela. No obstante, la empresa estadounidense Gold Reserve…",
-"a": [
-"eeuu",
-"venezuela",
-"emiratos"
-],
-"l": []
-},
-{
-"t": "¿Qué ha impedido alcanzar un consenso en la ONU para elegir al sucesor de António Guterres?",
-"u": "https://www.france24.com/es/video/20261222-qu%C3%A9-ha-impedido-alcanzar-un-consenso-en-la-onu-para-elegir-al-sucesor-de-ant%C3%B3nio-guterres",
-"m": "France 24",
-"f": "2026-12-22T00:58:52Z",
-"r": "El Consejo de Seguridad de la ONU recomendó a la guyanesa Catherine Pollard como secretaria general interina, ante la falta de consenso para elegir al sucesor de António Guterres. Su nombramiento, pendiente de aprobación por la Asamblea General, marcaría un…",
-"a": [
-"colombia",
-"onu"
-],
-"l": []
-},
-{
-"t": "¿Qué impacto tendrá la ley de rescate fiscal en la economía colombiana?",
-"u": "https://www.france24.com/es/video/20261222-qu%C3%A9-impacto-tendr%C3%A1-la-ley-de-rescate-fiscal-en-la-econom%C3%ADa-colombiana",
-"m": "France 24",
-"f": "2026-12-22T00:37:39Z",
-"r": "La reforma tributaria en Colombia abre un nuevo debate sobre el equilibrio fiscal del país. Aunque se aprobaron cerca de 50 billones de pesos, los recursos podrían ser insuficientes para cubrir las necesidades del Gobierno en 2028. Munir Jalil, director…",
-"a": [
-"colombia"
 ],
 "l": []
 },
@@ -636,20 +600,6 @@
 "mexico"
 ],
 "l": []
-},
-{
-"t": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
-"u": "https://www.bbc.com/mundo/articles/cmkggw840vydo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-21T17:49:56Z",
-"r": "Jens-Frederik Nielsen declaró a medios daneses que, tras el envío de tropas por parte de Estados Unidos para capturar al presidente de Venezuela, Nicolás Maduro, temió que algo similar pudiera ocurrirle a él.",
-"a": [
-"eeuu",
-"venezuela"
-],
-"l": [
-"groenlandia"
-]
 },
 {
 "t": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
@@ -734,17 +684,6 @@
 "l": []
 },
 {
-"t": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-"u": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-20T09:51:40Z",
-"r": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.",
-"a": [
-"israel"
-],
-"l": []
-},
-{
 "t": "Delirio trumpista en Doral, naufragio en Washington",
 "u": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
 "m": "El País",
@@ -802,17 +741,6 @@
 "l": []
 },
 {
-"t": "La Administración Trump alega que miles de refugiados somalíes son una amenaza para EE UU y ordena la deportación",
-"u": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
-"m": "El País",
-"f": "2026-12-19T15:43:37Z",
-"r": "La medida, que puede afectar a casi 5000 personas, supone una nueva pieza en la política de expulsión de la Casa Blanca",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
 "m": "France 24",
@@ -844,17 +772,6 @@
 "a": [
 "eeuu",
 "colombia"
-],
-"l": []
-},
-{
-"t": "Día Internacional del Migrante: la era de las expulsiones y los retornos sin red",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-d%C3%ADa-internacional-del-migrante-la-era-de-las-expulsiones-y-los-retornos-sin-red",
-"m": "France 24",
-"f": "2026-12-18T02:01:05Z",
-"r": "Con casi un millón de deportados desde Estados Unidos, centros de “retorno” impulsados por Europa en África y fallos judiciales que avalan devoluciones en frontera, el Día Internacional del Migrante, que se celebra este viernes 18 de diciembre, encuentra a…",
-"a": [
-"eeuu"
 ],
 "l": []
 }
