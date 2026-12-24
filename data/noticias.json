@@ -1,5 +1,5 @@
 {
-"act": "2026-12-24T00:31:09Z",
+"act": "2026-12-24T09:00:34Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,6 +9,197 @@
 ],
 "n": [
 {
+"t": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
+"u": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-políticos-en-guatemala/a-80290443?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-24T05:17:00Z",
+"r": "La lista incluye a cuatro aspirantes presidenciales; EE.UU. justificó la medida en apoyar los esfuerzos de Guatemala por mantener sus elecciones libres de la influencia del narcotráfico.",
+"a": [
+"eeuu",
+"guatemala"
+],
+"l": []
+},
+{
+"t": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+"u": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-24T04:43:24Z",
+"r": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas",
+"a": [
+"reino_unido"
+],
+"l": []
+},
+{
+"t": "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
+"u": "https://elpais.com/internacional/2026-12-24/la-creciente-amenaza-rusa-plantea-a-polonia-el-dilema-de-como-responder.html",
+"m": "El País",
+"f": "2026-12-24T04:30:01Z",
+"r": "El temor a que se produzcan víctimas mortales aviva el debate sobre las medidas disuasorias y los límites de la defensa antiaérea de la OTAN",
+"a": [
+"rusia",
+"polonia",
+"otan"
+],
+"l": []
+},
+{
+"t": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
+"u": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+"m": "El País",
+"f": "2026-12-24T04:30:01Z",
+"r": "Los servicios de inteligencia de EE UU apuntan a una operación de Rusia, según ‘The New York Times’, pero la Fiscalía serbia todavía no descarta que se trate de una negligencia industrial",
+"a": [
+"eeuu",
+"rusia",
+"serbia"
+],
+"l": []
+},
+{
+"t": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
+"u": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
+"m": "El País",
+"f": "2026-12-24T04:30:01Z",
+"r": "Los 500 cristianos que quedan en la Franja se preparan para celebrar su cuarta Navidad en medio de las ruinas y la incertidumbre",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
+"u": "https://elpais.com/internacional/2026-12-24/el-75-de-los-paises-en-mundo-permite-que-se-hable-mas-de-una-lengua-oficial-en-el-parlamento.html",
+"m": "El País",
+"f": "2026-12-24T04:30:01Z",
+"r": "En la Cámara baja de la India se traducen simultáneamente 22 idiomas y en Nueva Zelanda se utilizan el inglés y el maorí",
+"a": [
+"india",
+"nueva_zelanda"
+],
+"l": []
+},
+{
+"t": "Ucrania y Rusia inician la tregua navideña tras bombardeos rusos",
+"u": "https://www.dw.com/es/ucrania-y-rusia-inician-la-tregua-navideña-tras-bombardeos-rusos/a-80290295?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-24T01:45:00Z",
+"r": "El alto el fuego durará apenas 48 horas, solo durante las fiestas de Navidad y finaliza el 25 de diciembre.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El Niño golpea América Latina: graves inundaciones en Paraguay y ley de alivio financiero en Ecuador",
+"u": "https://www.france24.com/es/video/20261224-el-ni%C3%B1o-golpea-am%C3%A9rica-latina-graves-inundaciones-en-paraguay-y-ley-de-alivio-financiero-en-ecuador",
+"m": "France 24",
+"f": "2026-12-24T01:26:37Z",
+"r": "El fenómeno de El Niño ha causado estragos en América Latina. En Paraguay, las intensas lluvias ocasionaron inundaciones que afectaron a miles de familias, y el Gobierno declaró la \"catástrofe climática\". Por su parte, en Ecuador, la Asamblea Nacional aprobó…",
+"a": [
+"peru",
+"ecuador",
+"bolivia",
+"paraguay"
+],
+"l": []
+},
+{
+"t": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
+"m": "France 24",
+"f": "2026-12-24T01:24:56Z",
+"r": "Donald Trump asegura que Cuba es “un Estado absolutamente fallido” y advierte que algo “dramático y positivo” ocurrirá en la isla, apuntando a un cambio de régimen. Sus funcionarios se han hecho eco de este discurso en los últimos días, en medio de una…",
+"a": [
+"eeuu",
+"venezuela",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Una guyanesa hace historia: Catherine Pollard liderará la ONU de forma interina",
+"u": "https://www.france24.com/es/video/20261224-una-guyanesa-hace-historia-catherine-pollard-liderar%C3%A1-la-onu-de-forma-interina",
+"m": "France 24",
+"f": "2026-12-24T01:24:53Z",
+"r": "La Asamblea General de las Naciones Unidas nombró este 23 de diciembre a la guyanesa Catherine Pollard como secretaria general interina. Ejercerá el cargo del 1 de enero al 28 de febrero de 2027, mientras continúa la búsqueda de un sucesor definitivo de…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Paraguay declara \"catástrofe climática\" por el impacto de El Niño",
+"u": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o",
+"m": "France 24",
+"f": "2026-12-24T01:23:48Z",
+"r": "Con más de 42.000 familias desplazadas en todo el país, al menos 26 personas fallecidas y caminos destruidos, el presidente Pedro Alliana declaró la situación de \"catástrofe climática\" en todo Paraguay por el impacto del fenómeno de El Niño. Nuestra…",
+"a": [
+"paraguay"
+],
+"l": []
+},
+{
+"t": "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad",
+"u": "https://www.france24.com/es/video/20261224-cuba-se-prepara-ante-una-posible-intervenci%C3%B3n-de-ee-uu-en-v%C3%ADsperas-de-navidad",
+"m": "France 24",
+"f": "2026-12-24T01:03:24Z",
+"r": "Mientras el Gobierno de Cuba se alista para una posible intervención militar estadounidense, los habitantes de La Habana se preparan para celebrar la Navidad. Estados Unidos ha llevado a cabo nuevas maniobras militares en el Caribe, cerca de su base naval de…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Julián Báez: \"Lluvias en Paraguay alcanzaron volúmenes nunca antes registrados\"",
+"u": "https://www.france24.com/es/video/20261224-juli%C3%A1n-b%C3%A1ez-lluvias-en-paraguay-alcanzaron-vol%C3%BAmenes-nunca-antes-registrados",
+"m": "France 24",
+"f": "2026-12-24T01:02:37Z",
+"r": "El Gobierno de Paraguay decretó el estado de \"catástrofe climática\" ante los estragos causados por el fenómeno de El Niño, una medida que durante 120 días habilita el despliegue de las Fuerzas Armadas para llevar a cabo labores de contención y evacuación…",
+"a": [
+"paraguay",
+"onu"
+],
+"l": []
+},
+{
+"t": "Cayetana Álvarez de Toledo asume la presidencia del Congreso de los Diputados de España",
+"u": "https://www.france24.com/es/video/20261224-cayetana-%C3%A1lvarez-de-toledo-asume-la-presidencia-del-congreso-de-los-diputados-de-espa%C3%B1a",
+"m": "France 24",
+"f": "2026-12-24T01:02:16Z",
+"r": "Cayetana Álvarez de Toledo, del Partido Popular (PP), es la nueva presidenta del Congreso de los Diputados de España. Su elección se produjo durante la constitución de las nuevas Cortes surgidas de los comicios del 29 de noviembre, y fue posible gracias a un…",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+"u": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-24T01:01:49Z",
+"r": "Por primera vez una mujer es nombrada secretaria general (si bien interina) de Naciones Unidas, mientras sigue el pulso por elegir un sucesor pleno de António Guterres.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Chile clausura la mina Los Bronces, de Anglo American, tras los vertidos en el río Mapocho",
+"u": "https://www.france24.com/es/video/20261224-chile-clausura-la-mina-los-bronces-de-anglo-american-tras-los-vertidos-en-el-r%C3%ADo-mapocho",
+"m": "France 24",
+"f": "2026-12-24T01:00:42Z",
+"r": "El Gobierno de Chile clausuró la mina de cobre Los Bronces, propiedad del gigante británico Anglo American, después de conocer que no se habían realizado las tareas de mitigación impuestas por el Estado tras varios vertidos de materiales contaminantes en el…",
+"a": [
+"reino_unido",
+"chile"
+],
+"l": []
+},
+{
 "t": "Guerra en Ucrania: comienza una frágil tregua navideña tras una jornada de mortíferos ataques rusos",
 "u": "https://www.france24.com/es/europa/20261224-guerra-en-ucrania-comienza-una-fr%C3%A1gil-tregua-navide%C3%B1a-tras-una-jornada-de-mort%C3%ADferos-ataques-rusos",
 "m": "France 24",
@@ -17,6 +208,17 @@
 "a": [
 "rusia",
 "ucrania"
+],
+"l": []
+},
+{
+"t": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
+"u": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-24T00:21:41Z",
+"r": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
+"a": [
+"chile"
 ],
 "l": []
 },
@@ -48,10 +250,21 @@
 "u": "https://www.europapress.es/internacional/noticia-eeuu-china-acuerdan-extender-otros-seis-meses-tregua-comercial-julio-2027-20261223233431.html",
 "m": "Europa Press",
 "f": "2026-12-23T22:34:31Z",
-"r": "El Gobierno de Estados Unidos ha anunciado este miércoles un acuerdo con China por el que ambos países extienden por otros seis meses, hasta el 10 de julio de 2027, su tregua comercial, cuyo plazo culminaba este mes de enero.",
+"r": "Pekín confirma la prórroga y afirma que buscará junto a Washington \"el desarrollo estable\" de las relaciones comerciales bilaterales",
 "a": [
 "eeuu",
 "china"
+],
+"l": []
+},
+{
+"t": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
+"u": "https://elpais.com/america/2026-12-23/la-policia-de-brasil-desarticula-un-grupo-que-pretendia-atentar-durante-la-toma-de-posesion-de-lula-el-5-de-enero.html",
+"m": "El País",
+"f": "2026-12-23T22:23:00Z",
+"r": "La ceremonia con la que el líder de la izquierda iniciará su cuarto mandato espera reunir en Brasilia a más de medio millón de personas",
+"a": [
+"brasil"
 ],
 "l": []
 },
@@ -63,6 +276,18 @@
 "r": "La guyanesa se comprometió a garantizar la estabilidad y el funcionamiento de la organización durante los dos meses de su mandato interino y aseguró que ejercerá sus responsabilidades con \"prudencia y moderación\".",
 "a": [
 "onu"
+],
+"l": []
+},
+{
+"t": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+"u": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+"m": "El País",
+"f": "2026-12-23T21:22:24Z",
+"r": "El secretario del Tesoro, Scott Bessent, confía en que el pacto evite “perturbaciones innecesarias en la economía”",
+"a": [
+"eeuu",
+"china"
 ],
 "l": []
 },
@@ -238,39 +463,13 @@
 "l": []
 },
 {
-"t": "España conforma el nuevo Poder Legislativo con el PP y Vox a la cabeza",
-"u": "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
-"m": "France 24",
-"f": "2026-12-23T17:05:11Z",
-"r": "El Congreso de los Diputados y el Senado de España escogieron a sus nuevos dirigentes y posesionaron a sus integrantes después de los resultados de las elecciones del 29 de noviembre. Tanto en la cámara baja como en la alta, fueron escogidos como presidentes…",
+"t": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
+"u": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
+"m": "El País",
+"f": "2026-12-23T16:38:10Z",
+"r": "Al menos nueve personas han muerto y más de 60 están desaparecidas por las inundaciones en la zona tropical de La Paz",
 "a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "Tras la explosión en Serbia, ¿es seguro producir TNT en Polonia?",
-"u": "https://www.dw.com/es/tras-la-explosión-en-serbia-¿es-seguro-producir-tnt-en-polonia/a-80289456?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-23T17:03:00Z",
-"r": "La fábrica Nitro-Chem es importante para la OTAN. Desde la explosión ocurrida en la localidad serbia de Baric, crece el temor a un posible sabotaje ruso. ¿Cuán protegidas están las instalaciones en el norte de Polonia?",
-"a": [
-"rusia",
-"polonia",
-"serbia",
-"otan"
-],
-"l": []
-},
-{
-"t": "Al menos cinco muertos en un ataque ruso a un barrio histórico de Kiev",
-"u": "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-23T17:00:00Z",
-"r": "Rusia y Ucrania intensifican sus ataques poco antes de que entre en vigor el alto el fuego navideño de dos días.",
-"a": [
-"rusia",
-"ucrania"
+"bolivia"
 ],
 "l": []
 },
@@ -300,28 +499,6 @@
 "l": []
 },
 {
-"t": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
-"u": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
-"m": "France 24",
-"f": "2026-12-23T15:35:03Z",
-"r": "El Gobierno francés modificó el calendario de las elecciones presidenciales de 2027, cuya primera vuelta se celebrará el 11 de abril y la segunda el 25 de abril, una semana antes de las fechas previstas inicialmente. La decisión busca evitar que la jornada de…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Dejan Soskic, candidato a primer ministro en Serbia",
-"u": "https://www.dw.com/es/dejan-soskic-candidato-a-primer-ministro-en-serbia/a-80288045?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-23T14:12:00Z",
-"r": "El economista y exgobernador del Banco Central Dejan Soskic es el elegido para encabezar el nuevo Gobierno serbio, tras la histórica victoria electoral del movimiento estudiantil contra la corrupción.",
-"a": [
-"serbia"
-],
-"l": []
-},
-{
 "t": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
 "u": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -330,18 +507,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania se preparan para tres treguas navideñas en medio de una nueva escalada de ataques",
-"u": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
-"m": "France 24",
-"f": "2026-12-23T14:00:40Z",
-"r": "",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -358,18 +523,6 @@
 "l": []
 },
 {
-"t": "Ataques con misiles rusos contra Ucrania dejaron al menos 20 muertos horas antes del alto el fuego navideño",
-"u": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
-"m": "France 24",
-"f": "2026-12-23T13:30:04Z",
-"r": "La primera de tres treguas de fin de año acordadas por rusos y ucranianos, con mediación de Estados Unidos, entró en vigor en la medianoche del 23 de diciembre después de una intensa jornada de bombardeos rusos en los que murieron 17 ucranianos.",
-"a": [
-"eeuu",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "La Fuerza Aérea de Finlandia derriba un dron tras una incursión de su espacio aéreo",
 "u": "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
 "m": "Europa Press",
@@ -381,19 +534,6 @@
 "l": []
 },
 {
-"t": "El patriarca latino de Jerusalén aplaude el “cambio de lenguaje” del nuevo Gobierno israelí, pero espera “cambios sobre el terreno”",
-"u": "https://elpais.com/internacional/2026-12-23/el-patriarca-latino-de-jerusalen-aplaude-el-cambio-de-lenguaje-del-nuevo-gobierno-israeli-pero-espera-cambios-sobre-el-terreno.html",
-"m": "El País",
-"f": "2026-12-23T13:10:44Z",
-"r": "Pierbattista Pizzaballa, máxima autoridad católica en Tierra Santa, exhorta al Ejecutivo de Eisenkot a “detener la deriva” de los ataques de colonos judíos en Cisjordania, como los recientes contra dos iglesias",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "La sospecha de que Rusia está detrás de la explosión en Belgrado mantiene en alerta a la UE",
 "u": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html",
 "m": "El País",
@@ -403,30 +543,6 @@
 "rusia",
 "ue",
 "serbia"
-],
-"l": []
-},
-{
-"t": "China asegura que el activista prodemocracia hongkonés encarcelado Jimmy Lai recibe atención médica adecuada",
-"u": "https://elpais.com/internacional/2026-12-23/china-asegura-que-el-activista-prodemocracia-hongkones-encarcelado-jimmy-lai-recibe-atencion-medica-adecuada.html",
-"m": "El País",
-"f": "2026-12-23T11:23:29Z",
-"r": "Tras su hospitalización, voces internacionales reclaman la liberación del fundador del diario ‘Apple Daily’, condenado a 20 años de cárcel",
-"a": [
-"china"
-],
-"l": []
-},
-{
-"t": "China exhibe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas de Japón",
-"u": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
-"m": "El País",
-"f": "2026-12-23T10:38:20Z",
-"r": "La sanción por exportar galio se conoce en plenas tensiones entre Pekín y Washington por la legislación que busca restringir las exportaciones de semiconductores",
-"a": [
-"eeuu",
-"china",
-"japon"
 ],
 "l": []
 },
@@ -478,38 +594,6 @@
 "ue",
 "japon"
 ],
-"l": []
-},
-{
-"t": "Sin contacto con mujeres y con tiempo para estudiar la Torá: las brigadas del ejército de Israel para integrar a los ultraortodoxos",
-"u": "https://elpais.com/internacional/2026-12-23/sin-contacto-con-mujeres-y-con-tiempo-para-estudiar-la-tora-las-brigadas-del-ejercito-de-israel-para-integrar-a-los-ultraortodoxos.html",
-"m": "El País",
-"f": "2026-12-23T04:30:01Z",
-"r": "El nuevo Gobierno de Eisenkot aprueba un polémico marco para las exenciones del servicio militar a este colectivo, pero confía en atraer hasta 15.000 soldados con un sistema que les permite conciliar armas y fe",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "La guerra en Ucrania acelera el rumbo proeuropeo de Moldavia",
-"u": "https://elpais.com/internacional/2026-12-23/la-guerra-en-ucrania-acelera-el-rumbo-proeuropeo-de-moldavia.html",
-"m": "El País",
-"f": "2026-12-23T04:30:01Z",
-"r": "Las autoridades buscan seguridad frente a Rusia sin resolver el conflicto separatista de Transnistria",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "El plan de Burnham para abolir la Cámara de los Lores agrieta al laborismo",
-"u": "https://elpais.com/internacional/2026-12-23/el-plan-de-burnham-para-abolir-la-camara-de-los-lores-agrieta-al-laborismo.html",
-"m": "El País",
-"f": "2026-12-23T04:30:01Z",
-"r": "Parlamentarios y liderazgos del partido critican las prisas y la falta de detalle de una reforma que, según advierten, puede debilitar los contrapesos al Ejecutivo",
-"a": [],
 "l": []
 },
 {
@@ -656,20 +740,6 @@
 "a": [
 "alemania",
 "ucrania"
-],
-"l": []
-},
-{
-"t": "La UE ve amenazada su soberanía económica con la ley estadounidense que restringe las exportaciones a China",
-"u": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html",
-"m": "El País",
-"f": "2026-12-22T12:28:34Z",
-"r": "Países Bajos advierte del impacto sobre ASML, la tecnológica europea más valiosa",
-"a": [
-"eeuu",
-"china",
-"ue",
-"paises_bajos"
 ],
 "l": []
 },
