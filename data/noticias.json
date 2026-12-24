@@ -1,5 +1,5 @@
 {
-"act": "2026-12-23T19:10:11Z",
+"act": "2026-12-24T00:31:09Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,7 +9,169 @@
 ],
 "n": [
 {
-"t": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1 de mayo",
+"t": "Guerra en Ucrania: comienza una frágil tregua navideña tras una jornada de mortíferos ataques rusos",
+"u": "https://www.france24.com/es/europa/20261224-guerra-en-ucrania-comienza-una-fr%C3%A1gil-tregua-navide%C3%B1a-tras-una-jornada-de-mort%C3%ADferos-ataques-rusos",
+"m": "France 24",
+"f": "2026-12-24T00:27:20Z",
+"r": "Un alto el fuego navideño de 48 horas entre Rusia y Ucrania entró en vigor el miércoles 23 de diciembre por la noche, tras una oleada de ataques con misiles y drones rusos que dejaron al menos 20 muertos en todo el país. Ambas partes han amenazado con…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Juez frena plan de Trump para deportar unos 4.400 refugiados somalíes",
+"u": "https://www.dw.com/es/juez-frena-plan-de-trump-para-deportar-unos-4-400-refugiados-somalíes/a-80290286?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-24T00:08:00Z",
+"r": "Los elegibles de la administración Trump para la deportación llegaron de forma regular a Estados Unidos.",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
+"u": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T23:58:00Z",
+"r": "El mandatario hizo el anuncio una semana después de reunirse con su par Xi Jinping, y mientras decide si promulgará nuevas restricciones a las exportaciones de chips a China.",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "EEUU y China acuerdan extender por otros seis meses su tregua comercial, hasta julio de 2027",
+"u": "https://www.europapress.es/internacional/noticia-eeuu-china-acuerdan-extender-otros-seis-meses-tregua-comercial-julio-2027-20261223233431.html",
+"m": "Europa Press",
+"f": "2026-12-23T22:34:31Z",
+"r": "El Gobierno de Estados Unidos ha anunciado este miércoles un acuerdo con China por el que ambos países extienden por otros seis meses, hasta el 10 de julio de 2027, su tregua comercial, cuyo plazo culminaba este mes de enero.",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Catherine Pollard, ratificada como secretaria general interina de ONU",
+"u": "https://www.dw.com/es/catherine-pollard-ratificada-como-secretaria-general-interina-de-onu/a-80290208?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T21:43:00Z",
+"r": "La guyanesa se comprometió a garantizar la estabilidad y el funcionamiento de la organización durante los dos meses de su mandato interino y aseguró que ejercerá sus responsabilidades con \"prudencia y moderación\".",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania",
+"u": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html",
+"m": "Europa Press",
+"f": "2026-12-23T21:18:58Z",
+"r": "El Ministerio de Defensa de Rusia ha anunciado este miércoles el comienzo de la primera de los, en principio, tres ceses de hostilidades declarados por Moscú durante la guerra de Ucrania con motivo de la Navidad.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El líder golpista de Birmania anuncia un alto el fuego temporal por la Navidad",
+"u": "https://www.europapress.es/internacional/noticia-lider-golpista-birmania-anuncia-alto-fuego-temporal-navidad-20261223221620.html",
+"m": "Europa Press",
+"f": "2026-12-23T21:16:20Z",
+"r": "El presidente de Birmania, Min Aung Hlaing, ha anunciado este miércoles un alto el fuego temporal en todo el territorio nacional por dos días, hasta el próximo 26 de diciembre, con motivo de la fiestas navideñas.",
+"a": [
+"myanmar"
+],
+"l": []
+},
+{
+"t": "Un bombardeo ruso incendia sede de la Cruz Roja en Kiev",
+"u": "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T21:11:00Z",
+"r": "Zelenski advierte de consecuencias si Rusia rompe la tregua, en un día con al menos 17 muertos en los bombardeos sobre Ucrania.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Zelenski arremete contra Rusia por ataques contra Ucrania horas antes de la tregua navideña",
+"u": "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a",
+"m": "France 24",
+"f": "2026-12-23T21:02:10Z",
+"r": "A pocas horas de la tregua navideña, la capital ucraniana y ciudades del sur del país fueron bombardeada nuevamente por Rusia. El presidente ucraniano, Volodímir Zelenski, arremetió contra Moscú y pidió al mundo \"no guardar silencio\". En la medianoche del 24…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "¿Qué implica el nombramiento de Cayetana Álvarez de Toledo como presidenta del Congreso de España?",
+"u": "https://www.france24.com/es/video/20261223-qu%C3%A9-implica-el-nombramiento-de-cayetana-%C3%A1lvarez-de-toledo-como-presidenta-del-congreso-de-espa%C3%B1a",
+"m": "France 24",
+"f": "2026-12-23T20:47:09Z",
+"r": "España constituyó un nuevo Congreso de los Diputados y Senado en medio de las negociaciones entre el Partido Popular y Vox para consolidar un nuevo Gobierno. Uno de los nombramientos más destacados fue el de Cayetana Álvarez de Toledo, del Partido Popular…",
+"a": [
+"espana"
+],
+"l": []
+},
+{
+"t": "La Asamblea General de la ONU designa a la guyanesa Catherine Pollard como secretaria general interina",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-la-asamblea-general-de-la-onu-designa-a-catherine-pollard-como-secretaria-general-interina",
+"m": "France 24",
+"f": "2026-12-23T20:34:54Z",
+"r": "",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "NYT asegura que inteligencia de EE. UU. encontró chips de Nvidia en drones de Irán",
+"u": "https://www.france24.com/es/video/20261223-nyt-asegura-que-inteligencia-de-ee-uu-encontr%C3%B3-chips-de-nvidia-en-drones-de-ir%C3%A1n",
+"m": "France 24",
+"f": "2026-12-23T20:30:40Z",
+"r": "Una publicación del 'New York Times' asegura que servicios de inteligencia de Estados Unidos habrían encontrado chips de la empresa Nvidia en drones utilizados por Irán. Según el diario, los dispositivos habrían sido conseguidos de armamento interceptado o…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+"u": "https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html",
+"m": "Europa Press",
+"f": "2026-12-23T20:25:47Z",
+"r": "La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como Secretaria General en funciones durante dos meses, a partir del…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Tregua de Navidad en Ucrania: un respiro breve con expectativas bajas",
+"u": "https://www.dw.com/es/tregua-de-navidad-en-ucrania-un-respiro-breve-con-expectativas-bajas/a-80289718?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-23T19:04:00Z",
+"r": "Un alto al fuego entre Rusia y Ucrania durante Navidad, Año Nuevo y la Natividad ortodoxa supondría tres breves pausas en los combates. Expertos explicaron a DW por qué ambos bandos necesitan este receso.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1º de mayo",
 "u": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
 "m": "France 24",
 "f": "2026-12-23T19:03:52Z",
@@ -27,18 +189,6 @@
 "r": "El país sigue con un Gobierno en funciones mientras investiga la explosión de la fábrica de Baric, que ha dejado 20 muertos",
 "a": [
 "serbia"
-],
-"l": []
-},
-{
-"t": "Abbas promete a Macron que habrá elecciones palestinas en 2027 y se abre incluso a adelantarlas",
-"u": "https://www.europapress.es/internacional/noticia-abbas-promete-macron-habra-elecciones-palestinas-2027-abre-incluso-adelantarlas-20261223190224.html",
-"m": "Europa Press",
-"f": "2026-12-23T18:02:24Z",
-"r": "El presidente de la Autoridad Palestina, Mahmud Abbas, ha asegurado a su homólogo francés, Emmanuel Macron, que las elecciones palestinas sucederán en 2027 tal y como reclamó la semana pasada la jefa diplomática de la Unión Europea, Kaja Kallas, e incluso…",
-"a": [
-"ue",
-"francia"
 ],
 "l": []
 },
@@ -208,13 +358,13 @@
 "l": []
 },
 {
-"t": "En directo: Zelenski arremete contra la \"estúpida maldad\" de Rusia tras una oleada de ataques previa al alto el fuego",
+"t": "Ataques con misiles rusos contra Ucrania dejaron al menos 20 muertos horas antes del alto el fuego navideño",
 "u": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
 "m": "France 24",
 "f": "2026-12-23T13:30:04Z",
-"r": "El presidente ucraniano, Volodímir Zelenski, arremetió el miércoles contra Rusia tras el lanzamiento de cerca de 30 misiles balísticos en un ataque que se prolongó durante horas, dos días antes del inicio previsto de una serie de treguas por las festividades.…",
+"r": "La primera de tres treguas de fin de año acordadas por rusos y ucranianos, con mediación de Estados Unidos, entró en vigor en la medianoche del 23 de diciembre después de una intensa jornada de bombardeos rusos en los que murieron 17 ucranianos.",
 "a": [
-"rusia",
+"eeuu",
 "ucrania"
 ],
 "l": []
@@ -253,17 +403,6 @@
 "rusia",
 "ue",
 "serbia"
-],
-"l": []
-},
-{
-"t": "Israel confirma un bombardeo contra una \"instalación\" de Hezbolá usada para \"fabricar misiles\" en Líbano",
-"u": "https://www.europapress.es/internacional/noticia-israel-confirma-bombardeo-contra-instalacion-hezbola-usada-fabricar-misiles-libano-20261223123629.html",
-"m": "Europa Press",
-"f": "2026-12-23T11:36:29Z",
-"r": "El Ejército de Israel ha lanzado este miércoles un nuevo bombardeo contra una \"instalación militar\" del partido-milicia chií Hezbolá usada en el pasado para \"fabricar misiles\", un lugar ubicado en el valle de la Becá (este) que ha sido atacado ya varias veces…",
-"a": [
-"israel"
 ],
 "l": []
 },
@@ -315,20 +454,6 @@
 "l": []
 },
 {
-"t": "Irán afirma que otros dos petroleros chocaron con minas navales al intentar cruzar Ormuz con \"escolta\" de EEUU",
-"u": "https://www.europapress.es/internacional/noticia-iran-afirma-otros-dos-petroleros-chocaron-minas-navales-intentar-cruzar-ormuz-escolta-eeuu-20261223095748.html",
-"m": "Europa Press",
-"f": "2026-12-23T08:57:48Z",
-"r": "La Guardia Revolucionaria de Irán ha asegurado este miércoles que otros dos petroleros han chocado con minas navales frente a las costas de Omán cuando intentaban cruzar el estrecho de Ormuz con \"escolta\" del Ejército de Estados Unidos, sin que por ahora haya…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
 "t": "Eisenkot asegura que bombardeos contra Irán \"no puede derribar al régimen\" y Trump descarta planes inmediatos",
 "u": "https://www.europapress.es/internacional/noticia-eisenkot-asegura-considera-campana-bombardeos-contra-iran-no-puede-derribar-regimen-20261223093232.html",
 "m": "Europa Press",
@@ -338,18 +463,6 @@
 "eeuu",
 "iran",
 "israel"
-],
-"l": []
-},
-{
-"t": "Afganistán denuncia muerte de ocho personas en ataques de Pakistán",
-"u": "https://www.dw.com/es/afganistán-denuncia-muerte-de-ocho-personas-en-ataques-de-pakistán/a-80283044?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-23T05:08:00Z",
-"r": "Según el gobierno talibán, en los ataques registrados en la provincia de Paktika unos 20 civiles resultaron heridos.",
-"a": [
-"pakistan",
-"afganistan"
 ],
 "l": []
 },
@@ -398,62 +511,6 @@
 "r": "Parlamentarios y liderazgos del partido critican las prisas y la falta de detalle de una reforma que, según advierten, puede debilitar los contrapesos al Ejecutivo",
 "a": [],
 "l": []
-},
-{
-"t": "Demócratas convocan a Hegseth para responder sobre guerra contra Irán",
-"u": "https://www.dw.com/es/demócratas-convocan-a-hegseth-para-responder-sobre-guerra-contra-irán/a-80282973?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-23T02:58:00Z",
-"r": "\"La administración Trump debe ofrecer respuestas al Congreso y al pueblo estadounidense sobre la costosa guerra contra Irán\", dijo Jack Reed.",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
-"t": "Haití: más de 30.000 personas huyen de Carrefour por la violencia de las pandillas",
-"u": "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
-"m": "France 24",
-"f": "2026-12-23T02:43:42Z",
-"r": "Miles de familias huyen de Carrefour, a las afueras de Puerto Príncipe, ante los violentos enfrentamientos entre pandillas y fuerzas de seguridad en Haití. Según la ONU, más de 30.000 personas han abandonado la zona por mar o por caminos de montaña. La…",
-"a": [
-"haiti",
-"onu"
-],
-"l": []
-},
-{
-"t": "Trump afirma ante Eisenkot que cree que Israel \"devolverá\" a Siria el territorio que ocupa",
-"u": "https://www.europapress.es/internacional/noticia-trump-afirma-eisenkot-cree-israel-devolvera-siria-territorio-ocupa-20261223025917.html",
-"m": "Europa Press",
-"f": "2026-12-23T01:59:17Z",
-"r": "El presidente de Estados Unidos, Donald Trump, ha afirmado este martes que cree que Israel, bajo el nuevo Gobierno de Gadi Eisenkot, \"se llevará bien con Siria\" y \"devolverá\" el territorio sirio que ocupa al Gobierno de Ahmed al Shara, a quien el inquilino de…",
-"a": [
-"eeuu",
-"israel",
-"siria"
-],
-"l": [
-"siria"
-]
-},
-{
-"t": "Amenaza a Hamás, respaldo a Siria, suspenso en Irán: las conclusiones de la reunión Trump-Eisenkot",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-amenaza-a-ham%C3%A1s-respaldo-a-siria-suspenso-en-ir%C3%A1n-las-conclusiones-de-la-reuni%C3%B3n-trump-eisenkot",
-"m": "France 24",
-"f": "2026-12-23T01:29:21Z",
-"r": "El presidente estadounidense y el primer ministro israelí conversaron sobre la guerra en Irán, sobre lo que no hay \"planes inmediatos\" de una reactivación, pero también sobre Gaza. Allí el líder republicano ve una \"posibilidad verdadera\" de que se concrete el…",
-"a": [
-"eeuu",
-"iran",
-"israel",
-"siria"
-],
-"l": [
-"gaza",
-"siria"
-]
 },
 {
 "t": "Trump espera que Hamás se desarme pero apoyaría una intervención de Israel en Gaza en caso contrario",
@@ -764,18 +821,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
-"m": "France 24",
-"f": "2026-12-18T23:55:14Z",
-"r": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se disculpara justo después de las elecciones de medio término.…",
-"a": [
-"eeuu",
-"colombia"
 ],
 "l": []
 }
