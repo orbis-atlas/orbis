@@ -1,5 +1,5 @@
 {
-"act": "2026-12-24T17:21:29Z",
+"act": "2026-12-24T23:05:52Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,89 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Belén celebra la Navidad con la esperanza de días mejores",
+"u": "https://www.dw.com/es/belén-celebra-la-navidad-con-la-esperanza-de-días-mejores/a-80293510?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-24T21:40:00Z",
+"r": "Entre celebraciones religiosas y una menor afluencia de turistas, los cristianos palestinos conmemoran la Navidad en Cisjordania, marcada por la violencia, la ocupación y la incertidumbre sobre el futuro.",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
+"m": "France 24",
+"f": "2026-12-24T21:28:13Z",
+"r": "Luego de estar durante más de dos días atrapados por una inundación en un yacimiento de extracción de oro en el departamento de la Paz, en el occidente de Bolivia, 26 mineros fueron rescatados con vida por los servicios de emergencia. El Gobierno del…",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
+"u": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027",
+"m": "France 24",
+"f": "2026-12-24T20:23:59Z",
+"r": "Estados Unidos y China acordaron prorrogar por seis meses, hasta el 10 de julio de 2027, la congelación de los aranceles surgidos de la guerra comercial iniciada por Donald Trump. Este acuerdo va de la mano del fortalecimiento de las relaciones entre los dos…",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "El Gran Bazar de Teherán vuelve a llenarse un año después, pero los bolsillos siguen muy golpeados",
+"u": "https://www.france24.com/es/video/20261224-el-gran-bazar-de-teher%C3%A1n-vuelve-a-llenarse-un-a%C3%B1o-despu%C3%A9s-pero-los-bolsillos-siguen-muy-golpeados",
+"m": "France 24",
+"f": "2026-12-24T20:22:40Z",
+"r": "Las calles del Gran Bazar de Teherán vuelven a llenarse, en contraste con finales de 2025, cuando el país se paralizó por las protestas contra la inflación y el desplome de la moneda local. La actividad económica se ha reactivado en Irán, pero, tras un año de…",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "Belén celebra la Navidad con la esperanza de un futuro mejor en la Cisjordania ocupada",
+"u": "https://www.france24.com/es/medio-oriente/20261224-bel%C3%A9n-celebra-la-navidad-con-la-esperanza-de-un-futuro-mejor-en-la-cisjordania-ocupada",
+"m": "France 24",
+"f": "2026-12-24T20:10:30Z",
+"r": "Belén inició las celebraciones navideñas con la esperanza de que lleguen días mejores, tras un año marcado por el recrudecimiento de la violencia en Cisjordania, los continuos ataques israelíes contra Gaza y la guerra de Estados Unidos e Israel contra Irán.…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Belén celebra la navidad marcada por los recientes ataques de colonos israelíes",
+"u": "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-la-navidad-marcada-por-los-recientes-ataques-de-colonos-israel%C3%ADes",
+"m": "France 24",
+"f": "2026-12-24T20:00:04Z",
+"r": "Belén celebra la Navidad con sus tradicionales conmemoraciones, con tambores, desfiles y trajes tradicionales palestinos. Este año, los organizadores no esperan la misma cantidad de visitantes y peregrinos como en ocasiones anteriores, especialmente con las…",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Trump rebaja las expectativas sobre una intervención en Cuba",
+"u": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-24T18:34:00Z",
+"r": "Aunque ha aumentado la tensión entre Washington y La Habana, el mandatario estadounidense dijo que aún no ha decidido si recurrirá a la fuerza militar y que la presión podría provocar la caída del Gobierno cubano.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
 {
 "t": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
@@ -429,32 +512,6 @@
 "l": []
 },
 {
-"t": "Ucrania y Rusia inician la tregua navideña tras bombardeos rusos",
-"u": "https://www.dw.com/es/ucrania-y-rusia-inician-la-tregua-navideña-tras-bombardeos-rusos/a-80290295?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T01:45:00Z",
-"r": "El alto el fuego durará apenas 48 horas, solo durante las fiestas de Navidad y finaliza el 25 de diciembre.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "El Niño golpea América Latina: graves inundaciones en Paraguay y ley de alivio financiero en Ecuador",
-"u": "https://www.france24.com/es/video/20261224-el-ni%C3%B1o-golpea-am%C3%A9rica-latina-graves-inundaciones-en-paraguay-y-ley-de-alivio-financiero-en-ecuador",
-"m": "France 24",
-"f": "2026-12-24T01:26:37Z",
-"r": "El fenómeno de El Niño ha causado estragos en América Latina. En Paraguay, las intensas lluvias ocasionaron inundaciones que afectaron a miles de familias, y el Gobierno declaró la \"catástrofe climática\". Por su parte, en Ecuador, la Asamblea Nacional aprobó…",
-"a": [
-"peru",
-"ecuador",
-"bolivia",
-"paraguay"
-],
-"l": []
-},
-{
 "t": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
 "m": "France 24",
@@ -464,63 +521,6 @@
 "eeuu",
 "venezuela",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Una guyanesa hace historia: Catherine Pollard liderará la ONU de forma interina",
-"u": "https://www.france24.com/es/video/20261224-una-guyanesa-hace-historia-catherine-pollard-liderar%C3%A1-la-onu-de-forma-interina",
-"m": "France 24",
-"f": "2026-12-24T01:24:53Z",
-"r": "La Asamblea General de las Naciones Unidas nombró este 23 de diciembre a la guyanesa Catherine Pollard como secretaria general interina. Ejercerá el cargo del 1 de enero al 28 de febrero de 2027, mientras continúa la búsqueda de un sucesor definitivo de…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Paraguay declara \"catástrofe climática\" por el impacto de El Niño",
-"u": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o",
-"m": "France 24",
-"f": "2026-12-24T01:23:48Z",
-"r": "Con más de 42.000 familias desplazadas en todo el país, al menos 26 personas fallecidas y caminos destruidos, el presidente Pedro Alliana declaró la situación de \"catástrofe climática\" en todo Paraguay por el impacto del fenómeno de El Niño. Nuestra…",
-"a": [
-"paraguay"
-],
-"l": []
-},
-{
-"t": "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad",
-"u": "https://www.france24.com/es/video/20261224-cuba-se-prepara-ante-una-posible-intervenci%C3%B3n-de-ee-uu-en-v%C3%ADsperas-de-navidad",
-"m": "France 24",
-"f": "2026-12-24T01:03:24Z",
-"r": "Mientras el Gobierno de Cuba se alista para una posible intervención militar estadounidense, los habitantes de La Habana se preparan para celebrar la Navidad. Estados Unidos ha llevado a cabo nuevas maniobras militares en el Caribe, cerca de su base naval de…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Julián Báez: \"Lluvias en Paraguay alcanzaron volúmenes nunca antes registrados\"",
-"u": "https://www.france24.com/es/video/20261224-juli%C3%A1n-b%C3%A1ez-lluvias-en-paraguay-alcanzaron-vol%C3%BAmenes-nunca-antes-registrados",
-"m": "France 24",
-"f": "2026-12-24T01:02:37Z",
-"r": "El Gobierno de Paraguay decretó el estado de \"catástrofe climática\" ante los estragos causados por el fenómeno de El Niño, una medida que durante 120 días habilita el despliegue de las Fuerzas Armadas para llevar a cabo labores de contención y evacuación…",
-"a": [
-"paraguay",
-"onu"
-],
-"l": []
-},
-{
-"t": "Cayetana Álvarez de Toledo asume la presidencia del Congreso de los Diputados de España",
-"u": "https://www.france24.com/es/video/20261224-cayetana-%C3%A1lvarez-de-toledo-asume-la-presidencia-del-congreso-de-los-diputados-de-espa%C3%B1a",
-"m": "France 24",
-"f": "2026-12-24T01:02:16Z",
-"r": "Cayetana Álvarez de Toledo, del Partido Popular (PP), es la nueva presidenta del Congreso de los Diputados de España. Su elección se produjo durante la constitución de las nuevas Cortes surgidas de los comicios del 29 de noviembre, y fue posible gracias a un…",
-"a": [
-"espana"
 ],
 "l": []
 },
@@ -536,30 +536,6 @@
 "l": []
 },
 {
-"t": "Chile clausura la mina Los Bronces, de Anglo American, tras los vertidos en el río Mapocho",
-"u": "https://www.france24.com/es/video/20261224-chile-clausura-la-mina-los-bronces-de-anglo-american-tras-los-vertidos-en-el-r%C3%ADo-mapocho",
-"m": "France 24",
-"f": "2026-12-24T01:00:42Z",
-"r": "El Gobierno de Chile clausuró la mina de cobre Los Bronces, propiedad del gigante británico Anglo American, después de conocer que no se habían realizado las tareas de mitigación impuestas por el Estado tras varios vertidos de materiales contaminantes en el…",
-"a": [
-"reino_unido",
-"chile"
-],
-"l": []
-},
-{
-"t": "Guerra en Ucrania: comienza una frágil tregua navideña tras una jornada de mortíferos ataques rusos",
-"u": "https://www.france24.com/es/europa/20261224-guerra-en-ucrania-comienza-una-fr%C3%A1gil-tregua-navide%C3%B1a-tras-una-jornada-de-mort%C3%ADferos-ataques-rusos",
-"m": "France 24",
-"f": "2026-12-24T00:27:20Z",
-"r": "Un alto el fuego navideño de 48 horas entre Rusia y Ucrania entró en vigor el miércoles 23 de diciembre por la noche, tras una oleada de ataques con misiles y drones rusos que dejaron al menos 20 muertos en todo el país. Ambas partes han amenazado con…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
 "u": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -567,17 +543,6 @@
 "r": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
 "a": [
 "chile"
-],
-"l": []
-},
-{
-"t": "Juez frena plan de Trump para deportar unos 4.400 refugiados somalíes",
-"u": "https://www.dw.com/es/juez-frena-plan-de-trump-para-deportar-unos-4-400-refugiados-somalíes/a-80290286?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T00:08:00Z",
-"r": "Los elegibles de la administración Trump para la deportación llegaron de forma regular a Estados Unidos.",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -675,17 +640,6 @@
 "l": []
 },
 {
-"t": "Las imágenes de la extraordinaria vida de Clint Eastwood dentro y fuera de la pantalla",
-"u": "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-23T09:21:51Z",
-"r": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
 "t": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
 "u": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
 "m": "El País",
@@ -762,18 +716,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "El Senado de EE UU cita a Hegseth para hablar sobre su gestión de la guerra de Irán",
-"u": "https://elpais.com/us/2026-12-22/el-senado-de-ee-uu-cita-a-hegseth-para-hablar-sobre-su-gestion-de-la-guerra-de-iran.html",
-"m": "El País",
-"f": "2026-12-22T17:30:24Z",
-"r": "El polémico secretario de Defensa se someterá a las preguntas de los senadores tras el fracaso del juicio político por las operaciones militares en el extranjero sin permiso del Congreso",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
 },
 {
 "t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
@@ -900,18 +842,6 @@
 "r": "En septiembre de 2025, un polémico bombardeo de fuerzas del Comando Sur incluyó un ataque secundario contra una supuesta narcolancha en el Caribe, el cual acabó con la vida de hombres que se aferraban a los restos del naufragio. Quince meses después, la…",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "El Niño deja casi un centenar de muertos y miles de damnificados en Ecuador y Paraguay",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-el-ni%C3%B1o-deja-casi-un-centenar-de-muertos-y-miles-de-damnificados-en-ecuador-y-paraguay",
-"m": "France 24",
-"f": "2026-12-19T23:02:16Z",
-"r": "Las lluvias asociadas al fenómeno de El Niño provocaron la muerte de 74 personas en Ecuador y 24 en Paraguay. En este último país, el río Paraguay ya supera los ocho metros y la alcaldesa habla de una emergencia \"de dimensiones catastróficas\", mientras que en…",
-"a": [
-"ecuador",
-"paraguay"
 ],
 "l": []
 }
