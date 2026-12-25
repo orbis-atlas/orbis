@@ -1,5 +1,5 @@
 {
-"act": "2026-12-24T23:05:52Z",
+"act": "2026-12-25T06:31:32Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,116 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+"u": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-25T04:58:43Z",
+"r": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+"u": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+"m": "El País",
+"f": "2026-12-25T04:30:01Z",
+"r": "A las puertas del quinto aniversario de la invasión, los ataques del Kremlin han matado al menos a 3.305 ucranios civiles entre enero y noviembre de 2026",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+"u": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
+"m": "El País",
+"f": "2026-12-25T04:30:01Z",
+"r": "La mandataria advierte de “las persistentes interferencias” de Moscú en la región, y cree que la integración en la UE sería una oportunidad para consolidar la democracia en su país",
+"a": [
+"rusia",
+"ue"
+],
+"l": []
+},
+{
+"t": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
+"u": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
+"m": "France 24",
+"f": "2026-12-25T01:23:55Z",
+"r": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. El posible retorno de la exmandataria, condenada a muerte por crímenes de lesa…",
+"a": [
+"india",
+"bangladesh"
+],
+"l": []
+},
+{
+"t": "Rusia y Ucrania mantienen en gran medida la tregua de Navidad, pese a denuncias cruzadas",
+"u": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas",
+"m": "France 24",
+"f": "2026-12-25T01:23:05Z",
+"r": "El alto el fuego navideño entre Rusia y Ucrania, que entró en vigor a última hora del miércoles, parece mantenerse en gran medida, pese a las denuncias de violaciones por ambas partes. La Fuerza Aérea ucraniana asegura haber detectado drones rusos sobre la…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
+"u": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
+"m": "France 24",
+"f": "2026-12-25T01:12:21Z",
+"r": "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres treguas para las fiestas navideñas, que entró en vigor la pasada medianoche, pero constataron que en términos generales el acuerdo se está cumpliendo…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Un año sin Maduro y sin elecciones en Venezuela: ¿irá a las urnas el país en 2027?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
+"m": "France 24",
+"f": "2026-12-25T01:00:20Z",
+"r": "Tras un año de la captura de Nicolás Maduro por parte de Estados Unidos, Venezuela termina el 2026 sin haber acudido a las urnas. Mientras la presidenta interina, Delcy Rodríguez, prioriza la economía y evita fijar fechas, la oposición presiona para celebrar…",
+"a": [
+"eeuu",
+"venezuela"
+],
+"l": []
+},
+{
+"t": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
+"u": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-25T00:35:00Z",
+"r": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
+"m": "France 24",
+"f": "2026-12-24T23:38:03Z",
+"r": "El presidente cubano, Miguel Díaz-Canel, ordenó este jueves 24 de diciembre reforzar la preparación de la defensa de la isla con el fin de \"evitar cualquier tipo de sorpresa\". El mandatario ha advertido que se desatará \"un verdadero infierno\" si atacan al…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
 {
 "t": "Belén celebra la Navidad con la esperanza de días mejores",
 "u": "https://www.dw.com/es/belén-celebra-la-navidad-con-la-esperanza-de-días-mejores/a-80293510?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -155,30 +265,6 @@
 "l": []
 },
 {
-"t": "Belén celebra una Navidad marcada por ataques israelíes en Gaza y colonos en Cisjordania",
-"u": "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-una-navidad-marcada-por-ataques-israel%C3%ADes-en-gaza-y-colonos-en-cisjordania",
-"m": "France 24",
-"f": "2026-12-24T15:36:00Z",
-"r": "En Navidad, Belén vive las consecuencias del conflicto regional y la violencia israelí en Cisjordania ocupada y la Franja de Gaza. Este año, la ciudad no ha visto la alta cantidad de peregrinos que llegaba todos los años, los jóvenes cristianos están yendo a…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Informe desde Caracas: continúa la crisis en La Guaira seis meses después del doble terremoto",
-"u": "https://www.france24.com/es/video/20261224-informe-desde-caracas-contin%C3%BAa-la-crisis-en-la-guaira-seis-meses-despu%C3%A9s-del-doble-terremoto",
-"m": "France 24",
-"f": "2026-12-24T15:32:42Z",
-"r": "Seis meses después del terremoto en Venezuela, La Guaira continúa pasando por una situación difícil. Desde el mes de agosto el Gobierno no actualiza la cifra de fallecidos y desaparecidos, a pesar de que voluntarios continúan sacando cuerpos bajo los…",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
 "t": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
 "u": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
 "m": "El País",
@@ -198,31 +284,6 @@
 "r": "El presidente de Alemania dio su último discurso navideño antes de dejar el cargo en marzo. Reconoció que hay razones para preocuparse, pero también ocasiones para agradecer lo que se tiene.",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "En directo: Macron condena ante el presidente de Irán las acciones consideradas hostiles contra Francia",
-"u": "https://www.france24.com/es/medio-oriente/20261224-en-directo-macron-condena-ante-el-presidente-de-ir%C3%A1n-las-acciones-consideradas-hostiles-contra-francia",
-"m": "France 24",
-"f": "2026-12-24T14:17:47Z",
-"r": "El presidente francés, Emmanuel Macron, mantuvo una conversación telefónica con su homólogo iraní, Masoud Pezeshkian, en la que reiteró su rechazo a las acciones que considera hostiles contra Francia. El contacto se produce después de que la Unión Europea…",
-"a": [
-"ue",
-"francia",
-"iran"
-],
-"l": []
-},
-{
-"t": "La UE y los líderes europeos respaldan el llamamiento de Ucrania a una tregua continua hasta el 8 de enero",
-"u": "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero",
-"m": "France 24",
-"f": "2026-12-24T13:58:41Z",
-"r": "",
-"a": [
-"ue",
-"ucrania"
 ],
 "l": []
 },
@@ -392,19 +453,6 @@
 "l": []
 },
 {
-"t": "El paramédico alemán que dejó todo para salvar niños en Ucrania",
-"u": "https://www.dw.com/es/el-paramédico-alemán-que-dejó-todo-para-salvar-niños-en-ucrania/a-80289920?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T10:06:00Z",
-"r": "Marc Friedrich tenía un buen empleo en Alemania. Tras la invasión rusa de Ucrania, cambió de vida y se mudó a Kiev para ayudar a los niños ucranianos.",
-"a": [
-"rusia",
-"alemania",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Zelenski afirma que \"lo mejor sería no volver a la guerra\" tras los alto el fuego por las fiestas navideñas",
 "u": "https://www.europapress.es/internacional/noticia-zelenski-afirma-mejor-seria-no-volver-guerra-alto-fuego-fiestas-navidenas-20261224104517.html",
 "m": "Europa Press",
@@ -425,29 +473,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "Ataque suicida en funeral deja al menos 27 muertos en Pakistán",
-"u": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T09:15:00Z",
-"r": "Un hombre hizo estallar su chaleco con explosivos durante una oración fúnebre. El presidente paquistaní calificó lo ocurrido como “un acto de extrema cobardía”.",
-"a": [
-"pakistan"
-],
-"l": []
-},
-{
-"t": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
-"u": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-políticos-en-guatemala/a-80290443?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T05:17:00Z",
-"r": "La lista incluye a cuatro aspirantes presidenciales; EE.UU. justificó la medida en apoyar los esfuerzos de Guatemala por mantener sus elecciones libres de la influencia del narcotráfico.",
-"a": [
-"eeuu",
-"guatemala"
 ],
 "l": []
 },
@@ -498,18 +523,6 @@
 "l": [
 "gaza"
 ]
-},
-{
-"t": "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
-"u": "https://elpais.com/internacional/2026-12-24/el-75-de-los-paises-en-mundo-permite-que-se-hable-mas-de-una-lengua-oficial-en-el-parlamento.html",
-"m": "El País",
-"f": "2026-12-24T04:30:01Z",
-"r": "En la Cámara baja de la India se traducen simultáneamente 22 idiomas y en Nueva Zelanda se utilizan el inglés y el maorí",
-"a": [
-"india",
-"nueva_zelanda"
-],
-"l": []
 },
 {
 "t": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
@@ -566,18 +579,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
-"u": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
-"m": "El País",
-"f": "2026-12-23T18:00:18Z",
-"r": "El primero de los tres altos el fuego de 48 horas acordados por Moscú y Kiev debería comenzar en la medianoche del miércoles al jueves",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -730,29 +731,6 @@
 "l": []
 },
 {
-"t": "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
-"u": "https://www.dw.com/es/merz-rechaza-impulsar-un-proceso-para-ilegalizar-el-partido-afd/a-80279558?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T14:20:00Z",
-"r": "El canciller alemán descarta crear una comisión para evaluar la prohibición del partido de ultraderecha AfD, pese al respaldo de 12 de los 16 estados federados. Advierte de que el debate podría beneficiar a AfD.",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Alemania frustra un ataque contra una empresa de drones para Ucrania",
-"u": "https://www.dw.com/es/alemania-frustra-un-ataque-contra-una-empresa-de-drones-para-ucrania/a-80277777?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-22T13:27:00Z",
-"r": "Han sido detenidos dos sospechosos de nacionalidad letona. Habían escondido materiales para fabricar cócteles molotov cerca de una compañía que suministra piezas para drones utilizados en Ucrania.",
-"a": [
-"alemania",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
 "m": "France 24",
@@ -820,28 +798,6 @@
 "r": "El 1 de diciembre de 2001, el Gobierno de Fernando de la Rua le prohibió a los argentinos retirar sus ahorros de los bancos, desencadenando una violenta crisis bancaria y económica que acabó con la confianza de los ciudadanos en los bancos, un recelo que es…",
 "a": [
 "argentina"
-],
-"l": []
-},
-{
-"t": "Delirio trumpista en Doral, naufragio en Washington",
-"u": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
-"m": "El País",
-"f": "2026-12-20T04:30:01Z",
-"r": "Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "¿Qué se sabe sobre el ataque estadounidense contra una lancha en el Pacífico que dejó tres sobrevivientes?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-qu%C3%A9-se-sabe-sobre-el-ataque-estadounidense-contra-una-lancha-en-el-pac%C3%ADfico-que-dej%C3%B3-tres-sobrevivientes",
-"m": "France 24",
-"f": "2026-12-20T00:36:46Z",
-"r": "En septiembre de 2025, un polémico bombardeo de fuerzas del Comando Sur incluyó un ataque secundario contra una supuesta narcolancha en el Caribe, el cual acabó con la vida de hombres que se aferraban a los restos del naufragio. Quince meses después, la…",
-"a": [
-"eeuu"
 ],
 "l": []
 }
