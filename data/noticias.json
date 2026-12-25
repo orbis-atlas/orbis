@@ -1,5 +1,5 @@
 {
-"act": "2026-12-25T06:31:32Z",
+"act": "2026-12-25T15:50:28Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,239 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Egipto pide la intervención del Consejo de Seguridad ante la posible expansión a Etiopía de la guerra en Sudán",
+"u": "https://www.europapress.es/internacional/noticia-egipto-pide-intervencion-consejo-seguridad-posible-expansion-etiopia-guerra-sudan-20261225155827.html",
+"m": "Europa Press",
+"f": "2026-12-25T14:58:27Z",
+"r": "El Gobierno egipcio ha reclamado al Consejo de Seguridad que intervenga para prevenir la posible expansión a Etiopía de la guerra de Sudán tras la \"grave escalada\" que representan los últimos ataques de las paramilitares Fuerzas de Apoyo Rápido contra el…",
+"a": [
+"egipto",
+"etiopia",
+"sudan",
+"onu"
+],
+"l": [
+"sudan"
+]
+},
+{
+"t": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
+"u": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-25T13:58:00Z",
+"r": "El presidente finlandés, Alexander Stubb, aseguró que el “riesgo de una escalada no deliberada” es real. El misil, un Kh-101, fue abatido por aviones F-18.",
+"a": [
+"rusia",
+"finlandia"
+],
+"l": []
+},
+{
+"t": "El papa pide en su discurso de Navidad por la paz en Ucrania, Gaza y Sudán y el “despertar de las conciencias”",
+"u": "https://www.france24.com/es/europa/20261225-el-papa-pide-en-su-discurso-de-navidad-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-y-el-despertar-de-las-conciencias",
+"m": "France 24",
+"f": "2026-12-25T13:57:18Z",
+"r": "Desde la plaza de San Pedro, el Sumo Pontífice pidió por la paz en su tradicional bendición Urbi et Orbi y evocó el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Además, hizo énfasis en los peligros de las nuevas…",
+"a": [
+"ucrania",
+"sudan"
+],
+"l": [
+"gaza",
+"sudan"
+]
+},
+{
+"t": "La ex primera ministra Sheij Hasina regresará a Bangladesh el 28 de diciembre tras dos años de exilio en India",
+"u": "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html",
+"m": "Europa Press",
+"f": "2026-12-25T13:51:15Z",
+"r": "Hasina cruzará la frontera en Benapole a pesar de la condena a muerte que pesa sobre ella por la letal represión de las protestas de 2024",
+"a": [
+"india",
+"bangladesh"
+],
+"l": []
+},
+{
+"t": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+"u": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+"m": "El País",
+"f": "2026-12-25T13:45:59Z",
+"r": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
+"a": [
+"rusia",
+"finlandia"
+],
+"l": []
+},
+{
+"t": "La UE y la OTAN expresan su solidaridad con Finlandia tras la incursión de un presunto misil ruso",
+"u": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
+"m": "France 24",
+"f": "2026-12-25T13:40:16Z",
+"r": "",
+"a": [
+"rusia",
+"ue",
+"finlandia",
+"otan"
+],
+"l": []
+},
+{
+"t": "En directo: El jefe de la OTAN califica la violación del espacio aéreo de Finlandia de \"peligrosa\"",
+"u": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
+"m": "France 24",
+"f": "2026-12-25T13:34:02Z",
+"r": "El jefe de la OTAN, Mark Rutte, dijo el viernes que la alianza se solidariza con Finlandia, que acusó a Rusia de violar su espacio aéreo con un misil a principios de esta semana. Rutte habló después de que Rusia rechazara un llamado de Ucrania para extender…",
+"a": [
+"rusia",
+"ucrania",
+"finlandia",
+"otan"
+],
+"l": []
+},
+{
+"t": "Israel anuncia nuevos ataques contra el sur de Líbano para destruir cinco túneles de Hezbolá",
+"u": "https://www.europapress.es/internacional/noticia-israel-anuncia-nuevos-ataques-contra-sur-libano-destruir-cinco-tuneles-hezbola-20261225143023.html",
+"m": "Europa Press",
+"f": "2026-12-25T13:30:23Z",
+"r": "El Ejército de Israel ha confirmado varios ataques lanzados a primera hora de esta mañana contra el sur de Líbano, que mantiene parcialmente invadido, para destruir \"cinco túneles\" de las milicias del partido chií Hezbolá, de momento sin víctimas.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "La UE condena la incursión del presunto misil ruso en Finlandia, una nueva \"temeridad\" de Moscú",
+"u": "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
+"m": "Europa Press",
+"f": "2026-12-25T12:44:21Z",
+"r": "La presidenta de la Comisión Europea, Ursula von der Leyen, ha condenado sin paliativos la incursión del presunto misil de crucero ruso sobre espacio aéreo finlandés el pasado 23 de diciembre, tal y como ha sido descrita este viernes por el Gobierno finlandés…",
+"a": [
+"rusia",
+"ue",
+"finlandia"
+],
+"l": []
+},
+{
+"t": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+"u": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+"m": "El País",
+"f": "2026-12-25T11:52:04Z",
+"r": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+"a": [
+"ucrania",
+"sudan"
+],
+"l": [
+"gaza",
+"sudan"
+]
+},
+{
+"t": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
+"u": "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
+"m": "Europa Press",
+"f": "2026-12-25T11:47:19Z",
+"r": "El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de \"la guerra ilegal\" de Rusia en Ucrania",
+"a": [
+"rusia",
+"ucrania",
+"finlandia"
+],
+"l": []
+},
+{
+"t": "Macron y Pezeshkian intenan reconciliar posturas en una tensa llamada telefónica",
+"u": "https://www.europapress.es/internacional/noticia-macron-pezeshkian-intenan-reconciliar-posturas-tensa-llamada-telefonica-20261225121253.html",
+"m": "Europa Press",
+"f": "2026-12-25T11:12:53Z",
+"r": "El presidente de Francia, Emmanuel Macron, ha podido conversar este pasado jueves con su homólogo iraní, Masud Pezeshkian, sobre el devenir de la guerra de Irán, su impacto en Europa, los presuntos ataques informáticos ordenados por Teherán en suelo francés y…",
+"a": [
+"francia",
+"iran"
+],
+"l": []
+},
+{
+"t": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
+"u": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-25T11:05:00Z",
+"r": "El borrador, que debe ser ahora revisado por el Parlamento, incluye un importante aumento en el gasto en defensa, que llegará a 13 billones de yenes.",
+"a": [
+"japon"
+],
+"l": []
+},
+{
+"t": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+"u": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+"m": "El País",
+"f": "2026-12-25T10:54:44Z",
+"r": "A las puertas del quinto aniversario de la invasión, los ataques del Kremlin han matado al menos a 3.305 ucranios civiles entre enero y noviembre de 2026",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
+"u": "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
+"m": "Europa Press",
+"f": "2026-12-25T10:37:44Z",
+"r": "La Organización Mundial de la Salud (OMS) ha confirmado que ya son cuatro las provincias de República Democrática del Congo que llevan 42 días sin informar nuevos casos del brote de ébola que está asolando el este del país africano y está cerca de dejar más…",
+"a": [
+"rd_congo"
+],
+"l": [
+"kivu"
+]
+},
+{
+"t": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+"u": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+"m": "El País",
+"f": "2026-12-25T09:32:20Z",
+"r": "El presidente determina que ”sucederá algo en Cuba\" antes de que deje el cargo, en enero de 2029",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Ucrania y Rusia se acusan mutuamente de romper el alto el fuego navideño en cientos de ocasiones",
+"u": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
+"m": "Europa Press",
+"f": "2026-12-25T09:28:11Z",
+"r": "Rusia y Ucrania se han acusado este viernes de romper el alto el fuego de Nochebuena, el primero de los tres ceses de hostilidades acordados estas Navidades, en centenares de ocasiones a lo largo especialmente de esta pasada noche.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+"u": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-25T08:56:00Z",
+"r": "Pekín pidió a Washington atenerse a la Carta de Naciones Unidas en lo relativo al uso de la fuerza y también instó a poner fin al bloqueo y las sanciones que pesan sobre la isla.",
+"a": [
+"eeuu",
+"china",
+"cuba",
+"onu"
+],
+"l": []
+},
 {
 "t": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
 "u": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
@@ -20,18 +253,6 @@
 ]
 },
 {
-"t": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
-"u": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
-"m": "El País",
-"f": "2026-12-25T04:30:01Z",
-"r": "A las puertas del quinto aniversario de la invasión, los ataques del Kremlin han matado al menos a 3.305 ucranios civiles entre enero y noviembre de 2026",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
 "u": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
 "m": "El País",
@@ -40,6 +261,18 @@
 "a": [
 "rusia",
 "ue"
+],
+"l": []
+},
+{
+"t": "Trump afirma que Rubio conversa con Cuba y advierte de que no tolerará ni una \"pequeña amenaza\" contra EEUU",
+"u": "https://www.europapress.es/internacional/noticia-trump-afirma-rubio-conversa-cuba-advierte-no-tolerara-pequena-amenaza-contra-eeuu-20261225025054.html",
+"m": "Europa Press",
+"f": "2026-12-25T01:50:54Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha asegurado este jueves que el secretario de Estado estadounidense, Marco Rubio, mantiene conversaciones con Cuba, afirmando que la isla caribeña está muy debilitada y que no puede albergar nada que suponga una…",
+"a": [
+"eeuu",
+"cuba"
 ],
 "l": []
 },
@@ -103,6 +336,17 @@
 "eeuu",
 "rusia",
 "ucrania"
+],
+"l": []
+},
+{
+"t": "El Ejército de Irán muestra por primera vez sus líneas de producción de drones de ataque FPV",
+"u": "https://www.europapress.es/internacional/noticia-ejercito-iran-muestra-primera-vez-lineas-produccion-drones-ataque-fpv-20261225011152.html",
+"m": "Europa Press",
+"f": "2026-12-25T00:11:52Z",
+"r": "El Ejército de Irán ha divulgado este jueves las primeras imágenes sobre sus líneas de producción de los drones de ataque FPV --pequeñas aeronaves no tripuladas cargadas con explosivos que dirige un piloto con gafas de vídeo en directo--, y todas las unidades…",
+"a": [
+"iran"
 ],
 "l": []
 },
@@ -190,6 +434,18 @@
 ]
 },
 {
+"t": "Trump firmará la ley que restringe el comercio de chips para inteligencia artificial con China",
+"u": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html",
+"m": "El País",
+"f": "2026-12-24T19:20:27Z",
+"r": "El presidente de Estados Unidos dice que la nueva regulación, que abre una batalla por los semiconductores con Pekín, causará “muchos problemas” pero que no la vetará",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
 "t": "Trump rebaja las expectativas sobre una intervención en Cuba",
 "u": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -215,64 +471,14 @@
 "l": []
 },
 {
-"t": "Filipinas, territorio sin reglas para la gestación subrogada",
-"u": "https://www.france24.com/es/programas/en-foco/20261224-filipinas-territorio-sin-reglas-para-la-gestaci%C3%B3n-subrogada",
-"m": "France 24",
-"f": "2026-12-24T16:29:33Z",
-"r": "En Filipinas, ninguna ley autoriza la gestación subrogada, pero tampoco hay ninguna que la prohíba. Es en este vacío legal donde se ha desarrollado una industria clandestina. Se recluta a mujeres por Internet y luego se las envía al extranjero para dar a luz.…",
-"a": [
-"filipinas"
-],
-"l": [
-"mcm"
-]
-},
-{
-"t": "Así es la situación en La Guaira seis meses después del doblete sísmico en Venezuela",
-"u": "https://www.france24.com/es/video/20261224-as%C3%AD-es-la-situaci%C3%B3n-en-la-guaira-seis-meses-despu%C3%A9s-del-doblete-s%C3%ADsmico-en-venezuela",
-"m": "France 24",
-"f": "2026-12-24T16:08:58Z",
-"r": "Los voluntarios y rescatistas aún continúan trabajando para encontrar los cuerpos de las víctimas del doble terremoto que golpeó a Venezuela hace seis meses. Todavía hay cientos de personas que están durmiendo en carpas en La Guaira, con personas asegurando…",
-"a": [
-"venezuela"
-],
-"l": []
-},
-{
-"t": "Empieza tregua Rusia-Ucrania con pocas expectativas de que se cumpla",
-"u": "https://www.france24.com/es/video/20261224-empieza-tregua-rusia-ucrania-con-pocas-expectativas-de-que-se-cumpla",
-"m": "France 24",
-"f": "2026-12-24T16:05:48Z",
-"r": "Empezó la tregua navideña entre Ucrania y Rusia con bajas expectativas de que dure. Los civiles ucranianos esperan que el cese al fuego sea permanente, pero en regiones como Zaporizhia, que fue duramente atacada días antes del inicio de la tregua, la…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Los socios europeos de Ucrania celebran la tregua navideña y reivindican un lugar en la mesa de negociación",
-"u": "https://www.europapress.es/internacional/noticia-socios-europeos-ucrania-celebran-tregua-navidena-reivindican-lugar-mesa-negociacion-20261224165020.html",
-"m": "Europa Press",
-"f": "2026-12-24T15:50:20Z",
-"r": "Los socios europeos de Ucrania --el llamado E5-- han emitido este jueves un comunicado celebrando los acuerdos de alto el fuego con Rusia, el primero de los cuales se desarrolla entre el 24 y el 26 de diciembre, al mismo tiempo que han reivindicado una vez…",
+"t": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+"u": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+"m": "El País",
+"f": "2026-12-24T15:02:58Z",
+"r": "El presidente de Estados Unidos sopesa nuevas opciones diversas para forzar el cambio político en la isla, según ‘The Wall Street Journal’",
 "a": [
 "eeuu",
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
-"u": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
-"m": "El País",
-"f": "2026-12-24T14:50:42Z",
-"r": "La explosión se ha producido en la zona fronteriza con Afganistán, escenario de una escalada entre ambos países en los últimos meses",
-"a": [
-"pakistan",
-"afganistan"
+"cuba"
 ],
 "l": []
 },
@@ -286,69 +492,6 @@
 "alemania"
 ],
 "l": []
-},
-{
-"t": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú",
-"u": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
-"m": "El País",
-"f": "2026-12-24T13:46:59Z",
-"r": "Zelenski acusa a Moscú de causar varios muertos y del uso de drones, artillería y armas ligeras, aunque no considera que se haya roto el alto el fuego. Moscú habla de 346 infracciones por parte ucrania",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Rusia prohíbe la entrada a 150 representantes europeos en respuesta a las últimas sanciones de la UE",
-"u": "https://www.europapress.es/internacional/noticia-rusia-prohibe-entrada-cerca-150-representantes-europeos-respuesta-ultimas-sanciones-ue-20261224142105.html",
-"m": "Europa Press",
-"f": "2026-12-24T13:21:05Z",
-"r": "El Gobierno de Rusia ha anunciado este jueves la prohibición de entrada al país a 146 representantes de instituciones europeas, incluidos de Estados miembros de la UE y de otros países del continente, en respuesta al paquete número 22 de sanciones que lanzó…",
-"a": [
-"rusia",
-"ue"
-],
-"l": []
-},
-{
-"t": "Herzog promete que las autoridades \"harán todo lo necesario\" para proteger a las comunidades cristianas en Israel",
-"u": "https://www.europapress.es/internacional/noticia-herzog-promete-autoridades-haran-todo-necesario-proteger-comunidades-cristianas-israel-20261224140344.html",
-"m": "Europa Press",
-"f": "2026-12-24T13:03:44Z",
-"r": "El presidente de Israel, Isaac Herzog, ha prometido este jueves que las autoridades del país \"harán todo lo necesario\" para proteger a las comunidades cristianas en el país, tras los últimos ataques por parte de colonos, que han incluido la quema de varias…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Zelenski habla de \"muertos\" por ataques rusos en la línea del frente pese a la tregua navideña",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-habla-muertos-ataques-rusos-linea-frente-pese-tregua-navidena-20261224134945.html",
-"m": "Europa Press",
-"f": "2026-12-24T12:49:45Z",
-"r": "El presidente de Ucrania, Volodimir Zelenski, ha denunciado este jueves que ha habido \"muertos y heridos\" por ataques del Ejército ruso en la primera línea del frente pese a la tregua navideña, que poco antes Moscú denunció que había sido infringida por Kiev…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
-"u": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T12:48:00Z",
-"r": "Autoridades ucranianas reportaron explosiones y presencia de drones en Zaporiyia, así como ataques en Donetsk. La parte rusa, en tanto, informó supuestos ataques con artillería contra sus fuerzas.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
 },
 {
 "t": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
@@ -369,98 +512,6 @@
 "r": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
 "a": [
 "corea_s"
-],
-"l": []
-},
-{
-"t": "Pashinián precisa que el referéndum en Armenia sobre la adhesión a la UE se celebrará en otoño de 2027",
-"u": "https://www.europapress.es/internacional/noticia-pashinian-precisa-referendum-armenia-adhesion-ue-celebrara-otono-2027-20261224132113.html",
-"m": "Europa Press",
-"f": "2026-12-24T12:21:13Z",
-"r": "El primer ministro de Armenia, Nikol Pashinián, ha adelantado este jueves que espera que para otoño de 2027 puedan celebrarse de manera conjunta los referéndum para adoptar una nueva Constitución y elegir entre permanecer en la Unión Económica Euroasiática…",
-"a": [
-"ue"
-],
-"l": []
-},
-{
-"t": "Israel anuncia la muerte de un supuesto miembro de Hamás implicado en el rapto de tres soldados el 7-O",
-"u": "https://www.europapress.es/internacional/noticia-israel-anuncia-muerte-supuesto-miembro-hamas-implicado-rapto-tres-soldados-20261224132029.html",
-"m": "Europa Press",
-"f": "2026-12-24T12:20:29Z",
-"r": "El Ejército de Israel ha anunciado este jueves la muerte de un supuesto comandante de una compañía del brazo armado del Movimiento de Resistencia Islámica (Hamás) que estuvo implicado en la captura de tres soldados israelíes durante los ataques del 7 de…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Alcanzado por un proyectil un remolcador enganchado a un buque frente a las costas de Omán",
-"u": "https://www.europapress.es/internacional/noticia-alcanzado-proyectil-remolcador-enganchado-buque-frente-costas-oman-20261224131142.html",
-"m": "Europa Press",
-"f": "2026-12-24T12:11:42Z",
-"r": "Un remolcador de un buque cisterna ha sido alcanzado por un proyectil cerca de las costas de Omán según ha denunciado el centro de Operaciones Marítimas Comerciales de Reino Unido (UKMTO, por sus siglas en inglés), vinculado a la Armada británica, que ha…",
-"a": [
-"reino_unido"
-],
-"l": []
-},
-{
-"t": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
-"u": "https://www.europapress.es/internacional/noticia-cidh-alerta-ola-violencia-colombia-142-lideres-asesinados-114-masacres-mas-300-ataques-20261224130018.html",
-"m": "Europa Press",
-"f": "2026-12-24T12:00:18Z",
-"r": "La Comisión Interamericana de Derechos Humanos (CIDH) ha expresado su preocupación por la escalada de violencia asociada al conflicto armado en Colombia, así como por los graves impactos que tiene sobre la población civil, después de que se hayan registrado…",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
-"t": "La ONU pide a EEUU que \"cumpla estrictamente\" con sus obligaciones y no expulse a miles de refugiados somalíes",
-"u": "https://www.europapress.es/internacional/noticia-onu-pide-eeuu-cumpla-estrictamente-obligaciones-no-expulse-miles-refugiados-somalies-20261224124528.html",
-"m": "Europa Press",
-"f": "2026-12-24T11:45:28Z",
-"r": "Naciones Unidas ha expresado este jueves su \"consternación\" por los planes anunciados por Estados Unidos para expulsar del país a miles de refugiados somalíes que no han logrado obtener una residencia permanente, antes de reclamar a Washington que \"cumpla…",
-"a": [
-"eeuu",
-"onu"
-],
-"l": []
-},
-{
-"t": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
-"u": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T11:45:00Z",
-"r": "El presidente de Ucrania señaló que lo mejor sería “no volver a la guerra”. La idea fue apoyada por la Unión Europea, pero rechazada por el Kremlin.",
-"a": [
-"rusia",
-"ue",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos",
-"u": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
-"m": "El País",
-"f": "2026-12-24T11:03:48Z",
-"r": "El certificado de defunción es esencial para que las familias accedan a las ayudas gubernamentales e indemnizaciones por la mayor catástrofe del país en una década",
-"a": [],
-"l": []
-},
-{
-"t": "Zelenski afirma que \"lo mejor sería no volver a la guerra\" tras los alto el fuego por las fiestas navideñas",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-afirma-mejor-seria-no-volver-guerra-alto-fuego-fiestas-navidenas-20261224104517.html",
-"m": "Europa Press",
-"f": "2026-12-24T09:45:17Z",
-"r": "El presidente de Ucrania, Volodimir Zelenski, ha subrayado este jueves que Kiev \"está preparado para poner fin a la guerra\" y ha aplaudido la mediación del presidente de Estados Unidos, Donald Trump, para las treguas temporales durante las fiestas navideñas,…",
-"a": [
-"eeuu",
-"ucrania"
 ],
 "l": []
 },
@@ -594,17 +645,6 @@
 "l": []
 },
 {
-"t": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
-"u": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
-"m": "El País",
-"f": "2026-12-23T16:38:10Z",
-"r": "Al menos nueve personas han muerto y más de 60 están desaparecidas por las inundaciones en la zona tropical de La Paz",
-"a": [
-"bolivia"
-],
-"l": []
-},
-{
 "t": "Estados Unidos intensifica los ataques contra las narcolanchas mientras arrecian las voces que piden una investigación",
 "u": "https://elpais.com/us/2026-12-23/estados-unidos-intensifica-los-ataques-contra-las-narcolanchas-mientras-arrecian-las-voces-que-piden-una-investigacion.html",
 "m": "El País",
@@ -624,19 +664,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "La sospecha de que Rusia está detrás de la explosión en Belgrado mantiene en alerta a la UE",
-"u": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html",
-"m": "El País",
-"f": "2026-12-23T12:36:39Z",
-"r": "‘The New York Times’ asegura que drones explosivos lanzados por orden de Moscú destrozaron la fábrica de munición",
-"a": [
-"rusia",
-"ue",
-"serbia"
 ],
 "l": []
 },
@@ -702,21 +729,6 @@
 "cuba"
 ],
 "l": []
-},
-{
-"t": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-"u": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-"m": "El País",
-"f": "2026-12-22T18:54:08Z",
-"r": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
@@ -787,17 +799,6 @@
 "r": "Ocho personas fueron asesinadas y otras siete resultaron heridas en un ataque armado perpetrado en la madrugada del domingo 20 de diciembre en una zona rural del municipio de Quinchía, en el departamento colombiano de Risaralda. Las autoridades anunciaron una…",
 "a": [
 "colombia"
-],
-"l": []
-},
-{
-"t": "Daniel Lutzky: \"Las promesas de Milei de que íbamos a estar mejor no se están cumpliendo\"",
-"u": "https://www.france24.com/es/video/20261220-daniel-lutzky-las-promesas-de-milei-de-que-%C3%ADbamos-a-estar-mejor-no-se-est%C3%A1n-cumpliendo",
-"m": "France 24",
-"f": "2026-12-20T15:14:05Z",
-"r": "El 1 de diciembre de 2001, el Gobierno de Fernando de la Rua le prohibió a los argentinos retirar sus ahorros de los bancos, desencadenando una violenta crisis bancaria y económica que acabó con la confianza de los ciudadanos en los bancos, un recelo que es…",
-"a": [
-"argentina"
 ],
 "l": []
 }
