@@ -1,5 +1,5 @@
 {
-"act": "2026-12-26T17:45:32Z",
+"act": "2026-12-26T22:06:20Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,188 @@
 "France 24"
 ],
 "n": [
+{
+"t": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+"u": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+"m": "El País",
+"f": "2026-12-26T22:03:11Z",
+"r": "La milicia libanesa aún no se ha pronunciado sobre el estado de Bilal Abu Issa. De confirmarse, es el asesinato de mayor entidad contra la organización islamista en un año, tras el de su predecesor en el cargo",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
+"u": "https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html",
+"m": "Europa Press",
+"f": "2026-12-26T21:50:20Z",
+"r": "El presidente cubano, Miguel Díaz-Canel Bermúdez, ha abogado este sábado de nuevo por la negociación para lograr una \"solución\" a las \"diferencias\" que tiene el Gobierno cubano con la Administración del presidente estadounidense, Donald Trump, quien ha…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Hamás confirma la muerte de un dirigente del grupo en Cisjordania en un ataque israelí en Gaza",
+"u": "https://www.europapress.es/internacional/noticia-hamas-confirma-muerte-dirigente-grupo-cisjordania-ataque-israeli-gaza-20261226224439.html",
+"m": "Europa Press",
+"f": "2026-12-26T21:44:39Z",
+"r": "El Movimiento de Resistencia Islámica (Hamás) ha confirmado la muerte de quien fuera responsable de la lucha armada de la formación en Cisjordania y miembro de la dirección de Hamás para esta región, Shakib Baher al Auiui, alias 'Abú Baher', fallecido en un…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+"u": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+"m": "El País",
+"f": "2026-12-26T21:02:56Z",
+"r": "El aparato ha caído cerca de Hrubieszów horas después de que cazas polacos interceptaran un avión militar ruso en el Báltico",
+"a": [
+"rusia",
+"polonia"
+],
+"l": []
+},
+{
+"t": "Congresistas de EEUU lanzan una iniciativa bipartidista para intentar evitar una intervención militar en Cuba",
+"u": "https://www.europapress.es/internacional/noticia-congresistas-eeuu-lanzan-iniciativa-bipartidista-intentar-evitar-intervencion-militar-cuba-20261226215946.html",
+"m": "Europa Press",
+"f": "2026-12-26T20:59:46Z",
+"r": "Varios congresistas demócratas y republicanos han lanzado una iniciativa para intentar evitar que el Gobierno estadounidense lance una intervención militar en Cuba sin autorización del Congreso como ya hizo en Irán o Venezuela.",
+"a": [
+"eeuu",
+"iran",
+"venezuela",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
+"u": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
+"m": "France 24",
+"f": "2026-12-26T20:56:40Z",
+"r": "",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+"u": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+"m": "El País",
+"f": "2026-12-26T20:44:31Z",
+"r": "El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo”",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?",
+"u": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu",
+"m": "France 24",
+"f": "2026-12-26T20:20:31Z",
+"r": "Cuba sigue en la mira de la región y del mundo ante la creciente incertidumbre por movimientos y declaraciones que apuntan a una eventual operación militar de Estados Unidos contra la isla y sus líderes. ¿Qué significan los despliegues por mar y aire? Lo…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "El fenómeno de El Niño golpea a Paraguay y Ecuador con fuertes lluvias",
+"u": "https://www.france24.com/es/video/20261226-el-fen%C3%B3meno-de-el-ni%C3%B1o-golpea-a-paraguay-y-ecuador-con-fuertes-lluvias",
+"m": "France 24",
+"f": "2026-12-26T20:19:47Z",
+"r": "Las fuertes tormentas siguen afectando a América Latina. En Paraguay, las lluvias no solo generaron inundaciones, sino que también provocaron el desbordamiento de ríos y arroyos. Ante el riesgo de nuevas inundaciones, el Gobierno de Pedro Alliana instó a los…",
+"a": [
+"peru",
+"ecuador",
+"paraguay"
+],
+"l": []
+},
+{
+"t": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
+"u": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
+"m": "France 24",
+"f": "2026-12-26T19:56:06Z",
+"r": "El espacio aéreo de Polonia fue violado por un dron ruso el sábado 26 de diciembre, informó el Ejército de esa nación europea, en medio de crecientes tensiones en el flanco oriental de la OTAN tras una serie de incidentes similares.",
+"a": [
+"rusia",
+"polonia",
+"otan"
+],
+"l": []
+},
+{
+"t": "Tres muertos en un ataque ucraniano sobre un autobús de línea en la Zaporiyia bajo control ruso",
+"u": "https://www.europapress.es/internacional/noticia-tres-muertos-ataque-ucraniano-autobus-linea-zaporiyia-control-ruso-20261226202650.html",
+"m": "Europa Press",
+"f": "2026-12-26T19:26:50Z",
+"r": "Al menos tres personas han muerto tras el impacto de un dron sobre un autobús de línea que cubría un trayecto entre Melitopol y Moscú, según ha informado las autoridades prorrusas de la región de Zaporiyia, en el este de Ucrania, tras el final de la tregua…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
+"u": "https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a",
+"m": "France 24",
+"f": "2026-12-26T19:24:56Z",
+"r": "Menos de una hora después de que finalizara la tregua de Navidad entre Ucrania y Rusia, el viernes por la noche, la capital ucraniana fue alcanzada por misiles que, según las autoridades, causaron daños en centrales eléctricas, la red eléctrica y una estación…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Tensión en Bangladesh por el posible regreso de Sheikh Hasina",
+"u": "https://www.france24.com/es/video/20261226-tensi%C3%B3n-en-bangladesh-por-el-posible-regreso-de-sheikh-hasina",
+"m": "France 24",
+"f": "2026-12-26T19:22:35Z",
+"r": "La tensión en Bangladesh crece por el posible regreso de la ex primera ministra Sheikh Hasina el próximo 27 de diciembre. Sus partidarios han protagonizados fuertes protestas en la frontera con India, reavivando el temor de que vuelva la violencia de las…",
+"a": [
+"india",
+"bangladesh"
+],
+"l": []
+},
+{
+"t": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro",
+"m": "France 24",
+"f": "2026-12-26T18:34:14Z",
+"r": "Un incendio en la residencia para adultos mayores Lírio do Campo en la ciudad de Porto Belo, estado de Santa Catarina dejó al menos 14 muertos y siete heridos. El Gobierno de Luiz Inácio Lula da Silva anunció investigaciones para conocer la causas de la…",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "Al menos 20 muertos más en una segunda estampida por el reparto de alimentos en Nigeria",
+"u": "https://www.europapress.es/internacional/noticia-menos-20-muertos-mas-segunda-estampida-reparto-alimentos-nigeria-20261226190130.html",
+"m": "Europa Press",
+"f": "2026-12-26T18:01:30Z",
+"r": "Al menos 20 personas han muerto --la mayoría mujeres-- en una nueva estampida ocurrida en Nigeria durante el reparto de comida, esta vez en Bauchi, después de que el viernes 19 personas más perdieran la vida en una avalancha humana en Calabar, en el sureste…",
+"a": [
+"nigeria"
+],
+"l": []
+},
 {
 "t": "Zelenski advierte de un inminente \"ataque masivo\" ruso tras el fin de la tregua navideña",
 "u": "https://www.europapress.es/internacional/noticia-zelenski-advierte-inminente-ataque-masivo-ruso-fin-tregua-navidena-20261226182146.html",
@@ -36,10 +218,25 @@
 "t": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
 "u": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
 "m": "France 24",
-"f": "2026-12-26T16:59:23Z",
-"r": "Miles de edificios residenciales de Kiev se han quedado sin calefacción este sábado tras la reanudación de los ataques rusos contra Ucrania nada más finalizar el alto el fuego de Navidad, que había permitido una clara reducción de las hostilidades durante 48…",
+"f": "2026-12-26T17:10:49Z",
+"r": "",
 "a": [
 "ucrania"
+],
+"l": []
+},
+{
+"t": "Rumania frente a la 'guerra híbrida' rusa: Bucarest en primera línea",
+"u": "https://www.france24.com/es/programas/en-foco/20261226-rumania-frente-a-la-guerra-h%C3%ADbrida-rusa-bucarest-en-primera-l%C3%ADnea",
+"m": "France 24",
+"f": "2026-12-26T17:05:22Z",
+"r": "Rumania es especialmente vulnerable ante las amenazas rusas de 'guerra híbrida'. El país ocupa una posición estratégica en el flanco oriental de la OTAN: comparte 600 kilómetros de frontera con Ucrania y acoge a 3.500 soldados de la alianza. Además, se está…",
+"a": [
+"rusia",
+"ue",
+"ucrania",
+"rumania",
+"otan"
 ],
 "l": []
 },
@@ -52,19 +249,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Kataib Hezbolá amenaza a la Embajada de EEUU en Bagdad y a las empresas del primer ministro Al Zaidi",
-"u": "https://www.europapress.es/internacional/noticia-kataib-hezbola-amenaza-embajada-eeuu-bagdad-empresas-primer-ministro-zaidi-20261226165534.html",
-"m": "Europa Press",
-"f": "2026-12-26T15:55:34Z",
-"r": "La milicia iraquí Kataib Hezbolá ha advertido de ataques contra la Embajada de Estados Unidos en Bagdad, contra las empresas del primer ministro iraquí, Alí al Zaidi, y contra Emiratos Árabes Unidos después del ataque del jueves contra una base estadounidense…",
-"a": [
-"eeuu",
-"emiratos",
-"irak"
 ],
 "l": []
 },
@@ -116,24 +300,16 @@
 ]
 },
 {
-"t": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
+"t": "En directo: el embajador de EE. UU. en la ONU asegura que el Gobierno cubano \"se tambalea\"",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
 "m": "France 24",
 "f": "2026-12-26T14:25:43Z",
-"r": "El avistamiento del buque de guerra USS Hershel \"Woody\" Williams frente a la provincia cubana de Las Tunas reavivó las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. El Comando Sur estadounidense confirmó que realiza ejercicios…",
+"r": "El embajador estadounidense ante la ONU, Mike Waltz, aseguró este sábado 26 de diciembre que el Gobierno cubano \"se tambalea\" y está \"más aislado diplomáticamente que nunca\", en medio de los rumores sobre una posible intervención militar de Washington contra…",
 "a": [
 "eeuu",
-"cuba"
+"cuba",
+"onu"
 ],
-"l": []
-},
-{
-"t": "Tres muertos en un incendio en un restaurante de Sarajevo el día de Navidad",
-"u": "https://www.europapress.es/internacional/noticia-tres-muertos-incendio-restaurante-sarajevo-dia-navidad-20261226130746.html",
-"m": "Europa Press",
-"f": "2026-12-26T12:07:46Z",
-"r": "Tres personas han muerto este viernes en un incendio declarado en un restaurante de la ciudad bosnia de Sarajevo durante la noche del día de Navidad, según han informado las autoridades.",
-"a": [],
 "l": []
 },
 {
@@ -161,20 +337,6 @@
 ]
 },
 {
-"t": "La UE y una veintena de países instan a Maldivas a \"reconsiderar\" la reintroducción de la pena de muerte",
-"u": "https://www.europapress.es/internacional/noticia-ue-veintena-paises-instan-maldivas-reconsiderar-reintroduccion-pena-muerte-20261226123346.html",
-"m": "Europa Press",
-"f": "2026-12-26T11:33:46Z",
-"r": "La Unión Europea ha manifestado su rechazo a la ratificación en Maldivas del proyecto de ley para reanudar las ejecuciones en el país, una medida que Bruselas considera un retroceso respecto a la moratoria vigente desde 1953, en una declaración impulsada por…",
-"a": [
-"ue",
-"reino_unido",
-"canada",
-"nueva_zelanda"
-],
-"l": []
-},
-{
 "t": "Así era viajar por Alemania en 1828: Goethe atravesó 40 fronteras",
 "u": "https://www.dw.com/es/así-era-viajar-por-alemania-en-1828-goethe-atravesó-40-fronteras/a-80265201?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -186,11 +348,11 @@
 "l": []
 },
 {
-"t": "Al menos nueve palestinos muertos en ataques israelíes en Gaza a pesar del alto el fuego",
+"t": "Al menos diez palestinos muertos en ataques israelíes en Gaza a pesar del alto el fuego",
 "u": "https://www.europapress.es/internacional/noticia-menos-dos-palestinos-muertos-bombardeo-israeli-contra-beit-lahia-norte-gaza-20261226113355.html",
 "m": "Europa Press",
 "f": "2026-12-26T10:33:55Z",
-"r": "Al menos nueve palestinos han muerto y varios más han resultado heridos en nuevos ataques de las Fuerzas Armadas israelíes en la Franja de Gaza a pesar del alto el fuego formalmente en vigor desde hace más de un año.",
+"r": "Al menos diez palestinos han muerto y varios más han resultado heridos en nuevos ataques de las Fuerzas Armadas israelíes en la Franja de Gaza a pesar del alto el fuego formalmente en vigor desde hace más de un año.",
 "a": [],
 "l": [
 "gaza"
@@ -251,19 +413,6 @@
 "f": "2026-12-26T08:02:50Z",
 "r": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de…",
 "a": [],
-"l": []
-},
-{
-"t": "Al menos un muerto y 14 heridos en un ataque ruso con misiles en Kiev tras concluir la tregua navideña",
-"u": "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html",
-"m": "Europa Press",
-"f": "2026-12-26T07:45:06Z",
-"r": "Al menos una persona ha muerto y 14 más han resultado heridas en Kiev como consecuencia de un ataque con misiles perpetrado por Rusia horas después de que expirase el alto el fuego de dos días acordado con motivo de las fiestas navideñas con la mediación de…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
 "l": []
 },
 {
@@ -330,17 +479,6 @@
 "l": []
 },
 {
-"t": "Ascienden a 14 los muertos tras un incendio en una residencia de mayores en el sur de Brasil",
-"u": "https://www.europapress.es/internacional/noticia-menos-13-muertos-ocho-heridos-incendio-residencia-ancianos-sur-brasil-20261226035601.html",
-"m": "Europa Press",
-"f": "2026-12-26T02:56:01Z",
-"r": "Al menos 14 personas han muerto y otras siete han resultado heridas este viernes a causa de un incendio declarado en una residencia de personas mayores en la localidad de Porto Belo, en el estado de Santa Catarina, en el sur de Brasil, según han informado las…",
-"a": [
-"brasil"
-],
-"l": []
-},
-{
 "t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
 "u": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -349,18 +487,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
-"u": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-26T01:55:00Z",
-"r": "El grupo Kataeb Hezbolás afirmó que el ataque se realizó en respuesta a la última agresión estadounidense contra Irak.",
-"a": [
-"eeuu",
-"irak"
 ],
 "l": []
 },
@@ -400,31 +526,6 @@
 "l": []
 },
 {
-"t": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
-"u": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
-"m": "France 24",
-"f": "2026-12-26T00:26:22Z",
-"r": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó a la medianoche del 26 de diciembre, hora local. Pese a la…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-marco-rubio-y-cuba-una-obsesi%C3%B3n-personal-que-puede-catapultar-sus-aspiraciones-a-la-casa-blanca",
-"m": "France 24",
-"f": "2026-12-25T23:01:53Z",
-"r": "Para Marco Rubio, Cuba es mucho más que un asunto de política exterior. Es una cuestión familiar, una causa política que ha marcado su trayectoria y una oportunidad para consolidar su liderazgo dentro del Partido Republicano. Hijo de inmigrantes cubanos,…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
 "u": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
 "m": "El País",
@@ -437,60 +538,6 @@
 "l": []
 },
 {
-"t": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
-"u": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
-"m": "France 24",
-"f": "2026-12-25T20:56:06Z",
-"r": "El Ministerio de Asuntos Exteriores de Finlandia convocó este viernes 25 de diciembre al embajador de Rusia para tratar la violación “grave y excepcional” del espacio aéreo del país ocurrida a principios de esta semana, en la que un caza finlandés derribó un…",
-"a": [
-"rusia",
-"finlandia"
-],
-"l": []
-},
-{
-"t": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
-"u": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-"m": "France 24",
-"f": "2026-12-25T20:45:31Z",
-"r": "El objeto volador derribado el pasado 23 de diciembre en el centro de Finlandia era \"probablemente\" un misil de crucero ruso que transportaba explosivos, declaró este 25 el presidente finlandés, quien añadió que, por el momento, nada indicaba que se tratara…",
-"a": [
-"rusia",
-"finlandia"
-],
-"l": []
-},
-{
-"t": "Wilmar Roldán: \"León XIV dio un mensaje centrado en exaltar la dignidad humana\"",
-"u": "https://www.france24.com/es/video/20261225-wilmar-rold%C3%A1n-le%C3%B3n-xiv-dio-un-mensaje-centrado-en-exaltar-la-dignidad-humana",
-"m": "France 24",
-"f": "2026-12-25T20:44:00Z",
-"r": "Desde la plaza de San Pedro, el sumo pontífice impartió su tradicional bendición 'urbi et orbi', en la que pidió por la paz y evocó el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Además, hizo énfasis en el cese de la…",
-"a": [
-"ucrania",
-"sudan"
-],
-"l": [
-"gaza",
-"sudan"
-]
-},
-{
-"t": "Fieles en San Pedro reciben con optimismo el llamado a la paz de León XIV",
-"u": "https://www.france24.com/es/video/20261225-fieles-en-san-pedro-reciben-con-optimismo-el-llamado-a-la-paz-de-le%C3%B3n-xiv",
-"m": "France 24",
-"f": "2026-12-25T20:43:40Z",
-"r": "El papa León XIV pronunció su tradicional discurso del día de Navidad en la plaza de San Pedro. Con un llamado a la paz, lamentó el sufrimiento de los niños víctimas de los conflictos en todo el mundo, haciendo énfasis en Gaza, Ucrania y Sudán. En la Plaza,…",
-"a": [
-"ucrania",
-"sudan"
-],
-"l": [
-"gaza",
-"sudan"
-]
-},
-{
 "t": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”",
 "u": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
 "m": "El País",
@@ -499,18 +546,6 @@
 "a": [
 "rusia",
 "ucrania"
-],
-"l": []
-},
-{
-"t": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
-"u": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
-"m": "France 24",
-"f": "2026-12-25T18:56:01Z",
-"r": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las tensiones políticas, con enfrentamientos entre sus…",
-"a": [
-"india",
-"bangladesh"
 ],
 "l": []
 },
@@ -551,18 +586,6 @@
 "a": [
 "rusia",
 "ucrania"
-],
-"l": []
-},
-{
-"t": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
-"u": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
-"m": "El País",
-"f": "2026-12-25T09:32:20Z",
-"r": "El presidente determina que ”sucederá algo en Cuba\" antes de que deje el cargo, en enero de 2029",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -707,19 +730,6 @@
 "l": []
 },
 {
-"t": "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
-"u": "https://elpais.com/internacional/2026-12-24/la-creciente-amenaza-rusa-plantea-a-polonia-el-dilema-de-como-responder.html",
-"m": "El País",
-"f": "2026-12-24T04:30:01Z",
-"r": "El temor a que se produzcan víctimas mortales aviva el debate sobre las medidas disuasorias y los límites de la defensa antiaérea de la OTAN",
-"a": [
-"rusia",
-"polonia",
-"otan"
-],
-"l": []
-},
-{
 "t": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
 "m": "France 24",
@@ -835,18 +845,6 @@
 "r": "El presidente José Antonio Kast solicitó a las agencias medioambientales reguladoras que sancionen a la empresa multinacional Anglo American por tres vertidos contaminantes en el río Mapocho y solicitó al director ejecutivo de la compañía viajar a la nación…",
 "a": [
 "chile"
-],
-"l": []
-},
-{
-"t": "Haití: ¿lograrán las tropas salvadoreñas derribar a las pandillas?",
-"u": "https://www.france24.com/es/programas/los-observadores/20261221-hait%C3%AD-lograr%C3%A1n-las-tropas-salvadore%C3%B1as-derribar-a-las-pandillas",
-"m": "France 24",
-"f": "2026-12-21T20:18:20Z",
-"r": "La llegada de tropas salvadoreñas a Haití, impulsada por el presidente Nayib Bukele, ha despertado expectativas entre los habitantes de Puerto Príncipe, que ven en este despliegue una nueva esperanza frente a la violencia de las bandas armadas. Desde finales…",
-"a": [
-"el_salvador",
-"haiti"
 ],
 "l": []
 }
