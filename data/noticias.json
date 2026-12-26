@@ -1,5 +1,5 @@
 {
-"act": "2026-12-26T02:26:53Z",
+"act": "2026-12-26T11:07:25Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,151 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
+"u": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T10:23:00Z",
+"r": "El Gobierno sudanés calificó lo sucedido como una “declaración de guerra” y una “agresión etíope”. Adís Abeba rechazó las acusaciones y dijo ser neutral en el conflicto.",
+"a": [
+"etiopia",
+"sudan"
+],
+"l": [
+"sudan"
+]
+},
+{
+"t": "Un tercer petrolero se incendia tras impactar contra una mina marítima en el este del estrecho de Ormuz",
+"u": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
+"m": "Europa Press",
+"f": "2026-12-26T10:13:07Z",
+"r": "Un tercer petrolero ha sufrido este sábado un incendio en el estrecho de Ormuz después de entrar en una zona restringida e impactar contra una mina marítima, según ha informado la Armada del Ejército de Irán, que ha acusado al buque de desatender las…",
+"a": [
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "Matrimonio igualitario: activistas japoneses esperan un cambio",
+"u": "https://www.dw.com/es/matrimonio-igualitario-activistas-japoneses-esperan-un-cambio/a-80296501?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T09:25:00Z",
+"r": "Japón es el único país del G7 que no reconoce el matrimonio entre personas del mismo sexo. Sin embargo, los activistas ven en la creciente resistencia una señal de que se acerca un cambio legal.",
+"a": [
+"japon"
+],
+"l": []
+},
+{
+"t": "Ataques rusos dejan un muerto y 13 heridos en Ucrania",
+"u": "https://www.dw.com/es/ataques-rusos-dejan-un-muerto-y-13-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T08:52:00Z",
+"r": "Los agresores lanzaron, apenas terminada la tregua navideña, misiles y drones que alcanzaron infraestructura civil. Varios edificios residenciales fueron alcanzados por los proyectiles.",
+"a": [
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
+"u": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
+"m": "Europa Press",
+"f": "2026-12-26T08:02:50Z",
+"r": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de…",
+"a": [],
+"l": []
+},
+{
+"t": "Un ataque ruso con misiles contra Kiev deja al menos once heridos tras concluir la tregua navideña",
+"u": "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html",
+"m": "Europa Press",
+"f": "2026-12-26T07:45:06Z",
+"r": "Al menos once personas han resultado heridas en Kiev como consecuencia de un ataque con misiles perpetrado por Rusia horas después de que espirase el alto el fuego de dos días acordado con motivo de las fiestas navideñas con la mediación de Estados Unidos,…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Serbia decide si revalida el nuevo rumbo en unas presidenciales en pleno shock por la explosión de Baric",
+"u": "https://www.europapress.es/internacional/noticia-serbia-decide-si-revalida-nuevo-rumbo-presidenciales-pleno-shock-explosion-baric-20261226082958.html",
+"m": "Europa Press",
+"f": "2026-12-26T07:29:58Z",
+"r": "Serbia vivirá este domingo sus segundas elecciones en tan solo dos meses, con una cita presidencial en la que el país tendrá ante sí la opción de revalidar el rumbo político tomado en las elecciones legislativas de finales de octubre, marcadas por la caída…",
+"a": [
+"serbia"
+],
+"l": []
+},
+{
+"t": "El líder militar de Birmania visitará China en busca de legitimación",
+"u": "https://www.dw.com/es/el-líder-militar-de-birmania-visitará-china-en-busca-de-legitimación/a-80296997?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T05:55:00Z",
+"r": "La visita de Min Aung Hlaing a China se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá.",
+"a": [
+"china",
+"myanmar"
+],
+"l": []
+},
+{
+"t": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
+"u": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+"m": "El País",
+"f": "2026-12-26T04:30:00Z",
+"r": "La economía caerá de forma notable este año y el régimen ve cómo sus sueños megalómanos se recortan, se posponen o incluso se abandonan",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo",
+"ormuz"
+]
+},
+{
+"t": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
+"u": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+"m": "El País",
+"f": "2026-12-26T04:30:00Z",
+"r": "Aviones militares rumanos y de países aliados han realizado 119 misiones en lo que va de año, casi cinco veces más que en 2025, para perseguir aeronaves supuestamente procedentes de Moscú, y han logrado derribar siete de ellas",
+"a": [
+"rusia",
+"rumania"
+],
+"l": []
+},
+{
+"t": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+"u": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+"m": "El País",
+"f": "2026-12-26T03:43:53Z",
+"r": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+"m": "France 24",
+"f": "2026-12-26T03:05:15Z",
+"r": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
 {
 "t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
 "u": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
@@ -42,6 +187,19 @@
 "l": [
 "gaza"
 ]
+},
+{
+"t": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
+"u": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+"m": "El País",
+"f": "2026-12-26T01:31:20Z",
+"r": "Ucrania y Rusia habían denunciado violaciones al cese al fuego de 48 horas, el primero de tres pactados con la intermediación de Estados Unidos",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
 },
 {
 "t": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
@@ -290,18 +448,6 @@
 ]
 },
 {
-"t": "La ex primera ministra Sheij Hasina regresará a Bangladesh el 28 de diciembre tras dos años de exilio en India",
-"u": "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html",
-"m": "Europa Press",
-"f": "2026-12-25T13:51:15Z",
-"r": "La ex primera ministra de Bangladesh, Sheij Hasina, regresará finalmente el próximo 28 de diciembre a su país tras más de dos años de exilio en India y a sabiendas de que pesa sobre ella una condena a muerte por su rol en la brutal represión de las protestas…",
-"a": [
-"india",
-"bangladesh"
-],
-"l": []
-},
-{
 "t": "La UE y la OTAN expresan su solidaridad con Finlandia tras la incursión de un presunto misil ruso",
 "u": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
 "m": "France 24",
@@ -312,18 +458,6 @@
 "ue",
 "finlandia",
 "otan"
-],
-"l": []
-},
-{
-"t": "Kiev sufre ataque con misiles balísticos tras el fin de la tregua navideña con Rusia, afirma alcalde",
-"u": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
-"m": "France 24",
-"f": "2026-12-25T13:34:02Z",
-"r": "Kiev fue atacada con misiles momentos después de que terminara el alto el fuego navideño de 48 horas a medianoche del 26 de diciembre, dijo el sábado el alcalde de Kiev, Vitali Klitschko .",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -380,18 +514,6 @@
 "l": []
 },
 {
-"t": "Macron y Pezeshkian intenan reconciliar posturas en una tensa llamada telefónica",
-"u": "https://www.europapress.es/internacional/noticia-macron-pezeshkian-intenan-reconciliar-posturas-tensa-llamada-telefonica-20261225121253.html",
-"m": "Europa Press",
-"f": "2026-12-25T11:12:53Z",
-"r": "El presidente de Francia, Emmanuel Macron, ha podido conversar este pasado jueves con su homólogo iraní, Masud Pezeshkian, sobre el devenir de la guerra de Irán, su impacto en Europa, los presuntos ataques informáticos ordenados por Teherán en suelo francés y…",
-"a": [
-"francia",
-"iran"
-],
-"l": []
-},
-{
 "t": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
 "u": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -415,19 +537,6 @@
 "l": []
 },
 {
-"t": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
-"u": "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
-"m": "Europa Press",
-"f": "2026-12-25T10:37:44Z",
-"r": "La Organización Mundial de la Salud (OMS) ha confirmado que ya son cuatro las provincias de República Democrática del Congo que llevan 42 días sin informar nuevos casos del brote de ébola que está asolando el este del país africano y está cerca de dejar más…",
-"a": [
-"rd_congo"
-],
-"l": [
-"kivu"
-]
-},
-{
 "t": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
 "u": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
 "m": "El País",
@@ -448,20 +557,6 @@
 "a": [
 "rusia",
 "ucrania"
-],
-"l": []
-},
-{
-"t": "China llama a Estados Unidos a dejar de amenazar a Cuba",
-"u": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-25T08:56:00Z",
-"r": "Pekín pidió a Washington atenerse a la Carta de Naciones Unidas en lo relativo al uso de la fuerza y también instó a poner fin al bloqueo y las sanciones que pesan sobre la isla.",
-"a": [
-"eeuu",
-"china",
-"cuba",
-"onu"
 ],
 "l": []
 },
@@ -489,18 +584,6 @@
 "l": []
 },
 {
-"t": "Trump afirma que Rubio conversa con Cuba y advierte de que no tolerará ni una \"pequeña amenaza\" contra EEUU",
-"u": "https://www.europapress.es/internacional/noticia-trump-afirma-rubio-conversa-cuba-advierte-no-tolerara-pequena-amenaza-contra-eeuu-20261225025054.html",
-"m": "Europa Press",
-"f": "2026-12-25T01:50:54Z",
-"r": "El presidente de Estados Unidos, Donald Trump, ha asegurado este jueves que el secretario de Estado estadounidense, Marco Rubio, mantiene conversaciones con Cuba, afirmando que la isla caribeña está muy debilitada y que no puede albergar nada que suponga una…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Un año sin Maduro y sin elecciones en Venezuela: ¿irá a las urnas el país en 2027?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
 "m": "France 24",
@@ -509,19 +592,6 @@
 "a": [
 "eeuu",
 "venezuela"
-],
-"l": []
-},
-{
-"t": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
-"u": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-25T00:35:00Z",
-"r": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -608,17 +678,6 @@
 "l": []
 },
 {
-"t": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
-"u": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html",
-"m": "El País",
-"f": "2026-12-24T12:44:51Z",
-"r": "El nuevo Gobierno de Sajonia-Anhalt anuncia que revisará la calificación del partido como “extrema derecha” y quiere devolver el permiso de armas a sus militantes",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
 "u": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -679,17 +738,6 @@
 "l": []
 },
 {
-"t": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
-"u": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
-"m": "El País",
-"f": "2026-12-24T04:30:01Z",
-"r": "Los 500 cristianos que quedan en la Franja se preparan para celebrar su cuarta Navidad en medio de las ruinas y la incertidumbre",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
 "m": "France 24",
@@ -710,18 +758,6 @@
 "r": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
 "a": [
 "chile"
-],
-"l": []
-},
-{
-"t": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-"u": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-"m": "El País",
-"f": "2026-12-23T21:22:24Z",
-"r": "El secretario del Tesoro, Scott Bessent, confía en que el pacto evite “perturbaciones innecesarias en la economía”",
-"a": [
-"eeuu",
-"china"
 ],
 "l": []
 },
