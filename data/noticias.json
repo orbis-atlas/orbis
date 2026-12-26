@@ -1,5 +1,5 @@
 {
-"act": "2026-12-25T21:23:19Z",
+"act": "2026-12-26T02:26:53Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,126 @@
 "France 24"
 ],
 "n": [
+{
+"t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+"u": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-26T02:22:33Z",
+"r": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
+"u": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T01:55:00Z",
+"r": "El grupo Kataeb Hezbolás afirmó que el ataque se realizó en respuesta a la última agresión estadounidense contra Irak.",
+"a": [
+"eeuu",
+"irak"
+],
+"l": []
+},
+{
+"t": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
+"u": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
+"m": "France 24",
+"f": "2026-12-26T01:34:51Z",
+"r": "Los palestinos de Gaza se despertaron este 25 de diciembre ante un panorama de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio. Los residentes afirmaron que se les había advertido la noche anterior que evacuaran…",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
+"u": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
+"m": "France 24",
+"f": "2026-12-26T01:11:14Z",
+"r": "Los palestinos de Gaza vivieron el viernes 25 de diciembre nuevas escenas de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio, donde, según los residentes, habían recibido la advertencia de evacuar la noche…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
+"u": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
+"m": "France 24",
+"f": "2026-12-26T00:27:03Z",
+"r": "El río Paraguay llegó a los 9,03 metros en Asunción y superó el máximo registrado en 1983. Más de 45.000 familias han sido afectadas por las inundaciones que el fenómeno de El Niño ha provocado en el territorio paraguayo, y 28 personas han perdido la vida,…",
+"a": [
+"paraguay"
+],
+"l": []
+},
+{
+"t": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
+"u": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
+"m": "France 24",
+"f": "2026-12-26T00:26:22Z",
+"r": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó a la medianoche del 26 de diciembre, hora local. Pese a la…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
+"u": "https://www.dw.com/es/explosiones-en-ucrania-tras-fin-de-la-tregua-por-navidad-con-rusia/a-80296570?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-26T00:21:00Z",
+"r": "Las autoridades ucranianas alertaron, minutos antes de las explosiones, sobre la presencia de misiles rusos.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-marco-rubio-y-cuba-una-obsesi%C3%B3n-personal-que-puede-catapultar-sus-aspiraciones-a-la-casa-blanca",
+"m": "France 24",
+"f": "2026-12-25T23:01:53Z",
+"r": "Para Marco Rubio, Cuba es mucho más que un asunto de política exterior. Es una cuestión familiar, una causa política que ha marcado su trayectoria y una oportunidad para consolidar su liderazgo dentro del Partido Republicano. Hijo de inmigrantes cubanos,…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Termina la tregua por Navidad entre Ucrania y Rusia",
+"u": "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-25T22:16:00Z",
+"r": "Kiev propuso mantener la pausa hasta después de las fiestas de Año Nuevo y Navidad ortodoxa, pero el Kremlin descartó ampliar los períodos acordados. Las negociaciones siguen sin avances sobre el futuro del conflicto.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+"u": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+"m": "El País",
+"f": "2026-12-25T21:35:47Z",
+"r": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
+"a": [
+"rusia",
+"finlandia"
+],
+"l": []
+},
 {
 "t": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
 "u": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
@@ -174,22 +294,10 @@
 "u": "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html",
 "m": "Europa Press",
 "f": "2026-12-25T13:51:15Z",
-"r": "Hasina cruzará la frontera en Benapole a pesar de la condena a muerte que pesa sobre ella por la letal represión de las protestas de 2024",
+"r": "La ex primera ministra de Bangladesh, Sheij Hasina, regresará finalmente el próximo 28 de diciembre a su país tras más de dos años de exilio en India y a sabiendas de que pesa sobre ella una condena a muerte por su rol en la brutal represión de las protestas…",
 "a": [
 "india",
 "bangladesh"
-],
-"l": []
-},
-{
-"t": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-"u": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-"m": "El País",
-"f": "2026-12-25T13:45:59Z",
-"r": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
-"a": [
-"rusia",
-"finlandia"
 ],
 "l": []
 },
@@ -208,16 +316,14 @@
 "l": []
 },
 {
-"t": "En directo: Finlandia sospecha que aviones militares rusos violaron su espacio aéreo este viernes",
+"t": "Kiev sufre ataque con misiles balísticos tras el fin de la tregua navideña con Rusia, afirma alcalde",
 "u": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
 "m": "France 24",
 "f": "2026-12-25T13:34:02Z",
-"r": "El jefe de la OTAN, Mark Rutte, dijo el viernes que la alianza se solidariza con Finlandia, que acusó a Rusia de violar su espacio aéreo con un misil a principios de esta semana. Rutte habló después de que Rusia rechazara un llamado de Ucrania para extender…",
+"r": "Kiev fue atacada con misiles momentos después de que terminara el alto el fuego navideño de 48 horas a medianoche del 26 de diciembre, dijo el sábado el alcalde de Kiev, Vitali Klitschko .",
 "a": [
 "rusia",
-"ucrania",
-"finlandia",
-"otan"
+"ucrania"
 ],
 "l": []
 },
@@ -278,9 +384,10 @@
 "u": "https://www.europapress.es/internacional/noticia-macron-pezeshkian-intenan-reconciliar-posturas-tensa-llamada-telefonica-20261225121253.html",
 "m": "Europa Press",
 "f": "2026-12-25T11:12:53Z",
-"r": "El presidente francés condena los presuntos ataques informáticos de octubre mientras su homólogo denuncia la \"propaganda antiiraní\"",
+"r": "El presidente de Francia, Emmanuel Macron, ha podido conversar este pasado jueves con su homólogo iraní, Masud Pezeshkian, sobre el devenir de la guerra de Irán, su impacto en Europa, los presuntos ataques informáticos ordenados por Teherán en suelo francés y…",
 "a": [
-"francia"
+"francia",
+"iran"
 ],
 "l": []
 },
@@ -394,44 +501,6 @@
 "l": []
 },
 {
-"t": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
-"u": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
-"m": "France 24",
-"f": "2026-12-25T01:23:55Z",
-"r": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. El posible retorno de la exmandataria, condenada a muerte por crímenes de lesa…",
-"a": [
-"india",
-"bangladesh"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania mantienen en gran medida la tregua de Navidad, pese a denuncias cruzadas",
-"u": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas",
-"m": "France 24",
-"f": "2026-12-25T01:23:05Z",
-"r": "El alto el fuego navideño entre Rusia y Ucrania, que entró en vigor a última hora del miércoles, parece mantenerse en gran medida, pese a las denuncias de violaciones por ambas partes. La Fuerza Aérea ucraniana asegura haber detectado drones rusos sobre la…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Rusia y Ucrania se acusan mutuamente de ataques, pero mantienen la tregua por la Navidad católica",
-"u": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
-"m": "France 24",
-"f": "2026-12-25T01:12:21Z",
-"r": "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres treguas para las fiestas navideñas, que entró en vigor la pasada medianoche, pero constataron que en términos generales el acuerdo se está cumpliendo…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Un año sin Maduro y sin elecciones en Venezuela: ¿irá a las urnas el país en 2027?",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
 "m": "France 24",
@@ -480,17 +549,6 @@
 "l": []
 },
 {
-"t": "Belén celebra la Navidad con la esperanza de días mejores",
-"u": "https://www.dw.com/es/belén-celebra-la-navidad-con-la-esperanza-de-días-mejores/a-80293510?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T21:40:00Z",
-"r": "Entre celebraciones religiosas y una menor afluencia de turistas, los cristianos palestinos conmemoran la Navidad en Cisjordania, marcada por la violencia, la ocupación y la incertidumbre sobre el futuro.",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
 "m": "France 24",
@@ -510,18 +568,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "Trump rebaja las expectativas sobre una intervención en Cuba",
-"u": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T18:34:00Z",
-"r": "Aunque ha aumentado la tensión entre Washington y La Habana, el mandatario estadounidense dijo que aún no ha decidido si recurrirá a la fuerza militar y que la presión podría provocar la caída del Gobierno cubano.",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -728,19 +774,6 @@
 "l": []
 },
 {
-"t": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataques sobre Irán",
-"u": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
-"m": "El País",
-"f": "2026-12-23T01:02:30Z",
-"r": "El republicano elogia al nuevo primer ministro israelí: “Es un gran guerrero”",
-"a": [
-"eeuu",
-"iran",
-"israel"
-],
-"l": []
-},
-{
 "t": "¿La Casa Blanca acelera los planes para atacar Cuba? NYT reporta el despliegue de marines en Guantánamo",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-la-casa-blanca-acelera-los-planes-para-atacar-cuba-nyt-reporta-el-despliegue-de-marines-en-guant%C3%A1namo",
 "m": "France 24",
@@ -777,18 +810,6 @@
 "l": []
 },
 {
-"t": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
-"u": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-22T15:34:55Z",
-"r": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
 "m": "France 24",
@@ -808,20 +829,6 @@
 "a": [
 "el_salvador",
 "haiti"
-],
-"l": []
-},
-{
-"t": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
-"m": "France 24",
-"f": "2026-12-20T22:56:19Z",
-"r": "La campaña militar de Estados Unidos contra supuestas narcolanchas, conocida como Operación Lanza del Sur, suma más de 250 muertos en 73 bombardeos en el Caribe y el Pacífico desde septiembre de 2025. Washington rara vez identifica a las víctimas o presenta…",
-"a": [
-"eeuu",
-"colombia",
-"ecuador",
-"onu"
 ],
 "l": []
 }
