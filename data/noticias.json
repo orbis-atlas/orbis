@@ -1,5 +1,5 @@
 {
-"act": "2026-12-26T22:06:20Z",
+"act": "2026-12-27T01:42:33Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,15 +9,109 @@
 ],
 "n": [
 {
-"t": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
-"u": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-"m": "El País",
-"f": "2026-12-26T22:03:11Z",
-"r": "La milicia libanesa aún no se ha pronunciado sobre el estado de Bilal Abu Issa. De confirmarse, es el asesinato de mayor entidad contra la organización islamista en un año, tras el de su predecesor en el cargo",
+"t": "¿Retórica, mayor presión o intervención?: Las opciones de Trump frente a Cuba",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
+"m": "France 24",
+"f": "2026-12-27T01:35:18Z",
+"r": "La presión de Estados Unidos hacia Cuba ya no es solamente discursiva, sino que se ha traducido también en ejercicios militares en el Caribe y la imagen de un buque de guerra en las costas cubanas. Múltiples reportes alertan de una inminente operación militar…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
+"u": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
+"m": "France 24",
+"f": "2026-12-27T01:31:39Z",
+"r": "Se espera que más de seis millones de serbios acudan a las urnas el 27 de diciembre para unas elecciones presidenciales ensombrecidas por una explosión en una fábrica de armas que dejó al menos 20 muertos hace apenas unas semanas. El favorito, Radomir Saičić,…",
+"a": [
+"ue",
+"serbia"
+],
+"l": []
+},
+{
+"t": "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut",
+"u": "https://www.france24.com/es/video/20261227-israel-ataca-al-jefe-del-estado-mayor-de-hezbol%C3%A1-cerca-de-beirut",
+"m": "France 24",
+"f": "2026-12-27T01:29:30Z",
+"r": "Una fuente del Ejército de Israel señaló este 26 de diciembre que el jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, fue el objetivo de un bombardeo israelí en la zona del Monte Líbano, al sur de Beirut. Se trata del tercer jefe militar del grupo que Israel…",
 "a": [
 "israel"
 ],
 "l": []
+},
+{
+"t": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-en-im%C3%A1genes-muerte-y-devastaci%C3%B3n-por-las-lluvias-en-esmeraldas-norte-de-ecuador",
+"m": "France 24",
+"f": "2026-12-27T01:06:39Z",
+"r": "Al menos 17 personas murieron en un deslizamiento de tierra provocado por las fuertes lluvias en Esmeraldas, norte de Ecuador, mientras el país intenta reducir el impacto del fenómeno meteorológico de El Niño. A ello se suman las denuncias de un derrame de…",
+"a": [
+"ecuador"
+],
+"l": []
+},
+{
+"t": "Miles de personas protestan en Tel Aviv contra el gobierno israelí",
+"u": "https://www.dw.com/es/miles-de-personas-protestan-en-tel-aviv-contra-el-gobierno-israelí/a-80299515?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-27T01:06:00Z",
+"r": "Los manifestantes fueron arengados por el exprimer ministro Benjamín Netanyahu para salir a las calles.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Al menos once muertos dejan nuevos ataques israelíes en Gaza",
+"u": "https://www.dw.com/es/al-menos-once-muertos-dejan-nuevos-ataques-israelíes-en-gaza/a-80299512?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-27T00:09:00Z",
+"r": "Entre las víctimas de los bombardeos se reporta un niño de 12 años, según los servicios de emergencia.",
+"a": [],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+"u": "https://www.europapress.es/internacional/noticia-israel-mata-jefe-militar-hezbola-bombardeo-cerca-beirut-20261226235256.html",
+"m": "Europa Press",
+"f": "2026-12-26T22:52:56Z",
+"r": "Las Fuerzas Armadas israelíes han informado este sábado de la muerte del que definen como jefe militar del partido-milicia chí libanés Hezbolá, Bilal Abú Issa, en un bombardeo en el monte Líbano, cerca de Beirut.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+"u": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-26T22:44:01Z",
+"r": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+"a": [
+"eeuu",
+"venezuela",
+"cuba"
+],
+"l": []
+},
+{
+"t": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+"u": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+"m": "El País",
+"f": "2026-12-26T22:39:30Z",
+"r": "De confirmarse, el asesinato de Bilal Abu Issa sería el de mayor entidad contra la milicia libanesa en un año. Israel mata en el mismo día en Gaza a un mando de Hamás y otras nueve personas",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
 },
 {
 "t": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
@@ -253,6 +347,20 @@
 "l": []
 },
 {
+"t": "Al menos dos mujeres muertas y 24 heridos tras la caída de restos de un proyectil hutí en Riad",
+"u": "https://www.europapress.es/internacional/noticia-menos-dos-mujeres-muertas-24-heridos-caida-restos-proyectil-huti-riad-20261226171430.html",
+"m": "Europa Press",
+"f": "2026-12-26T16:14:30Z",
+"r": "Dos mujeres --una egipcia y una siria-- han muerto y 24 personas más han resultado heridas como consecuencia de la caída de los restos de la intercepción de un misil de crucero lanzado por las milicias hutíes yemeníes en la región de la capital saudí, Riad.",
+"a": [
+"arabia",
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
 "t": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
 "u": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html",
 "m": "El País",
@@ -300,11 +408,11 @@
 ]
 },
 {
-"t": "En directo: el embajador de EE. UU. en la ONU asegura que el Gobierno cubano \"se tambalea\"",
+"t": "\"No va a haber rendición, ni sorpresas\": el presidente de Cuba responde a las advertencias de Trump",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
 "m": "France 24",
 "f": "2026-12-26T14:25:43Z",
-"r": "El embajador estadounidense ante la ONU, Mike Waltz, aseguró este sábado 26 de diciembre que el Gobierno cubano \"se tambalea\" y está \"más aislado diplomáticamente que nunca\", en medio de los rumores sobre una posible intervención militar de Washington contra…",
+"r": "El presidente de Cuba, Miguel Díaz-Canel, aseguró este sábado 26 de diciembre que en su país son conscientes del \"peligro latente de agresión\" por parte de Estados Unidos, pero sostuvo que no habrá \"rendición, ni sorpresas\". Mientras, el embajador…",
 "a": [
 "eeuu",
 "cuba",
@@ -348,17 +456,6 @@
 "l": []
 },
 {
-"t": "Al menos diez palestinos muertos en ataques israelíes en Gaza a pesar del alto el fuego",
-"u": "https://www.europapress.es/internacional/noticia-menos-dos-palestinos-muertos-bombardeo-israeli-contra-beit-lahia-norte-gaza-20261226113355.html",
-"m": "Europa Press",
-"f": "2026-12-26T10:33:55Z",
-"r": "Al menos diez palestinos han muerto y varios más han resultado heridos en nuevos ataques de las Fuerzas Armadas israelíes en la Franja de Gaza a pesar del alto el fuego formalmente en vigor desde hace más de un año.",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
 "u": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -392,38 +489,6 @@
 "r": "Japón es el único país del G7 que no reconoce el matrimonio entre personas del mismo sexo. Sin embargo, los activistas ven en la creciente resistencia una señal de que se acerca un cambio legal.",
 "a": [
 "japon"
-],
-"l": []
-},
-{
-"t": "Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
-"u": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-26T08:52:00Z",
-"r": "Los agresores lanzaron, apenas terminada la tregua navideña, misiles y drones que alcanzaron infraestructura civil. Varios edificios residenciales fueron alcanzados por los proyectiles.",
-"a": [
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
-"u": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
-"m": "Europa Press",
-"f": "2026-12-26T08:02:50Z",
-"r": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de…",
-"a": [],
-"l": []
-},
-{
-"t": "El líder militar de Birmania visitará China en busca de legitimación",
-"u": "https://www.dw.com/es/el-líder-militar-de-birmania-visitará-china-en-busca-de-legitimación/a-80296997?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-26T05:55:00Z",
-"r": "La visita de Min Aung Hlaing a China se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá.",
-"a": [
-"china",
-"myanmar"
 ],
 "l": []
 },
@@ -467,18 +532,6 @@
 "l": []
 },
 {
-"t": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-"m": "France 24",
-"f": "2026-12-26T03:05:15Z",
-"r": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
 "u": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -487,41 +540,6 @@
 "a": [
 "eeuu",
 "china"
-],
-"l": []
-},
-{
-"t": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
-"u": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
-"m": "France 24",
-"f": "2026-12-26T01:34:51Z",
-"r": "Los palestinos de Gaza se despertaron este 25 de diciembre ante un panorama de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio. Los residentes afirmaron que se les había advertido la noche anterior que evacuaran…",
-"a": [],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
-"u": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
-"m": "France 24",
-"f": "2026-12-26T01:11:14Z",
-"r": "Los palestinos de Gaza vivieron el viernes 25 de diciembre nuevas escenas de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio, donde, según los residentes, habían recibido la advertencia de evacuar la noche…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
-"u": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
-"m": "France 24",
-"f": "2026-12-26T00:27:03Z",
-"r": "El río Paraguay llegó a los 9,03 metros en Asunción y superó el máximo registrado en 1983. Más de 45.000 familias han sido afectadas por las inundaciones que el fenómeno de El Niño ha provocado en el territorio paraguayo, y 28 personas han perdido la vida,…",
-"a": [
-"paraguay"
 ],
 "l": []
 },
@@ -685,17 +703,6 @@
 "l": []
 },
 {
-"t": "Steinmeier: democracia alemana, \"más fuerte de lo que algunos piensan\"",
-"u": "https://www.dw.com/es/steinmeier-democracia-alemana-más-fuerte-de-lo-que-algunos-piensan/a-80292818?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-24T14:38:00Z",
-"r": "El presidente de Alemania dio su último discurso navideño antes de dejar el cargo en marzo. Reconoció que hay razones para preocuparse, pero también ocasiones para agradecer lo que se tiene.",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
 "t": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
 "u": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -814,18 +821,6 @@
 "l": []
 },
 {
-"t": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
-"u": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-22T23:49:28Z",
-"r": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "¿Es suficiente la \"Guerra de Todo el Pueblo\"? La estrategia de Cuba frente a un eventual ataque de EE. UU.",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-es-suficiente-la-guerra-de-todo-el-pueblo-la-estrategia-de-cuba-frente-a-un-eventual-ataque-de-ee-uu",
 "m": "France 24",
@@ -834,17 +829,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
-"m": "France 24",
-"f": "2026-12-22T00:20:08Z",
-"r": "El presidente José Antonio Kast solicitó a las agencias medioambientales reguladoras que sancionen a la empresa multinacional Anglo American por tres vertidos contaminantes en el río Mapocho y solicitó al director ejecutivo de la compañía viajar a la nación…",
-"a": [
-"chile"
 ],
 "l": []
 }
