@@ -1,5 +1,5 @@
 {
-"act": "2026-12-30T12:00:34Z",
+"act": "2026-12-30T23:33:50Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,365 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Cuba mantiene abierto un canal habitual de conversaciones con EEUU pero no hay \"negociaciones ni diálogo estructurado\"",
+"u": "https://www.europapress.es/internacional/noticia-cuba-mantiene-abierto-canal-habitual-conversaciones-eeuu-no-hay-negociaciones-dialogo-estructurado-20261230235523.html",
+"m": "Europa Press",
+"f": "2026-12-30T22:55:23Z",
+"r": "El Gobierno cubano insiste en que ahora mismo no hay ni \"negociaciones ni un diálogo estructurado\" con Washington tras el ataque ejecutado el pasado lunes por el Ejército estadounidense contra un presunto almacén de drones en La Habana, al contrario de lo que…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
+"u": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-30T22:46:00Z",
+"r": "Al igual que el primer cese de hostilidades, que se dio los días 24 y 25 de diciembre, la actual tregua, que sigue a una jornada de intensos bombardeos entre Moscú y Kiev, tendrá una duración de 48 horas.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+"u": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T22:17:28Z",
+"r": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Comienza la tregua de Año Nuevo en Ucrania, segundo alto el fuego de estas Navidades",
+"u": "https://www.europapress.es/internacional/noticia-comienza-tregua-ano-nuevo-ucrania-segundo-alto-fuego-navidades-20261230222507.html",
+"m": "Europa Press",
+"f": "2026-12-30T21:25:07Z",
+"r": "Las Fuerzas Armadas de Rusia y Ucrania han anunciado este miércoles el comienzo del segundo cese de hostilidades declarados por Moscú durante la guerra de Ucrania con motivo de la Navidad.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
+"u": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
+"m": "France 24",
+"f": "2026-12-30T21:07:04Z",
+"r": "A 20 años de la ejecución de Saddam Hussein, Irak sigue enfrentando importantes desafíos políticos, económicos y sociales. Pese a los avances democráticos tras la caída de su régimen en 2003, la corrupción, el desempleo juvenil, las deficiencias en los…",
+"a": [
+"eeuu",
+"irak"
+],
+"l": []
+},
+{
+"t": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
+"u": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
+"m": "France 24",
+"f": "2026-12-30T21:04:07Z",
+"r": "El nuevo Gobierno de Israel evalúa planes para construir 427 viviendas en asentamientos de Cisjordania, una iniciativa presentada durante la administración de Benjamin Netanyahu. Mientras comunidades palestinas denuncian la pérdida de sus tierras, crecen las…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Rusia y Ucrania esperan con incertidumbre la tregua de Año Nuevo",
+"u": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo",
+"m": "France 24",
+"f": "2026-12-30T21:01:58Z",
+"r": "Rusia y Ucrania se preparan para recibir el 2027 con una tregua de 48 horas por Año Nuevo, tras casi cinco años de guerra. Mientras los habitantes de San Petersburgo expresan su cansancio por el conflicto, en Kiev persisten las dudas sobre el cumplimiento del…",
+"a": [
+"rusia",
+"ucrania",
+"emiratos"
+],
+"l": []
+},
+{
+"t": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
+"u": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
+"m": "France 24",
+"f": "2026-12-30T20:59:22Z",
+"r": "La tensión entre Estados Unidos y Cuba aumenta tras el bombardeo estadounidense contra la isla. Mientras Donald Trump advierte que su paciencia se agota, el Gobierno cubano descarta una rendición o transición política. En medio de las amenazas, surgen…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Israel atacó un bus en Líbano alegando que llevaba armas de Hezbolá",
+"u": "https://www.dw.com/es/israel-atacó-un-bus-en-líbano-alegando-que-llevaba-armas-de-hezbolá/a-80323383?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-30T20:25:00Z",
+"r": "El grupo chií Hezbolá niega que transportara armas en el vehículo, que quedó completamente destrozado, pero en el que no hubo víctimas.",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+"u": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html",
+"m": "Europa Press",
+"f": "2026-12-30T20:23:19Z",
+"r": "El presidente de Estados Unidos, Donald Trump, informó por escrito al Congreso del ataque del lunes contra una instalación militar en La Habana un día después de que ocurriera el bombardeo, dentro del plazo límite de 48 horas estipulado por la ley…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
+"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu",
+"m": "France 24",
+"f": "2026-12-30T19:51:56Z",
+"r": "",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "El Supremo de Brasil rechaza rebajar la condena por golpismo del expresidente Jair Bolsonaro",
+"u": "https://www.europapress.es/internacional/noticia-supremo-brasil-rechaza-rebajar-condena-golpismo-expresidente-jair-bolsonaro-20261230201446.html",
+"m": "Europa Press",
+"f": "2026-12-30T19:14:46Z",
+"r": "El juez del Tribunal Supremo de Brasil Alexandre de Moraes ha denegado este miércoles rebajar la condena por golpismo del expresidente Jair Bolsonaro, confirmando así la pena de 27 años y tres meses que ya cumple bajo arresto domiciliario desde finales de…",
+"a": [
+"brasil"
+],
+"l": []
+},
+{
+"t": "Bajo la lupa: las motivaciones de Trump para atacar Cuba",
+"u": "https://www.france24.com/es/video/20261230-bajo-la-lupa-las-motivaciones-de-trump-para-atacar-cuba",
+"m": "France 24",
+"f": "2026-12-30T17:57:34Z",
+"r": "El ataque de Estados Unidos contra Cuba plantea interrogantes sobre las motivaciones de Donald Trump y el alcance de la operación. Mientras el Gobierno de Miguel Díaz-Canel denuncia una violación de la soberanía cubana, las pruebas presentadas por Trump no…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "México despliega fuerzas especiales ante la ola de violencia en Sinaloa",
+"u": "https://www.france24.com/es/video/20261230-m%C3%A9xico-despliega-fuerzas-especiales-ante-la-ola-de-violencia-en-sinaloa",
+"m": "France 24",
+"f": "2026-12-30T17:52:22Z",
+"r": "El Gobierno de Claudia Sheinbaum desplegó a cerca de 100 integrantes de las fuerzas especiales del ejército mexicano en Sinaloa para intentar contener la ola de violencia que azota al estado. En los últimos días se han registrado más de 20 víctimas fatales,…",
+"a": [
+"mexico"
+],
+"l": []
+},
+{
+"t": "La última Navidad de Macron en el Elíseo, un legado marcado por la fractura política y la deuda",
+"u": "https://elpais.com/internacional/2026-12-30/la-ultima-navidad-de-macron-en-el-eliseo-un-legado-marcado-por-la-fractura-politica-y-la-deuda.html",
+"m": "El País",
+"f": "2026-12-30T17:41:20Z",
+"r": "Desgastado tras diez años de mandato, el presidente de la República francesa pronunciará su último discurso de fin de año con la extrema derecha más cerca que nunca del poder",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+"u": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T17:30:49Z",
+"r": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
+"t": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+"u": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+"m": "France 24",
+"f": "2026-12-30T16:30:12Z",
+"r": "El ministerio de Defensa ruso confirmó que este 30 de diciembre Kiev y Moscú devolvieron 350 prisioneros de guerra cada uno, en la primera fase de un canje que se completará este jueves. Como parte de los acuerdos mediados por EE. UU., está previsto un cese…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+"u": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-30T15:39:00Z",
+"r": "El presidente estadounidense habló con su par ruso tras la primera fase del actual canje de prisioneros entre Rusia y Ucrania. Mientras tanto, Kiev anuncia un intercambio adicional de otros 500 prisioneros por bando.",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
+"u": "https://www.france24.com/es/video/20261230-trump-habla-con-los-mandatarios-del-escudo-de-las-am%C3%A9ricas-sobre-la-situaci%C3%B3n-en-cuba",
+"m": "France 24",
+"f": "2026-12-30T14:54:11Z",
+"r": "El presidente de Estados Unidos, Donald Trump, y su secretario de Estado, Marco Rubio, conversaron con mandatarios de países afiliados al Escudo de las Américas. El encuentro, celebrado apenas un día después del ataque a Cuba, puso de manifiesto el respaldo…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
+"u": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
+"m": "France 24",
+"f": "2026-12-30T14:49:03Z",
+"r": "El Consejo de Seguridad de la ONU se reunió de emergencia tras los ataques de Estados Unidos contra instalaciones en La Habana. Washington acusó a Cuba de almacenar drones con apoyo de Irán, mientras el Gobierno cubano rechazó las acusaciones. Rusia y China…",
+"a": [
+"eeuu",
+"china",
+"rusia",
+"iran",
+"cuba",
+"onu"
+],
+"l": []
+},
+{
+"t": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
+"u": "https://www.dw.com/es/león-xiv-pide-diálogo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-30T14:43:00Z",
+"r": "El pontífice expresó su profunda preocupación por la situación en Cuba tras el bombardeo estadounidense y pidió respetar la soberanía de la isla. Los obispos cubanos también reclamaron priorizar a la población.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Organizaciones denuncian la detención de cuatro opositores tras el bombardeo de EEUU contra Cuba",
+"u": "https://www.europapress.es/internacional/noticia-organizaciones-denuncian-detencion-cuatro-opositores-bombardeo-eeuu-contra-cuba-20261230144804.html",
+"m": "Europa Press",
+"f": "2026-12-30T13:48:04Z",
+"r": "Organizaciones de defensa de los Derechos Humanos han denunciado que cuatro opositores cubanos han sido detenidos tras el bombardeo perpetrado por el Ejército de Estados Unidos a principios de esta semana contra una instalación militar de La Habana, la…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+"u": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+"m": "El País",
+"f": "2026-12-30T13:42:12Z",
+"r": "El exjefe de gobierno israelí quiere retrasar su salida argumentando que está realizando obras para aumentar la seguridad en su residencia particular",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "En directo: vicecanciller cubano niega que haya conversaciones en curso con EE. UU., como afirma Trump",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
+"m": "France 24",
+"f": "2026-12-30T13:39:08Z",
+"r": "Carlos Fernández de Cossio acotó que \"ha existido comunicación entre ambas partes\", pero que esta no responde a una \"negociación, ni proceso de diálogo estructurado\", contradiciendo la afirmación de Trump de que el secretario de Estado, Marco Rubio, mantiene…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
+"u": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-30T13:35:00Z",
+"r": "Moscú lanzó más de 50 misiles y unos 350 drones contra Ucrania. Los bombardeos dejaron al menos un muerto y provocaron cortes de luz generalizados, mientras ambos países preparan una nueva tregua.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Al menos 16 muertos en un intercambio de ataques rusos y ucranios horas antes del inicio de la tregua",
+"u": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html",
+"m": "El País",
+"f": "2026-12-30T13:05:42Z",
+"r": "Moscú y Kiev completan un nuevo intercambio de 350 prisioneros de guerra de cada bando",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "La policía investiga como feminicidio el derrumbe mortal de un edificio en Alemania",
+"u": "https://elpais.com/internacional/2026-12-30/la-fiscalia-de-alemania-apunta-a-un-feminicidio-como-posible-causa-del-derrumbe-de-un-edificio-que-dejo-ocho-muertos.html",
+"m": "El País",
+"f": "2026-12-30T13:00:48Z",
+"r": "Las autoridades de la ciudad de Leverkusen apuntan a un hombre con antecedentes de violencia de género contra su expareja, fallecida en el siniestro junto a otras siete personas",
+"a": [
+"alemania"
+],
+"l": []
+},
+{
+"t": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+"u": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T12:14:47Z",
+"r": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Zelenski denuncia un ataque masivo de Rusia contra Ucrania: \"Putin no permite ni un solo minuto de alivio\"",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-denuncia-otro-ataque-masivo-rusia-contra-ucrania-putin-no-permite-solo-minuto-alivio-20261230120913.html",
+"m": "Europa Press",
+"f": "2026-12-30T11:09:13Z",
+"r": "El presidente de Ucrania, Volodimir Zelenski, ha denunciado este miércoles un nuevo ataque masivo perpetrado por el Ejército de Rusia contra Ucrania y ha lamentado que el mandatario ruso, Vladimir Putin, \"no quiere permitir ni un solo minuto más de alivio\" a…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Mueren 15 personas y unas 40 resultan heridas en un ataque de Ucrania contra la región rusa de Kursk",
+"u": "https://www.europapress.es/internacional/noticia-mueren-diez-personas-mas-25-resultan-heridas-ataque-ucrania-contra-region-rusa-kursk-20261230115545.html",
+"m": "Europa Press",
+"f": "2026-12-30T10:55:45Z",
+"r": "Las autoridades rusas han denunciado este miércoles la muerte de al menos quince personas como consecuencia de un ataque lanzado por las Fuerzas Armadas de Ucrania sobre la ciudad de Lgov, ubicada en la provincia fronteriza de Kursk.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
 {
 "t": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
 "u": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
@@ -45,6 +404,17 @@
 "l": []
 },
 {
+"t": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+"u": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+"m": "El País",
+"f": "2026-12-30T09:30:00Z",
+"r": "La norma que los demócratas han asegurado buscar implementar una vez tomen el control de ambas cámaras del Capitolio este domingo, limita el poder presidencial para enviar tropas al extranjero",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
 "t": "Trump necesita una victoria; el régimen cubano, sobrevivir",
 "u": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
 "m": "El País",
@@ -57,38 +427,12 @@
 "l": []
 },
 {
-"t": "Irán critica la decisión de Corea del Sur de expandir su misión naval cerca del estrecho de Ormuz",
-"u": "https://www.europapress.es/internacional/noticia-iran-critica-decision-corea-sur-expandir-mision-naval-cerca-estrecho-ormuz-20261230085436.html",
-"m": "Europa Press",
-"f": "2026-12-30T07:54:36Z",
-"r": "El Gobierno de Irán ha afirmado que la decisión del Parlamento de Corea del Sur de expandir el despliegue naval surcoreano a una zona situada cerca del estrecho de Ormuz \"no es en absoluto responsable ni justificable\" y ha advertido de que Seúl \"deberá…",
-"a": [
-"iran",
-"corea_s"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Mueren tres personas y el portero del Santos está desaparecido tras un accidente de lanchas en Brasil",
-"u": "https://www.europapress.es/internacional/noticia-mueren-tres-personas-portero-santos-desaparecido-accidente-lanchas-brasil-20261230083906.html",
-"m": "Europa Press",
-"f": "2026-12-30T07:39:06Z",
-"r": "Al menos tres personas han muerto en un accidente de lanchas acuáticas en una playa de Búzios, en el litoral de Río de Janeiro, un suceso que ha dejado más de 20 heridos y en el que el portero del club de fútbol Santos, Diógenes Vinicius, ha sido dado por…",
-"a": [
-"brasil"
-],
-"l": []
-},
-{
 "t": "Veinte años de la ejecución de Sadam Husein: el inicio de una larga lucha por el monopolio de las armas en Irak",
 "u": "https://www.europapress.es/internacional/noticia-veinte-anos-ejecucion-sadam-husein-inicio-larga-lucha-monopolio-armas-irak-20261230082954.html",
 "m": "Europa Press",
 "f": "2026-12-30T07:29:54Z",
-"r": "Las consecuencias de la ejecución hace exactamente 20 años este miércoles del dictador iraquí Sadam Husein se dejan sentir en la crisis actual, la lucha por el monopolio del poder armado, que atraviesa un país relativamente íntegro a pesar de la sucesión de…",
+"r": "Su muerte dejó un inmenso vacío de seguridad ocupado por las milicias proiraníes, inmersas ahora mismo en un difícil proceso de integración",
 "a": [
-"eeuu",
 "irak"
 ],
 "l": []
@@ -110,7 +454,7 @@
 "u": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
 "m": "El País",
 "f": "2026-12-30T06:51:40Z",
-"r": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo",
+"r": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
 "a": [
 "eeuu",
 "cuba"
@@ -118,52 +462,16 @@
 "l": []
 },
 {
-"t": "Dos petroleros sufren impactos de proyectiles en el estrecho de Ormuz y en una refinería de Arabia Saudí",
-"u": "https://www.europapress.es/internacional/noticia-dos-petroleros-sufren-impactos-proyectiles-estrecho-ormuz-refineria-arabia-saudi-20261230065839.html",
-"m": "Europa Press",
-"f": "2026-12-30T05:58:39Z",
-"r": "Dos petroleros han sido alcanzados en las últimas horas por proyectiles no identificados en el estrecho de Ormuz y en la refinería de Jizán, en Arabia Saudí, sin que se hayan registrado heridos entre las tripulaciones ni impacto ambiental, según ha informado…",
-"a": [
-"reino_unido",
-"arabia"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Al menos un muerto y cinco heridos tras un ataque ruso en Kiev y su región",
-"u": "https://www.europapress.es/internacional/noticia-menos-muerto-cinco-heridos-ataque-ruso-kiev-region-20261230064455.html",
-"m": "Europa Press",
-"f": "2026-12-30T05:44:55Z",
-"r": "Al menos una persona ha muerto y otras cinco han resultado heridas, entre ellas una menor de 14 años, a consecuencia de un ataque ruso nocturno contra la capital de Ucrania, Kiev, y la región circundante, según han informado este miércoles las autoridades…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Ascienden a ocho los muertos tras el derrumbe de un edificio en Leverkusen, Alemania",
-"u": "https://www.europapress.es/internacional/noticia-ascienden-seis-muertos-derrumbe-edificio-leverkusen-alemania-20261230062221.html",
-"m": "Europa Press",
-"f": "2026-12-30T05:22:21Z",
-"r": "El balance de muertos a causa del derrumbe de un edificio de viviendas registrado el lunes en la ciudad alemana de Leverkusen ha aumentado a ocho, tras el hallazgo de dos cadáveres durante las últimas horas, según han confirmado los bomberos, que han…",
-"a": [
-"alemania"
-],
-"l": []
-},
-{
-"t": "Kim Jong Un defiende su relación con Trump pero condena el ataque a Cuba y tilda a EEUU de \"Estado delincuente\"",
-"u": "https://www.europapress.es/internacional/noticia-kim-jong-defiende-relacion-trump-condena-ataque-cuba-tilda-eeuu-estado-delincuente-20261230055931.html",
-"m": "Europa Press",
-"f": "2026-12-30T04:59:31Z",
-"r": "El líder de Corea del Norte, Kim Jong Un, ha condenado \"en los términos más enérgicos\" el ataque militar estadounidense ejecutado el lunes contra Cuba, al que ha calificado como la forma \"más grave de violación de la soberanía\", al tiempo que ha tildado a…",
+"t": "Ataque de EE UU a Cuba - 29 de diciembre | Trump asegura que Rubio mantiene “muy buenas conversaciones” con La Habana",
+"u": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+"m": "El País",
+"f": "2026-12-30T06:38:06Z",
+"r": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional” | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables” | La UE expresa “preocupación”…",
 "a": [
 "eeuu",
-"corea_n",
-"cuba"
+"ue",
+"cuba",
+"onu"
 ],
 "l": []
 },
@@ -236,19 +544,6 @@
 ]
 },
 {
-"t": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
-"u": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberanía-de-cuba/a-80318107?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-30T03:42:00Z",
-"r": "\"Condenamos en los términos más enérgicos el ataque militar de Estados Unidos contra Cuba”, expresó Kim Jong-un.",
-"a": [
-"eeuu",
-"corea_n",
-"cuba"
-],
-"l": []
-},
-{
 "t": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
 "u": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -274,108 +569,11 @@
 "l": []
 },
 {
-"t": "Trump promete una \"Cuba libre\" y avisa de que su paciencia \"no es ilimitada\"",
-"u": "https://www.europapress.es/internacional/noticia-trump-asegura-rubio-mantiene-muy-buenas-conversaciones-cuba-reserva-todas-opciones-20261230023116.html",
-"m": "Europa Press",
-"f": "2026-12-30T01:31:16Z",
-"r": "El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "La Habana vive entre el miedo y la incertidumbre ante posibles nuevos ataques de EE. UU.",
-"u": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
-"m": "France 24",
-"f": "2026-12-30T01:22:28Z",
-"r": "La Habana vive un clima de tensión e incertidumbre ante el temor de nuevos ataques de Estados Unidos durante las celebraciones de fin de año. Mientras algunos cubanos expresan miedo por la seguridad de sus familias, otros aseguran estar preparados para…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "¿Por qué Cuba es un punto estratégico para el comercio marítimo mundial?",
-"u": "https://www.france24.com/es/video/20261230-por-qu%C3%A9-cuba-es-un-punto-estrat%C3%A9gico-para-el-comercio-mar%C3%ADtimo-mundial",
-"m": "France 24",
-"f": "2026-12-30T01:20:38Z",
-"r": "Cuba ocupa una posición estratégica en las rutas marítimas del Caribe, una región fundamental para el comercio internacional. En medio de las tensiones con Estados Unidos, surge una pregunta: ¿podría esta zona convertirse en un nuevo foco de presión sobre el…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
-"u": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-30T00:12:00Z",
-"r": "Rusia ha intensificado sus ataques contra Ucrania en los últimos días; hizo una pausa en Navidad por la primera tregua.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
-"u": "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
-"m": "France 24",
-"f": "2026-12-29T22:53:17Z",
-"r": "Alberto Núñez Feijóo buscará convertirse en el próximo presidente del Gobierno español tras recibir el encargo del rey Felipe VI. El líder del Partido Popular confía en obtener el apoyo de Vox, cuyos votos serían decisivos para su investidura.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
-"u": "https://www.france24.com/es/europa/20261229-por-qu%C3%A9-vladimir-putin-ha-reconocido-que-uno-de-sus-misiles-ha-cruzado-la-frontera-de-la-otan",
-"m": "France 24",
-"f": "2026-12-29T22:39:14Z",
-"r": "El presidente ruso, Vladimir Putin, ha reconocido y lamentado por primera vez que un misil ruso hubiera violado el espacio aéreo de un país de la OTAN, en este caso Finlandia. El lunes 28 de diciembre le explicó al presidente finlandés que se trataba de un…",
-"a": [
-"rusia",
-"finlandia",
-"otan"
-],
-"l": []
-},
-{
 "t": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
 "u": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
 "m": "El País",
 "f": "2026-12-29T22:25:46Z",
 "r": "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "El rey de España encarga al conservador Alberto Núñez Feijóo la formación de un nuevo Gobierno",
-"u": "https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno",
-"m": "France 24",
-"f": "2026-12-29T22:04:57Z",
-"r": "El líder del Partido Popular fecha para el 12 y 13 de enero el debate y votación de su investidura, a falta de un acuerdo de gobernabilidad con el partido de ultraderecha Vox, que ya aseguró su respaldo al menos para la toma de posesión.",
-"a": [
-"espana"
-],
-"l": []
-},
-{
-"t": "Ataque de EE. UU. contra Cuba reabre debate sobre los poderes de guerra de Trump",
-"u": "https://www.france24.com/es/video/20261229-ataque-de-ee-uu-contra-cuba-reabre-debate-sobre-los-poderes-de-guerra-de-trump",
-"m": "France 24",
-"f": "2026-12-29T21:54:29Z",
-"r": "El ataque de Estados Unidos contra Cuba reabre el debate sobre los límites del poder presidencial para ordenar operaciones militares sin autorización del Congreso. La administración de Donald Trump justifica la ofensiva por una presunta amenaza del programa…",
 "a": [
 "eeuu",
 "cuba"
@@ -396,32 +594,6 @@
 "l": []
 },
 {
-"t": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
-"u": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
-"m": "France 24",
-"f": "2026-12-29T21:39:49Z",
-"r": "Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el debate sobre el papel que podrían desempeñar estos recursos en los…",
-"a": [
-"eeuu",
-"china",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia",
-"u": "https://www.france24.com/es/video/20261229-putin-reconoce-un-fallo-t%C3%A9cnico-tras-el-derribo-de-un-misil-ruso-en-finlandia",
-"m": "France 24",
-"f": "2026-12-29T21:38:36Z",
-"r": "Un misil ruso derribado en Finlandia encendió las alarmas sobre el riesgo de una escalada entre Moscú y la OTAN. Vladimir Putin atribuyó el incidente a un fallo técnico y pidió disculpas al Gobierno finlandés. El episodio ocurre en un contexto de crecientes…",
-"a": [
-"rusia",
-"finlandia",
-"otan"
-],
-"l": []
-},
-{
 "t": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-a-cuba-una-nueva-fractura-entre-ee-uu-y-sus-aliados-de-la-otan-en-el-consejo-de-seguridad",
 "m": "France 24",
@@ -438,19 +610,6 @@
 "l": []
 },
 {
-"t": "Informe desde Miami: Trump convoca al 'Escudo de las Américas' tras el ataque estadounidense a Cuba",
-"u": "https://www.france24.com/es/video/20261229-informe-desde-miami-trump-convoca-al-escudo-de-las-am%C3%A9ricas-tras-el-ataque-estadounidense-a-cuba",
-"m": "France 24",
-"f": "2026-12-29T21:18:24Z",
-"r": "El presidente de Estados Unidos, Donald Trump, convocó a representantes de 14 países de América Latina y el Caribe a una reunión en Mar-a-Lago, Florida, en el marco del Escudo de las Américas, una iniciativa creada en marzo de 2026 para coordinar acciones…",
-"a": [
-"eeuu",
-"argentina",
-"cuba"
-],
-"l": []
-},
-{
 "t": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
 "u": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
 "m": "El País",
@@ -463,21 +622,6 @@
 "l": []
 },
 {
-"t": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
-"u": "https://www.dw.com/es/fuertes-críticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-29T20:07:00Z",
-"r": "Solo Colombia y Argentina expresaron su apoyo a Washington en una bronca reunión del Consejo de Seguridad de Naciones Unidas que rechazó el ataque estadounidense y pidió levantar el embargo.",
-"a": [
-"eeuu",
-"argentina",
-"colombia",
-"cuba",
-"onu"
-],
-"l": []
-},
-{
 "t": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?",
 "u": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-el-lulismo-vuelve-a-triunfar-en-brasil-c%C3%B3mo-se-explica-la-remontada",
 "m": "France 24",
@@ -485,45 +629,6 @@
 "r": "Luiz Inácio Lula da Silva escribió una nueva página en la historia de Brasil con una remontada electoral sin precedentes que desafió a las encuestas, al bolsonarismo y a la tendencia política regional. A sus 81 años, el líder del Partido de los Trabajadores…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Juan Belikow: \"A EE. UU. parece no importarle la reacción internacional\"",
-"u": "https://www.france24.com/es/video/20261229-juan-belikow-a-ee-uu-parece-no-importarle-la-recci%C3%B3n-internacional",
-"m": "France 24",
-"f": "2026-12-29T19:47:41Z",
-"r": "Pocas horas después del ataque de Estados Unidos contra Cuba, decenas de mandatarios, entre ellos los representantes de Rusia, China y Francia, alzaron la voz para repudiar la acción militar en la isla. Incluso la ONU convocó de emergencia a su Consejo de…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"francia",
-"cuba",
-"onu"
-],
-"l": []
-},
-{
-"t": "El interés histórico de Estados Unidos sobre Cuba",
-"u": "https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba",
-"m": "France 24",
-"f": "2026-12-29T19:47:10Z",
-"r": "Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba, y estas características forman parte de las razones de su interés histórico para Estados Unidos.…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Emmanuel Macron: una década en el poder y un legado difícil de definir",
-"u": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-emmanuel-macron-una-d%C3%A9cada-en-el-poder-y-un-legado-dif%C3%ADcil-de-definir",
-"m": "France 24",
-"f": "2026-12-29T19:42:09Z",
-"r": "En 2017, Emmanuel Macron llegó al Elíseo como el presidente más joven de la Quinta República, con la promesa de superar las divisiones tradicionales y modernizar Francia. Diez años y dos mandatos después, su balance está marcado por reformas económicas,…",
-"a": [
-"francia"
 ],
 "l": []
 },
@@ -553,95 +658,6 @@
 "l": []
 },
 {
-"t": "Las reacciones al ataque de Estados Unidos contra Cuba se multiplican por todo el mundo",
-"u": "https://www.france24.com/es/video/20261229-las-reacciones-al-ataque-de-estados-unidos-contra-cuba-se-multiplican-por-todo-el-mundo",
-"m": "France 24",
-"f": "2026-12-29T19:02:03Z",
-"r": "En grandes ciudades de Estados Unidos y Europa decenas de personas se reúnen en las calles para denunciar el ataque de la Administración de Donald Trump contra Cuba. El mandatario estadounidense declaró el lunes en una rueda de prensa que su gobierno…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones",
-"u": "https://www.france24.com/es/video/20261229-trump-asegura-que-el-ej%C3%A9rcito-estadounidense-atac%C3%B3-cuba-para-destruir-drones",
-"m": "France 24",
-"f": "2026-12-29T18:57:47Z",
-"r": "Donald Trump justificó el ataque de este lunes 28 de diciembre contra La Habana señalando la historia de Cuba como base de actividades de espionaje de adversarios estadounidenses y alegando que la isla había estado desarrollando un programa de armamento…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
-"u": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
-"m": "El País",
-"f": "2026-12-29T18:18:50Z",
-"r": "Eslovaquia se niega a firmar un comunicado de mínimos que no menciona a Estados Unidos",
-"a": [
-"eeuu",
-"ue",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania preparan un nuevo intercambio de 1.400 prisioneros antes de fin de año",
-"u": "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o",
-"m": "France 24",
-"f": "2026-12-29T18:09:59Z",
-"r": "El presidente estadounidense Donald Trump y negociadores de ambos países confirmaron que cada parte del conflicto devolverá 700 capturados, un proceso que se concretará el 30 y 31 de diciembre en Belarús. La medida completará el mayor canje en casi cinco años…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
-"u": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-29T18:02:00Z",
-"r": "Los ataques dejan también al menos nueve heridos. Zelenski había advertido de una intensificación de los ataques rusos.",
-"a": [
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
-"t": "Tanto Rusia como China muestran su apoyo a Cuba",
-"u": "https://www.dw.com/es/tanto-rusia-como-china-muestran-su-apoyo-a-cuba/a-80317028?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-29T17:49:00Z",
-"r": "El presidente cubano, Miguel Díaz-Canel, habló con Vladimir Putin por teléfono y ambos coincidieron en el \"carácter ilegal\" del ataque de Estados Unidos. El representante chino ante la ONU rechazó \"cualquier injerencia\".",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"cuba",
-"onu"
-],
-"l": []
-},
-{
-"t": "DW verifica: circulan videos engañosos sobre el ataque a Cuba",
-"u": "https://www.dw.com/es/dw-verifica-circulan-videos-engañosos-sobre-el-ataque-a-cuba/a-80316371?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-29T17:37:00Z",
-"r": "Publicaciones virales en redes sociales muestran explosiones y calles en llamas, supuestamente tras el ataque de EE. UU. a Cuba. Pero los videos fueron grabados en otros lugares.",
-"a": [
-"cuba"
-],
-"l": []
-},
-{
 "t": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
 "u": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -650,18 +666,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Cuba ante el Consejo de Seguridad de la ONU: \"No renunciaremos a defendernos al precio de cualquier sacrificio\"",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
-"m": "France 24",
-"f": "2026-12-29T17:30:46Z",
-"r": "",
-"a": [
-"cuba",
-"onu"
 ],
 "l": []
 },
@@ -735,66 +739,6 @@
 "m": "BBC Mundo",
 "f": "2026-12-29T10:57:18Z",
 "r": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
-"u": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
-"m": "El País",
-"f": "2026-12-29T04:30:01Z",
-"r": "Con Cuba, las fuerzas de EE UU han atacado nueve países y bombardeado lanchas en el Caribe y el Pacífico sin la autorización del Congreso",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Frank O. Mora, ex subsecretario adjunto del Pentágono: “No se trata de los drones, sino de hacer que Cuba haga concesiones”",
-"u": "https://elpais.com/us/2026-12-29/frank-o-mora-ex-subsecretario-adjunto-del-pentagono-no-se-trata-de-los-drones-sino-de-hacer-que-cuba-haga-concesiones.html",
-"m": "El País",
-"f": "2026-12-29T04:30:00Z",
-"r": "El ex asesor del Comando Sur, de la CIA y del Departamento de Estado asegura que el argumento para atacar a Cuba es “bochornoso y se aprovecha del temor de la gente”",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
-"u": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
-"m": "El País",
-"f": "2026-12-29T04:30:00Z",
-"r": "El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve período”",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
-"u": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
-"m": "El País",
-"f": "2026-12-29T04:30:00Z",
-"r": "El presidente de EE UU ha alegado la defensa de la seguridad nacional para el bombardeo, mientras La Habana asegura que no dudará en defenderse",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
-"u": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T01:47:01Z",
-"r": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla.",
 "a": [
 "eeuu",
 "cuba"
@@ -952,18 +896,6 @@
 "l": []
 },
 {
-"t": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano",
-"u": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-28T14:04:28Z",
-"r": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\".",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
 "u": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -1001,14 +933,63 @@
 "l": []
 },
 {
-"t": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
-"u": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-28T11:31:27Z",
-"r": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.",
+"t": "El Consejo de Seguridad de ONU se reunirá este martes para abordar el ataque de EE. UU. a Cuba",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+"m": "France 24",
+"f": "2026-12-28T08:25:55Z",
+"r": "El Consejo de Seguridad de la ONU celebra este martes una reunión de emergencia sobre los ataques de Estados Unidos a Cuba, según anunció la Misión de Rusia ante Naciones Unidas.",
+"a": [
+"eeuu",
+"rusia",
+"cuba",
+"onu"
+],
+"l": []
+},
+{
+"t": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
+"m": "France 24",
+"f": "2026-12-28T08:12:31Z",
+"r": "Donald Trump anunció este lunes 28 de diciembre que el Ejército estadounidense lanzó un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas…",
 "a": [
 "eeuu",
 "cuba"
+],
+"l": []
+},
+{
+"t": "\"La oportunidad de liberar a Cuba\": Trump ahonda la tensión por una posible intervención en la isla",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
+"m": "France 24",
+"f": "2026-12-28T00:57:55Z",
+"r": "El presidente de Estados Unidos, Donald Trump, afirmó este domingo 27 de diciembre en una entrevista con la cadena 'Fox News' que su país tiene \"la oportunidad de liberar Cuba\", mientras aumentan los indicios y rumores sobre un posible ataque estadounidense…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
+"m": "France 24",
+"f": "2026-12-27T21:18:00Z",
+"r": "Al menos 22 aviones cisterna fueron desplegados por el Ejército de Estados Unidos en bases de Florida, el estado más cercano a Cuba, el sábado 26 de diciembre, según un informe de la agencia AFP. Este movimiento tiene lugar en medio de la creciente presión…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-el-consejo-electoral-de-hait%C3%AD-anuncia-el-listado-de-los-candidatos-aceptados-para-las-presidenciales",
+"m": "France 24",
+"f": "2026-12-27T17:51:10Z",
+"r": "El Consejo Electoral Provisional de Haití ha publicado la lista de candidatos avalados para participar en las elecciones a la Presidencia, programadas para el 18 de julio de 2027. El organismo rechazó 14 de las 33 candidaturas presentadas, entre ellas las del…",
+"a": [
+"haiti"
 ],
 "l": []
 }
