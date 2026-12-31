@@ -1,5 +1,5 @@
 {
-"act": "2026-12-31T17:58:09Z",
+"act": "2026-12-31T23:44:53Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,192 @@
 "France 24"
 ],
 "n": [
+{
+"t": "BBC Mundo en Cuba: “Uno de los momentos más tensos en Cuba”",
+"u": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-31T23:32:27Z",
+"r": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+"u": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+"m": "France 24",
+"f": "2026-12-31T21:10:14Z",
+"r": "La política de máxima presión de Donald Trump contra Cuba ha elevado las tensiones entre Washington y La Habana. En medio de sanciones económicas, acciones militares y versiones contradictorias sobre posibles negociaciones, Hugo Llorens, exdiplomático…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión",
+"u": "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
+"m": "France 24",
+"f": "2026-12-31T21:08:48Z",
+"r": "António Guterres concluye sus diez años al frente de la ONU tras dos mandatos marcados por guerras, crisis internacionales y cuestionamientos al multilateralismo. Aunque su gestión deja avances en materia humanitaria y de igualdad de género, también enfrenta…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Ucrania acusa a Rusia de cometer casi 4.000 violaciones de la tregua de Año Nuevo",
+"u": "https://www.europapress.es/internacional/noticia-ucrania-acusa-rusia-cometer-casi-4000-violaciones-tregua-ano-nuevo-20261231220828.html",
+"m": "Europa Press",
+"f": "2026-12-31T21:08:28Z",
+"r": "Ucrania ha acusado este jueves a Rusia de cometer casi 4.000 violaciones de un alto el fuego de Año Nuevo mediado por Estados Unidos, mientras Moscú también ha informado de cientos de infracciones y ambas partes han completado su mayor intercambio de…",
+"a": [
+"eeuu",
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
+"u": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
+"m": "France 24",
+"f": "2026-12-31T21:06:29Z",
+"r": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar la tregua con nuevos ataques. En Járkov, la población recibe…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": [
+"donbas"
+]
+},
+{
+"t": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+"u": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+"m": "El País",
+"f": "2026-12-31T20:50:41Z",
+"r": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
+"u": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+"m": "France 24",
+"f": "2026-12-31T20:44:04Z",
+"r": "Emmanuel Macron pronunció el jueves por la noche su último discurso de Año Nuevo antes de que finalice su mandato, en el que hizo un repaso de los principales desafíos que enfrentó durante 10 años en el Palacio del Elíseo y anticipó los que aún le esperan…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Al menos 18 soldados mueren en un ataque en el suroeste de Pakistán",
+"u": "https://www.europapress.es/internacional/noticia-menos-18-soldados-mueren-ataque-suroeste-pakistan-20261231214124.html",
+"m": "Europa Press",
+"f": "2026-12-31T20:41:24Z",
+"r": "Al menos 18 soldados pakistaníes han muerto en uno de los ataques más mortíferos contra las fuerzas de seguridad del país en años, según ha informado el ejército de Pakistán este jueves.",
+"a": [
+"pakistan"
+],
+"l": []
+},
+{
+"t": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
+"u": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
+"m": "El País",
+"f": "2026-12-31T20:21:15Z",
+"r": "El jefe del Estado pronuncia su último discurso de fin de año con referencias a la “unidad”, al apoyo a Ucrania y a sus mandatos: “La historia juzgará”",
+"a": [
+"francia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "🔴 En directo: Emmanuel Macron pronuncia su último discurso de Año Nuevo como presidente de Francia",
+"u": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
+"m": "France 24",
+"f": "2026-12-31T19:00:50Z",
+"r": "",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
+"u": "https://www.france24.com/es/video/20261231-emmanuel-macron-pronunciar%C3%A1-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo",
+"m": "France 24",
+"f": "2026-12-31T18:59:11Z",
+"r": "El presidente francés, Emmanuel Macron, pronunciará este jueves por la noche su último discurso de Año Nuevo antes de que concluya su segundo y último mandato. Según una fuente cercana al mandatario, se espera que aborde los \"grandes desafíos\" de los próximos…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Putin expresa su confianza en la victoria en su mensaje de Año Nuevo y destaca la valentía de sus soldados",
+"u": "https://www.europapress.es/internacional/noticia-putin-expresa-confianza-victoria-mensaje-ano-nuevo-destaca-valentia-soldados-20261231195048.html",
+"m": "Europa Press",
+"f": "2026-12-31T18:50:48Z",
+"r": "El presidente de Rusia, Vladímir Putin, ha expresado su confianza en la victoria rusa ante Ucrania en su mensaje de Año Nuevo dirigido a los ciudadanos rusos.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
+"u": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
+"m": "France 24",
+"f": "2026-12-31T18:42:11Z",
+"r": "El ministro de Relaciones Exteriores iraní, Abbas Araqchi, advirtió que sus fuerzas armadas están \"preparadas y listas para hacer frente a cualquier nueva agresión\" de Estados Unidos. Esa fue su respuesta a los reportes de medios estadounidenses sobre una…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Guterres dice que deja su cargo sin \"ilusiones\" sobre el estado del mundo: \"Los conflictos se multiplican\"",
+"u": "https://www.europapress.es/internacional/noticia-guterres-dice-deja-cargo-ilusiones-estado-mundo-conflictos-multiplican-20261231193247.html",
+"m": "Europa Press",
+"f": "2026-12-31T18:32:47Z",
+"r": "António Guterres ha señalado que, al dejar el cargo de secretario general de Naciones Unidas, no se hace \"ilusiones\" sobre el estado del mundo.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
+"u": "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-31T18:27:00Z",
+"r": "Guerras, tensiones geopolíticas y crisis financiera y de prestigio en la organización: el secretario general deja su cargo en momentos difíciles para las Naciones Unidas con su sucesión definitiva aún sin decidir.",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Zelenski rinde homenaje a los ucranianos en su mensaje de Año Nuevo: \"Queremos aferrarnos a lo que es nuestro\"",
+"u": "https://www.europapress.es/internacional/noticia-zelenski-rinde-homenaje-ucranianos-mensaje-ano-nuevo-queremos-aferrarnos-20261231191449.html",
+"m": "Europa Press",
+"f": "2026-12-31T18:14:49Z",
+"r": "El presidente de Ucrania, Volodímir Zelenski, ha rendido este jueves homenaje a las personas que mantienen el país en marcha en su mensaje de Año Nuevo.",
+"a": [
+"ucrania"
+],
+"l": []
+},
 {
 "t": "\"Alemania se mantiene unida\", dice Merz en su discurso de Año Nuevo",
 "u": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-año-nuevo/a-80327174?maca=spa-rss-sp-all-1122-xml-mrss",
@@ -31,13 +217,27 @@
 "l": []
 },
 {
-"t": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-"u": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-"m": "El País",
-"f": "2026-12-31T16:26:17Z",
-"r": "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país",
+"t": "Eisenkot invita a Milei a visitar Israel en un futuro cercano",
+"u": "https://www.europapress.es/internacional/noticia-eisenkot-invita-milei-visitar-israel-futuro-cercano-20261231165925.html",
+"m": "Europa Press",
+"f": "2026-12-31T15:59:25Z",
+"r": "El primer ministro de Israel, Gadi Eisenkot, ha mantenido este jueves una conversación telefónica con el presidente de Argentina, Javier Milei, al que ha invitado a visitar el país en un futuro cercano tras alabar el apoyo recibido por Buenos Aires.",
 "a": [
-"eeuu"
+"israel",
+"argentina"
+],
+"l": []
+},
+{
+"t": "Xi reivindica en Fin de Año la \"histórica\" cumbre de noviembre con Trump y Putin en Shenzhen",
+"u": "https://www.europapress.es/internacional/noticia-xi-reivindica-fin-ano-historica-cumbre-noviembre-trump-putin-shenzhen-20261231165446.html",
+"m": "Europa Press",
+"f": "2026-12-31T15:54:46Z",
+"r": "El presidente de China, Xi Jinping, ha reivindicado este jueves con motivo de Fin de Año la \"histórica\" cumbre que tuvo lugar el pasado mes de noviembre en la ciudad china de Shenzhen y en la que participaron sus homólogos estadounidense y ruso, Donald Trump…",
+"a": [
+"eeuu",
+"china",
+"rusia"
 ],
 "l": []
 },
@@ -114,38 +314,31 @@
 "l": []
 },
 {
-"t": "En directo: Emmanuel Macron se prepara para su último discurso de Año Nuevo como presidente de Francia",
-"u": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
-"m": "France 24",
-"f": "2026-12-31T13:26:35Z",
-"r": "A pocos meses de las elecciones presidenciales en Francia, Emmanuel Macron dirigirá este jueves 31 de diciembre su último mensaje de Año Nuevo a los franceses cerca de completar una década en el poder. Se espera que el mandatario haga un balance de su gestión…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Guterres aplaude el trabajo de la FINUL en Líbano al inicio del proceso de retirada",
-"u": "https://www.europapress.es/internacional/noticia-guterres-aplaude-trabajo-finul-libano-inicio-proceso-retirada-20261231141350.html",
+"t": "China pide a EEUU \"cesar de inmediato\" las acciones militares contra Cuba",
+"u": "https://www.europapress.es/internacional/noticia-china-pide-eeuu-cesar-inmediato-acciones-militares-contra-cuba-20261231143450.html",
 "m": "Europa Press",
-"f": "2026-12-31T13:13:50Z",
-"r": "El secretario general de la ONU, António Guterres, ha aplaudido la labor de la Fuerza Provisional de Naciones Unidas en Líbano (FINUL) al inicio del proceso de retirada que comienza este jueves tras expirar su mandato, una salida que deberá completarse en un…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Díaz-Canel reivindica la \"heroicidad\" del pueblo de Cuba frente al \"cerco\" y los \"enormes desafíos\"",
-"u": "https://www.europapress.es/internacional/noticia-diaz-canel-reivindica-heroicidad-pueblo-cuba-frente-cerco-enormes-desafios-20261231134247.html",
-"m": "Europa Press",
-"f": "2026-12-31T12:42:47Z",
-"r": "El presidente de Cuba, Miguel Díaz-Canel, ha reivindicado este jueves la \"dignidad\" y \"heroicidad\" del pueblo cubano frente al \"cerco\" y los \"enormes desafíos\" a los que hace frente la isla, especialmente ante el fuerte incremento de la tensión tras el ataque…",
+"f": "2026-12-31T13:34:50Z",
+"r": "El Gobierno de China ha pedido este jueves al Gobierno de Estados Unidos \"cesar de inmediato\" las acciones militares contra Cuba, unas palabras que llegan días después del ataque contra una instalación militar de La Habana, la capital, que ha hecho saltar las…",
 "a": [
 "eeuu",
+"china",
 "cuba"
 ],
 "l": []
+},
+{
+"t": "Unidad, paz y espíritu de resistencia, los deseos de Macron en su último discurso de año nuevo como presidente",
+"u": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
+"m": "France 24",
+"f": "2026-12-31T13:26:35Z",
+"r": "El mandatario hizo un repaso por los desafíos de los 10 años por los cuales se extendieron sus dos periodos presidenciales, destacando la pandemia del Covid-19, la guerra en Ucrania, ataques terroristas, el conflicto en Gaza, los Juegos Olímpicos, el cambio…",
+"a": [
+"francia",
+"ucrania"
+],
+"l": [
+"gaza"
+]
 },
 {
 "t": "Un cámara de Al Jazeera muere en un ataque con dron en el este de Sudán",
@@ -159,20 +352,6 @@
 ],
 "l": [
 "sudan"
-]
-},
-{
-"t": "El ministro de Defensa de Israel acusa al anterior Gobierno de dejar abiertos \"todos los frentes de guerra\"",
-"u": "https://www.europapress.es/internacional/noticia-ministro-defensa-israel-acusa-anterior-gobierno-dejar-abiertos-todos-frentes-guerra-20261231132600.html",
-"m": "Europa Press",
-"f": "2026-12-31T12:26:00Z",
-"r": "El ministro de Defensa de Israel, Avigdor Liberman, ha acusado este jueves al anterior Gobierno, encabezado por el ahora ex primer ministro Benjamin Netanyahu, de dejar abiertos \"todos los frentes de guerra\", incluido el de Siria, por lo que ha reivindicado…",
-"a": [
-"israel",
-"siria"
-],
-"l": [
-"siria"
 ]
 },
 {
@@ -219,18 +398,6 @@
 "r": "La medida entra en vigor el primer día del 2027 y se duplicará al 30 % en 2028 por razones de \"seguridad nacional\". El anuncio disparó más de un 12 % los precios del metal en Europa.",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "Irán advierte de que está listo para la guerra en medio de los rumores sobre un nuevo ataque de EEUU",
-"u": "https://www.europapress.es/internacional/noticia-iran-advierte-listo-guerra-medio-rumores-nuevo-ataque-eeuu-20261231123949.html",
-"m": "Europa Press",
-"f": "2026-12-31T11:39:49Z",
-"r": "El Gobierno de Irán ha remarcado este viernes que están listos para la guerra, después de que en los últimos días se haya estado especulando con la posibilidad de que el presidente de Estados Unidos, Donald Trump, ordenara reiniciar los ataques.",
-"a": [
-"eeuu",
-"iran"
 ],
 "l": []
 },
@@ -288,42 +455,6 @@
 "r": "El primer ministro Péter Magyar, “profundamente impactado” por el asesinato, apunta que el autor publicó amenazas en la red social Facebook",
 "a": [
 "hungria"
-],
-"l": []
-},
-{
-"t": "Irán eleva a cinco los buques cisterna incendiados en el estrecho de Ormuz tras intentar sortear los controles",
-"u": "https://www.europapress.es/internacional/noticia-iran-eleva-cinco-buques-cisterna-incendiados-estrecho-ormuz-intentar-sortear-controles-20261231093001.html",
-"m": "Europa Press",
-"f": "2026-12-31T08:30:01Z",
-"r": "La Armada de Irán ha afirmado este jueves que otro buque cisterna se incendió tras chocar con minas navales al intentar atravesar el estrecho de Ormuz de manera clandestina, lo que eleva a cinco el número de embarcaciones que han sufrido daños de este tipo…",
-"a": [
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
-"t": "Ascienden a 21 los muertos por el ataque ucraniano del miércoles sobre la región rusa de Kursk",
-"u": "https://www.europapress.es/internacional/noticia-ascienden-19-muertos-ataque-ucraniano-miercoles-provincia-rusa-kursk-20261231090620.html",
-"m": "Europa Press",
-"f": "2026-12-31T08:06:20Z",
-"r": "Las autoridades rusas han confirmado este jueves la muerte de al menos 21 personas como consecuencia de un ataque lanzado por las Fuerzas Armadas de Ucrania sobre la ciudad de Lgov, ubicada en la región fronteriza de Kursk.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Lula concluye la conformación de su nuevo gabinete con mayoría del PT y amplía la presencia del centrão",
-"u": "https://www.europapress.es/internacional/noticia-lula-concluye-conformacion-nuevo-gabinete-mayoria-pt-amplia-presencia-centro-20261231083536.html",
-"m": "Europa Press",
-"f": "2026-12-31T07:35:36Z",
-"r": "El presidente de Brasil, Luiz Inácio Lula da Silva, ha concluido la conformación de su nuevo gabinete, en la que destaca una mayoría de integrantes del Partido de los Trabajadores (PT), pero también una mayor presencia de las formaciones del centrão --grupo…",
-"a": [
-"brasil"
 ],
 "l": []
 },
@@ -470,67 +601,6 @@
 "l": []
 },
 {
-"t": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
-"u": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
-"m": "France 24",
-"f": "2026-12-30T21:07:04Z",
-"r": "A 20 años de la ejecución de Saddam Hussein, Irak sigue enfrentando importantes desafíos políticos, económicos y sociales. Pese a los avances democráticos tras la caída de su régimen en 2003, la corrupción, el desempleo juvenil, las deficiencias en los…",
-"a": [
-"eeuu",
-"irak"
-],
-"l": []
-},
-{
-"t": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
-"u": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
-"m": "France 24",
-"f": "2026-12-30T21:04:07Z",
-"r": "El nuevo Gobierno de Israel evalúa planes para construir 427 viviendas en asentamientos de Cisjordania, una iniciativa presentada durante la administración de Benjamin Netanyahu. Mientras comunidades palestinas denuncian la pérdida de sus tierras, crecen las…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Rusia y Ucrania esperan con incertidumbre la tregua de Año Nuevo",
-"u": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo",
-"m": "France 24",
-"f": "2026-12-30T21:01:58Z",
-"r": "Rusia y Ucrania se preparan para recibir el 2027 con una tregua de 48 horas por Año Nuevo, tras casi cinco años de guerra. Mientras los habitantes de San Petersburgo expresan su cansancio por el conflicto, en Kiev persisten las dudas sobre el cumplimiento del…",
-"a": [
-"rusia",
-"ucrania",
-"emiratos"
-],
-"l": []
-},
-{
-"t": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
-"u": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
-"m": "France 24",
-"f": "2026-12-30T20:59:22Z",
-"r": "La tensión entre Estados Unidos y Cuba aumenta tras el bombardeo estadounidense contra la isla. Mientras Donald Trump advierte que su paciencia se agota, el Gobierno cubano descarta una rendición o transición política. En medio de las amenazas, surgen…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
-"u": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu",
-"m": "France 24",
-"f": "2026-12-30T19:51:56Z",
-"r": "",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
 "u": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -550,17 +620,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Las figuras políticas más destacadas de la escena internacional en 2026",
-"u": "https://www.europapress.es/internacional/noticia-figuras-politicas-mas-destacadas-escena-internacional-2026-20261230113525.html",
-"m": "Europa Press",
-"f": "2026-12-30T10:35:25Z",
-"r": "El año 2026 ha estado marcado por el protagonismo de dirigentes políticos que han condicionado el rumbo de la actualidad internacional en un escenario de conflictos armados, tensiones geopolíticas y cambios en los equilibrios de poder, con el presidente de…",
-"a": [
-"eeuu"
 ],
 "l": []
 },
@@ -893,18 +952,6 @@
 "l": []
 },
 {
-"t": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
-"u": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-28T13:52:53Z",
-"r": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
 "m": "France 24",
@@ -925,55 +972,6 @@
 "f": "2026-12-28T12:24:28Z",
 "r": "Muchos piensan, dentro y fuera de Cuba, que lo último que necesita la isla es una escalada militar que aumente el sufrimiento de sus habitantes",
 "a": [
-"cuba"
-],
-"l": []
-},
-{
-"t": "El Consejo de Seguridad de ONU se reunirá este martes para abordar el ataque de EE. UU. a Cuba",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
-"m": "France 24",
-"f": "2026-12-28T08:25:55Z",
-"r": "El Consejo de Seguridad de la ONU celebra este martes una reunión de emergencia sobre los ataques de Estados Unidos a Cuba, según anunció la Misión de Rusia ante Naciones Unidas.",
-"a": [
-"eeuu",
-"rusia",
-"cuba",
-"onu"
-],
-"l": []
-},
-{
-"t": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
-"m": "France 24",
-"f": "2026-12-28T08:12:31Z",
-"r": "Donald Trump anunció este lunes 28 de diciembre que el Ejército estadounidense lanzó un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Los acontecimientos internacionales más destacados de 2026",
-"u": "https://www.europapress.es/internacional/noticia-acontecimientos-internacionales-mas-destacados-2026-20261228085454.html",
-"m": "Europa Press",
-"f": "2026-12-28T07:54:54Z",
-"r": "El año 2026 ha estado marcado por los conflictos armados, las tensiones geopolíticas y los cambios políticos en distintas regiones del mundo, con Estados Unidos y la política exterior de Donald Trump en el centro de buena parte de la actualidad internacional.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "\"La oportunidad de liberar a Cuba\": Trump ahonda la tensión por una posible intervención en la isla",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
-"m": "France 24",
-"f": "2026-12-28T00:57:55Z",
-"r": "El presidente de Estados Unidos, Donald Trump, afirmó este domingo 27 de diciembre en una entrevista con la cadena 'Fox News' que su país tiene \"la oportunidad de liberar Cuba\", mientras aumentan los indicios y rumores sobre un posible ataque estadounidense…",
-"a": [
-"eeuu",
 "cuba"
 ],
 "l": []
