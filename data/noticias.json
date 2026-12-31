@@ -1,5 +1,5 @@
 {
-"act": "2026-12-30T23:33:50Z",
+"act": "2026-12-31T01:09:09Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -8,6 +8,18 @@
 "France 24"
 ],
 "n": [
+{
+"t": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+"u": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T23:53:47Z",
+"r": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
 {
 "t": "Cuba mantiene abierto un canal habitual de conversaciones con EEUU pero no hay \"negociaciones ni diálogo estructurado\"",
 "u": "https://www.europapress.es/internacional/noticia-cuba-mantiene-abierto-canal-habitual-conversaciones-eeuu-no-hay-negociaciones-dialogo-estructurado-20261230235523.html",
@@ -285,7 +297,7 @@
 "l": []
 },
 {
-"t": "En directo: vicecanciller cubano niega que haya conversaciones en curso con EE. UU., como afirma Trump",
+"t": "Vicecanciller cubano niega que haya conversaciones en curso con EE. UU., como afirma Trump",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
 "m": "France 24",
 "f": "2026-12-30T13:39:08Z",
@@ -328,18 +340,6 @@
 "r": "Las autoridades de la ciudad de Leverkusen apuntan a un hombre con antecedentes de violencia de género contra su expareja, fallecida en el siniestro junto a otras siete personas",
 "a": [
 "alemania"
-],
-"l": []
-},
-{
-"t": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-"u": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-30T12:14:47Z",
-"r": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -831,19 +831,6 @@
 "l": []
 },
 {
-"t": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
-"u": "https://www.dw.com/es/berlín-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-28T20:27:00Z",
-"r": "El Gobierno alemán pide explicaciones a Washington y llama a evitar una escalada militar, mientras que representantes políticos y medios alemanes cuestionan los argumentos de Trump.",
-"a": [
-"eeuu",
-"alemania",
-"cuba"
-],
-"l": []
-},
-{
 "t": "\"Llegaron los EE.UU (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
 "u": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -990,6 +977,18 @@
 "r": "El Consejo Electoral Provisional de Haití ha publicado la lista de candidatos avalados para participar en las elecciones a la Presidencia, programadas para el 18 de julio de 2027. El organismo rechazó 14 de las 33 candidaturas presentadas, entre ellas las del…",
 "a": [
 "haiti"
+],
+"l": []
+},
+{
+"t": "Cuba acusa a EE. UU. de \"esgrimir pretextos\" para una agresión militar contra la isla",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
+"m": "France 24",
+"f": "2026-12-27T14:45:37Z",
+"r": "El canciller cubano, Bruno Rodríguez, acusó este domingo al Gobierno de Estados Unidos de \"esgrimir pretextos\" que presentan a Cuba como una amenaza militar, en uno de los momentos de mayor tensión bilateral en las últimas décadas.",
+"a": [
+"eeuu",
+"cuba"
 ],
 "l": []
 }
