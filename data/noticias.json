@@ -1,5 +1,5 @@
 {
-"act": "2026-12-31T23:44:53Z",
+"act": "2027-01-01T07:18:04Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,7 +9,159 @@
 ],
 "n": [
 {
-"t": "BBC Mundo en Cuba: “Uno de los momentos más tensos en Cuba”",
+"t": "¿Nos limitaremos a mirar en 2027?",
+"u": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+"m": "El País",
+"f": "2027-01-01T04:30:01Z",
+"r": "Esta semana se han superado los 75.000 gazatíes muertos por fuego israelí desde octubre de 2023. Son cifras que ya nadie pone en duda, ni siquiera Israel",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "Trump firma un memorando para \"impedir\" que organizaciones \"conspiren\" con el Gobierno de Cuba",
+"u": "https://www.europapress.es/internacional/noticia-trump-firma-memorando-impedir-organizaciones-conspiren-gobierno-cuba-20270101043858.html",
+"m": "Europa Press",
+"f": "2027-01-01T03:38:58Z",
+"r": "El presidente del Gobierno de Estados Unidos, Donald Trump, ha firmado un memorando por el que se aplica una ley para \"impedir\" que organizaciones \"conspiren ilegalmente\" con el \"régimen comunista de Cuba\".",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Los hutíes denuncian seis muertos y doce heridos en ataques aéreos en un puerto de la región de Hodeida (Yemen)",
+"u": "https://www.europapress.es/internacional/noticia-huties-denuncian-seis-muertos-doce-heridos-ataques-aereos-puerto-region-hodeida-yemen-20270101035615.html",
+"m": "Europa Press",
+"f": "2027-01-01T02:56:15Z",
+"r": "Los rebeldes yemeníes hutíes han denunciado que ataques aéreos en las últimas horas han dejado seis muertos y doce heridos en el puerto de As Salif, en la región de Hodeida, en la costa del Mar Rojo.",
+"a": [
+"yemen"
+],
+"l": [
+"mar_rojo"
+]
+},
+{
+"t": "Raúl Castro envía un mensaje al pueblo cubano: \"Saldremos adelante y venceremos todos los obstáculos\"",
+"u": "https://www.europapress.es/internacional/noticia-raul-castro-envia-mensaje-pueblo-cubano-saldremos-adelante-venceremos-todos-obstaculos-20270101033007.html",
+"m": "Europa Press",
+"f": "2027-01-01T02:30:07Z",
+"r": "El expresidente de Cuba Raúl Castro ha enviado este jueves un mensaje a los habitantes del país, en las que han sido sus primeras palabras tras el ataque de Estados Unidos a la isla. \"Saldremos adelante y venceremos todos los obstáculos\", ha manifestado.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Somalia pide a EEUU que \"reconsidere\" la orden que prohíbe las remesas y abrir \"consultas inmediatas\"",
+"u": "https://www.europapress.es/internacional/noticia-somalia-pide-eeuu-reconsidere-orden-prohibe-remesas-abrir-consultas-inmediatas-20270101025400.html",
+"m": "Europa Press",
+"f": "2027-01-01T01:54:00Z",
+"r": "El Gobierno de Somalia ha pedido al de Estados Unidos que \"reconsidere\" la orden de prohibir las transferencias de fondos al país y abra \"consultas inmediatas\" para \"proteger\" estos movimientos \"lícitos\" que \"permiten alimentar, alojar y educar\" a familias en…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Israel: Netanyahu sigue sin desalojar un departamento financiado por el estado",
+"u": "https://www.france24.com/es/video/20270101-israel-netanyahu-sigue-sin-desalojar-un-departamento-financiado-por-el-estado",
+"m": "France 24",
+"f": "2027-01-01T01:32:08Z",
+"r": "Una nueva controversia rodea la transición de poder en Israel. El ex primer ministro Benjamín Netanyahu continúa ocupando un apartamento en Jerusalén que servía como residencia provisional del jefe de Gobierno. Netanyahu niega la acusación y asegura que el…",
+"a": [
+"israel"
+],
+"l": []
+},
+{
+"t": "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar",
+"u": "https://www.france24.com/es/video/20270101-es-posible-un-di%C3%A1logo-entre-cuba-y-ee-uu-d%C3%ADaz-canel-abre-la-puerta-a-negociar",
+"m": "France 24",
+"f": "2027-01-01T01:28:15Z",
+"r": "El presidente de Cuba, Miguel Díaz-Canel, reiteró este 31 de diciembre su disposición a mantener un diálogo \"respetuoso, serio y responsable\" con Estados Unidos, pese a las tensiones tras el ataque estadounidense contra La Habana. Sin embargo, el Gobierno…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+"u": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T01:22:00Z",
+"r": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Trump eleva los aranceles a los vehículos y autopartes de Canadá del 25 al 35%",
+"u": "https://www.europapress.es/internacional/noticia-trump-eleva-aranceles-vehiculos-autopartes-canada-25-35-20270101013853.html",
+"m": "Europa Press",
+"f": "2027-01-01T00:38:53Z",
+"r": "El presidente de Estados Unidos, Donald Trump, ha firmado este jueves, 31 de diciembre, el aumento de los aranceles a los vehículos y autopartes desde Canadá del 25 al 35 por ciento, una medida enmarcada en las tensas relaciones comerciales entre ambos países.",
+"a": [
+"eeuu",
+"canada"
+],
+"l": []
+},
+{
+"t": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
+"m": "France 24",
+"f": "2026-12-31T23:58:39Z",
+"r": "El presidente estadounidense Donald Trump confirmó en una entrevista con ‘NBC News’ que recibió datos de inteligencia de Israel sobre un supuesto plan para atacar su finca de Mar-a-Lago desde La Habana. Mientras tanto, el líder norcoreano Kim Jong-Un ha…",
+"a": [
+"eeuu",
+"israel",
+"corea_n",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Varios soldados heridos en enfrentamientos entre partidarios de Hezbolá y el Ejército libanés en Beirut",
+"u": "https://www.europapress.es/internacional/noticia-varios-soldados-heridos-enfrentamientos-partidarios-hezbola-ejercito-libanes-beirut-20270101004738.html",
+"m": "Europa Press",
+"f": "2026-12-31T23:47:38Z",
+"r": "Varios soldados han resultado herido en enfrentamientos entre partidarios de el partido-milicia chií libanés Hezbolá y el Ejército del país en la capital, Beirut, en la víspera de año nuevo, en el marco de nuevas protestas contra el Gobierno.",
+"a": [],
+"l": []
+},
+{
+"t": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+"u": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2026-12-31T23:45:00Z",
+"r": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
+"a": [
+"eeuu",
+"canada"
+],
+"l": []
+},
+{
+"t": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU.",
+"u": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
+"m": "France 24",
+"f": "2026-12-31T23:41:47Z",
+"r": "La comunidad cubana en Miami mantiene la mirada puesta en el futuro de Cuba, entre la esperanza de un cambio político y las diferencias sobre cómo alcanzarlo. Mientras algunos exiliados defienden una intervención militar, otros apuestan por el diálogo y el…",
+"a": [
+"cuba"
+],
+"l": []
+},
+{
+"t": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
 "u": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2026-12-31T23:32:27Z",
@@ -138,18 +290,6 @@
 "l": []
 },
 {
-"t": "Putin expresa su confianza en la victoria en su mensaje de Año Nuevo y destaca la valentía de sus soldados",
-"u": "https://www.europapress.es/internacional/noticia-putin-expresa-confianza-victoria-mensaje-ano-nuevo-destaca-valentia-soldados-20261231195048.html",
-"m": "Europa Press",
-"f": "2026-12-31T18:50:48Z",
-"r": "El presidente de Rusia, Vladímir Putin, ha expresado su confianza en la victoria rusa ante Ucrania en su mensaje de Año Nuevo dirigido a los ciudadanos rusos.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
 "u": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
 "m": "France 24",
@@ -166,7 +306,7 @@
 "u": "https://www.europapress.es/internacional/noticia-guterres-dice-deja-cargo-ilusiones-estado-mundo-conflictos-multiplican-20261231193247.html",
 "m": "Europa Press",
 "f": "2026-12-31T18:32:47Z",
-"r": "António Guterres ha señalado que, al dejar el cargo de secretario general de Naciones Unidas, no se hace \"ilusiones\" sobre el estado del mundo.",
+"r": "António Guterres ha señalado que, al dejar el cargo de secretario general de Naciones Unidas, no se hace \"ilusiones\" sobre el estado del mundo. \"Las divisiones geopolíticas se están profundizando, los conflictos se multiplican, la injusticia está arraigada y…",
 "a": [
 "onu"
 ],
@@ -180,17 +320,6 @@
 "r": "Guerras, tensiones geopolíticas y crisis financiera y de prestigio en la organización: el secretario general deja su cargo en momentos difíciles para las Naciones Unidas con su sucesión definitiva aún sin decidir.",
 "a": [
 "onu"
-],
-"l": []
-},
-{
-"t": "Zelenski rinde homenaje a los ucranianos en su mensaje de Año Nuevo: \"Queremos aferrarnos a lo que es nuestro\"",
-"u": "https://www.europapress.es/internacional/noticia-zelenski-rinde-homenaje-ucranianos-mensaje-ano-nuevo-queremos-aferrarnos-20261231191449.html",
-"m": "Europa Press",
-"f": "2026-12-31T18:14:49Z",
-"r": "El presidente de Ucrania, Volodímir Zelenski, ha rendido este jueves homenaje a las personas que mantienen el país en marcha en su mensaje de Año Nuevo.",
-"a": [
-"ucrania"
 ],
 "l": []
 },
@@ -213,31 +342,6 @@
 "r": "Luiz Inácio Lula da Silva encontró en la juventud brasileña un aliado clave para su reelección. Desde las redes sociales hasta las calles, cientos de miles de jóvenes se movilizaron para impulsar su candidatura. A pocos días de la investidura de Lula para un…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Eisenkot invita a Milei a visitar Israel en un futuro cercano",
-"u": "https://www.europapress.es/internacional/noticia-eisenkot-invita-milei-visitar-israel-futuro-cercano-20261231165925.html",
-"m": "Europa Press",
-"f": "2026-12-31T15:59:25Z",
-"r": "El primer ministro de Israel, Gadi Eisenkot, ha mantenido este jueves una conversación telefónica con el presidente de Argentina, Javier Milei, al que ha invitado a visitar el país en un futuro cercano tras alabar el apoyo recibido por Buenos Aires.",
-"a": [
-"israel",
-"argentina"
-],
-"l": []
-},
-{
-"t": "Xi reivindica en Fin de Año la \"histórica\" cumbre de noviembre con Trump y Putin en Shenzhen",
-"u": "https://www.europapress.es/internacional/noticia-xi-reivindica-fin-ano-historica-cumbre-noviembre-trump-putin-shenzhen-20261231165446.html",
-"m": "Europa Press",
-"f": "2026-12-31T15:54:46Z",
-"r": "El presidente de China, Xi Jinping, ha reivindicado este jueves con motivo de Fin de Año la \"histórica\" cumbre que tuvo lugar el pasado mes de noviembre en la ciudad china de Shenzhen y en la que participaron sus homólogos estadounidense y ruso, Donald Trump…",
-"a": [
-"eeuu",
-"china",
-"rusia"
 ],
 "l": []
 },
@@ -391,30 +495,6 @@
 "l": []
 },
 {
-"t": "Trump anuncia arancel del 15 % a las importaciones de cobre",
-"u": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T11:41:00Z",
-"r": "La medida entra en vigor el primer día del 2027 y se duplicará al 30 % en 2028 por razones de \"seguridad nacional\". El anuncio disparó más de un 12 % los precios del metal en Europa.",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Irán informa que 13 barcos impactaron minas en el estrecho de Ormuz",
-"u": "https://www.dw.com/es/irán-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T10:51:00Z",
-"r": "El ejército iraní asegura que los navíos se incendiaron al ingresar en una zona prohibida cerca del estrecho de Ormuz, aunque existen dudas sobre el origen de las explosiones.",
-"a": [
-"iran"
-],
-"l": [
-"ormuz"
-]
-},
-{
 "t": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
 "u": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
 "m": "El País",
@@ -455,18 +535,6 @@
 "r": "El primer ministro Péter Magyar, “profundamente impactado” por el asesinato, apunta que el autor publicó amenazas en la red social Facebook",
 "a": [
 "hungria"
-],
-"l": []
-},
-{
-"t": "Un informe de la CIA cuestiona la justificación de Trump para los bombardeos contra Cuba, según medios de EEUU",
-"u": "https://www.europapress.es/internacional/noticia-informe-cia-cuestiona-justificacion-trump-bombardeos-contra-cuba-medios-eeuu-20261231081255.html",
-"m": "Europa Press",
-"f": "2026-12-31T07:12:55Z",
-"r": "Una evaluación reciente de la CIA concluye que los drones de fabricación casera de Cuba no tienen capacidad para alcanzar el territorio continental de Estados Unidos, lo que pone en entredicho la justificación esgrimida por el presidente estadounidense,…",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -526,41 +594,6 @@
 "iran",
 "israel",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
-"u": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump",
-"m": "France 24",
-"f": "2026-12-31T01:28:45Z",
-"r": "uba permanece en una tensa calma tras el ataque estadounidense contra instalaciones militares en La Habana. El presidente Miguel Díaz-Canel aseguró que los cubanos no se rendirán ante Washington y denunció las secuelas psicológicas entre la población.…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Informe desde Járkiv: entra en vigor la tregua entre Rusia y Ucrania",
-"u": "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania",
-"m": "France 24",
-"f": "2026-12-31T01:26:39Z",
-"r": "Ucrania comienza una tregua de 48 horas por Año Nuevo tras una nueva oleada de ataques rusos con drones y misiles contra infraestructuras energéticas, que han provocado apagones en el país. Kiev había propuesto extender el alto el fuego hasta el 7 de enero,…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Informe desde Río de Janeiro: Supremo rechaza reducir condena de Jair Bolsonaro",
-"u": "https://www.france24.com/es/video/20261231-informe-desde-r%C3%ADo-de-janeiro-supremo-rechaza-reducir-condena-de-jair-bolsonaro",
-"m": "France 24",
-"f": "2026-12-31T01:25:56Z",
-"r": "La Corte Suprema de Brasil rechazó reducir la condena de Jair Bolsonaro de 27 años y tres meses de prisión por golpismo. Su defensa buscaba rebajarla a 22 años mediante la Ley de la Dosimetría, pero el juez Alexandre de Moraes consideró que el expresidente no…",
-"a": [
-"brasil"
 ],
 "l": []
 },
@@ -736,18 +769,6 @@
 "reino_unido",
 "cuba",
 "otan"
-],
-"l": []
-},
-{
-"t": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-"u": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-"m": "El País",
-"f": "2026-12-29T20:32:58Z",
-"r": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -948,31 +969,6 @@
 "alemania",
 "francia",
 "reino_unido"
-],
-"l": []
-},
-{
-"t": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
-"m": "France 24",
-"f": "2026-12-28T12:25:03Z",
-"r": "El presidente de Estados Unidos, Donald Trump, informó que sus Fuerzas Armadas realizaron \"un ataque de precisión\" en territorio cubano contra un supuesto programa de \"drones y misiles ofensivos\". El Gobierno cubano confirmó la agresión militar y rechazó lo…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Amanece en La Habana entre el miedo a una invasión y el deseo de cambio",
-"u": "https://elpais.com/internacional/2026-12-28/amanece-en-la-habana-entre-el-miedo-a-una-invasion-y-el-deseo-de-cambio.html",
-"m": "El País",
-"f": "2026-12-28T12:24:28Z",
-"r": "Muchos piensan, dentro y fuera de Cuba, que lo último que necesita la isla es una escalada militar que aumente el sufrimiento de sus habitantes",
-"a": [
-"cuba"
 ],
 "l": []
 }
