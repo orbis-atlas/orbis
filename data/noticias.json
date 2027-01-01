@@ -1,5 +1,5 @@
 {
-"act": "2027-01-01T07:18:04Z",
+"act": "2027-01-01T16:49:13Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,15 +9,307 @@
 ],
 "n": [
 {
-"t": "¿Nos limitaremos a mirar en 2027?",
-"u": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+"t": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+"u": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
 "m": "El País",
-"f": "2027-01-01T04:30:01Z",
-"r": "Esta semana se han superado los 75.000 gazatíes muertos por fuego israelí desde octubre de 2023. Son cifras que ya nadie pone en duda, ni siquiera Israel",
+"f": "2027-01-01T16:29:05Z",
+"r": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
+"u": "https://www.bbc.com/mundo/watch/crz663184w99o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T16:20:48Z",
+"r": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados.",
+"a": [
+"eeuu",
+"cuba",
+"espana"
+],
+"l": []
+},
+{
+"t": "Israel mata a 18 palestinos en Gaza y Hamás acusa a Eisenkot de \"intensificar el genocidio\"",
+"u": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
+"m": "France 24",
+"f": "2027-01-01T16:09:10Z",
+"r": "En el primer día del año, los ataques israelíes, en vulneración del alto el fuego que rige, causaron al menos 18 muertos, entre ellos dos niños, en distintos puntos de la Franja de Gaza. Se trata de la jornada más mortífera en el enclave palestino desde la…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Por quinto año consecutivo Ucrania inicia un Año Nuevo en guerra",
+"u": "https://www.france24.com/es/video/20270101-por-quinto-a%C3%B1o-consecutivo-ucrania-inicia-un-a%C3%B1o-nuevo-en-guerra",
+"m": "France 24",
+"f": "2027-01-01T15:04:13Z",
+"r": "Con una tregua de 48 horas y múltiples acusaciones cruzadas de violaciones al cese el fuego, así llegó el Año Nuevo a Ucrania, donde la guerra desencadenada por la incursión rusa en su territorio ya se aproxima a su quinto año consecutivo.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "La FINUL establece una retirada escalonada de efectivos, equipos e instalaciones en Líbano hasta finales de 2027",
+"u": "https://www.europapress.es/internacional/noticia-finul-establece-retirada-escalonada-efectivos-equipos-instalaciones-libano-finales-2027-20270101151836.html",
+"m": "Europa Press",
+"f": "2027-01-01T14:18:36Z",
+"r": "La Fuerza Interina de Naciones Unidas en Líbano (UNIFIL) ha iniciado este viernes el proceso de retirada de sus efectivos del país tras la expiración de su mandato, concluido el 31 de diciembre de 2026, con un repliegue que se desarrollará de forma gradual,…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Suiza recuerda a las víctimas del bar incendiado hace un año en la estación de esquí de Crans-Montana",
+"u": "https://elpais.com/internacional/2027-01-01/suiza-recuerda-a-las-victimas-del-bar-incendiado-hace-un-ano-en-la-estacion-de-esqui-de-crans-montana.html",
+"m": "El País",
+"f": "2027-01-01T13:57:07Z",
+"r": "En el siniestro fallecieron 41 personas, la mitad menores, y sufrieron heridas 115. El presidente del país alpino enfatiza en una ceremonia de homenaje que las víctimas tienen “derecho a la justicia”",
+"a": [],
+"l": []
+},
+{
+"t": "13 muertos en Gaza tras ataques israelíes en primeras horas de 2027",
+"u": "https://www.dw.com/es/13-muertos-en-gaza-tras-ataques-israelíes-en-primeras-horas-de-2027/a-80331760?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T13:23:00Z",
+"r": "Entre las víctimas se encuentran los siete miembros de una familia, incluidos dos niños. Hamás acusó a Israel de intensificar las operaciones militares en una “peligrosa escalada”.",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "La Habana: tensa calma tras el ataque de Estados Unidos",
+"u": "https://www.dw.com/es/la-habana-tensa-calma-tras-el-ataque-de-estados-unidos/a-80331665?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T13:11:00Z",
+"r": "Los mercados están abiertos, los cafés, llenos. La Habana parece en calma. Sin embargo, tras los ataques estadounidenses el temor se cierne sobre la capital cubana. ¿Habrá nuevos bombardeos o se impondrá la diplomacia?",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "De la Espriella celebra la llegada de 2027 \"bombardeando terroristas\" en La Guajira, en el norte de Colombia",
+"u": "https://www.europapress.es/internacional/noticia-espriella-celebra-llegada-2027-bombardeando-terroristas-guajira-norte-colombia-20270101133903.html",
+"m": "Europa Press",
+"f": "2027-01-01T12:39:03Z",
+"r": "El presidente colombiano, Abelardo de la Espriella, ha celebrado la llegada de 2027 con el anuncio de una operación aérea contra objetivos presuntamente vinculados al narcoterrorismo en el departamento de La Guajira, en el norte, después de autorizar a la…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
+"u": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T12:31:12Z",
+"r": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
+"u": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+"m": "El País",
+"f": "2027-01-01T12:26:48Z",
+"r": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
 "a": [
 "israel"
 ],
 "l": []
+},
+{
+"t": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+"u": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
+"m": "Europa Press",
+"f": "2027-01-01T11:53:20Z",
+"r": "El Gobierno iraní ha trasladado este viernes a las autoridades y a la población cubanas sus felicitaciones con motivo del 'Día de la Liberación' y ha reafirmado el respaldo de Teherán a la isla frente a los que considera agresiones y medidas de presión…",
+"a": [
+"eeuu",
+"iran",
+"cuba"
+],
+"l": []
+},
+{
+"t": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+"u": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
+"m": "Europa Press",
+"f": "2027-01-01T11:19:08Z",
+"r": "Al menos 4.400 refugiados y migrantes han perdido la vida o desaparecido en 2026 en seis de las principales rutas marítimas del mundo, una media cercana a las 90 personas por semana, pese a la reducción de las llegadas por mar en numerosos itinerarios , según…",
+"a": [
+"onu"
+],
+"l": []
+},
+{
+"t": "Ucrania acusa a Rusia de violar el alto al fuego más de 5.700 veces",
+"u": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-más-de-5-700-veces/a-80330777?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T11:09:00Z",
+"r": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las hostilidades.",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Al menos 15 muertos, incluidos dos menores, en los primeros ataques de 2027 de las FDI sobre la Franja de Gaza",
+"u": "https://www.europapress.es/internacional/noticia-menos-15-muertos-incluidos-dos-menores-primeros-ataques-2027-fdi-franja-gaza-20270101115350.html",
+"m": "Europa Press",
+"f": "2027-01-01T10:53:50Z",
+"r": "Al menos 15 palestinos han fallecido y varias personas más han resultado heridas en ataques y bombardeos atribuidos a las Fuerzas de Defensa de Israel (FDI) contra distintos puntos de la Franja de Gaza durante la madrugada de este viernes, según ha informado…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Moscú asegura respetar el alto el fuego y acusa a Kiev de cometer más de 4.000 violaciones en los últimos días de 2026",
+"u": "https://www.europapress.es/internacional/noticia-moscu-asegura-respetar-alto-fuego-acusa-kiev-cometer-mas-4000-violaciones-ultimos-dias-2026-20270101113007.html",
+"m": "Europa Press",
+"f": "2027-01-01T10:30:07Z",
+"r": "El Ministerio de Defensa ruso ha asegurado este viernes que sus tropas mantienen el cumplimiento estricto de la tregua decretada con motivo del Año Nuevo en Ucrania, mientras acusa a las fuerzas ucranianas de haber atacado territorio y objetivos rusos en…",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
+"u": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
+"m": "El País",
+"f": "2027-01-01T10:15:15Z",
+"r": "Lai Ching-te sostiene que las afirmaciones del mandatario estadounidense, que han recibido el aplauso de Pekín, son “ajenas a la realidad”",
+"a": [
+"eeuu",
+"china",
+"taiwan"
+],
+"l": []
+},
+{
+"t": "Hamás reclama a Israel que permita la entrada de periodistas internacionales en la Franja de Gaza",
+"u": "https://www.europapress.es/internacional/noticia-hamas-reclama-israel-permita-entrada-periodistas-internacionales-franja-gaza-20270101103350.html",
+"m": "Europa Press",
+"f": "2027-01-01T09:33:50Z",
+"r": "El jefe político del Movimiento de Resistencia Islámica (Hamás), Jalil al Haya, ha instado este jueves a los medios de comunicación y a las organizaciones periodísticas internacionales a redoblar la presión sobre Israel para que levante las restricciones que…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
+"t": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
+"u": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T09:29:00Z",
+"r": "El presidente de Estados Unidos no descartó nuevos bombardeos contra la isla, aunque rechazó dar detalles de posibles ataques. También habló sobre Irán y Canadá.",
+"a": [
+"eeuu",
+"iran",
+"cuba",
+"canada"
+],
+"l": []
+},
+{
+"t": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+"u": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T09:12:11Z",
+"r": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
+"u": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
+"m": "El País",
+"f": "2027-01-01T08:57:53Z",
+"r": "La mandataria, aliada del presidente, apoya sus intervenciones en la isla. Sobre el futuro político de Puerto Rico, dice no tener duda “de que va a ser un Estado” de EE UU, una idea que el republicano ha descartado",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Trump asegura que no hay “nada inminente” contra Irán pero que se están “portando mal”",
+"u": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+"m": "El País",
+"f": "2027-01-01T08:54:35Z",
+"r": "“No nos amenacen. Estamos preparados para la guerra; más preparados que nunca”, responde el ministro de Asuntos Exteriores iraní, Abbas Araqchi",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "Pekín: habrá contramedidas por ley de EE.UU. que prohíbe autos chinos",
+"u": "https://www.dw.com/es/pekín-habrá-contramedidas-por-ley-de-ee-uu-que-prohíbe-autos-chinos/a-80329979?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T07:59:00Z",
+"r": "China acusó a Washington de adoptar una “típica medida unilateral y proteccionista” y advirtió que defenderá a su industria para “resguardar los intereses nacionales de soberanía, seguridad y desarrollo”.",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Zohran Mamdani, el alcalde que revolucionó Nueva York, arrasó en las redes y sorprendió por su buena relación con Trump",
+"u": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
+"m": "El País",
+"f": "2027-01-01T04:45:00Z",
+"r": "El primer alcalde musulmán y socialista de la ciudad se convierte en una estrella de la izquierda con sus medidas sociales, pero afronta la preocupación por la seguridad tras la muerte de un cocinero chino en el metro",
+"a": [
+"eeuu",
+"china"
+],
+"l": []
+},
+{
+"t": "Muerte sin fin en Gaza: ¿nos limitaremos a mirar en 2027?",
+"u": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
+"m": "El País",
+"f": "2027-01-01T04:30:01Z",
+"r": "Esta semana se han superado los 75.000 palestinos muertos en la Franja por fuego israelí desde octubre de 2023",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
 },
 {
 "t": "Trump firma un memorando para \"impedir\" que organizaciones \"conspiren\" con el Gobierno de Cuba",
@@ -32,19 +324,6 @@
 "l": []
 },
 {
-"t": "Los hutíes denuncian seis muertos y doce heridos en ataques aéreos en un puerto de la región de Hodeida (Yemen)",
-"u": "https://www.europapress.es/internacional/noticia-huties-denuncian-seis-muertos-doce-heridos-ataques-aereos-puerto-region-hodeida-yemen-20270101035615.html",
-"m": "Europa Press",
-"f": "2027-01-01T02:56:15Z",
-"r": "Los rebeldes yemeníes hutíes han denunciado que ataques aéreos en las últimas horas han dejado seis muertos y doce heridos en el puerto de As Salif, en la región de Hodeida, en la costa del Mar Rojo.",
-"a": [
-"yemen"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
 "t": "Raúl Castro envía un mensaje al pueblo cubano: \"Saldremos adelante y venceremos todos los obstáculos\"",
 "u": "https://www.europapress.es/internacional/noticia-raul-castro-envia-mensaje-pueblo-cubano-saldremos-adelante-venceremos-todos-obstaculos-20270101033007.html",
 "m": "Europa Press",
@@ -57,11 +336,11 @@
 "l": []
 },
 {
-"t": "Somalia pide a EEUU que \"reconsidere\" la orden que prohíbe las remesas y abrir \"consultas inmediatas\"",
-"u": "https://www.europapress.es/internacional/noticia-somalia-pide-eeuu-reconsidere-orden-prohibe-remesas-abrir-consultas-inmediatas-20270101025400.html",
-"m": "Europa Press",
-"f": "2027-01-01T01:54:00Z",
-"r": "El Gobierno de Somalia ha pedido al de Estados Unidos que \"reconsidere\" la orden de prohibir las transferencias de fondos al país y abra \"consultas inmediatas\" para \"proteger\" estos movimientos \"lícitos\" que \"permiten alimentar, alojar y educar\" a familias en…",
+"t": "Trump logra una nueva victoria en su carrera para transformar Washington a su gusto",
+"u": "https://elpais.com/us/2027-01-01/trump-logra-una-nueva-victoria-en-su-carrera-para-transformar-washington-a-su-gusto.html",
+"m": "El País",
+"f": "2027-01-01T02:05:35Z",
+"r": "La Comisión Nacional de Planificación de la Capital aprueba horas antes del final de año la reforma del parque en la ribera este del río Potomac para construir un campo de golf",
 "a": [
 "eeuu"
 ],
@@ -103,18 +382,6 @@
 "l": []
 },
 {
-"t": "Trump eleva los aranceles a los vehículos y autopartes de Canadá del 25 al 35%",
-"u": "https://www.europapress.es/internacional/noticia-trump-eleva-aranceles-vehiculos-autopartes-canada-25-35-20270101013853.html",
-"m": "Europa Press",
-"f": "2027-01-01T00:38:53Z",
-"r": "El presidente de Estados Unidos, Donald Trump, ha firmado este jueves, 31 de diciembre, el aumento de los aranceles a los vehículos y autopartes desde Canadá del 25 al 35 por ciento, una medida enmarcada en las tensas relaciones comerciales entre ambos países.",
-"a": [
-"eeuu",
-"canada"
-],
-"l": []
-},
-{
 "t": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
 "m": "France 24",
@@ -126,15 +393,6 @@
 "corea_n",
 "cuba"
 ],
-"l": []
-},
-{
-"t": "Varios soldados heridos en enfrentamientos entre partidarios de Hezbolá y el Ejército libanés en Beirut",
-"u": "https://www.europapress.es/internacional/noticia-varios-soldados-heridos-enfrentamientos-partidarios-hezbola-ejercito-libanes-beirut-20270101004738.html",
-"m": "Europa Press",
-"f": "2026-12-31T23:47:38Z",
-"r": "Varios soldados han resultado herido en enfrentamientos entre partidarios de el partido-milicia chií libanés Hezbolá y el Ejército del país en la capital, Beirut, en la víspera de año nuevo, en el marco de nuevas protestas contra el Gobierno.",
-"a": [],
 "l": []
 },
 {
@@ -245,13 +503,14 @@
 "l": []
 },
 {
-"t": "Al menos 18 soldados mueren en un ataque en el suroeste de Pakistán",
-"u": "https://www.europapress.es/internacional/noticia-menos-18-soldados-mueren-ataque-suroeste-pakistan-20261231214124.html",
-"m": "Europa Press",
-"f": "2026-12-31T20:41:24Z",
-"r": "Al menos 18 soldados pakistaníes han muerto en uno de los ataques más mortíferos contra las fuerzas de seguridad del país en años, según ha informado el ejército de Pakistán este jueves.",
+"t": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+"u": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+"m": "El País",
+"f": "2026-12-31T20:42:03Z",
+"r": "La entonces vicepresidenta de Venezuela sopesaba dimitir antes. La ofensiva estadounidense del día 3 frenó los planes del autócrata",
 "a": [
-"pakistan"
+"eeuu",
+"venezuela"
 ],
 "l": []
 },
@@ -302,17 +561,6 @@
 "l": []
 },
 {
-"t": "Guterres dice que deja su cargo sin \"ilusiones\" sobre el estado del mundo: \"Los conflictos se multiplican\"",
-"u": "https://www.europapress.es/internacional/noticia-guterres-dice-deja-cargo-ilusiones-estado-mundo-conflictos-multiplican-20261231193247.html",
-"m": "Europa Press",
-"f": "2026-12-31T18:32:47Z",
-"r": "António Guterres ha señalado que, al dejar el cargo de secretario general de Naciones Unidas, no se hace \"ilusiones\" sobre el estado del mundo. \"Las divisiones geopolíticas se están profundizando, los conflictos se multiplican, la injusticia está arraigada y…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
 "u": "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -328,7 +576,7 @@
 "u": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-año-nuevo/a-80327174?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
 "f": "2026-12-31T17:25:00Z",
-"r": "El canciller alemán dijo que el país debería sentirse orgulloso de cómo la gente se ayuda mutuamente y afronta las crisis con valentía. E hizo un llamamiento a todos para combatir las \"fuerzas radicales\" y la xenofobia.",
+"r": "El canciller alemán dijo que el país debería sentirse orgulloso de cómo la gente se ayuda mutuamente y afronta las crisis con valentía. Hizo un llamado a todos para combatir las \"fuerzas radicales\" y la xenofobia.",
 "a": [
 "alemania"
 ],
@@ -360,117 +608,6 @@
 "l": []
 },
 {
-"t": "¿Qué desafíos enfrenta la ONU tras la salida de Guterres?",
-"u": "https://www.france24.com/es/video/20261231-qu%C3%A9-desaf%C3%ADos-enfrenta-la-onu-tras-la-salida-de-guterres",
-"m": "France 24",
-"f": "2026-12-31T15:19:58Z",
-"r": "António Guterres concluye su mandato al frente de las Naciones Unidas en medio de numerosas crisis internacionales que han marcado su gestión. Sin un sucesor claro, el organismo afronta una etapa de incertidumbre. El dirigente portugués ha defendido el…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
-"u": "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
-"m": "France 24",
-"f": "2026-12-31T15:17:50Z",
-"r": "Con la tregua de dos días en marcha, Rusia denuncia más de 400 violaciones del alto el fuego acordado con motivo del cambio de año. Se trata del segundo de tres acuerdos de cese del fuego auspiciados por Estados Unidos. La pausa de 48 horas estuvo precedida…",
-"a": [
-"eeuu",
-"rusia"
-],
-"l": []
-},
-{
-"t": "La FINUL pone fin a casi 50 años de presencia en el Líbano",
-"u": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano",
-"m": "France 24",
-"f": "2026-12-31T15:12:29Z",
-"r": "El mandato de la Fuerza Provisional de las Naciones Unidas (FINUL)) expira el jueves 31 de diciembre, cuando se verá obligada a suspender inmediatamente casi todas sus operaciones y comenzar su retirada tras casi cinco décadas en Líbano. A pesar del final de…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global",
-"u": "https://www.dw.com/es/xi-destaca-que-cumbre-con-trump-y-putin-aportó-a-la-estabilidad-global/a-80326684?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T14:32:00Z",
-"r": "En su discurso de fin de año, el mandatario chino destacó la cumbre trilateral de noviembre en Shenzhen. La cita despertó temores por la intención de las potencias de un reparto mundial en \"esferas de influencia\".",
-"a": [
-"eeuu",
-"china",
-"rusia"
-],
-"l": []
-},
-{
-"t": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía",
-"u": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html",
-"m": "El País",
-"f": "2026-12-31T13:45:14Z",
-"r": "El vehículo, que formaba parte de un convoy que viajaba a Georgia para pasar la Nochevieja, se ha despeñado en una zona montañosa y muy nevada",
-"a": [
-"turquia"
-],
-"l": []
-},
-{
-"t": "China pide a EEUU \"cesar de inmediato\" las acciones militares contra Cuba",
-"u": "https://www.europapress.es/internacional/noticia-china-pide-eeuu-cesar-inmediato-acciones-militares-contra-cuba-20261231143450.html",
-"m": "Europa Press",
-"f": "2026-12-31T13:34:50Z",
-"r": "El Gobierno de China ha pedido este jueves al Gobierno de Estados Unidos \"cesar de inmediato\" las acciones militares contra Cuba, unas palabras que llegan días después del ataque contra una instalación militar de La Habana, la capital, que ha hecho saltar las…",
-"a": [
-"eeuu",
-"china",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Unidad, paz y espíritu de resistencia, los deseos de Macron en su último discurso de año nuevo como presidente",
-"u": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
-"m": "France 24",
-"f": "2026-12-31T13:26:35Z",
-"r": "El mandatario hizo un repaso por los desafíos de los 10 años por los cuales se extendieron sus dos periodos presidenciales, destacando la pandemia del Covid-19, la guerra en Ucrania, ataques terroristas, el conflicto en Gaza, los Juegos Olímpicos, el cambio…",
-"a": [
-"francia",
-"ucrania"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Un cámara de Al Jazeera muere en un ataque con dron en el este de Sudán",
-"u": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html",
-"m": "El País",
-"f": "2026-12-31T12:39:40Z",
-"r": "Jartum asegura que el vehículo no tripulado fue lanzado desde territorio etíope en medio de la escalada de tensiones a lo largo de la frontera entre ambos países",
-"a": [
-"etiopia",
-"sudan"
-],
-"l": [
-"sudan"
-]
-},
-{
-"t": "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
-"u": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T12:18:00Z",
-"r": "El alto al fuego negociado por EE. UU. dio una pausa temporal a los ataques tras jornadas mortales. Mientras Moscú denuncia incumplimientos de Kiev, ambos países realizaron un canje de cientos de prisioneros.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
 "t": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
 "u": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
 "m": "El País",
@@ -483,62 +620,6 @@
 "l": []
 },
 {
-"t": "Camboya detiene a un ciudadano norcoreano acusado de robar 1.100 millones en criptomonedas",
-"u": "https://elpais.com/internacional/2026-12-31/camboya-detiene-a-un-ciudadano-norcoreano-acusado-de-robar-1100-millones-en-criptomonedas.html",
-"m": "El País",
-"f": "2026-12-31T11:50:36Z",
-"r": "Esta misma semana, la inteligencia surcoreana aseguró que Corea del Norte robó activos virtuales por 6.500 millones de euros en 2026",
-"a": [
-"corea_n",
-"corea_s"
-],
-"l": []
-},
-{
-"t": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-"u": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-"m": "El País",
-"f": "2026-12-31T10:45:05Z",
-"r": "Las fuertes nevadas que afectan a la región del Himalaya, las mayores en décadas, provocan múltiples aludes y dejan aisladas a miles de personas",
-"a": [],
-"l": [
-"cachemira"
-]
-},
-{
-"t": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
-"u": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
-"m": "El País",
-"f": "2026-12-31T09:52:31Z",
-"r": "Takaichi llama a “extremar las precauciones” tras tener conocimiento de los envíos a dirigentes de otros países",
-"a": [
-"japon"
-],
-"l": []
-},
-{
-"t": "Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”",
-"u": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html",
-"m": "El País",
-"f": "2026-12-31T09:30:00Z",
-"r": "EL PAÍS entrevistó a una decena de cubanos, de varias generaciones y en varias ciudades, para entender los matices y criterios sobre el reciente ataque orquestado por Trump",
-"a": [
-"eeuu"
-],
-"l": []
-},
-{
-"t": "Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista",
-"u": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html",
-"m": "El País",
-"f": "2026-12-31T08:41:08Z",
-"r": "El primer ministro Péter Magyar, “profundamente impactado” por el asesinato, apunta que el autor publicó amenazas en la red social Facebook",
-"a": [
-"hungria"
-],
-"l": []
-},
-{
 "t": "Cuba, un pueblo en lucha por sobrevivir",
 "u": "https://elpais.com/internacional/2026-12-31/cuba-un-pueblo-en-lucha-por-sobrevivir.html",
 "m": "El País",
@@ -547,28 +628,6 @@
 "a": [
 "cuba"
 ],
-"l": []
-},
-{
-"t": "Las víctimas civiles por bombardeos saudíes en Yemen alcanzan su máximo en casi una década",
-"u": "https://elpais.com/internacional/2026-12-31/las-victimas-civiles-por-bombardeos-saudies-en-yemen-alcanzan-su-maximo-en-casi-una-decada.html",
-"m": "El País",
-"f": "2026-12-31T04:30:01Z",
-"r": "Noviembre fue el mes con el mayor número de muertos y heridos civiles que se registra en el país árabe desde finales de 2017, y casi un tercio del total fueron niños",
-"a": [
-"yemen"
-],
-"l": [
-"mar_rojo"
-]
-},
-{
-"t": "La investigación del incendio de Crans-Montana: un bar que se convirtió en una trampa mortal",
-"u": "https://elpais.com/internacional/2026-12-31/la-investigacion-del-incendio-de-crans-montana-un-bar-que-se-convirtio-en-una-trampa-mortal.html",
-"m": "El País",
-"f": "2026-12-31T04:30:01Z",
-"r": "Una escalera demasiado estrecha y las salidas de emergencia, que no se llegaron a abrir, frustraron una rápida evacuación en una tragedia que mató a 41 personas",
-"a": [],
 "l": []
 },
 {
@@ -610,18 +669,6 @@
 "l": []
 },
 {
-"t": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-"u": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-30T23:53:47Z",
-"r": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
 "u": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -630,17 +677,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-"u": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-30T17:30:49Z",
-"r": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
-"a": [
-"bolivia"
 ],
 "l": []
 },
@@ -848,18 +884,6 @@
 "l": []
 },
 {
-"t": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-"u": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T11:57:50Z",
-"r": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-as%C3%AD-fue-la-primera-ofensiva-militar-en-suelo-cubano-en-m%C3%A1s-de-60-a%C3%B1os",
 "m": "France 24",
@@ -877,18 +901,6 @@
 "m": "France 24",
 "f": "2026-12-29T01:11:11Z",
 "r": "El presidente Donald Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones, misiles y torpedos que, según él, amenazaban a los estadounidenses y a la navegación estadounidense. Mandatarios de todas las tendencias y analistas apuntan a…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-"u": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-28T22:58:02Z",
-"r": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
 "a": [
 "eeuu",
 "cuba"
