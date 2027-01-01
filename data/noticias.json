@@ -1,5 +1,5 @@
 {
-"act": "2027-01-01T16:49:13Z",
+"act": "2027-01-01T23:52:53Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,14 +9,241 @@
 ],
 "n": [
 {
+"t": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+"u": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T23:31:14Z",
+"r": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EE. UU. e Israel conducen ataque en Irán dirigido al líder supremo Mojtaba Jamenei, según 'Axios'",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-01T23:18:42Z",
+"r": "",
+"a": [
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión",
+"u": "https://www.france24.com/es/video/20270101-colombia-inicia-2027-entre-bombardeos-y-atentados-la-seguridad-bajo-presi%C3%B3n",
+"m": "France 24",
+"f": "2027-01-01T23:08:56Z",
+"r": "Colombia comenzó el 2027 marcada por dos episodios de violencia. Un bombardeo ordenado por el presidente Abelardo de la Espriella contra las Autodefensas Conquistadoras de la Sierra Nevada, en La Guajira, dejó más de 20 muertos. Horas después, un atentado con…",
+"a": [
+"eeuu",
+"colombia"
+],
+"l": []
+},
+{
+"t": "Se escuchan explosiones en Irán; defensas aéreas activadas bajo la sospecha de un ataque conjunto de Israel y EE. UU.",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-01T23:08:31Z",
+"r": "",
+"a": [
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "En directo: EE. UU. e Israel conducen ataque en Irán dirigido al líder supremo Mojtaba Jamenei, según 'Axios'",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-01T23:06:47Z",
+"r": "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal. En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en un aparente intento de asesinato contra el líder supremo de…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Irán informa de varias explosiones en Teherán y otras ciudades del país",
+"u": "https://www.europapress.es/internacional/noticia-iran-informa-varias-explosiones-ciudad-mashhad-segunda-mas-poblada-pais-20270101233938.html",
+"m": "Europa Press",
+"f": "2027-01-01T22:39:38Z",
+"r": "Asimismo se han escuchado detonaciones en Mashhad, donde se han confirmado tres explosiones en el barrio de Yavadié, una zona residencial. Los servicios de emergencia están ya presentes en la zona y los heridos están siendo trasladados a hospitales, ha…",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "Medios reportan múltiples explosiones en tres ciudades de Irán",
+"u": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T22:35:00Z",
+"r": "Según el medio digital estadounidense Axios, las fuerzas armadas de Estados Unidos e Israel lanzaron ataques a gran escala contra varios objetivos iraníes.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+"u": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T22:19:27Z",
+"r": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Termina la tregua entre Rusia y Ucrania, con acusaciones cruzadas de violaciones y seis víctimas civiles",
+"u": "https://www.france24.com/es/europa/20270101-termina-la-tregua-entre-rusia-y-ucrania-con-acusaciones-cruzadas-de-violaciones-y-seis-v%C3%ADctimas-civiles",
+"m": "France 24",
+"f": "2027-01-01T21:39:17Z",
+"r": "",
+"a": [
+"rusia",
+"ucrania"
+],
+"l": []
+},
+{
+"t": "Kim Jong Un insta a Díaz-Canel a defender la soberanía de Cuba frente a \"amenazas\" y \"presiones\"",
+"u": "https://www.europapress.es/internacional/noticia-kim-jong-insta-diaz-canel-defender-soberania-cuba-frente-amenazas-presiones-20270101210308.html",
+"m": "Europa Press",
+"f": "2027-01-01T20:03:08Z",
+"r": "El líder de Corea del Norte, Kim Jong Un, ha remitido una carta al presidente cubano, Miguel Díaz-Canel, en la que le emplaza a defender la soberanía de Cuba frente a las \"amenazas\" y \"presiones\" ante el reciente bombardeo estadounidense en La Habana.",
+"a": [
+"eeuu",
+"corea_n",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
+"u": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
+"m": "El País",
+"f": "2027-01-01T19:46:17Z",
+"r": "La ONG Sea-Watch critica la decisión de Italia de enviar a los supervivientes a un puerto situado a más de 1.100 kilómetros del lugar del rescate",
+"a": [
+"italia"
+],
+"l": []
+},
+{
+"t": "Asciende a 72 el número de muertos por avalanchas en Cachemira india",
+"u": "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-01T19:31:00Z",
+"r": "La peor tormenta invernal en más de medio siglo en la región mantiene aisladas a comunidades remotas y bajo casi cuatro metros de nieve. El ejército desplegó tropas y apoyo aéreo en la zona.",
+"a": [],
+"l": [
+"cachemira"
+]
+},
+{
+"t": "Reino Unido retira \"provisionalmente\" a su personal en Irán",
+"u": "https://www.europapress.es/internacional/noticia-reino-unido-retira-provisionalmente-personal-iran-20270101200655.html",
+"m": "Europa Press",
+"f": "2027-01-01T19:06:55Z",
+"r": "El Gobierno británico ha informado este viernes de la retirada \"provisional\" de su personal en Irán debido a la \"situación de seguridad\".",
+"a": [
+"reino_unido",
+"iran"
+],
+"l": []
+},
+{
+"t": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
+"u": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2027-01-01T18:56:39Z",
+"r": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponían una amenaza para su país, una…",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Más de medio millón de hogares sin electricidad y dos heridos por el temporal en Francia",
+"u": "https://www.europapress.es/internacional/noticia-mas-medio-millon-hogares-electricidad-dos-heridos-temporal-francia-20270101194245.html",
+"m": "Europa Press",
+"f": "2027-01-01T18:42:45Z",
+"r": "Al menos 550.000 hogares se han quedado sin suministro eléctrico y dos personas han resultado heridas, una de ellas de gravedad, como consecuencia directa de la tormenta 'Éric' que ha provocado viento, fuertes lluvias, inundaciones, nieve y hielo en 66…",
+"a": [
+"francia"
+],
+"l": []
+},
+{
+"t": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+"m": "France 24",
+"f": "2027-01-01T18:40:27Z",
+"r": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen paramilitar en La Guajira, que dejó unas 29 bajas, según el…",
+"a": [
+"colombia"
+],
+"l": []
+},
+{
+"t": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día de 2027",
+"u": "https://www.france24.com/es/video/20270101-ataques-israel%C3%ADes-dejan-al-menos-18-muertos-en-gaza-en-el-primer-d%C3%ADa-de-2027",
+"m": "France 24",
+"f": "2027-01-01T18:31:32Z",
+"r": "Los palestinos de Gaza vivieron un sombrío inicio de 2027, marcado por nuevos ataques de Israel, que se repiten a diario pese al cese al fuego que rige desde octubre de 2025. Según la Defensa Civil gazatí y fuentes sanitarias de La Franja, al menos 18…",
+"a": [
+"israel"
+],
+"l": [
+"gaza"
+]
+},
+{
 "t": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
 "u": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
 "m": "El País",
-"f": "2027-01-01T16:29:05Z",
+"f": "2027-01-01T17:44:51Z",
 "r": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
 "a": [
 "eeuu",
 "cuba"
+],
+"l": []
+},
+{
+"t": "Irán niega que Cuba haya recibido drones o armas ofensivas iraníes",
+"u": "https://www.europapress.es/internacional/noticia-iran-niega-cuba-haya-recibido-drones-armas-ofensivas-iranies-20270101181248.html",
+"m": "Europa Press",
+"f": "2027-01-01T17:12:48Z",
+"r": "El portavoz del Ministerio de Asuntos Exteriores de Irán, Esmail Baqaei, ha rechazado este viernes las especulaciones sobre el envío de drones o armas ofensivas de fabricación iraní a Cuba.",
+"a": [
+"iran",
+"cuba"
+],
+"l": []
+},
+{
+"t": "A un año de la intervención de Estados Unidos en Venezuela, ¿qué cambió para los venezolanos?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-a-un-a%C3%B1o-de-la-intervenci%C3%B3n-de-estados-unidos-en-venezuela-qu%C3%A9-cambi%C3%B3-para-los-venezolanos",
+"m": "France 24",
+"f": "2027-01-01T16:56:50Z",
+"r": "Doce meses después del operativo militar estadounidense que sacó a Nicolás Maduro del poder, el 81,6% de los venezolanos califica de \"mala o muy mala\" la situación financiera de su hogar, según una encuesta de Meganálisis. Para los ciudadanos consultados por…",
+"a": [
+"eeuu",
+"venezuela"
 ],
 "l": []
 },
@@ -104,17 +331,6 @@
 "l": []
 },
 {
-"t": "De la Espriella celebra la llegada de 2027 \"bombardeando terroristas\" en La Guajira, en el norte de Colombia",
-"u": "https://www.europapress.es/internacional/noticia-espriella-celebra-llegada-2027-bombardeando-terroristas-guajira-norte-colombia-20270101133903.html",
-"m": "Europa Press",
-"f": "2027-01-01T12:39:03Z",
-"r": "El presidente colombiano, Abelardo de la Espriella, ha celebrado la llegada de 2027 con el anuncio de una operación aérea contra objetivos presuntamente vinculados al narcoterrorismo en el departamento de La Guajira, en el norte, después de autorizar a la…",
-"a": [
-"colombia"
-],
-"l": []
-},
-{
 "t": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
 "u": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
@@ -127,7 +343,7 @@
 "l": []
 },
 {
-"t": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
+"t": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
 "u": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
 "m": "El País",
 "f": "2027-01-01T12:26:48Z",
@@ -174,19 +390,6 @@
 "l": []
 },
 {
-"t": "Al menos 15 muertos, incluidos dos menores, en los primeros ataques de 2027 de las FDI sobre la Franja de Gaza",
-"u": "https://www.europapress.es/internacional/noticia-menos-15-muertos-incluidos-dos-menores-primeros-ataques-2027-fdi-franja-gaza-20270101115350.html",
-"m": "Europa Press",
-"f": "2027-01-01T10:53:50Z",
-"r": "Al menos 15 palestinos han fallecido y varias personas más han resultado heridas en ataques y bombardeos atribuidos a las Fuerzas de Defensa de Israel (FDI) contra distintos puntos de la Franja de Gaza durante la madrugada de este viernes, según ha informado…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
 "t": "Moscú asegura respetar el alto el fuego y acusa a Kiev de cometer más de 4.000 violaciones en los últimos días de 2026",
 "u": "https://www.europapress.es/internacional/noticia-moscu-asegura-respetar-alto-fuego-acusa-kiev-cometer-mas-4000-violaciones-ultimos-dias-2026-20270101113007.html",
 "m": "Europa Press",
@@ -210,19 +413,6 @@
 "taiwan"
 ],
 "l": []
-},
-{
-"t": "Hamás reclama a Israel que permita la entrada de periodistas internacionales en la Franja de Gaza",
-"u": "https://www.europapress.es/internacional/noticia-hamas-reclama-israel-permita-entrada-periodistas-internacionales-franja-gaza-20270101103350.html",
-"m": "Europa Press",
-"f": "2027-01-01T09:33:50Z",
-"r": "El jefe político del Movimiento de Resistencia Islámica (Hamás), Jalil al Haya, ha instado este jueves a los medios de comunicación y a las organizaciones periodísticas internacionales a redoblar la presión sobre Israel para que levante las restricciones que…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
@@ -324,18 +514,6 @@
 "l": []
 },
 {
-"t": "Raúl Castro envía un mensaje al pueblo cubano: \"Saldremos adelante y venceremos todos los obstáculos\"",
-"u": "https://www.europapress.es/internacional/noticia-raul-castro-envia-mensaje-pueblo-cubano-saldremos-adelante-venceremos-todos-obstaculos-20270101033007.html",
-"m": "Europa Press",
-"f": "2027-01-01T02:30:07Z",
-"r": "El expresidente de Cuba Raúl Castro ha enviado este jueves un mensaje a los habitantes del país, en las que han sido sus primeras palabras tras el ataque de Estados Unidos a la isla. \"Saldremos adelante y venceremos todos los obstáculos\", ha manifestado.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Trump logra una nueva victoria en su carrera para transformar Washington a su gusto",
 "u": "https://elpais.com/us/2027-01-01/trump-logra-una-nueva-victoria-en-su-carrera-para-transformar-washington-a-su-gusto.html",
 "m": "El País",
@@ -408,79 +586,6 @@
 "l": []
 },
 {
-"t": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU.",
-"u": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
-"m": "France 24",
-"f": "2026-12-31T23:41:47Z",
-"r": "La comunidad cubana en Miami mantiene la mirada puesta en el futuro de Cuba, entre la esperanza de un cambio político y las diferencias sobre cómo alcanzarlo. Mientras algunos exiliados defienden una intervención militar, otros apuestan por el diálogo y el…",
-"a": [
-"cuba"
-],
-"l": []
-},
-{
-"t": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
-"u": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-31T23:32:27Z",
-"r": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
-"u": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
-"m": "France 24",
-"f": "2026-12-31T21:10:14Z",
-"r": "La política de máxima presión de Donald Trump contra Cuba ha elevado las tensiones entre Washington y La Habana. En medio de sanciones económicas, acciones militares y versiones contradictorias sobre posibles negociaciones, Hugo Llorens, exdiplomático…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión",
-"u": "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
-"m": "France 24",
-"f": "2026-12-31T21:08:48Z",
-"r": "António Guterres concluye sus diez años al frente de la ONU tras dos mandatos marcados por guerras, crisis internacionales y cuestionamientos al multilateralismo. Aunque su gestión deja avances en materia humanitaria y de igualdad de género, también enfrenta…",
-"a": [
-"onu"
-],
-"l": []
-},
-{
-"t": "Ucrania acusa a Rusia de cometer casi 4.000 violaciones de la tregua de Año Nuevo",
-"u": "https://www.europapress.es/internacional/noticia-ucrania-acusa-rusia-cometer-casi-4000-violaciones-tregua-ano-nuevo-20261231220828.html",
-"m": "Europa Press",
-"f": "2026-12-31T21:08:28Z",
-"r": "Ucrania ha acusado este jueves a Rusia de cometer casi 4.000 violaciones de un alto el fuego de Año Nuevo mediado por Estados Unidos, mientras Moscú también ha informado de cientos de infracciones y ambas partes han completado su mayor intercambio de…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
-"u": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
-"m": "France 24",
-"f": "2026-12-31T21:06:29Z",
-"r": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar la tregua con nuevos ataques. En Járkov, la población recibe…",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": [
-"donbas"
-]
-},
-{
 "t": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
 "u": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
 "m": "El País",
@@ -488,17 +593,6 @@
 "r": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
-"u": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
-"m": "France 24",
-"f": "2026-12-31T20:44:04Z",
-"r": "Emmanuel Macron pronunció el jueves por la noche su último discurso de Año Nuevo antes de que finalice su mandato, en el que hizo un repaso de los principales desafíos que enfrentó durante 10 años en el Palacio del Elíseo y anticipó los que aún le esperan…",
-"a": [
-"francia"
 ],
 "l": []
 },
@@ -527,51 +621,6 @@
 "l": []
 },
 {
-"t": "🔴 En directo: Emmanuel Macron pronuncia su último discurso de Año Nuevo como presidente de Francia",
-"u": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
-"m": "France 24",
-"f": "2026-12-31T19:00:50Z",
-"r": "",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
-"u": "https://www.france24.com/es/video/20261231-emmanuel-macron-pronunciar%C3%A1-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo",
-"m": "France 24",
-"f": "2026-12-31T18:59:11Z",
-"r": "El presidente francés, Emmanuel Macron, pronunciará este jueves por la noche su último discurso de Año Nuevo antes de que concluya su segundo y último mandato. Según una fuente cercana al mandatario, se espera que aborde los \"grandes desafíos\" de los próximos…",
-"a": [
-"francia"
-],
-"l": []
-},
-{
-"t": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
-"u": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
-"m": "France 24",
-"f": "2026-12-31T18:42:11Z",
-"r": "El ministro de Relaciones Exteriores iraní, Abbas Araqchi, advirtió que sus fuerzas armadas están \"preparadas y listas para hacer frente a cualquier nueva agresión\" de Estados Unidos. Esa fue su respuesta a los reportes de medios estadounidenses sobre una…",
-"a": [
-"eeuu",
-"iran"
-],
-"l": []
-},
-{
-"t": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
-"u": "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T18:27:00Z",
-"r": "Guerras, tensiones geopolíticas y crisis financiera y de prestigio en la organización: el secretario general deja su cargo en momentos difíciles para las Naciones Unidas con su sucesión definitiva aún sin decidir.",
-"a": [
-"onu"
-],
-"l": []
-},
-{
 "t": "\"Alemania se mantiene unida\", dice Merz en su discurso de Año Nuevo",
 "u": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-año-nuevo/a-80327174?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
@@ -590,20 +639,6 @@
 "r": "Luiz Inácio Lula da Silva encontró en la juventud brasileña un aliado clave para su reelección. Desde las redes sociales hasta las calles, cientos de miles de jóvenes se movilizaron para impulsar su candidatura. A pocos días de la investidura de Lula para un…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Rusia y Ucrania concretan un nuevo canje de 700 prisioneros en medio de la breve tregua de Año Nuevo",
-"u": "https://www.france24.com/es/europa/20261231-rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-a%C3%B1o-nuevo",
-"m": "France 24",
-"f": "2026-12-31T15:44:42Z",
-"r": "En la última fase del intercambio acordado durante los diálogos mediados por Estados Unidos en Abu Dabi, Rusia y Ucrania entregaron 350 prisioneros de guerra cada uno, alcanzando así el total de 3.404 soldados liberados en cuatro etapas en diciembre. La…",
-"a": [
-"eeuu",
-"rusia",
-"ucrania",
-"emiratos"
 ],
 "l": []
 },
@@ -643,37 +678,11 @@
 "l": []
 },
 {
-"t": "Trump se reúne con su equipo de seguridad nacional mientras sopesa retomar la guerra contra Irán",
-"u": "https://elpais.com/internacional/2026-12-31/trump-se-reune-con-su-equipo-de-seguridad-nacional-mientras-sopesa-retomar-la-guerra-contra-iran.html",
-"m": "El País",
-"f": "2026-12-31T02:10:09Z",
-"r": "El encuentro de este miércoles en Mar-a-Lago llega dos días después del ataque a Cuba, y uno más tarde de otra cita entre el vicepresidente J.D. Vance y el consejero de seguridad nacional israelí",
-"a": [
-"eeuu",
-"iran",
-"israel",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Cuba detiene y acosa a disidentes tras el ataque de EE. UU., según grupos de derechos humanos",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-cuba-detiene-y-acosa-a-disidentes-tras-el-ataque-de-ee-uu-seg%C3%BAn-grupos-de-derechos-humanos",
 "m": "France 24",
 "f": "2026-12-31T01:23:46Z",
 "r": "Tras la operación militar estadounidense contra La Habana, el gobierno cubano ha intentado intimidar a activistas, periodistas y otras voces disidentes con detenciones y vigilancia cerca a sus hogares, según han registrado grupos de derechos humanos. El…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-"u": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-30T22:17:28Z",
-"r": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana.",
 "a": [
 "eeuu",
 "cuba"
@@ -701,6 +710,17 @@
 "a": [
 "eeuu",
 "cuba"
+],
+"l": []
+},
+{
+"t": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+"u": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+"m": "El País",
+"f": "2026-12-30T09:30:00Z",
+"r": "La norma que los demócratas han asegurado buscar implementar una vez tomen el control de ambas cámaras del Capitolio este domingo, limita el poder presidencial para enviar tropas al extranjero",
+"a": [
+"eeuu"
 ],
 "l": []
 },
@@ -764,31 +784,6 @@
 "eeuu",
 "venezuela",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-"u": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-"m": "El País",
-"f": "2026-12-29T22:25:46Z",
-"r": "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-"u": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T21:48:51Z",
-"r": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
-"a": [
-"eeuu",
-"cuba",
-"onu"
 ],
 "l": []
 },
