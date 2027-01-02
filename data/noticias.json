@@ -1,5 +1,5 @@
 {
-"act": "2027-01-01T23:52:53Z",
+"act": "2027-01-02T06:49:34Z",
 "fuentes": [
 "BBC Mundo",
 "DW",
@@ -9,7 +9,279 @@
 ],
 "n": [
 {
-"t": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+"t": "La guerra vuelve a estallar en Irán tras nuevos ataques de EE. UU. e Israel",
+"u": "https://www.france24.com/es/medio-oriente/20270102-la-guerra-vuelve-a-estallar-en-ir%C3%A1n-tras-nuevos-ataques-de-ee-uu-e-israel",
+"m": "France 24",
+"f": "2027-01-02T06:12:05Z",
+"r": "Estados Unidos e Israel lanzaron una nueva ola de bombardeos contra la República Islámica, que a su vez respondió con ataques aéreos contra cinco países de la región. El negociador nuclear iraní, Saeed Jalili, y el subsecretario iraní del Consejo Supremo de…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EEUU e Israel lanzan intenso ataque contra Irán, que toma represalias",
+"u": "https://www.dw.com/es/eeuu-e-israel-lanzan-intenso-ataque-contra-irán-que-toma-represalias/live-80334339?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-02T05:05:00Z",
+"r": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Un monstruo de casi 10 toneladas: ¿cuáles son las capacidades de la bomba MOAB usada por EE. UU. en Irán?",
+"u": "https://www.france24.com/es/medio-oriente/20270102-un-monstruo-de-casi-10-toneladas-cu%C3%A1les-son-las-capacidades-de-la-bomba-moab-usada-por-ee-uu-en-ir%C3%A1n",
+"m": "France 24",
+"f": "2027-01-02T04:47:41Z",
+"r": "El mayor artefacto explosivo en el arsenal convencional estadounidense se usó por primera vez en casi una década, en contra de un complejo de la Guardia Revolucionaria de Irán. La \"madre de todas las bombas\", como se conoce a esta arma, fue lanzada desde un…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "¿Busca Trump la caída del régimen iraní o desviar la atención de sus problemas internos?",
+"u": "https://www.france24.com/es/video/20270102-busca-trump-la-ca%C3%ADda-del-r%C3%A9gimen-iran%C3%AD-o-desviar-la-atenci%C3%B3n-de-sus-problemas-internos",
+"m": "France 24",
+"f": "2027-01-02T04:44:44Z",
+"r": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre las verdaderas intenciones de Donald Trump. En medio de las tensiones políticas en Washington y la posibilidad de un mayor control demócrata en el Congreso, el mandatario podría estar…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "¿Cómo podrían afectar los cambios en el Congreso de EE. UU. la estrategia de Trump en Irán?",
+"u": "https://www.france24.com/es/video/20270102-qu%C3%A9-busca-trump-con-los-ataques-a-ir%C3%A1n-y-c%C3%B3mo-podr%C3%ADa-afectar-su-estrategia-el-congreso-de-ee-uu",
+"m": "France 24",
+"f": "2027-01-02T04:35:47Z",
+"r": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre los objetivos de Donald Trump y las consecuencias de su estrategia militar. Mientras algunos reportes apuntan a un intento de atacar a la cúpula del régimen iraní, el mandatario también…",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?",
+"u": "https://www.france24.com/es/am%C3%A9rica-latina/20270102-qui%C3%A9n-respalda-el-programa-de-drones-de-cuba-por-el-que-ee-uu-atac%C3%B3-a-la-isla",
+"m": "France 24",
+"f": "2027-01-02T04:22:42Z",
+"r": "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor de los vehículos no tripulados a la isla, a los que…",
+"a": [
+"eeuu",
+"china",
+"iran",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Cronología del conflicto entre Estados Unidos, Israel e Irán",
+"u": "https://www.france24.com/es/video/20270102-cronolog%C3%ADa-del-conflicto-entre-estados-unidos-israel-e-ir%C3%A1n",
+"m": "France 24",
+"f": "2027-01-02T03:52:40Z",
+"r": "La guerra que se reanudó este primero de marzo con los ataques de Estados Unidos e Israel contra Irán empezó hace meses con la llamada guerra de los 12 días en junio de 2025, antes de retomar en febrero de 2026. Desde julio, el conflicto estaba estancado con…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": [
+"ormuz"
+]
+},
+{
+"t": "En directo: Irán confirma que la instalación nuclear subterránea de Fordow fue objeto de un ataque",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-02T03:50:00Z",
+"r": "",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "¿Subestimaron EE. UU. e Israel la capacidad de resistencia militar de Irán?",
+"u": "https://www.france24.com/es/video/20270102-subestimaron-ee-uu-e-israel-la-capacidad-de-resistencia-militar-de-ir%C3%A1n",
+"m": "France 24",
+"f": "2027-01-02T03:05:34Z",
+"r": "La nueva ofensiva de Estados Unidos e Israel contra Irán reabre interrogantes sobre la capacidad militar de Teherán y el verdadero alcance de los ataques contra su programa nuclear. Pese a las ofensivas anteriores, Irán mantiene capacidad de respuesta y una…",
+"a": [
+"eeuu",
+"iran",
+"israel",
+"peru"
+],
+"l": []
+},
+{
+"t": "Irán lanza primera oleada de misiles y drones a objetivos EEUU-Israel",
+"u": "https://www.dw.com/es/irán-lanza-primera-oleada-de-misiles-y-drones-a-objetivos-eeuu-israel/a-80334306?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-02T02:57:00Z",
+"r": "El gobierno iraní amenazó con desatar \"una guerra transfronteriza\" y llamó a la población a hacer una \"multitudinaria presencia en las plazas, calles y vías públicas\".",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "En directo: Cadena estatal Press TV confirma la muerte del ex negociador nuclear iraní Saeed Jalili",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-02T02:38:10Z",
+"r": "",
+"a": [
+"iran"
+],
+"l": []
+},
+{
+"t": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
+"u": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
+"m": "DW",
+"f": "2027-01-02T02:21:00Z",
+"r": "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní.",
+"a": [
+"eeuu",
+"iran"
+],
+"l": []
+},
+{
+"t": "¿Los nuevos ataques contra Irán podrían ampliar el conflicto e involucrar a otros países?",
+"u": "https://www.france24.com/es/video/20270102-los-nuevos-ataques-contra-ir%C3%A1n-podr%C3%ADan-ampliar-el-conflicto-e-involucrar-a-otros-pa%C3%ADses",
+"m": "France 24",
+"f": "2027-01-02T01:47:56Z",
+"r": "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente. Una posible respuesta iraní contra bases estadounidenses en Irak y Jordania amenaza con ampliar el conflicto y afectar los…",
+"a": [
+"eeuu",
+"iran",
+"israel",
+"irak",
+"jordania"
+],
+"l": []
+},
+{
+"t": "Ignacio Montes de Oca: \"Irán está desesperado, no tiene más alternativas que escalar el conflicto\"",
+"u": "https://www.france24.com/es/video/20270102-ignacio-montes-de-oca-ir%C3%A1n-est%C3%A1-desesperado-no-tiene-m%C3%A1s-alternativas-que-escalar-el-conflicto",
+"m": "France 24",
+"f": "2027-01-02T01:46:28Z",
+"r": "La nueva ofensiva de EE. UU. e Israel contra Irán reaviva las tensiones en Medio Oriente. Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones nucleares subterráneas iraníes. La escalada coincide con…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente",
+"u": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente",
+"m": "France 24",
+"f": "2027-01-02T01:44:55Z",
+"r": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar a largo plazo las capacidades nucleares y militares iraníes y…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
+"u": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
+"m": "France 24",
+"f": "2027-01-02T00:44:41Z",
+"r": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar el escrutinio sobre sus decisiones. A través de Truth…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EE. UU. e Israel atacan Irán: ¿hasta dónde llegará la ofensiva?",
+"u": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva",
+"m": "France 24",
+"f": "2027-01-02T00:41:33Z",
+"r": "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba Jamenei. De acuerdo con el diario israelí Haaretz, la…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "En directo: Irán inicia lanzamiento de misiles contra Israel, que activa su cúpula de hierro",
+"u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+"m": "France 24",
+"f": "2027-01-02T00:38:02Z",
+"r": "",
+"a": [
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Los líderes demócratas del Congreso de EEUU critican los ataques contra Irán e impulsarán una ley para frenarlos",
+"u": "https://www.europapress.es/internacional/noticia-lideres-democratas-congreso-eeuu-critican-ataques-contra-iran-impulsaran-ley-frenarlos-20270102011545.html",
+"m": "Europa Press",
+"f": "2027-01-02T00:15:45Z",
+"r": "El líder de los demócratas en la Cámara de Representantes de Estados Unidos, Hakeem Jeffries, ha anunciado este sábado que su grupo parlamentario impulsará a principios de la próxima semana una legislación para poner fin a la ofensiva militar tras la…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "Irán advierte de una respuesta \"inmediata y devastadora\" a los ataques de EEUU e Israel",
+"u": "https://www.europapress.es/internacional/noticia-iran-advierte-respuesta-inmediata-devastadora-ataques-eeuu-israel-20270102010131.html",
+"m": "Europa Press",
+"f": "2027-01-02T00:01:31Z",
+"r": "El presidente de la comisión de Seguridad Nacional del Parlamento iraní, Ebrahim Azizi, ha advertido de una respuesta \"inmediata y devastadora\" a los ataques lanzados este sábado por Estados Unidos e Israel.",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
+"u": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html",
+"m": "Europa Press",
+"f": "2027-01-01T23:37:42Z",
+"r": "Estados Unidos e Israel han lanzado este sábado una oleada de bombardeos contra objetivos \"terroristas\" en Irán, reanudando así los ataques iniciados el 28 de febrero con el objetivo declarado de destruir la capacidad militar iraní y en particular su programa…",
+"a": [
+"eeuu",
+"iran",
+"israel"
+],
+"l": []
+},
+{
+"t": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
 "u": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
 "m": "BBC Mundo",
 "f": "2027-01-01T23:31:14Z",
@@ -58,11 +330,11 @@
 "l": []
 },
 {
-"t": "En directo: EE. UU. e Israel conducen ataque en Irán dirigido al líder supremo Mojtaba Jamenei, según 'Axios'",
+"t": "Irán confirma que la instalación nuclear subterránea de Fordow fue objeto de un ataque",
 "u": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
 "m": "France 24",
 "f": "2027-01-01T23:06:47Z",
-"r": "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal. En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en un aparente intento de asesinato contra el líder supremo de…",
+"r": "La información fue revelada por la Organización de Energía Atómica de Irán, que descartó riesgos de contaminación por radiación. Donald Trump estima posibilidades de \"50-50, tal vez 70-30\" de haber liquidado al líder supremo de Irán, Mojtaba Jamenei. Hasta el…",
 "a": [
 "eeuu",
 "iran",
@@ -82,11 +354,11 @@
 "l": []
 },
 {
-"t": "Medios reportan múltiples explosiones en tres ciudades de Irán",
-"u": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
+"t": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
+"u": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
 "m": "DW",
 "f": "2027-01-01T22:35:00Z",
-"r": "Según el medio digital estadounidense Axios, las fuerzas armadas de Estados Unidos e Israel lanzaron ataques a gran escala contra varios objetivos iraníes.",
+"r": "El mandatario Donald Trump amenazó con \"aniquilar\" la economía de Irán, que ya anunció una respuesta \"contundente y decisiva\" a los ataques.",
 "a": [
 "eeuu",
 "iran",
@@ -157,7 +429,7 @@
 "u": "https://www.europapress.es/internacional/noticia-reino-unido-retira-provisionalmente-personal-iran-20270101200655.html",
 "m": "Europa Press",
 "f": "2027-01-01T19:06:55Z",
-"r": "El Gobierno británico ha informado este viernes de la retirada \"provisional\" de su personal en Irán debido a la \"situación de seguridad\".",
+"r": "El Gobierno británico ha informado este viernes de la retirada \"provisional\" de su personal en Irán debido a la \"situación de seguridad\". \"El personal de Reino Unido ha sido retirado provisionalmente de Irán debido a la situación de seguridad.",
 "a": [
 "reino_unido",
 "iran"
@@ -197,19 +469,6 @@
 "colombia"
 ],
 "l": []
-},
-{
-"t": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día de 2027",
-"u": "https://www.france24.com/es/video/20270101-ataques-israel%C3%ADes-dejan-al-menos-18-muertos-en-gaza-en-el-primer-d%C3%ADa-de-2027",
-"m": "France 24",
-"f": "2027-01-01T18:31:32Z",
-"r": "Los palestinos de Gaza vivieron un sombrío inicio de 2027, marcado por nuevos ataques de Israel, que se repiten a diario pese al cese al fuego que rige desde octubre de 2025. Según la Defensa Civil gazatí y fuentes sanitarias de La Franja, al menos 18…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
 },
 {
 "t": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
@@ -257,31 +516,6 @@
 "eeuu",
 "cuba",
 "espana"
-],
-"l": []
-},
-{
-"t": "Israel mata a 18 palestinos en Gaza y Hamás acusa a Eisenkot de \"intensificar el genocidio\"",
-"u": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
-"m": "France 24",
-"f": "2027-01-01T16:09:10Z",
-"r": "En el primer día del año, los ataques israelíes, en vulneración del alto el fuego que rige, causaron al menos 18 muertos, entre ellos dos niños, en distintos puntos de la Franja de Gaza. Se trata de la jornada más mortífera en el enclave palestino desde la…",
-"a": [
-"israel"
-],
-"l": [
-"gaza"
-]
-},
-{
-"t": "Por quinto año consecutivo Ucrania inicia un Año Nuevo en guerra",
-"u": "https://www.france24.com/es/video/20270101-por-quinto-a%C3%B1o-consecutivo-ucrania-inicia-un-a%C3%B1o-nuevo-en-guerra",
-"m": "France 24",
-"f": "2027-01-01T15:04:13Z",
-"r": "Con una tregua de 48 horas y múltiples acusaciones cruzadas de violaciones al cese el fuego, así llegó el Año Nuevo a Ucrania, donde la guerra desencadenada por la incursión rusa en su territorio ya se aproxima a su quinto año consecutivo.",
-"a": [
-"rusia",
-"ucrania"
 ],
 "l": []
 },
@@ -354,19 +588,6 @@
 "l": []
 },
 {
-"t": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
-"u": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
-"m": "Europa Press",
-"f": "2027-01-01T11:53:20Z",
-"r": "El Gobierno iraní ha trasladado este viernes a las autoridades y a la población cubanas sus felicitaciones con motivo del 'Día de la Liberación' y ha reafirmado el respaldo de Teherán a la isla frente a los que considera agresiones y medidas de presión…",
-"a": [
-"eeuu",
-"iran",
-"cuba"
-],
-"l": []
-},
-{
 "t": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
 "u": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
 "m": "Europa Press",
@@ -383,18 +604,6 @@
 "m": "DW",
 "f": "2027-01-01T11:09:00Z",
 "r": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las hostilidades.",
-"a": [
-"rusia",
-"ucrania"
-],
-"l": []
-},
-{
-"t": "Moscú asegura respetar el alto el fuego y acusa a Kiev de cometer más de 4.000 violaciones en los últimos días de 2026",
-"u": "https://www.europapress.es/internacional/noticia-moscu-asegura-respetar-alto-fuego-acusa-kiev-cometer-mas-4000-violaciones-ultimos-dias-2026-20270101113007.html",
-"m": "Europa Press",
-"f": "2027-01-01T10:30:07Z",
-"r": "El Ministerio de Defensa ruso ha asegurado este viernes que sus tropas mantienen el cumplimiento estricto de la tregua decretada con motivo del Año Nuevo en Ucrania, mientras acusa a las fuerzas ucranianas de haber atacado territorio y objetivos rusos en…",
 "a": [
 "rusia",
 "ucrania"
@@ -502,18 +711,6 @@
 ]
 },
 {
-"t": "Trump firma un memorando para \"impedir\" que organizaciones \"conspiren\" con el Gobierno de Cuba",
-"u": "https://www.europapress.es/internacional/noticia-trump-firma-memorando-impedir-organizaciones-conspiren-gobierno-cuba-20270101043858.html",
-"m": "Europa Press",
-"f": "2027-01-01T03:38:58Z",
-"r": "El presidente del Gobierno de Estados Unidos, Donald Trump, ha firmado un memorando por el que se aplica una ley para \"impedir\" que organizaciones \"conspiren ilegalmente\" con el \"régimen comunista de Cuba\".",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
 "t": "Trump logra una nueva victoria en su carrera para transformar Washington a su gusto",
 "u": "https://elpais.com/us/2027-01-01/trump-logra-una-nueva-victoria-en-su-carrera-para-transformar-washington-a-su-gusto.html",
 "m": "El País",
@@ -521,41 +718,6 @@
 "r": "La Comisión Nacional de Planificación de la Capital aprueba horas antes del final de año la reforma del parque en la ribera este del río Potomac para construir un campo de golf",
 "a": [
 "eeuu"
-],
-"l": []
-},
-{
-"t": "Israel: Netanyahu sigue sin desalojar un departamento financiado por el estado",
-"u": "https://www.france24.com/es/video/20270101-israel-netanyahu-sigue-sin-desalojar-un-departamento-financiado-por-el-estado",
-"m": "France 24",
-"f": "2027-01-01T01:32:08Z",
-"r": "Una nueva controversia rodea la transición de poder en Israel. El ex primer ministro Benjamín Netanyahu continúa ocupando un apartamento en Jerusalén que servía como residencia provisional del jefe de Gobierno. Netanyahu niega la acusación y asegura que el…",
-"a": [
-"israel"
-],
-"l": []
-},
-{
-"t": "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar",
-"u": "https://www.france24.com/es/video/20270101-es-posible-un-di%C3%A1logo-entre-cuba-y-ee-uu-d%C3%ADaz-canel-abre-la-puerta-a-negociar",
-"m": "France 24",
-"f": "2027-01-01T01:28:15Z",
-"r": "El presidente de Cuba, Miguel Díaz-Canel, reiteró este 31 de diciembre su disposición a mantener un diálogo \"respetuoso, serio y responsable\" con Estados Unidos, pese a las tensiones tras el ataque estadounidense contra La Habana. Sin embargo, el Gobierno…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
-"u": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2027-01-01T01:22:00Z",
-"r": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
-"a": [
-"eeuu",
-"cuba"
 ],
 "l": []
 },
@@ -570,18 +732,6 @@
 "israel",
 "corea_n",
 "cuba"
-],
-"l": []
-},
-{
-"t": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
-"u": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-xml-mrss",
-"m": "DW",
-"f": "2026-12-31T23:45:00Z",
-"r": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
-"a": [
-"eeuu",
-"canada"
 ],
 "l": []
 },
@@ -690,6 +840,40 @@
 "l": []
 },
 {
+"t": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+"u": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T23:53:47Z",
+"r": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
+"a": [
+"eeuu",
+"cuba"
+],
+"l": []
+},
+{
+"t": "Una jueza despeja el camino para una votación clave que transformará Washington con los proyectos urbanísticos de Trump",
+"u": "https://elpais.com/us/2026-12-30/una-jueza-decidira-el-futuro-urbanistico-de-washington-ante-la-presion-de-trump-para-aprobar-sus-proyectos-antes-de-final-de-ano.html",
+"m": "El País",
+"f": "2026-12-30T17:49:13Z",
+"r": "Una comisión federal prevé aprobar este jueves las cuatro propuestas de la Casa Blanca: la reforma del campo de golf en la ribera este del Potomac, un jardín de estatuas en la Cuenca Tidal, el embellecimiento del edificio Eisenhower y un paseo entre el…",
+"a": [
+"eeuu"
+],
+"l": []
+},
+{
+"t": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+"u": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+"m": "BBC Mundo",
+"f": "2026-12-30T17:30:49Z",
+"r": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
+"a": [
+"bolivia"
+],
+"l": []
+},
+{
 "t": "Vicecanciller cubano niega que haya conversaciones en curso con EE. UU., como afirma Trump",
 "u": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
 "m": "France 24",
@@ -714,6 +898,20 @@
 "l": []
 },
 {
+"t": "Las mejores imágenes de 2026 en América",
+"u": "https://elpais.com/america/2026-12-30/las-mejores-imagenes-de-2026-en-america.html",
+"m": "El País",
+"f": "2026-12-30T09:30:00Z",
+"r": "La detención de Nicolás Maduro, los terremotos en Venezuela y Colombia, los crímenes de ICE, la crisis económica en Cuba y los operativos del crimen organizado en México marcaron el año en el continente",
+"a": [
+"mexico",
+"venezuela",
+"colombia",
+"cuba"
+],
+"l": []
+},
+{
 "t": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
 "u": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
 "m": "El País",
@@ -733,32 +931,6 @@
 "a": [
 "eeuu",
 "cuba"
-],
-"l": []
-},
-{
-"t": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-"u": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-"m": "El País",
-"f": "2026-12-30T06:51:40Z",
-"r": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Ataque de EE UU a Cuba - 29 de diciembre | Trump asegura que Rubio mantiene “muy buenas conversaciones” con La Habana",
-"u": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-"m": "El País",
-"f": "2026-12-30T06:38:06Z",
-"r": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional” | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables” | La UE expresa “preocupación”…",
-"a": [
-"eeuu",
-"ue",
-"cuba",
-"onu"
 ],
 "l": []
 },
@@ -811,171 +983,6 @@
 "r": "Luiz Inácio Lula da Silva escribió una nueva página en la historia de Brasil con una remontada electoral sin precedentes que desafió a las encuestas, al bolsonarismo y a la tendencia política regional. A sus 81 años, el líder del Partido de los Trabajadores…",
 "a": [
 "brasil"
-],
-"l": []
-},
-{
-"t": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
-"u": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T17:35:22Z",
-"r": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-"u": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T16:46:53Z",
-"r": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Tras las acusaciones de Trump, ¿qué armas tenía Cuba y qué amenaza representaban para EE. UU.?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-tras-las-acusaciones-de-trump-qu%C3%A9-armas-ten%C3%ADa-cuba-y-qu%C3%A9-amenaza-representaban-para-ee-uu",
-"m": "France 24",
-"f": "2026-12-29T16:43:25Z",
-"r": "La ofensiva militar estadounidense contra Cuba abrió un nuevo capítulo de tensión entre Washington y La Habana y puso en el centro del debate una pregunta: ¿qué tipo de armamento tenía el Gobierno cubano y hasta qué punto representaba una amenaza para Estados…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Trump ante el Escudo de las Américas: hay conversaciones con Cuba \"a diario cada hora\"",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
-"m": "France 24",
-"f": "2026-12-29T13:42:42Z",
-"r": "El presidente estadounidense advirtió que, aunque hay diálogos, \"la paciencia con Cuba no es ilimitada\". La agencia Reuters citó fuentes anónimas que revelaron que la inteligencia israelí informó a Trump sobre la entrega de drones por parte de Irán a La…",
-"a": [
-"eeuu",
-"iran",
-"israel",
-"cuba",
-"onu"
-],
-"l": []
-},
-{
-"t": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-"u": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-29T13:11:33Z",
-"r": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en la isla.",
-"a": [
-"eeuu",
-"venezuela",
-"cuba"
-],
-"l": []
-},
-{
-"t": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-as%C3%AD-fue-la-primera-ofensiva-militar-en-suelo-cubano-en-m%C3%A1s-de-60-a%C3%B1os",
-"m": "France 24",
-"f": "2026-12-29T01:45:20Z",
-"r": "Estados Unidos puso fin a la especulación y atacó a Cuba en la madrugada del 28 de diciembre, tras semanas de amenazas por parte de Donald Trump. Según el presidente, la isla había desarrollado un arsenal con drones “ sofisticados”. La Habana negó las…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "¿El ataque de Trump a Cuba violó el derecho internacional?",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-a-cuba-viola-el-derecho-internacional",
-"m": "France 24",
-"f": "2026-12-29T01:11:11Z",
-"r": "El presidente Donald Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones, misiles y torpedos que, según él, amenazaban a los estadounidenses y a la navegación estadounidense. Mandatarios de todas las tendencias y analistas apuntan a…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "De la Espriella apoya ataque de Trump y pide indagar si drones de grupos armados colombianos vienen de Cuba",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-de-la-espriella-apoya-ataque-de-trump-y-pide-indagar-si-drones-de-grupos-armados-colombianos-vienen-de-cuba",
-"m": "France 24",
-"f": "2026-12-28T22:32:05Z",
-"r": "Abelardo de la Espriella pidió investigar si los drones que utilizan los grupos armados ilegales en Colombia provienen de Cuba. Esto luego de que EE. UU. atacara este lunes 28 de diciembre instalaciones militares en la isla donde supuestamente los fabrican.",
-"a": [
-"eeuu",
-"colombia",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Cubanos relatan el ataque estadounidense contra la isla",
-"u": "https://www.france24.com/es/cubanos-relatan-el-ataque-estadounidense-contra-la-isla",
-"m": "France 24",
-"f": "2026-12-28T22:27:17Z",
-"r": "🇨🇺 Trump anunció un “ataque de precisión” contra Cuba para eliminar su “programa de drones y misiles ofensivos”. Según informó, destruyó instalaciones militares en el puerto de La Habana. Ciudadanos de La Habana cuentan cómo vivieron esta madrugada.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Así fue como Trump anunció el \"ataque de precisión\" contra Cuba",
-"u": "https://www.france24.com/es/video/20261228-as%C3%AD-fue-como-trump-anunci%C3%B3-el-ataque-de-precisi%C3%B3n-contra-cuba",
-"m": "France 24",
-"f": "2026-12-28T22:26:20Z",
-"r": "🇨🇺🇺🇸 #DonaldTrump anunció en la madrugada de este 28 de diciembre que, bajo su orden, las Fuerzas Armadas de #EstadosUnidos y el Comando Sur lanzaron un ataque de precisión contra #Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran…",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-"u": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
-"m": "BBC Mundo",
-"f": "2026-12-28T18:14:21Z",
-"r": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Cuba y la ley del más fuerte",
-"u": "https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html",
-"m": "El País",
-"f": "2026-12-28T17:23:48Z",
-"r": "El bombardeo de Washington solo puede caracterizarse como una violación de la soberanía cubana sin justificación jurídica",
-"a": [
-"eeuu",
-"cuba"
-],
-"l": []
-},
-{
-"t": "Ataque de EE. UU. contra Cuba: Rusia y China condenan la ofensiva y dividen posturas en América Latina y Europa",
-"u": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-ataque-de-ee-uu-contra-cuba-rusia-y-china-condenan-la-ofensiva-y-dividen-posturas-en-am%C3%A9rica-latina-y-europa",
-"m": "France 24",
-"f": "2026-12-28T16:55:33Z",
-"r": "Luego del ataque en La Habana llevado a cabo por la Fuerzas Armadas de Estados Unidos, los países del mundo reaccionaron al actuar del Gobierno de Donald Trump. Rusia y China rechazaron lo ocurrido y pidieron que respete la soberanía cubana. En Europa,…",
-"a": [
-"eeuu",
-"china",
-"rusia",
-"alemania",
-"francia",
-"reino_unido"
 ],
 "l": []
 }
